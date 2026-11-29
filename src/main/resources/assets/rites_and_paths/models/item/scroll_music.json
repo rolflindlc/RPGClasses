@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "rites_and_paths:item/scroll_music"
+  }
+}

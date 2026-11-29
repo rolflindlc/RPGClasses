@@ -112,8 +112,9 @@ public final class NtglCompat {
                     MethodType.methodType(float.class, ResourceLocation.class, weaponDataClass));
             Class<?> loading = cls(PKG + "data.holders.LoadingType");
             getLoadingType = lookup.findStatic(mod, "getLoadingType", MethodType.methodType(loading, weaponDataClass));
-            Class<?> ammoConfig = cls(PKG + "data.config.weapon.AmmoConfig");
-            getAmmoConfig = lookup.findStatic(mod, "getAmmoConfig", MethodType.methodType(ammoConfig, ResourceLocation.class, weaponDataClass));
+            // ntgl 3.1.2 moved speed, life and damage falloff from AmmoConfig to ProjectileConfig
+            Class<?> ammoConfig = cls(PKG + "data.config.weapon.ProjectileConfig");
+            getAmmoConfig = lookup.findStatic(mod, "getProjectileConfig", MethodType.methodType(ammoConfig, ResourceLocation.class, weaponDataClass));
             ammoLife = lookup.findVirtual(ammoConfig, "getLife", MethodType.methodType(int.class));
             ammoSpeed = lookup.findVirtual(ammoConfig, "getSpeed", MethodType.methodType(float.class));
             ammoReduceOverLife = lookup.findVirtual(ammoConfig, "isDamageReduceOverLife", MethodType.methodType(boolean.class));

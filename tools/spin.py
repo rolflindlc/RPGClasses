@@ -95,19 +95,29 @@ BRANCH_ICONS = {"rotation": "minecraft:clock", "rebound": "minecraft:slime_block
                 "scan": "minecraft:spyglass", "curve": "minecraft:phantom_membrane"}
 
 SUBS = {
-    # Jinete: aturde al impactar a ≥70 % de la velocidad máxima (a pie o montado) y +1 % de daño por nivel a toda velocidad.
+    # Energía del Caballo (antes Jinete; 29-11-2026, adenda de subclases 6.1): montado (o siendo Centauro), galopar a
+    # ≥70 % de la velocidad máxima llena la energía en 4 s; llena, la siguiente bola es un Ball Breaker (atraviesa a todos
+    # en línea, sin rebotes ni clavarse, +50 % de daño de un golpe y el doble de Giro). Montura +15 % de velocidad e
+    # inmune al empuje. Contra: a pie, −15 % de daño de las bolas.
     "spin_rider": ("minecraft:saddle", [
-        mech("spin_charge", speed_threshold=.70, stun_seconds={"from": .3, "to": 1.0}, boss_factor=.5, icd_seconds=8,
-             speed_damage={"to": .10})], []),
-    # Escáner: Punto Débil (6 s) y +2 % de daño crítico por nivel; en el nivel 5 la marca la ven los aliados y se renueva.
+        mech("horse_energy", speed_threshold=.70, fill_seconds={"from": 4.0, "to": 3.0}, breaker_bonus=.50, breaker_spin=2,
+             mount_speed=.15, foot_penalty=-.15)], []),
+    # Visión de Escaneo (antes Escáner; adenda 6.2): mientras cargas un lanzamiento ves a los enemigos a ≤24 bloques a
+    # través de las paredes; pierna Lentitud III 2 s, brazo Debilidad II 3 s (y los jugadores no pueden usar el arma
+    # 0,5 s), cabeza crítico y ceguera 1 s. +20 % de daño crítico. Contra: escanear gasta un 5 % de Giro por segundo.
     "spin_scanner": ("minecraft:spyglass", [
-        mech("weak_point", duration_seconds=6), attr([(R("crit_damage"), to(.20))])],
+        mech("scan_vision", scan_range=24, spin_cost_per_second=.05, leg_seconds=2, leg_level=3, arm_seconds=3, arm_level=2,
+             disarm_seconds=.5, head_blind_seconds=1), attr([(R("crit_damage"), to(.20))])],
         [ms(5, "shared_weak_point", True)]),
     # Trampero de Giro: minas clavadas (agachado), Lentitud II 2 s; 2 minas (4 en el nivel 10). El daño de la mina es el
     # 110 % de un impacto (impacto de 1 s, 110 % de la espada): lo mismo que el original (150 % de un impacto del 80 %).
+    # Hilos de Giro (adenda 6.3): dos minas a ≤8 bloques se unen con un hilo (40 % de un impacto y Lentitud II 1 s a
+    # quien lo cruza, una vez por segundo); cada mina armada da +1 % de Giro cada 2 s (hasta +20 %); el Giro Reverso las
+    # detona en cadena (+25 % por cada mina ya detonada). Contra: una mina menos de máximo (1/2/3).
     "spin_trapper": ("minecraft:tripwire_hook", [
         mech("spin_mine", mine_seconds=30, trigger_radius=2, mine_damage=1.1, slow_seconds=2, slow_level=2,
-             max_mines={"values": [2, 2, 2, 2, 2, 3, 3, 3, 3, 4]}, pickup_range=3)], []),
+             max_mines={"values": [1, 1, 1, 1, 1, 2, 2, 2, 2, 3]}, pickup_range=3, thread_range=8, thread_damage=.40,
+             thread_slow_seconds=1, thread_slow_level=2, mine_spin=.01, mine_spin_cap=.20, chain_bonus=.25)], []),
 }
 
 KIT = [{"item": R("sphere_bandolier"), "slot": "mainhand"}, {"item": R("iron_sphere"), "count": 3, "slot": "bandolier"}] + \
@@ -188,11 +198,11 @@ PERK_TEXT = {
     ("curve", "tight_curve"): ("Curva Cerrada", "El lanzamiento curvo se curva el doble, pero tus bolas llegan menos lejos."),
     ("curve", "guided_ball"): ("Bola Guiada", "Mientras una bola vuela, un clic derecho la redirige una vez hacia donde miras al instante (en vez de cargar otra). Tus bolas van algo más lentas."),
 }
-SUB_NAMES = {"spin_rider": "Jinete", "spin_scanner": "Escáner", "spin_trapper": "Trampero de Giro"}
+SUB_NAMES = {"spin_rider": "Energía del Caballo", "spin_scanner": "Visión de Escaneo", "spin_trapper": "Trampero de Giro"}
 SUB_DESC = {
-    "spin_rider": "Gira a toda velocidad: si tus bolas impactan mientras corres (o cabalgas) cerca de tu velocidad máxima, aturden al objetivo y hacen algo más de daño.",
-    "spin_scanner": "Lee los puntos débiles: la primera bola que impacta a un objetivo lo marca y las siguientes son críticos seguros. Desde el nivel 5, la marca la ven tus aliados y se renueva con cada impacto.",
-    "spin_trapper": "Clava sus bolas como minas: agachado, la bola se queda clavada en el suelo o en una pared y explota cuando pasa un enemigo cerca, frenándolo.",
+    "spin_rider": "Gira al galope: montado (o siendo Centauro), galopar carga la Energía del Caballo; llena, tu siguiente bola sale como Ball Breaker, que atraviesa a todos los enemigos en línea sin rebotar ni clavarse, hace más daño y da el doble de Giro. Tu montura va más rápida y no la empujan. A pie, tus bolas hacen menos daño.",
+    "spin_scanner": "Lee el cuerpo del enemigo: mientras cargas un lanzamiento ves a los enemigos cercanos a través de las paredes y sus tres puntos débiles. Según dónde acierte la bola: en la pierna lo frena, en el brazo lo debilita (y un jugador no puede usar el arma un momento) y en la cabeza es crítico y lo ciega. Escanear gasta Giro. Desde el nivel 5, tus aliados ven a los enemigos que escaneas.",
+    "spin_trapper": "Clava sus bolas como minas: agachado, la bola se queda clavada en el suelo, en una pared o en el techo y explota cuando pasa un enemigo cerca, frenándolo. Dos minas cercanas se unen con un hilo que daña y frena a quien lo cruza, cada mina armada te da Giro y el Giro Reverso las detona en cadena, cada una más fuerte. Puedes tener menos minas a la vez.",
 }
 ABILITY_TEXT = {
     "sphere_throw": ("Lanzamiento de Esferas", "Con la bandolera en la mano: clic izquierdo, la bola va guiada hacia donde apuntas (llega más lejos, pero algo más lenta); clic derecho, curva hacia donde miras, y si lo mantienes se carga (mientras cargas vas más lento): la bola cargada es un rompeguardias, ignora parte de la armadura según la carga y llega algo más lejos; con la carga completa desactiva el escudo del objetivo y le deja la Guardia Rota (menos armadura) unos segundos. Si la sigues manteniendo hasta sobrecargarla, al impactar el giro mueve los músculos del objetivo: usa a la fuerza lo que lleva en la mano (ataca con el arma o los puños, tensa el arco hasta disparar, carga la ballesta, se come la comida, lanza el conjuro de su bastón) y no puede parar hasta terminar. Los jefes no se ven afectados. La bola se clava y gira 1 segundo en el objetivo, dañándolo con varios ticks (se salta su invulnerabilidad); cada tick pierde contra la armadura lo mismo que perdería el impacto entero de un solo golpe. Cada rebote, en un bloque o al terminar de girar en un enemigo, la manda hacia donde mira tu cámara: el siguiente enemigo lo apuntas tú. Sin rebotes, vuelve a la mano. Pulsar justo cuando llega es una Captura Perfecta: más Giro y la relanzas al instante. Cada bloque rebotado antes del impacto le suma daño."),
@@ -201,13 +211,13 @@ ABILITY_TEXT = {
     "reverse_spin": ("Giro Reverso", "Tira de tu bola clavada (o del último enemigo que golpeaste hace muy poco) y lo arrastra hacia ti. Los jefes no se mueven. Detona tus minas."),
     "spin_step": ("Paso de Giro", "Impulso en espiral de unos 6 bloques hacia donde te mueves (o hacia donde miras si estás quieto). Tu siguiente impacto poco después da más Giro."),
     "golden_rectangle": ("Rectángulo Dorado", "Con el Giro al 100 %, una secuencia automática con cámara de cine: el tiempo se detiene a tu alrededor, escaneas al enemigo al que apuntas y le lanzas una bola dorada que lo retiene en una rotación infinita, dañándolo sin parar; aunque intente escapar, la rotación lo arrastra de vuelta. Un último golpe crítico lo hunde contra el suelo y la rotación salta a los enemigos cercanos. Mientras dura no puedes moverte, pero no recibes daño."),
-    "shared_weak_point": ("Punto Débil Compartido", "Tus aliados también ven las marcas de Punto Débil y cada impacto las renueva."),
+    "shared_weak_point": ("Escaneo Compartido", "Tus aliados cercanos también ven a través de las paredes a los enemigos que escaneas."),
 }
 MECHANIC_NAMES = {
     "rotation": "Rotación", "rebound": "Rebote", "sphere_return": "Retorno", "scan": "Escaneo", "curve": "Curva",
     "heavy_spin": "Giro Pesado", "swift_spin": "Giro Veloz", "billiards": "Billar", "dry_rebound": "Rebote Seco",
     "double_hand": "Doble Mano", "swift_return": "Retorno Veloz", "cold_eye": "Ojo Frío", "steady_eye": "Ojo Constante",
-    "tight_curve": "Curva Cerrada", "guided_ball": "Bola Guiada", "spin_charge": "Carga de Giro", "weak_point": "Punto Débil",
+    "tight_curve": "Curva Cerrada", "guided_ball": "Bola Guiada", "horse_energy": "Energía del Caballo", "scan_vision": "Visión de Escaneo",
     "spin_mine": "Minas Clavadas",
 }
 PARAMS = {
@@ -217,7 +227,16 @@ PARAMS = {
     "extra_hops": "Enemigos extra a los que salta", "return_change": "Cambio del cooldown de retorno|%",
     "max_bonus": "Bonus máximo|%", "curve_factor": "Curvatura x", "range_change": "Cambio de alcance|%",
     "speed_change": "Cambio de velocidad de la bola|%", "speed_threshold": "Velocidad mínima (de la máxima)|%",
-    "speed_damage": "Daño extra a toda velocidad|%", "mine_seconds": "Duración de la mina|s", "trigger_radius": "Radio de activación (bloques)",
+    "fill_seconds": "Tiempo para llenar la energía|s", "breaker_bonus": "Ball Breaker: daño extra|%",
+    "breaker_spin": "Ball Breaker: Giro por impacto x", "mount_speed": "Velocidad de la montura|%",
+    "foot_penalty": "Daño a pie|%", "scan_range": "Alcance del escaneo (bloques)",
+    "spin_cost_per_second": "Giro que gasta escanear por segundo|%", "leg_seconds": "Pierna: Lentitud|s",
+    "leg_level": "Pierna: nivel de Lentitud", "arm_seconds": "Brazo: Debilidad|s", "arm_level": "Brazo: nivel de Debilidad",
+    "disarm_seconds": "Brazo: arma bloqueada (jugadores)|s", "head_blind_seconds": "Cabeza: ceguera|s",
+    "thread_range": "Hilo: distancia máxima entre minas (bloques)", "thread_damage": "Hilo: daño (de un impacto)|%",
+    "thread_slow_seconds": "Hilo: Lentitud|s", "thread_slow_level": "Hilo: nivel de Lentitud",
+    "mine_spin": "Giro por mina armada cada 2 s|%", "mine_spin_cap": "Giro máximo por mina|%",
+    "chain_bonus": "Cadena: daño extra por mina ya detonada|%", "mine_seconds": "Duración de la mina|s", "trigger_radius": "Radio de activación (bloques)",
     "mine_damage": "Daño de la mina x", "slow_level": "Nivel de Lentitud",
     "max_mines": "Minas a la vez", "pickup_range": "Distancia para recogerla (bloques)",
     "sword_damage": "Daño de referencia (espada de hierro)", "iron_fraction": "Daño de un impacto de la bola de hierro (de la espada)|%",
@@ -324,6 +343,7 @@ UI = {
     f"message.{NS}.spin.nothing_stuck": "No tienes ninguna bola clavada ni has golpeado a nadie hace poco.",
     f"message.{NS}.spin.mine_limit": "Ya tienes %s minas clavadas.",
     f"message.{NS}.spin.mine_picked": "Recoges la mina.",
+    f"message.{NS}.spin.ball_breaker": "¡Energía del Caballo! Tu siguiente bola es un Ball Breaker.",
     f"message.{NS}.spin.no_targets": "No hay ningún enemigo a la vista.",
     f"message.{NS}.spin.perfect": "¡Captura Perfecta!",
     f"message.{NS}.spin.golden": "¡Rectángulo Dorado!",

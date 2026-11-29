@@ -18,6 +18,7 @@ public abstract class HealerGlowMixin {
     private void rites_and_paths$healerGlow(Entity entity, CallbackInfoReturnable<Boolean> cir) {
         if (ClericClient.glows(entity) || io.github.rpgclasses.client.druid.DruidClient.glows(entity)
                 || io.github.rpgclasses.client.engineer.EngineerClient.glows(entity)
-                || io.github.rpgclasses.client.barbarian.PlagueHostClient.glows(entity)) cir.setReturnValue(true);
+                || io.github.rpgclasses.client.barbarian.PlagueHostClient.glows(entity)
+                || io.github.rpgclasses.client.spin.ScanClient.glows(entity)) cir.setReturnValue(true);
     }
 }

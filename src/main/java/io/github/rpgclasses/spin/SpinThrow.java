@@ -216,6 +216,12 @@ public final class SpinThrow {
         SpinState.State st = SpinState.of(p);
         Vec3 look = p.getLookAngle();
         Vec3 start = SphereEntity.handPos(p);
+        if ((trick == null || trick.isEmpty()) && !mine && !e.virtual && SpinSubclasses.takeBreaker(p)) {
+            // Energía del Caballo llena: Ball Breaker (atraviesa a todos en línea, sin rebotes ni clavarse).
+            e.breaker = true;
+            e.bounces = 0;
+            e.hopsLeft = 0;
+        }
         if (trick != null && !trick.isEmpty()) {
             // Ruta de Rebotes: rápida, recta de punto en punto y sin guía ni curva.
             e.trick = trick;

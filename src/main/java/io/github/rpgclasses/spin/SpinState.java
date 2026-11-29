@@ -2,7 +2,6 @@ package io.github.rpgclasses.spin;
 
 import io.github.rpgclasses.network.Net;
 import io.github.rpgclasses.network.Packets;
-import io.github.rpgclasses.server.AbilityService;
 import io.github.rpgclasses.server.DebugLog;
 import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
@@ -20,10 +19,7 @@ import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import org.joml.Vector3f;
 
-import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
@@ -61,14 +57,11 @@ public final class SpinState {
         int lastHitId = -1;
         long lastHitAt = -10_000;
         int lastHitClaw;
-        // Punto Débil: objetivos marcados (id → fin).
-        final Map<Integer, Long> marks = new HashMap<>();
         // Sincronización.
         float sentSpin = -1;
     }
 
     private static final Map<UUID, State> STATES = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
-    private static final DustParticleOptions MARK = new DustParticleOptions(new Vector3f(1.0f, 0.2f, 0.25f), 1.2f);
 
     public static State of(ServerPlayer p) {
         return STATES.computeIfAbsent(p.getUUID(), k -> new State());
@@ -141,14 +134,6 @@ public final class SpinState {
         return s.speed > 0.03 ? s.moveDir : Vec3.ZERO;
     }
 
-    // ------------------------------------------------------------------ Punto Débil
-
-    static void markWeak(ServerPlayer p, LivingEntity target) {
-        var m = SpinMaster.mech(p, SpinMaster.WEAK_POINT);
-        long until = p.level().getGameTime() + Math.round((m == null ? 6 : m.number("duration_seconds", 6)) * 20);
-        of(p).marks.merge(target.getId(), until, Math::max);
-    }
-
     // ------------------------------------------------------------------ tick
 
     @SubscribeEvent
@@ -197,7 +182,6 @@ public final class SpinState {
         chargeSlow(p, s.chargeStart >= 0);
         if (s.chargeStart >= 0) chargeFx(p, s, now);
         // Punto Débil: marca visible para el Escáner (y sus aliados con Punto Débil Compartido).
-        if (!s.marks.isEmpty() && now % 8 == 0) showMarks(p, s, now);
         sync(p, s, now);
     }
 
@@ -242,33 +226,6 @@ public final class SpinState {
         if (muscle && now % 10 == 0) {
             level.playSound(null, p.getX(), p.getY(), p.getZ(), net.minecraft.sounds.SoundEvents.WARDEN_HEARTBEAT,
                     net.minecraft.sounds.SoundSource.PLAYERS, 0.35f, 1.8f);
-        }
-    }
-
-    private static void showMarks(ServerPlayer p, State s, long now) {
-        boolean shared = AbilityService.has(p, SpinMaster.SHARED_WEAK_POINT);
-        double range = SpinMaster.number(SpinMaster.SHARED_WEAK_POINT, "visible_range", 32);
-        Iterator<Map.Entry<Integer, Long>> it = s.marks.entrySet().iterator();
-        while (it.hasNext()) {
-            Map.Entry<Integer, Long> e = it.next();
-            Entity t = p.level().getEntity(e.getKey());
-            if (e.getValue() <= now || !(t instanceof LivingEntity le) || !le.isAlive()) {
-                it.remove();
-                continue;
-            }
-            // La marca real vive en el objetivo; si un Escáner sin el nivel 5 la renovó otro, manda la del objetivo.
-            double x = le.getX(), y = le.getY() + le.getBbHeight() * 0.75, z = le.getZ();
-            List<ServerPlayer> viewers = new ArrayList<>();
-            viewers.add(p);
-            if (shared) {
-                for (ServerPlayer o : p.serverLevel().players()) {
-                    if (o != p && o.distanceToSqr(le) <= range * range && io.github.rpgclasses.server.Allies.isAlly(p, o)) viewers.add(o);
-                }
-            }
-            for (ServerPlayer v : viewers) {
-                v.serverLevel().sendParticles(v, MARK, true, x, y, z, 2, 0.15, 0.15, 0.15, 0);
-                v.serverLevel().sendParticles(v, ParticleTypes.CRIT, true, x, y, z, 1, 0.1, 0.1, 0.1, 0);
-            }
         }
     }
 

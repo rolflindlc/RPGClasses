@@ -72,6 +72,10 @@ public class SphereEntity extends Projectile {
     /** Clic izquierdo: va hacia donde apunta el lanzador (hasta el primer rebote o salto). */
     boolean aimed;
     boolean curved, mine, golden, dry, guided, guidedUsed, swiftReturn;
+    /** Energía del Caballo: Ball Breaker (atraviesa a todos en línea, sin rebotes ni clavarse). */
+    boolean breaker;
+    /** Hilos de Giro: Giro que ya ha dado esta mina mientras estaba armada. */
+    double mineSpinGiven;
     ItemStack sphere = ItemStack.EMPTY;
     double baseDamage, damageBonus, speed, range, hopKeep, chainFalloff, elasticity, curveRad, aimRad;
     int bounces, hopsLeft, clawLevel, frictionLevel, returnCooldownTicks;
@@ -280,6 +284,22 @@ public class SphereEntity extends Projectile {
         boolean wall = block.getType() != HitResult.Type.MISS;
         Vec3 segEnd = wall ? block.getLocation() : end;
 
+        // Ball Breaker: golpea a todos los enemigos del tramo y sigue; en un bloque vuelve.
+        if (breaker) {
+            for (LivingEntity t = findTarget(owner, start, segEnd); t != null; t = findTarget(owner, start, segEnd)) {
+                SpinSubclasses.breakerHit(this, owner, t, hitPoint(t, start, segEnd));
+            }
+            traveled += start.distanceTo(segEnd);
+            setPos(segEnd.x, segEnd.y, segEnd.z);
+            if (wall) {
+                startReturn(owner);
+                return;
+            }
+            setDeltaMovement(vel);
+            if (level() instanceof ServerLevel sl) sl.sendParticles(ParticleTypes.FLAME, end.x, end.y, end.z, 1, 0, 0, 0, 0);
+            if (traveled >= range) startReturn(owner);
+            return;
+        }
         // Enemigos en el tramo (el más cercano).
         LivingEntity target = findTarget(owner, start, segEnd);
         if (target != null) {

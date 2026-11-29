@@ -3,8 +3,6 @@ package io.github.rpgclasses.spin;
 import io.github.rpgclasses.compat.improvedarmor.ImprovedArmorCompat;
 import io.github.rpgclasses.core.ArmorSolve;
 import io.github.rpgclasses.config.ServerConfig;
-import io.github.rpgclasses.content.CombatAbilities;
-import io.github.rpgclasses.content.MonkCharges;
 import io.github.rpgclasses.content.race.BodyTraits;
 import io.github.rpgclasses.content.race.Races;
 import io.github.rpgclasses.core.definition.DefinitionStore;
@@ -14,7 +12,6 @@ import io.github.rpgclasses.core.stat.StatMath;
 import io.github.rpgclasses.player.PlayerClassData;
 import io.github.rpgclasses.player.PlayerClassDataProvider;
 import io.github.rpgclasses.registry.ModAttributes;
-import io.github.rpgclasses.server.AbilityService;
 import io.github.rpgclasses.server.Allies;
 import io.github.rpgclasses.server.DebugLog;
 import net.minecraft.ChatFormatting;
@@ -69,7 +66,6 @@ import java.util.List;
 public final class SphereHits {
     public static final TagKey<net.minecraft.world.level.block.Block> STALACTITE_BREAKABLE =
             TagKey.create(Registries.BLOCK, io.github.rpgclasses.RpgClasses.id("stalactite_breakable"));
-    private static final String TAG_WEAK = "rites_and_paths.weak_point.";
     private static final String TAG_COLD = "rites_and_paths.cold_eye.";
 
     private SphereHits() {}
@@ -270,13 +266,8 @@ public final class SphereHits {
         double add = s.damageBonus;
         if (spinII) add += SpinMaster.g("threshold_2_damage", 0.10);
         add += Math.min(SpinMaster.t("kinetic_max", 0.20), s.blockBounces * SpinMaster.t("kinetic_per_bounce", 0.04));
-        // Jinete: daño extra según la velocidad.
-        ActiveMechanic rider = SpinMaster.mech(owner, SpinMaster.SPIN_CHARGE);
-        if (rider != null) {
-            double thr = rider.number("speed_threshold", 0.70);
-            double frac = SpinState.speedFraction(owner);
-            if (frac >= thr) add += rider.number("speed_damage", 0) * Mth.clamp((frac - thr) / Math.max(0.01, 1 - thr), 0, 1);
-        }
+        // Energía del Caballo: a pie, menos daño.
+        add += SpinSubclasses.impactBonus(owner);
         // Ojo Constante: impactos seguidos al mismo objetivo.
         ActiveMechanic steady = SpinMaster.mech(owner, SpinMaster.STEADY_EYE);
         if (steady != null) {
@@ -295,25 +286,12 @@ public final class SphereHits {
         return dmg;
     }
 
-    /** Crítico del impacto: Punto Débil (Escáner) y Ojo Frío son seguros; si no, la probabilidad normal. */
+    /** Crítico del impacto: la cabeza (Visión de Escaneo) y Ojo Frío son seguros; si no, la probabilidad normal. */
     static boolean decideCrit(SphereEntity s, ServerPlayer owner, LivingEntity target) {
         long now = owner.level().getGameTime();
         boolean forced = false;
-        // Escáner: la primera bola marca el punto débil; las siguientes son críticos seguros.
-        ActiveMechanic weak = SpinMaster.mech(owner, SpinMaster.WEAK_POINT);
-        if (weak != null) {
-            String key = TAG_WEAK + owner.getUUID();
-            var tag = target.getPersistentData();
-            long until = tag.getLong(key);
-            int dur = (int) Math.round(weak.number("duration_seconds", 6) * 20);
-            if (until > now) {
-                forced = true;
-                if (AbilityService.has(owner, SpinMaster.SHARED_WEAK_POINT)) tag.putLong(key, now + dur);
-            } else {
-                tag.putLong(key, now + dur);
-            }
-            SpinState.markWeak(owner, target);
-        }
+        // Visión de Escaneo: dar en la cabeza es crítico.
+        if (SpinSubclasses.headCrit(s, owner, target)) forced = true;
         // Ojo Frío: el primer impacto a cada objetivo (con su tiempo mínimo por objetivo).
         ActiveMechanic cold = SpinMaster.mech(owner, SpinMaster.COLD_EYE);
         if (cold != null) {
@@ -394,19 +372,9 @@ public final class SphereHits {
         }
     }
 
-    /** Jinete: aturde si impacta a toda velocidad (con el registro de aturdimientos del Monje, regla 6). */
+    /** Visión de Escaneo: efecto del punto débil (pierna, brazo o cabeza) al empezar a girar en el objetivo. */
     private static void subclassEffects(SphereEntity s, ServerPlayer owner, LivingEntity target) {
-        ActiveMechanic rider = SpinMaster.mech(owner, SpinMaster.SPIN_CHARGE);
-        if (rider != null && SpinState.speedFraction(owner) >= rider.number("speed_threshold", 0.70)) {
-            int icd = (int) Math.round(rider.number("icd_seconds", 8) * 20);
-            if (MonkCharges.tryStun(owner, target, icd)) {
-                double seconds = rider.number("stun_seconds", 0.3) * (Races.isBoss(target) ? rider.number("boss_factor", 0.5) : 1);
-                CombatAbilities.stun(target, (int) Math.max(1, Math.round(seconds * 20)));
-                if (s.level() instanceof ServerLevel sl) {
-                    sl.sendParticles(ParticleTypes.FLASH, target.getX(), target.getY() + target.getBbHeight() * 0.6, target.getZ(), 1, 0, 0, 0, 0);
-                }
-            }
-        }
+        if (s.lastImpact != null) SpinSubclasses.weakPoint(owner, target, s.lastImpact);
     }
 
     private static void broke(SphereEntity s, ServerPlayer owner) {
@@ -511,6 +479,11 @@ public final class SphereHits {
 
     /** La mina explota: daño de la mina (150 %) y Lentitud a los enemigos cercanos; luego la bola vuelve. */
     static void explodeMine(SphereEntity s, ServerPlayer owner) {
+        explodeMine(s, owner, 1);
+    }
+
+    /** Con {@code chain}: factor de daño de la detonación en cadena de los Hilos de Giro (Giro Reverso). */
+    static void explodeMine(SphereEntity s, ServerPlayer owner, double chain) {
         if (s.state() != SphereEntity.MINE) return;
         ServerLevel level = (ServerLevel) s.level();
         ActiveMechanic m = SpinMaster.mech(owner, SpinMaster.SPIN_MINE);
@@ -523,7 +496,7 @@ public final class SphereHits {
         Vec3 at = s.position();
         List<LivingEntity> hit = enemiesAround(owner, at, r, null);
         for (LivingEntity e : hit) {
-            double dmg = impactDamage(s, owner, e, st, spinII) * factor * (1 + s.extraTicks);
+            double dmg = impactDamage(s, owner, e, st, spinII) * factor * (1 + s.extraTicks) * chain;
             s.critDecided = decideCrit(s, owner, e);
             e.invulnerableTime = 0;
             e.hurt(SpinMaster.sphereSource(level, s, owner), (float) dmg);

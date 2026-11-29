@@ -15,19 +15,26 @@
       "slow_level": 2,
       "max_mines": {
         "values": [
+          1,
+          1,
+          1,
+          1,
+          1,
           2,
           2,
           2,
           2,
-          2,
-          3,
-          3,
-          3,
-          3,
-          4
+          3
         ]
       },
-      "pickup_range": 3
+      "pickup_range": 3,
+      "thread_range": 8,
+      "thread_damage": 0.4,
+      "thread_slow_seconds": 1,
+      "thread_slow_level": 2,
+      "mine_spin": 0.01,
+      "mine_spin_cap": 0.2,
+      "chain_bonus": 0.25
     }
   ],
   "milestones": []

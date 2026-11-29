@@ -64,6 +64,19 @@
     (0.5/s) but you deal +15%. *Release the Parasite* (new key, 30 s): onto an ally (symbiosis: their hits steal 10%,
     Hunger I, 20 s), an enemy (gnaws 1/s, Hunger II on players, glows for you; milk or your hit removes it, 15 s) or an
     animal (nest: if it dies within 30 s, 3 larvae fight for you for 20 s). It comes back with what it ate.
+  - **Spin Master — Horse Energy** (replaces Rider; same id): mounted (or as a Centaur), galloping at ≥70% of top
+    speed fills Horse Energy in 4 s (3 s at subclass level 10); stopping or dismounting empties it. Full, the next ball
+    is a *Ball Breaker*: it goes through every enemy in a line (no bounces, doesn't stick) for +50% damage in one hit
+    and double Spin per hit. Your mount gets +15% speed and full knockback resistance. On foot, balls deal −15%. The
+    full-speed stun is gone.
+  - **Spin Master — Scan Vision** (replaces Scanner; same id): while charging a throw you see enemies within 24
+    blocks through walls with three weak points. Leg hit: Slowness III 2 s; arm: Weakness II 3 s and players can't use
+    their held item for 0.5 s; head: guaranteed critical and Blindness 1 s. Keeps +20% crit damage. Level 5 (*Shared
+    Scan*): allies within 32 blocks see the scanned enemies. Scanning drains 5% Spin per second. Weak Point marks are
+    gone.
+  - **Spin Master — Spin Trapper** (deepened): *Spin Threads* join mines within 8 blocks; crossing one deals 40% of
+    an impact and Slowness II 1 s (once per second). Each armed mine gives +1% Spin every 2 s (up to +20% per mine).
+    Reverse Spin detonates them in a chain, +25% damage per mine already detonated. Max mines 1/2/3 (were 2/3/4).
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
   Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).

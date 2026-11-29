@@ -7,17 +7,16 @@
   "effects": [
     {
       "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:spin_charge",
+      "id": "rites_and_paths:horse_energy",
       "speed_threshold": 0.7,
-      "stun_seconds": {
-        "from": 0.3,
-        "to": 1.0
+      "fill_seconds": {
+        "from": 4.0,
+        "to": 3.0
       },
-      "boss_factor": 0.5,
-      "icd_seconds": 8,
-      "speed_damage": {
-        "to": 0.1
-      }
+      "breaker_bonus": 0.5,
+      "breaker_spin": 2,
+      "mount_speed": 0.15,
+      "foot_penalty": -0.15
     }
   ],
   "milestones": []

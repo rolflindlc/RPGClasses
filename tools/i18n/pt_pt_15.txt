@@ -1,310 +1,300 @@
 0 Mestre do Giro
-1 Cavaleiro
-2 Scanner
-3 Armadilheiro do Giro
-4 Rotação
-5 Ricochete
-6 Retorno
-7 Varredura
-8 Curva
-9 Lançamento de Esferas
-10 Com a bandoleira na mão: clique esquerdo, a bola vai guiada para onde apontas (vai mais longe, mas um pouco mais devagar); clique direito, faz curva para onde olhas e, se o mantiveres premido, o lançamento carrega (enquanto carregas ficas mais lento): a bola carregada é uma quebra-guarda, ignora parte da armadura conforme a carga e vai um pouco mais longe; com a carga completa desativa o escudo do alvo e deixa-lhe a Guarda Quebrada (menos armadura) durante alguns segundos. Se continuares a mantê-lo até sobrecarregar, ao acertar o giro move os músculos do alvo: é forçado a usar o que tem na mão (ataca com a arma ou os punhos, puxa o arco até disparar, carrega a besta, come a comida, lança o feitiço do bastão) e não pode parar até terminar. Os chefes não são afetados. A bola crava-se no alvo e gira nele durante 1 segundo, causando dano em vários ticks (ignorando a invulnerabilidade dele); cada tick perde contra a armadura o mesmo que o impacto inteiro perderia num único golpe. Cada ressalto, num bloco ou depois de girar num inimigo, manda-a para onde a tua câmara olha: és tu que apontas ao inimigo seguinte. Sem ressaltos restantes, volta à mão. Clicar mesmo quando ela chega é uma Captura Perfeita: mais Giro e relanças a bola de imediato. Cada bloco em que ressalta antes do impacto soma dano.
-11 Giro
-12 Barra de 0 a 100 % que sobe a cada impacto, mais se os encadeares. Se uma bola volta sem atingir nenhum inimigo, perdes metade; fora de combate desce aos poucos. Com 33 %: mais um ricochete e rastos dourados. Com 66 %: efeito do material mais forte e um pouco mais de dano. Com 100 %: podes usar o Retângulo Dourado (a partir do Nível Total 30).
-13 Rota de Ricochetes
-14 Tacada de bilhar: a tua bola dispara para o inimigo para onde apontas e salta de inimigo em inimigo, atingindo cada um de passagem (cada golpe bate mais forte do que o anterior), até se cravar no último. Com um único inimigo, ressalta à volta dele e volta para o apanhar. Cada golpe aumenta o teu Giro.
-15 Giro Reverso
-16 Puxa a tua bola cravada (ou o último inimigo que atingiste há pouco) e arrasta-o até ti. Os chefes não se movem. Detona as tuas minas.
-17 Passo de Giro
-18 Impulso em espiral de uns 6 blocos para onde te moves (ou para onde olhas, se estiveres parado). O teu próximo impacto pouco depois dá mais Giro.
-19 Retângulo Dourado
-20 Com o Giro a 100 %, uma sequência automática com câmara de cinema: o tempo para à tua volta, analisas o inimigo para onde apontas e lanças-lhe uma bola dourada que o prende numa rotação infinita, causando dano sem parar; mesmo que tente fugir, a rotação arrasta-o de volta. Um último golpe crítico afunda-o contra o chão e a rotação salta para os inimigos próximos. Enquanto dura, não te podes mexer, mas não sofres dano.
-21 Ponto Fraco Compartilhado
-22 Os teus aliados também veem as marcas de Ponto Fraco, e cada impacto renova-as.
-23 Lança bolas de materiais diferentes que se cravam a girar, ressaltam e voltam à mão: clique esquerdo, guiada para onde apontas; clique direito, curva e carregável; a bandoleira guarda as bolas e uma tecla troca a que usas. Escaramuçador híbrido: atinge de perto e de longe e recompensa o ritmo, os combos e a precisão. Cada impacto encadeado aumenta o seu Giro, que fortalece as bolas e carrega o Retângulo Dourado.
-24 As tuas bolas causam mais ticks de dano enquanto giram cravadas no alvo (mais dano nos golpes únicos) e o teu Giro sobe mais depressa.
-25 Mais ricochetes, e as bolas que ricocheteiam de um inimigo a outro conservam mais dano.
-26 As tuas bolas ficam prontas mais cedo ao voltar e, com o ramo completo, podes ter mais uma em voo.
-27 Mais probabilidade e dano crítico; os teus críticos com bola ignoram parte da armadura.
-28 O lançamento curvo (clique direito) faz mais curva e as tuas bolas vão mais longe.
-29 Giro Pesado
-30 As tuas bolas causam mais dano enquanto giram cravadas no alvo, mas o Giro sobe um pouco mais devagar.
-31 Giro Veloz
-32 O Giro sobe muito mais rápido, mas as tuas bolas causam um pouco menos de dano.
-33 Bilhar
-34 Um ricochete a mais, mas cada ricochete encadeado causa menos dano que o anterior.
-35 Ricochete Seco
-36 As tuas bolas não ricocheteiam mais nos blocos, mas saltam para mais dois inimigos.
-37 Mão Dupla
-38 Uma bola a mais em voo ao mesmo tempo, mas elas demoram mais para ficar prontas ao voltar.
-39 Retorno Veloz
-40 Se atingirem, as tuas bolas voltam à mão de imediato, mas tens menos uma bola em voo (no mínimo uma).
-41 Olho Frio
-42 O primeiro impacto em cada alvo é crítico garantido (de tempos a tempos por alvo), mas a tua probabilidade de crítico geral desce.
-43 Olho Constante
-44 Cada impacto seguido no mesmo alvo causa mais dano; o bónus perde-se ao trocar de alvo.
-45 Curva Fechada
-46 O lançamento curvo faz o dobro de curva, mas as tuas bolas vão menos longe.
-47 Bola Guiada
-48 Enquanto uma bola voa, um clique direito redireciona-a de imediato, uma vez, para onde olhas (em vez de carregar outra). As tuas bolas ficam um pouco mais lentas.
-49 Traço de classe: um pouco menos de vida máxima.
-50 Gira a toda a velocidade: se as tuas bolas atingirem enquanto corres (ou cavalgas) perto da tua velocidade máxima, atordoam o alvo e causam um pouco mais de dano.
-51 Lê os pontos fracos: a primeira bola que atinge um alvo marca-o, e as seguintes são críticos garantidos. A partir do nível 5, os teus aliados veem a marca e cada impacto renova-a.
-52 Crava as suas bolas como minas: agachado, a bola fica cravada no chão ou numa parede e explode quando um inimigo passa perto, deixando-o lento.
-53 Rotação
-54 Ricochete
-55 Retorno
-56 Varredura
-57 Curva
-58 Giro Pesado
-59 Giro Veloz
-60 Bilhar
-61 Ricochete Seco
-62 Mão Dupla
-63 Retorno Veloz
-64 Olho Frio
-65 Olho Constante
-66 Curva Fechada
-67 Bola Guiada
-68 Carga de Giro
-69 Ponto Fraco
-70 Minas Cravadas
-71 Ritmo de ganho de Giro
-72 Ricochetes extras
-73 Dano conservado ao ricochetear entre inimigos
-74 Redução da recarga de retorno
-75 Bolas extras em voo
-76 Armadura ignorada pelos os teus críticos
-77 Curvatura extra
-78 Alcance extra
-79 Dano a menos por ricochete encadeado
-80 Inimigos extras para os quais salta
-81 Variação da recarga de retorno
-82 Bónus máximo
-83 Curvatura x
-84 Variação de alcance
-85 Variação de velocidade da bola
-86 Velocidade mínima (da máxima)
-87 Dano extra a toda velocidade
-88 Duração da mina
-89 Raio de ativação (blocos)
-90 Dano da mina x
-91 Nível de Lentidão
-92 Minas ao mesmo tempo
-93 Distância para recolhê-la (blocos)
-94 Dano de referência (espada de ferro)
-95 Dano de um impacto da bola de ferro (da espada)
-96 Velocidade (blocos por tick)
-97 Alcance (blocos)
-98 Velocidade de volta (blocos por tick)
-99 Recarga de retorno
-100 Ricochetes base
-101 Velocidade conservada ao ricochetear
-102 Tempo mínimo entre lançamentos
-103 Bolas em voo base
-104 Bola extra no Nível Total
-105 Limite de ricochetes extras (ramos e encantamentos)
-106 Limite de alcance extra
-107 Alcance mínimo de cada ressalto num inimigo (blocos)
-108 Dano ao ricochetear entre inimigos (sem o ramo)
-109 Curva do lançamento curvo (graus por tick)
-110 Ricochete cinético: dano por bloco ricocheteado
-111 Ricochete cinético: máximo
-112 Janela da Captura Perfeita
-113 Giro da Captura Perfeita
-114 Tempo mínimo entre Capturas Perfeitas
-115 Dano da bola de ferro x
-116 Dano da bola de diamante x
-117 Dano da bola de netherite x
-118 Melhoria de Slime: dano x
-119 Melhoria de Cobre: dano x
-120 Melhoria de Ametista: dano x
-121 Melhoria de Pérola do Ender: dano x
-122 Melhoria de Ouro: dano x
-123 Melhoria de Redstone: dano x
-124 Melhoria de Espeleotema: dano x
-125 Ferro: repulsão
-126 Diamante: armadura ignorada
-127 Netherite: queimadura
-128 Netherite: repulsão
-129 Slime: ricochetes extras
-130 Slime: velocidade conservada ao ricochetear
-131 Cobre: inimigos para os quais salta
-132 Cobre: dano do salto
-133 Cobre: distância do salto (blocos)
-134 Cobre: probabilidade de raio durante trovoadas
-135 Ametista: comprimento da onda (blocos)
-136 Ametista: dano da onda
-137 Ametista: cegueira
-138 Pérola do Ender: recarga de retorno
-139 Ouro: velocidade extra
-140 Ouro: recarga de retorno
-141 Redstone: ticks de sinal
-142 Redstone: ticks de sinal com Giro II
-143 Estalactite: blocos por lançamento
-144 Estalactite: dureza máxima
-145 Giro por impacto
-146 Corrente: tempo entre impactos
-147 Corrente: multiplicador por elo
-148 Corrente: multiplicador máximo x
-149 Giro perdido ao errar
-150 Giro I a partir de
-151 Giro II a partir de
-152 Giro I: ricochetes extras
-153 Giro II: efeito do material x
-154 Giro II: dano extra
-155 Puxão (blocos)
-156 Tempo que a bola continua cravada
-157 Impulso para cima
-158 Giro extra do próximo impacto
-159 Tempo para aproveitá-lo
-160 Distância a que os teus aliados a veem (blocos)
-161 Bola
-162 Sinal de bola
-163 Giro Dourado
-164 Bandoleira de Esferas
-165 Esferas
-166 %1$s caiu diante de uma bola giratória
-167 %1$s caiu diante da bola de %2$s
-168 %1$s foi pego pelo giro de uma bola
-169 %1$s foi pego pelo giro da bola de %2$s
-170 Habilidade 4
-171 Trocar de bola (Mestre do Giro)
-172 Experimentais
-173 Classe experimental
-174 Seu balanceamento não é garantido e pode mudar em qualquer versão.
-175 Atenção: esta é uma classe experimental. Seu balanceamento não é garantido e pode mudar em qualquer versão.
-176 %s: -%s fixo (desde que escolhes a classe)
-177 Dano: x%s
-178 Só o Mestre do Giro sabe lançá-la, a partir da bandoleira.
-179 Bola escolhida: %s
-180 %s/%s bolas
-181 Vazia
-182 Clique direito com uma bola no cursor para a guardar; clique direito num espaço vazio para tirar uma.
-183 Na mão: clique esquerdo, guiada; clique direito (mantém premido para carregar), curva; %s: trocar de bola.
-184 Giro
-185 Retângulo Dourado pronto! (%s)
-186 %s: %s/%s
-187 Só o Mestre do Giro sabe lançar estas bolas.
-188 A tua bandoleira está vazia.
-189 %s: nenhuma pronta agora.
-190 Já tens %s bolas em voo.
-191 Bola: %s
-192 Quebrou: %s.
-193 Precisas do Giro a 100 %%.
-194 Não tens nenhuma bola cravada nem atingiste ninguém há pouco.
-195 Já tens %s minas cravadas.
-196 Recolhes a mina.
-197 Captura Perfeita!
-198 Retângulo Dourado!
-199 Bola de ferro
-200 Repulsão leve.
-201 Bola de diamante
-202 Ignora parte da armadura do alvo.
-203 Bola de netherite
-204 Queima e empurra forte. Resiste ao fogo e à lava.
-205 Slime: Ricocheteia muito mais e quase não perde velocidade.
-206 Cobre: Salta para inimigos próximos. Durante trovoadas, atrai raios.
-207 Ametista: Solta uma onda sônica em linha que atravessa blocos e cega.
-208 Pérola do Ender: Ao voltar, leva-te ao ponto de impacto.
-209 Ouro: Muito rápida e fica pronta antes.
-210 Redstone: Ativa a redstone que atinge.
-211 Espeleotema: Parte blocos macios e trá-los até ti.
-212 Fricção
-213 As tuas bolas incendeiam os inimigos e os blocos inflamáveis que atingem.
-214 Densidade
-215 Mais dano, menos alcance.
-216 Leveza
-217 Mais alcance, menos dano.
-218 Ímã
-219 As tuas bolas ficam prontas antes ao voltar, mas causam um pouco menos de dano.
-220 Garra
-221 A bola fica cravada por mais tempo e o Giro Reverso puxa mais, mas ela voa um pouco mais devagar.
-222 Elasticidade
-223 Mais ricochetes, mas cada ricochete causa um pouco menos de dano.
-224 Tempo cravada a girar
-225 Dano a cada
-226 Micropausa no impacto (ticks)
-227 Clique esquerdo: guia até à mira (graus por tick)
-228 Clique esquerdo: velocidade
-229 Clique esquerdo: alcance
-230 Clique direito: tempo de carga completa
-231 Clique direito carregado: alcance x
-232 Clique direito carregado: armadura ignorada
-233 Clique direito carregado: Guarda Quebrada e escudo desativado
-234 Golpes da rota
-235 Alcance do primeiro alvo (blocos)
-236 Distância entre inimigos da rota (blocos)
-237 Cone da mira (graus)
-238 Ressalto junto a um inimigo sozinho (blocos)
-239 Golpe de passagem (de um impacto)
-240 Dano extra por golpe anterior
-241 Velocidade na rota (blocos por tick)
-242 Alcance para escolher o alvo (blocos)
-243 Raio em que o tempo para (blocos)
-244 Dano de cada pulso da rotação (da espada)
-245 Golpe final (da espada)
-246 Inimigos para os quais se propaga
-247 Alcance da propagação (blocos)
-248 Dano da propagação (da espada)
-249 Não há nenhum inimigo à vista.
-250 Broca: dano x
-251 Marretada: dano x
-252 Broca: tempo cravada x
-253 Broca: dano por tick x
-254 Marretada: velocidade
-255 Marretada: recarga do regresso
-256 Marretada: repulsão
-257 Ticks de dano extra
-258 Melhora-a na bancada de trabalho com algumas unidades de um material (por exemplo, 4 lingotes de cobre).
-259 %s (%s)
-260 slime
-261 cobre
-262 ametista
-263 pérola do Ender
-264 ouro
-265 redstone
-266 espeleotema
-267 sílex
-268 obsidiana
-269 Broca (sílex): menos dano por tick, mas fica cravada muito mais tempo e no total causa mais dano.
-270 Marretada (obsidiana): todo o dano num único golpe, sem ficar cravada; é mais lenta e demora mais a ficar pronta outra vez.
-271 Anjo (Clérigo): enquanto dura, podes voar, devagar e sem correr.
-272 Mago (Fluidez): +30 % de velocidade de movimento depois de lançar um feitiço.
-273 Estás na aura do Estandarte de um Paladino: mais armadura e efeitos negativos mais curtos; conforme o estandarte, também mais dano ou regeneração para os aliados.
-274 Fúria do Berserker (Bárbaro): atacas mais depressa e causas mais dano, mas também recebes mais.
-275 Baluarte (Paladino): recebes muito menos dano de todas as fontes.
-276 Poção de Desafio: a dificuldade por zona conta-te mais 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fortes. O leite remove-a.
-277 Enfeitiçado (Bardo): não ataca o Bardo nem os seus aliados e luta contra outros mobs.
-278 Condenado (Paladino): recebe mais dano do Paladino que o marcou.
-279 Corrosão (Draconato Ácido): −5 % de armadura e de resistência de armadura por nível.
-280 Caído (Milagre do Clérigo): um golpe mortal deixou-te no chão com meio coração. Não podes fazer nada, mas não recebes dano; se um aliado te curar com um feitiço ou uma habilidade do Clérigo, levantas-te. Se acabar, morres.
-281 Resistência (Bárbaro): recebes menos dano.
-282 Dança Forçada (Bardo): dança no lugar e não pode atacar, lançar feitiços nem usar itens.
-283 Gigantismo (mobs de elite): a criatura é maior; o nível do efeito indica o tamanho.
-284 Giro Dourado (Mestre do Giro): estás em pleno Retângulo Dourado. Não te podes mexer nem agir, mas não recebes dano.
-285 Marca do Caçador (Patrulheiro): o alvo marcado recebe mais dano de todas as fontes.
-286 Última Fúria (Bárbaro): um golpe mortal tornou-te imortal durante alguns segundos. Se matares o teu agressor antes do fim, sobrevives.
-287 Coral de Ferro (Bardo): recebes menos dano.
-288 Cadência de Mana (Bardo): regeneras mana mais depressa (1 % por nível).
-289 Marcha (Bardo): mexes-te e atacas mais depressa.
-290 Praga (Bárbaro): dano ao longo do tempo que afeta até os mortos-vivos. O leite remove-a.
-291 Fervor do Réquiem (Bardo): causas mais dano durante alguns segundos depois do Réquiem Final.
-292 Balada do Descanso (Bardo): regeneras vida a cada segundo.
-293 Retirada (Patrulheiro): +25 % de velocidade de movimento.
-294 Escamas contra Fogo (Bardo): recebes menos 25 % de dano de fogo.
-295 Escamas contra Gelo (Bardo): recebes menos 25 % de dano de gelo.
-296 Escamas contra Raio (Bardo): recebes menos 25 % de dano de raio.
-297 Passo Compartilhado (Bardo): mexes-te mais depressa.
-298 Silenciado (Bardo): não pode lançar feitiços.
-299 Provocação: recebes menos dano enquanto os mobs provocados vão atrás de ti.
-300 Toxina (Ladino): dano lento ao longo do tempo que não se acumula. O leite remove-a.
-301 Poção de Tranquilidade: a dificuldade por zona conta-te menos 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fracos. O leite remove-a.
-302 Hino de Guerra (Bardo): causas mais dano.
-303 Bola do Mestre do Giro: lança-se a partir da Bandoleira de Esferas. Na bancada de trabalho, junta-a com 4 unidades de um material (2 pérolas do Ender) para lhe dar uma melhoria: slime, cobre, ametista, pérola do Ender, ouro, redstone, espeleotema, sílex (Broca) ou obsidiana (Marretada). Uma melhoria nova substitui a anterior e a bola mantém a durabilidade e os encantamentos.
-304 Guarda até 9 bolas: clique direito com uma bola no cursor para a guardar, clique direito num espaço vazio para tirar uma. O Mestre do Giro segura-a na mão para lançar as bolas; a tecla de trocar de bola escolhe qual.
-305 Partitura do Bardo. Faz-se na forja de pergaminhos do Iron's com um feitiço musical (como um pergaminho, com um disco de música, um bloco musical ou uma jukebox como foco). Guarda-se num instrumento no atril ou na mesa de inscrição e sobe um nível na bancada de trabalho com a raridade de tinta que pedir.
-306 Instrumento lendário do Bardo: largado por Barako e Umvuthi (Mowzie's Mobs) quando um jogador os mata.
-307 Largada pelo Leviatã (L_Ender's Cataclysm) quando um jogador o mata. Serve para fazer o Órgão Abissal na mesa de ferraria.
-308 Largado pela Monstruosidade de Netherite (L_Ender's Cataclysm) quando um jogador a mata. Serve para fazer o Tambor do Colosso na mesa de ferraria.
-309 Só no modo criativo, para testes: enquanto estiver no teu inventário, todas as recargas de classe e de raça são 0.
+1 Armadilheiro do Giro
+2 Rotação
+3 Ricochete
+4 Retorno
+5 Varredura
+6 Curva
+7 Lançamento de Esferas
+8 Com a bandoleira na mão: clique esquerdo, a bola vai guiada para onde apontas (vai mais longe, mas um pouco mais devagar); clique direito, faz curva para onde olhas e, se o mantiveres premido, o lançamento carrega (enquanto carregas ficas mais lento): a bola carregada é uma quebra-guarda, ignora parte da armadura conforme a carga e vai um pouco mais longe; com a carga completa desativa o escudo do alvo e deixa-lhe a Guarda Quebrada (menos armadura) durante alguns segundos. Se continuares a mantê-lo até sobrecarregar, ao acertar o giro move os músculos do alvo: é forçado a usar o que tem na mão (ataca com a arma ou os punhos, puxa o arco até disparar, carrega a besta, come a comida, lança o feitiço do bastão) e não pode parar até terminar. Os chefes não são afetados. A bola crava-se no alvo e gira nele durante 1 segundo, causando dano em vários ticks (ignorando a invulnerabilidade dele); cada tick perde contra a armadura o mesmo que o impacto inteiro perderia num único golpe. Cada ressalto, num bloco ou depois de girar num inimigo, manda-a para onde a tua câmara olha: és tu que apontas ao inimigo seguinte. Sem ressaltos restantes, volta à mão. Clicar mesmo quando ela chega é uma Captura Perfeita: mais Giro e relanças a bola de imediato. Cada bloco em que ressalta antes do impacto soma dano.
+9 Giro
+10 Barra de 0 a 100 % que sobe a cada impacto, mais se os encadeares. Se uma bola volta sem atingir nenhum inimigo, perdes metade; fora de combate desce aos poucos. Com 33 %: mais um ricochete e rastos dourados. Com 66 %: efeito do material mais forte e um pouco mais de dano. Com 100 %: podes usar o Retângulo Dourado (a partir do Nível Total 30).
+11 Rota de Ricochetes
+12 Tacada de bilhar: a tua bola dispara para o inimigo para onde apontas e salta de inimigo em inimigo, atingindo cada um de passagem (cada golpe bate mais forte do que o anterior), até se cravar no último. Com um único inimigo, ressalta à volta dele e volta para o apanhar. Cada golpe aumenta o teu Giro.
+13 Giro Reverso
+14 Puxa a tua bola cravada (ou o último inimigo que atingiste há pouco) e arrasta-o até ti. Os chefes não se movem. Detona as tuas minas.
+15 Passo de Giro
+16 Impulso em espiral de uns 6 blocos para onde te moves (ou para onde olhas, se estiveres parado). O teu próximo impacto pouco depois dá mais Giro.
+17 Retângulo Dourado
+18 Com o Giro a 100 %, uma sequência automática com câmara de cinema: o tempo para à tua volta, analisas o inimigo para onde apontas e lanças-lhe uma bola dourada que o prende numa rotação infinita, causando dano sem parar; mesmo que tente fugir, a rotação arrasta-o de volta. Um último golpe crítico afunda-o contra o chão e a rotação salta para os inimigos próximos. Enquanto dura, não te podes mexer, mas não sofres dano.
+19 Lança bolas de materiais diferentes que se cravam a girar, ressaltam e voltam à mão: clique esquerdo, guiada para onde apontas; clique direito, curva e carregável; a bandoleira guarda as bolas e uma tecla troca a que usas. Escaramuçador híbrido: atinge de perto e de longe e recompensa o ritmo, os combos e a precisão. Cada impacto encadeado aumenta o seu Giro, que fortalece as bolas e carrega o Retângulo Dourado.
+20 As tuas bolas causam mais ticks de dano enquanto giram cravadas no alvo (mais dano nos golpes únicos) e o teu Giro sobe mais depressa.
+21 Mais ricochetes, e as bolas que ricocheteiam de um inimigo a outro conservam mais dano.
+22 As tuas bolas ficam prontas mais cedo ao voltar e, com o ramo completo, podes ter mais uma em voo.
+23 Mais probabilidade e dano crítico; os teus críticos com bola ignoram parte da armadura.
+24 O lançamento curvo (clique direito) faz mais curva e as tuas bolas vão mais longe.
+25 Giro Pesado
+26 As tuas bolas causam mais dano enquanto giram cravadas no alvo, mas o Giro sobe um pouco mais devagar.
+27 Giro Veloz
+28 O Giro sobe muito mais rápido, mas as tuas bolas causam um pouco menos de dano.
+29 Bilhar
+30 Um ricochete a mais, mas cada ricochete encadeado causa menos dano que o anterior.
+31 Ricochete Seco
+32 As tuas bolas não ricocheteiam mais nos blocos, mas saltam para mais dois inimigos.
+33 Mão Dupla
+34 Uma bola a mais em voo ao mesmo tempo, mas elas demoram mais para ficar prontas ao voltar.
+35 Retorno Veloz
+36 Se atingirem, as tuas bolas voltam à mão de imediato, mas tens menos uma bola em voo (no mínimo uma).
+37 Olho Frio
+38 O primeiro impacto em cada alvo é crítico garantido (de tempos a tempos por alvo), mas a tua probabilidade de crítico geral desce.
+39 Olho Constante
+40 Cada impacto seguido no mesmo alvo causa mais dano; o bónus perde-se ao trocar de alvo.
+41 Curva Fechada
+42 O lançamento curvo faz o dobro de curva, mas as tuas bolas vão menos longe.
+43 Bola Guiada
+44 Enquanto uma bola voa, um clique direito redireciona-a de imediato, uma vez, para onde olhas (em vez de carregar outra). As tuas bolas ficam um pouco mais lentas.
+45 Traço de classe: um pouco menos de vida máxima.
+46 Rotação
+47 Ricochete
+48 Retorno
+49 Varredura
+50 Curva
+51 Giro Pesado
+52 Giro Veloz
+53 Bilhar
+54 Ricochete Seco
+55 Mão Dupla
+56 Retorno Veloz
+57 Olho Frio
+58 Olho Constante
+59 Curva Fechada
+60 Bola Guiada
+61 Minas Cravadas
+62 Ritmo de ganho de Giro
+63 Ricochetes extras
+64 Dano conservado ao ricochetear entre inimigos
+65 Redução da recarga de retorno
+66 Bolas extras em voo
+67 Armadura ignorada pelos os teus críticos
+68 Curvatura extra
+69 Alcance extra
+70 Dano a menos por ricochete encadeado
+71 Inimigos extras para os quais salta
+72 Variação da recarga de retorno
+73 Bónus máximo
+74 Curvatura x
+75 Variação de alcance
+76 Variação de velocidade da bola
+77 Velocidade mínima (da máxima)
+78 Duração da mina
+79 Raio de ativação (blocos)
+80 Dano da mina x
+81 Nível de Lentidão
+82 Minas ao mesmo tempo
+83 Distância para recolhê-la (blocos)
+84 Dano de referência (espada de ferro)
+85 Dano de um impacto da bola de ferro (da espada)
+86 Velocidade (blocos por tick)
+87 Alcance (blocos)
+88 Velocidade de volta (blocos por tick)
+89 Recarga de retorno
+90 Ricochetes base
+91 Velocidade conservada ao ricochetear
+92 Tempo mínimo entre lançamentos
+93 Bolas em voo base
+94 Bola extra no Nível Total
+95 Limite de ricochetes extras (ramos e encantamentos)
+96 Limite de alcance extra
+97 Alcance mínimo de cada ressalto num inimigo (blocos)
+98 Dano ao ricochetear entre inimigos (sem o ramo)
+99 Curva do lançamento curvo (graus por tick)
+100 Ricochete cinético: dano por bloco ricocheteado
+101 Ricochete cinético: máximo
+102 Janela da Captura Perfeita
+103 Giro da Captura Perfeita
+104 Tempo mínimo entre Capturas Perfeitas
+105 Dano da bola de ferro x
+106 Dano da bola de diamante x
+107 Dano da bola de netherite x
+108 Melhoria de Slime: dano x
+109 Melhoria de Cobre: dano x
+110 Melhoria de Ametista: dano x
+111 Melhoria de Pérola do Ender: dano x
+112 Melhoria de Ouro: dano x
+113 Melhoria de Redstone: dano x
+114 Melhoria de Espeleotema: dano x
+115 Ferro: repulsão
+116 Diamante: armadura ignorada
+117 Netherite: queimadura
+118 Netherite: repulsão
+119 Slime: ricochetes extras
+120 Slime: velocidade conservada ao ricochetear
+121 Cobre: inimigos para os quais salta
+122 Cobre: dano do salto
+123 Cobre: distância do salto (blocos)
+124 Cobre: probabilidade de raio durante trovoadas
+125 Ametista: comprimento da onda (blocos)
+126 Ametista: dano da onda
+127 Ametista: cegueira
+128 Pérola do Ender: recarga de retorno
+129 Ouro: velocidade extra
+130 Ouro: recarga de retorno
+131 Redstone: ticks de sinal
+132 Redstone: ticks de sinal com Giro II
+133 Estalactite: blocos por lançamento
+134 Estalactite: dureza máxima
+135 Giro por impacto
+136 Corrente: tempo entre impactos
+137 Corrente: multiplicador por elo
+138 Corrente: multiplicador máximo x
+139 Giro perdido ao errar
+140 Giro I a partir de
+141 Giro II a partir de
+142 Giro I: ricochetes extras
+143 Giro II: efeito do material x
+144 Giro II: dano extra
+145 Puxão (blocos)
+146 Tempo que a bola continua cravada
+147 Impulso para cima
+148 Giro extra do próximo impacto
+149 Tempo para aproveitá-lo
+150 Distância a que os teus aliados a veem (blocos)
+151 Bola
+152 Sinal de bola
+153 Giro Dourado
+154 Bandoleira de Esferas
+155 Esferas
+156 %1$s caiu diante de uma bola giratória
+157 %1$s caiu diante da bola de %2$s
+158 %1$s foi pego pelo giro de uma bola
+159 %1$s foi pego pelo giro da bola de %2$s
+160 Habilidade 4
+161 Trocar de bola (Mestre do Giro)
+162 Experimentais
+163 Classe experimental
+164 Seu balanceamento não é garantido e pode mudar em qualquer versão.
+165 Atenção: esta é uma classe experimental. Seu balanceamento não é garantido e pode mudar em qualquer versão.
+166 %s: -%s fixo (desde que escolhes a classe)
+167 Dano: x%s
+168 Só o Mestre do Giro sabe lançá-la, a partir da bandoleira.
+169 Bola escolhida: %s
+170 %s/%s bolas
+171 Vazia
+172 Clique direito com uma bola no cursor para a guardar; clique direito num espaço vazio para tirar uma.
+173 Na mão: clique esquerdo, guiada; clique direito (mantém premido para carregar), curva; %s: trocar de bola.
+174 Giro
+175 Retângulo Dourado pronto! (%s)
+176 %s: %s/%s
+177 Só o Mestre do Giro sabe lançar estas bolas.
+178 A tua bandoleira está vazia.
+179 %s: nenhuma pronta agora.
+180 Já tens %s bolas em voo.
+181 Bola: %s
+182 Quebrou: %s.
+183 Precisas do Giro a 100 %%.
+184 Não tens nenhuma bola cravada nem atingiste ninguém há pouco.
+185 Já tens %s minas cravadas.
+186 Recolhes a mina.
+187 Captura Perfeita!
+188 Retângulo Dourado!
+189 Bola de ferro
+190 Repulsão leve.
+191 Bola de diamante
+192 Ignora parte da armadura do alvo.
+193 Bola de netherite
+194 Queima e empurra forte. Resiste ao fogo e à lava.
+195 Slime: Ricocheteia muito mais e quase não perde velocidade.
+196 Cobre: Salta para inimigos próximos. Durante trovoadas, atrai raios.
+197 Ametista: Solta uma onda sônica em linha que atravessa blocos e cega.
+198 Pérola do Ender: Ao voltar, leva-te ao ponto de impacto.
+199 Ouro: Muito rápida e fica pronta antes.
+200 Redstone: Ativa a redstone que atinge.
+201 Espeleotema: Parte blocos macios e trá-los até ti.
+202 Fricção
+203 As tuas bolas incendeiam os inimigos e os blocos inflamáveis que atingem.
+204 Densidade
+205 Mais dano, menos alcance.
+206 Leveza
+207 Mais alcance, menos dano.
+208 Ímã
+209 As tuas bolas ficam prontas antes ao voltar, mas causam um pouco menos de dano.
+210 Garra
+211 A bola fica cravada por mais tempo e o Giro Reverso puxa mais, mas ela voa um pouco mais devagar.
+212 Elasticidade
+213 Mais ricochetes, mas cada ricochete causa um pouco menos de dano.
+214 Tempo cravada a girar
+215 Dano a cada
+216 Micropausa no impacto (ticks)
+217 Clique esquerdo: guia até à mira (graus por tick)
+218 Clique esquerdo: velocidade
+219 Clique esquerdo: alcance
+220 Clique direito: tempo de carga completa
+221 Clique direito carregado: alcance x
+222 Clique direito carregado: armadura ignorada
+223 Clique direito carregado: Guarda Quebrada e escudo desativado
+224 Golpes da rota
+225 Alcance do primeiro alvo (blocos)
+226 Distância entre inimigos da rota (blocos)
+227 Cone da mira (graus)
+228 Ressalto junto a um inimigo sozinho (blocos)
+229 Golpe de passagem (de um impacto)
+230 Dano extra por golpe anterior
+231 Velocidade na rota (blocos por tick)
+232 Alcance para escolher o alvo (blocos)
+233 Raio em que o tempo para (blocos)
+234 Dano de cada pulso da rotação (da espada)
+235 Golpe final (da espada)
+236 Inimigos para os quais se propaga
+237 Alcance da propagação (blocos)
+238 Dano da propagação (da espada)
+239 Não há nenhum inimigo à vista.
+240 Broca: dano x
+241 Marretada: dano x
+242 Broca: tempo cravada x
+243 Broca: dano por tick x
+244 Marretada: velocidade
+245 Marretada: recarga do regresso
+246 Marretada: repulsão
+247 Ticks de dano extra
+248 Melhora-a na bancada de trabalho com algumas unidades de um material (por exemplo, 4 lingotes de cobre).
+249 %s (%s)
+250 slime
+251 cobre
+252 ametista
+253 pérola do Ender
+254 ouro
+255 redstone
+256 espeleotema
+257 sílex
+258 obsidiana
+259 Broca (sílex): menos dano por tick, mas fica cravada muito mais tempo e no total causa mais dano.
+260 Marretada (obsidiana): todo o dano num único golpe, sem ficar cravada; é mais lenta e demora mais a ficar pronta outra vez.
+261 Anjo (Clérigo): enquanto dura, podes voar, devagar e sem correr.
+262 Mago (Fluidez): +30 % de velocidade de movimento depois de lançar um feitiço.
+263 Estás na aura do Estandarte de um Paladino: mais armadura e efeitos negativos mais curtos; conforme o estandarte, também mais dano ou regeneração para os aliados.
+264 Fúria do Berserker (Bárbaro): atacas mais depressa e causas mais dano, mas também recebes mais.
+265 Baluarte (Paladino): recebes muito menos dano de todas as fontes.
+266 Poção de Desafio: a dificuldade por zona conta-te mais 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fortes. O leite remove-a.
+267 Enfeitiçado (Bardo): não ataca o Bardo nem os seus aliados e luta contra outros mobs.
+268 Condenado (Paladino): recebe mais dano do Paladino que o marcou.
+269 Corrosão (Draconato Ácido): −5 % de armadura e de resistência de armadura por nível.
+270 Caído (Milagre do Clérigo): um golpe mortal deixou-te no chão com meio coração. Não podes fazer nada, mas não recebes dano; se um aliado te curar com um feitiço ou uma habilidade do Clérigo, levantas-te. Se acabar, morres.
+271 Resistência (Bárbaro): recebes menos dano.
+272 Dança Forçada (Bardo): dança no lugar e não pode atacar, lançar feitiços nem usar itens.
+273 Gigantismo (mobs de elite): a criatura é maior; o nível do efeito indica o tamanho.
+274 Giro Dourado (Mestre do Giro): estás em pleno Retângulo Dourado. Não te podes mexer nem agir, mas não recebes dano.
+275 Marca do Caçador (Patrulheiro): o alvo marcado recebe mais dano de todas as fontes.
+276 Última Fúria (Bárbaro): um golpe mortal tornou-te imortal durante alguns segundos. Se matares o teu agressor antes do fim, sobrevives.
+277 Coral de Ferro (Bardo): recebes menos dano.
+278 Cadência de Mana (Bardo): regeneras mana mais depressa (1 % por nível).
+279 Marcha (Bardo): mexes-te e atacas mais depressa.
+280 Praga (Bárbaro): dano ao longo do tempo que afeta até os mortos-vivos. O leite remove-a.
+281 Fervor do Réquiem (Bardo): causas mais dano durante alguns segundos depois do Réquiem Final.
+282 Balada do Descanso (Bardo): regeneras vida a cada segundo.
+283 Retirada (Patrulheiro): +25 % de velocidade de movimento.
+284 Escamas contra Fogo (Bardo): recebes menos 25 % de dano de fogo.
+285 Escamas contra Gelo (Bardo): recebes menos 25 % de dano de gelo.
+286 Escamas contra Raio (Bardo): recebes menos 25 % de dano de raio.
+287 Passo Compartilhado (Bardo): mexes-te mais depressa.
+288 Silenciado (Bardo): não pode lançar feitiços.
+289 Provocação: recebes menos dano enquanto os mobs provocados vão atrás de ti.
+290 Toxina (Ladino): dano lento ao longo do tempo que não se acumula. O leite remove-a.
+291 Poção de Tranquilidade: a dificuldade por zona conta-te menos 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fracos. O leite remove-a.
+292 Hino de Guerra (Bardo): causas mais dano.
+293 Bola do Mestre do Giro: lança-se a partir da Bandoleira de Esferas. Na bancada de trabalho, junta-a com 4 unidades de um material (2 pérolas do Ender) para lhe dar uma melhoria: slime, cobre, ametista, pérola do Ender, ouro, redstone, espeleotema, sílex (Broca) ou obsidiana (Marretada). Uma melhoria nova substitui a anterior e a bola mantém a durabilidade e os encantamentos.
+294 Guarda até 9 bolas: clique direito com uma bola no cursor para a guardar, clique direito num espaço vazio para tirar uma. O Mestre do Giro segura-a na mão para lançar as bolas; a tecla de trocar de bola escolhe qual.
+295 Partitura do Bardo. Faz-se na forja de pergaminhos do Iron's com um feitiço musical (como um pergaminho, com um disco de música, um bloco musical ou uma jukebox como foco). Guarda-se num instrumento no atril ou na mesa de inscrição e sobe um nível na bancada de trabalho com a raridade de tinta que pedir.
+296 Instrumento lendário do Bardo: largado por Barako e Umvuthi (Mowzie's Mobs) quando um jogador os mata.
+297 Largada pelo Leviatã (L_Ender's Cataclysm) quando um jogador o mata. Serve para fazer o Órgão Abissal na mesa de ferraria.
+298 Largado pela Monstruosidade de Netherite (L_Ender's Cataclysm) quando um jogador a mata. Serve para fazer o Tambor do Colosso na mesa de ferraria.
+299 Só no modo criativo, para testes: enquanto estiver no teu inventário, todas as recargas de classe e de raça são 0.

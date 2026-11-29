@@ -236,7 +236,9 @@ public final class SpinAbilities {
             else if (e.isStuck() && (stuck == null || e.tickCount < stuck.tickCount)) stuck = e;
         }
         if (!mines.isEmpty()) {
-            for (SphereEntity e : mines) SphereHits.explodeMine(e, p);
+            // Hilos de Giro: en cadena, cada mina con más daño que la anterior (de la más cercana a la más lejana).
+            mines.sort(java.util.Comparator.comparingDouble(e -> e.distanceToSqr(p)));
+            for (int i = 0; i < mines.size(); i++) SphereHits.explodeMine(mines.get(i), p, SpinSubclasses.chainFactor(p, i));
             return true;
         }
         SpinState.State st = SpinState.of(p);

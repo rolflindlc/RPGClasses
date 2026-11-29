@@ -1,310 +1,300 @@
 0 Meister der Drehung
-1 Reiter
-2 Scanner
-3 Drehungsfallensteller
-4 Rotation
-5 Abprall
-6 Rückkehr
-7 Abtasten
-8 Kurve
-9 Kugelwurf
-10 Mit dem Bandelier in der Hand: Linksklick, die Kugel wird dorthin gelenkt, wohin du zielst (sie fliegt weiter, aber etwas langsamer); Rechtsklick, sie krümmt sich in Blickrichtung, und gedrückt halten lädt den Wurf auf (beim Aufladen bist du langsamer): die aufgeladene Kugel ist ein Deckungsbrecher, ignoriert je nach Ladung einen Teil der Rüstung und fliegt etwas weiter; voll aufgeladen deaktiviert sie den Schild des Ziels und belegt es einige Sekunden mit Gebrochene Deckung (weniger Rüstung). Hältst du ihn weiter, bis er überladen ist, bewegt die Drehung beim Aufprall die Muskeln des Ziels: Es muss benutzen, was es in der Hand hält (greift mit Waffe oder Fäusten an, spannt den Bogen bis zum Schuss, lädt die Armbrust, isst sein Essen, wirkt den Zauber seines Stabs) und kann erst aufhören, wenn es fertig ist. Bosse sind nicht betroffen. Die Kugel bohrt sich ins Ziel und dreht sich 1 Sekunde darauf, wobei sie mit mehreren Ticks Schaden verursacht (ignoriert seine Unverwundbarkeit); jeder Tick verliert gegen Rüstung so viel wie der ganze Treffer mit einem einzigen Schlag. Jeder Abprall, an einem Block oder nach dem Drehen in einem Gegner, schickt sie dorthin, wohin deine Kamera blickt: Auf den nächsten Gegner zielst du selbst. Ohne verbleibende Abpraller kehrt sie in deine Hand zurück. Genau beim Ankommen klicken ist ein Perfekter Fang: mehr Drehung und du wirfst sie sofort erneut. Jeder Block, von dem sie vor dem Treffer abprallt, erhöht den Schaden.
-11 Drehung
-12 Leiste von 0 bis 100 %, die mit jedem Treffer steigt, mehr bei Treffern in Folge. Kehrt eine Kugel zurück, ohne einen Gegner getroffen zu haben, verlierst du die Hälfte; außerhalb des Kampfes sinkt sie langsam. Ab 33 %: ein Abprall mehr und goldene Spuren. Ab 66 %: stärkerer Materialeffekt und etwas mehr Schaden. Bei 100 %: Du kannst das Goldene Rechteck einsetzen (ab Gesamtstufe 30).
-13 Abprallroute
-14 Billardstoß: Deine Kugel schießt auf den Gegner, auf den du zielst, und springt von Gegner zu Gegner, trifft jeden im Vorbeiflug (jeder Treffer schlägt härter zu als der vorige), bis sie sich in den letzten bohrt. Bei nur einem Gegner prallt sie um ihn herum ab und kehrt zu ihm zurück. Jeder Treffer steigert deine Drehung.
-15 Umgekehrte Drehung
-16 Zieht an deiner steckenden Kugel (oder am zuletzt getroffenen Gegner, wenn es gerade erst war) und zerrt ihn zu dir. Bosse bewegen sich nicht. Zündet deine Minen.
-17 Drehschritt
-18 Spiralförmiger Sprint von etwa 6 Blöcken in deine Laufrichtung (oder Blickrichtung, wenn du stillstehst). Dein nächster Treffer kurz danach gibt mehr Drehung.
-19 Goldenes Rechteck
-20 Bei 100 % Drehung eine automatische Sequenz mit Kinokamera: Um dich herum bleibt die Zeit stehen, du scannst den Gegner, auf den du zielst, und wirfst eine goldene Kugel, die ihn in einer unendlichen Rotation festhält und ununterbrochen Schaden verursacht; selbst wenn er zu fliehen versucht, zieht ihn die Rotation zurück. Ein letzter kritischer Schlag rammt ihn in den Boden, und die Rotation springt auf Gegner in der Nähe über. Solange sie dauert, kannst du dich nicht bewegen, erleidest aber keinen Schaden.
-21 Geteilter Schwachpunkt
-22 Auch deine Verbündeten sehen die Schwachpunkt-Markierungen, und jeder Treffer erneuert sie.
-23 Wirft Kugeln aus verschiedenen Materialien, die sich drehend ins Ziel bohren, abprallen und in die Hand zurückkehren: Linksklick, gelenkt dorthin, wohin du zielst; Rechtsklick, gekrümmt und aufladbar; das Bandelier verwahrt die Kugeln, und eine Taste wechselt die benutzte. Hybrider Plänkler: trifft aus der Nähe und aus der Ferne und belohnt Rhythmus, Kombos und Präzision. Jeder Treffer in Folge steigert die Drehung, die die Kugeln verstärkt und das Goldene Rechteck auflädt.
-24 Deine Kugeln verursachen mehr Schadensticks, während sie sich im Ziel drehen (bei Einzeltreffern mehr Schaden), und deine Drehung steigt schneller.
-25 Mehr Abpraller, und Kugeln, die von einem Gegner zum nächsten springen, behalten mehr Schaden.
-26 Deine Kugeln sind nach der Rückkehr schneller bereit, und mit vollem Zweig kannst du eine mehr im Flug haben.
-27 Mehr kritische Trefferchance und kritischer Schaden; deine kritischen Kugeltreffer ignorieren einen Teil der Rüstung.
-28 Der Kurvenwurf (Rechtsklick) krümmt sich stärker und deine Kugeln fliegen weiter.
-29 Schwere Drehung
-30 Deine Kugeln verursachen mehr Schaden, während sie sich im Ziel drehen, aber die Drehung steigt etwas langsamer.
-31 Schnelle Drehung
-32 Die Drehung steigt viel schneller, aber deine Kugeln verursachen etwas weniger Schaden.
-33 Billard
-34 Ein Abprall mehr, aber jeder Abprall in Folge verursacht weniger Schaden als der vorige.
-35 Trockener Abprall
-36 Deine Kugeln prallen nicht mehr von Blöcken ab, springen aber zu zwei weiteren Gegnern.
-37 Doppelte Hand
-38 Eine Kugel mehr gleichzeitig im Flug, aber sie brauchen nach der Rückkehr länger, bis sie bereit sind.
-39 Schnelle Rückkehr
-40 Wenn sie treffen, kehren deine Kugeln sofort in die Hand zurück, aber du hast eine Kugel weniger im Flug (mindestens eine).
-41 Kaltes Auge
-42 Der erste Treffer auf jedes Ziel ist ein sicherer kritischer Treffer (ab und zu pro Ziel), aber deine allgemeine kritische Trefferchance sinkt.
-43 Ruhiges Auge
-44 Jeder weitere Treffer in Folge auf dasselbe Ziel verursacht mehr Schaden; der Bonus geht beim Zielwechsel verloren.
-45 Enge Kurve
-46 Der Kurvenwurf krümmt sich doppelt so stark, aber deine Kugeln fliegen weniger weit.
-47 Gelenkte Kugel
-48 Während eine Kugel fliegt, lenkt ein Rechtsklick sie einmal sofort in Blickrichtung um (statt eine weitere aufzuladen). Deine Kugeln sind etwas langsamer.
-49 Klassenmerkmal: etwas weniger maximale Gesundheit.
-50 Dreht sich mit voller Geschwindigkeit: Treffen deine Kugeln, während du nahe deiner Höchstgeschwindigkeit läufst (oder reitest), betäuben sie das Ziel und verursachen etwas mehr Schaden.
-51 Liest Schwachpunkte: Die erste Kugel, die ein Ziel trifft, markiert es, und die folgenden sind sichere kritische Treffer. Ab Stufe 5 sehen deine Verbündeten die Markierung, und jeder Treffer erneuert sie.
-52 Steckt Kugeln als Minen: Beim Schleichen bleibt die Kugel im Boden oder in einer Wand stecken und explodiert, wenn ein Gegner vorbeikommt, und bremst ihn.
-53 Rotation
-54 Abprall
-55 Rückkehr
-56 Abtasten
-57 Kurve
-58 Schwere Drehung
-59 Schnelle Drehung
-60 Billard
-61 Trockener Abprall
-62 Doppelte Hand
-63 Schnelle Rückkehr
-64 Kaltes Auge
-65 Ruhiges Auge
-66 Enge Kurve
-67 Gelenkte Kugel
-68 Drehungsansturm
-69 Schwachpunkt
-70 Steckminen
-71 Drehungsgewinn
-72 Zusätzliche Abpraller
-73 Verbleibender Schaden beim Springen zwischen Gegnern
-74 Weniger Rückkehr-Abklingzeit
-75 Zusätzliche Kugeln im Flug
-76 Von deinen kritischen Treffern ignorierte Rüstung
-77 Zusätzliche Krümmung
-78 Zusätzliche Reichweite
-79 Weniger Schaden pro Abprall in Folge
-80 Zusätzliche Gegner, zu denen sie springt
-81 Änderung der Rückkehr-Abklingzeit
-82 Maximaler Bonus
-83 Krümmung x
-84 Änderung der Reichweite
-85 Änderung der Kugelgeschwindigkeit
-86 Mindestgeschwindigkeit (der maximalen)
-87 Zusatzschaden bei voller Geschwindigkeit
-88 Dauer der Mine
-89 Auslöseradius (Blöcke)
-90 Minenschaden x
-91 Stufe der Langsamkeit
-92 Minen gleichzeitig
-93 Aufnahmeentfernung (Blöcke)
-94 Referenzschaden (Eisenschwert)
-95 Schaden eines Treffers der Eisenkugel (des Schwerts)
-96 Geschwindigkeit (Blöcke pro Tick)
-97 Reichweite (Blöcke)
-98 Rückkehrgeschwindigkeit (Blöcke pro Tick)
-99 Rückkehr-Abklingzeit
-100 Grundabpraller
-101 Verbleibende Geschwindigkeit beim Abprall
-102 Mindestzeit zwischen Würfen
-103 Grundkugeln im Flug
-104 Zusätzliche Kugel ab Gesamtstufe
-105 Obergrenze zusätzlicher Abpraller (Zweige und Verzauberungen)
-106 Obergrenze zusätzlicher Reichweite
-107 Mindestreichweite jedes Abpralls an einem Gegner (Blöcke)
-108 Schaden beim Springen zwischen Gegnern (ohne den Zweig)
-109 Krümmung des Kurvenwurfs (Grad pro Tick)
-110 Kinetischer Abprall: Schaden pro abgeprallten Block
-111 Kinetischer Abprall: Maximum
-112 Zeitfenster für den Perfekten Fang
-113 Drehung des Perfekten Fangs
-114 Mindestzeit zwischen Perfekten Fängen
-115 Schaden der Eisenkugel x
-116 Schaden der Diamantkugel x
-117 Schaden der Netheritkugel x
-118 Schleim-Verbesserung: Schaden x
-119 Kupfer-Verbesserung: Schaden x
-120 Amethyst-Verbesserung: Schaden x
-121 Enderperle-Verbesserung: Schaden x
-122 Gold-Verbesserung: Schaden x
-123 Redstone-Verbesserung: Schaden x
-124 Tropfstein-Verbesserung: Schaden x
-125 Eisen: Rückstoß
-126 Diamant: ignorierte Rüstung
-127 Netherit: Brennen
-128 Netherit: Rückstoß
-129 Schleim: zusätzliche Abpraller
-130 Schleim: verbleibende Geschwindigkeit beim Abprall
-131 Kupfer: Gegner, zu denen sie springt
-132 Kupfer: Sprungschaden
-133 Kupfer: Sprungweite (Blöcke)
-134 Kupfer: Blitzchance bei Gewitter
-135 Amethyst: Länge der Welle (Blöcke)
-136 Amethyst: Schaden der Welle
-137 Amethyst: Blindheit
-138 Enderperle: Rückkehr-Abklingzeit
-139 Gold: zusätzliche Geschwindigkeit
-140 Gold: Rückkehr-Abklingzeit
-141 Redstone: Signal-Ticks
-142 Redstone: Signal-Ticks mit Drehung II
-143 Tropfstein: Blöcke pro Wurf
-144 Tropfstein: maximale Härte
-145 Drehung pro Treffer
-146 Kette: Zeit zwischen Treffern
-147 Kette: Multiplikator pro Glied
-148 Kette: maximaler Multiplikator x
-149 Bei einem Fehlwurf verlorene Drehung
-150 Drehung I ab
-151 Drehung II ab
-152 Drehung I: zusätzliche Abpraller
-153 Drehung II: Materialeffekt x
-154 Drehung II: Zusatzschaden
-155 Zug (Blöcke)
-156 Zeit, die die Kugel stecken bleibt
-157 Schub nach oben
-158 Zusätzliche Drehung beim nächsten Treffer
-159 Zeit, um sie zu nutzen
-160 Entfernung, auf die deine Verbündeten sie sehen (Blöcke)
-161 Kugel
-162 Kugelsignal
-163 Goldene Drehung
-164 Kugelbandelier
-165 Kugeln
-166 %1$s fiel einer sich drehenden Kugel zum Opfer
-167 %1$s fiel der Kugel von %2$s zum Opfer
-168 %1$s wurde von der Drehung einer Kugel erfasst
-169 %1$s wurde von der Drehung der Kugel von %2$s erfasst
-170 Fähigkeit 4
-171 Kugel wechseln (Meister der Drehung)
-172 Experimentell
-173 Experimentelle Klasse
-174 Ihre Balance ist nicht garantiert und kann sich in jeder Version ändern.
-175 Achtung: Dies ist eine experimentelle Klasse. Ihre Balance ist nicht garantiert und kann sich in jeder Version ändern.
-176 %s: -%s fest (ab der Wahl der Klasse)
-177 Schaden: x%s
-178 Nur der Meister der Drehung kann sie werfen, aus dem Bandelier.
-179 Gewählte Kugel: %s
-180 %s/%s Kugeln
-181 Leer
-182 Rechtsklick mit einer Kugel am Cursor, um sie zu verstauen; Rechtsklick auf einen leeren Platz, um eine herauszunehmen.
-183 In der Hand: Linksklick gelenkt; Rechtsklick (halten zum Aufladen) gekrümmt; %s: Kugel wechseln.
-184 Drehung
-185 Goldenes Rechteck bereit! (%s)
-186 %s: %s/%s
-187 Nur der Meister der Drehung kann diese Kugeln werfen.
-188 Dein Bandelier ist leer.
-189 %s: gerade keine bereit.
-190 Du hast bereits %s Kugeln im Flug.
-191 Kugel: %s
-192 Zerbrochen: %s.
-193 Du brauchst die Drehung bei 100 %%.
-194 Du hast keine steckende Kugel und hast vor Kurzem niemanden getroffen.
-195 Du hast bereits %s Minen gesteckt.
-196 Du hebst die Mine auf.
-197 Perfekter Fang!
-198 Goldenes Rechteck!
-199 Eisenkugel
-200 Leichter Rückstoß.
-201 Diamantkugel
-202 Ignoriert einen Teil der Rüstung des Ziels.
-203 Netheritkugel
-204 Verbrennt und stößt stark zurück. Widersteht Feuer und Lava.
-205 Schleim: Prallt viel öfter ab und verliert kaum Geschwindigkeit.
-206 Kupfer: Springt zu nahen Gegnern. Bei Gewitter zieht sie Blitze an.
-207 Amethyst: Löst eine Schallwelle in einer Linie aus, die Blöcke durchdringt und blendet.
-208 Enderperle: Bei der Rückkehr bringt sie dich zum Einschlagpunkt.
-209 Gold: Sehr schnell und früher wieder bereit.
-210 Redstone: Aktiviert das Redstone, das sie trifft.
-211 Tropfstein: Zerbricht weiche Blöcke und bringt sie dir.
-212 Reibung
-213 Deine Kugeln setzen Gegner und die brennbaren Blöcke, die sie treffen, in Brand.
-214 Dichte
-215 Mehr Schaden, weniger Reichweite.
-216 Leichtigkeit
-217 Mehr Reichweite, weniger Schaden.
-218 Magnet
-219 Deine Kugeln sind nach der Rückkehr schneller bereit, verursachen aber etwas weniger Schaden.
-220 Kralle
-221 Die Kugel bleibt länger stecken und Umgekehrte Drehung zieht stärker, aber sie fliegt etwas langsamer.
-222 Elastizität
-223 Mehr Abpraller, aber jeder Abprall verursacht etwas weniger Schaden.
-224 Dauer des Drehens im Ziel
-225 Schaden alle
-226 Trefferpause beim Aufprall (Ticks)
-227 Linksklick: Lenkung zum Fadenkreuz (Grad pro Tick)
-228 Linksklick: Geschwindigkeit
-229 Linksklick: Reichweite
-230 Rechtsklick: Zeit bis zur vollen Ladung
-231 Aufgeladener Rechtsklick: Reichweite x
-232 Aufgeladener Rechtsklick: ignorierte Rüstung
-233 Aufgeladener Rechtsklick: Gebrochene Deckung und Schild deaktiviert
-234 Treffer der Route
-235 Reichweite für das erste Ziel (Blöcke)
-236 Abstand zwischen Gegnern der Route (Blöcke)
-237 Kegel des Fadenkreuzes (Grad)
-238 Abprall neben einem einzelnen Gegner (Blöcke)
-239 Treffer im Vorbeiflug (eines normalen Treffers)
-240 Zusätzlicher Schaden pro vorherigem Treffer
-241 Geschwindigkeit auf der Route (Blöcke pro Tick)
-242 Reichweite der Zielwahl (Blöcke)
-243 Radius, in dem die Zeit stillsteht (Blöcke)
-244 Schaden jedes Drehimpulses (des Schwerts)
-245 Letzter Schlag (des Schwerts)
-246 Gegner, auf die sie überspringt
-247 Reichweite des Überspringens (Blöcke)
-248 Schaden des Überspringens (des Schwerts)
-249 Kein Gegner in Sicht.
-250 Bohrer: Schaden x
-251 Hammerschlag: Schaden x
-252 Bohrer: Dauer im Ziel x
-253 Bohrer: Schaden pro Tick x
-254 Hammerschlag: Geschwindigkeit
-255 Hammerschlag: Rückkehr-Abklingzeit
-256 Hammerschlag: Rückstoß
-257 Zusätzliche Schadensticks
-258 Verbessere sie an einer Werkbank mit einigen Einheiten eines Materials (zum Beispiel 4 Kupferbarren).
-259 %s mit %s
-260 Schleim
-261 Kupfer
-262 Amethyst
-263 Enderperle
-264 Gold
-265 Redstone
-266 Tropfstein
-267 Feuerstein
-268 Obsidian
-269 Bohrer (Feuerstein): weniger Schaden pro Tick, aber sie steckt viel länger im Ziel und verursacht insgesamt mehr Schaden.
-270 Hammerschlag (Obsidian): der ganze Schaden mit einem einzigen Treffer, ohne im Ziel stecken zu bleiben; sie ist langsamer und braucht länger, bis sie wieder bereit ist.
-271 Engel (Kleriker): solange es anhält, kannst du fliegen, langsam und ohne Sprinten.
-272 Magier (Fluss): +30 % Bewegungsgeschwindigkeit nach dem Wirken eines Zaubers.
-273 Du bist in der Aura des Banners eines Paladins: mehr Rüstung und kürzere negative Effekte; je nach Banner auch mehr Schaden oder Regeneration für Verbündete.
-274 Berserkerwut (Barbar): du greifst schneller an und verursachst mehr Schaden, erleidest aber auch mehr.
-275 Bollwerk (Paladin): du erleidest viel weniger Schaden aus allen Quellen.
-276 Trank der Herausforderung: die Zonenschwierigkeit rechnet dir pro Effektstufe 20 % mehr Klassenstufe an, daher sind Mobs in der Nähe stärker. Milch entfernt ihn.
-277 Bezaubert (Barde): greift weder den Barden noch seine Verbündeten an und kämpft gegen andere Mobs.
-278 Verdammt (Paladin): erleidet mehr Schaden durch den Paladin, der es markiert hat.
-279 Korrosion (Säure-Drakonide): −5 % Rüstung und Rüstungshärte pro Stufe.
-280 Niedergestreckt (Wunder des Klerikers): ein tödlicher Treffer hat dich mit einem halben Herz zu Boden gebracht. Du kannst nichts tun, erleidest aber keinen Schaden; heilt dich ein Verbündeter mit einem Zauber oder einer Klerikerfähigkeit, stehst du auf. Läuft es ab, stirbst du.
-281 Ausdauer (Barbar): du erleidest weniger Schaden.
-282 Erzwungener Tanz (Barde): tanzt auf der Stelle und kann weder angreifen noch zaubern noch Gegenstände benutzen.
-283 Gigantismus (Elite-Mobs): die Kreatur ist größer; die Effektstufe zeigt ihre Größe.
-284 Goldene Drehung (Meister der Drehung): du bist mitten im Goldenen Rechteck. Du kannst dich nicht bewegen oder handeln, erleidest aber keinen Schaden.
-285 Jägermal (Waldläufer): das markierte Ziel erleidet mehr Schaden aus allen Quellen.
-286 Letzte Wut (Barbar): ein tödlicher Treffer hat dich für einige Sekunden unsterblich gemacht. Tötest du deinen Angreifer vorher, überlebst du.
-287 Eiserner Choral (Barde): du erleidest weniger Schaden.
-288 Manakadenz (Barde): du regenerierst schneller Mana (1 % pro Stufe).
-289 Marsch (Barde): du bewegst dich und greifst schneller an.
-290 Seuche (Barbar): Schaden über Zeit, der sogar Untote trifft. Milch entfernt sie.
-291 Eifer des Requiems (Barde): du verursachst nach dem Finalen Requiem einige Sekunden lang mehr Schaden.
-292 Ballade der Ruhe (Barde): du regenerierst jede Sekunde Leben.
-293 Rückzug (Waldläufer): +25 % Bewegungsgeschwindigkeit.
-294 Schuppen gegen Feuer (Barde): du erleidest 25 % weniger Feuerschaden.
-295 Schuppen gegen Eis (Barde): du erleidest 25 % weniger Eisschaden.
-296 Schuppen gegen Blitz (Barde): du erleidest 25 % weniger Blitzschaden.
-297 Geteilter Schritt (Barde): du bewegst dich schneller.
-298 Zum Schweigen gebracht (Barde): kann keine Zauber wirken.
-299 Spott: du erleidest weniger Schaden, während die verspotteten Mobs auf dich losgehen.
-300 Toxin (Schurke): langsamer Schaden über Zeit, der sich nicht stapelt. Milch entfernt es.
-301 Trank der Gelassenheit: die Zonenschwierigkeit rechnet dir pro Effektstufe 20 % weniger Klassenstufe an, daher sind Mobs in der Nähe schwächer. Milch entfernt ihn.
-302 Kriegshymne (Barde): du verursachst mehr Schaden.
-303 Kugel des Meisters der Drehung: wird aus dem Kugelbandelier geworfen. Kombiniere sie an einer Werkbank mit 4 Einheiten eines Materials (2 Enderperlen), um ihr eine Verbesserung zu geben: Schleim, Kupfer, Amethyst, Enderperle, Gold, Redstone, Tropfstein, Feuerstein (Bohrer) oder Obsidian (Hammerschlag). Eine neue Verbesserung ersetzt die vorige, und die Kugel behält Haltbarkeit und Verzauberungen.
-304 Fasst bis zu 9 Kugeln: Rechtsklick mit einer Kugel am Mauszeiger, um sie hineinzulegen, Rechtsklick auf einen leeren Platz, um eine herauszunehmen. Der Meister der Drehung hält es in der Hand, um die Kugeln zu werfen; die Taste zum Kugelwechsel wählt welche.
-305 Notenblatt des Barden. Wird an Iron's Schriftrollenschmiede mit einem Musikzauber hergestellt (wie eine Schriftrolle, mit einer Schallplatte, einem Notenblock oder einer Jukebox als Fokus). Es wird am Notenständer oder am Inschriftentisch in einem Instrument gespeichert und steigt an einer Werkbank mit der verlangten Tintenseltenheit eine Stufe auf.
-306 Legendäres Instrument des Barden: lassen Barako und Umvuthi (Mowzie's Mobs) fallen, wenn ein Spieler sie tötet.
-307 Lässt der Leviathan (L_Ender's Cataclysm) fallen, wenn ein Spieler ihn tötet. Damit wird an einem Schmiedetisch die Abgrundorgel hergestellt.
-308 Lässt die Netherit-Monstrosität (L_Ender's Cataclysm) fallen, wenn ein Spieler sie tötet. Damit wird an einem Schmiedetisch die Trommel des Kolosses hergestellt.
-309 Nur im Kreativmodus, zum Testen: solange es in deinem Inventar ist, sind alle Klassen- und Volks-Abklingzeiten 0.
+1 Drehungsfallensteller
+2 Rotation
+3 Abprall
+4 Rückkehr
+5 Abtasten
+6 Kurve
+7 Kugelwurf
+8 Mit dem Bandelier in der Hand: Linksklick, die Kugel wird dorthin gelenkt, wohin du zielst (sie fliegt weiter, aber etwas langsamer); Rechtsklick, sie krümmt sich in Blickrichtung, und gedrückt halten lädt den Wurf auf (beim Aufladen bist du langsamer): die aufgeladene Kugel ist ein Deckungsbrecher, ignoriert je nach Ladung einen Teil der Rüstung und fliegt etwas weiter; voll aufgeladen deaktiviert sie den Schild des Ziels und belegt es einige Sekunden mit Gebrochene Deckung (weniger Rüstung). Hältst du ihn weiter, bis er überladen ist, bewegt die Drehung beim Aufprall die Muskeln des Ziels: Es muss benutzen, was es in der Hand hält (greift mit Waffe oder Fäusten an, spannt den Bogen bis zum Schuss, lädt die Armbrust, isst sein Essen, wirkt den Zauber seines Stabs) und kann erst aufhören, wenn es fertig ist. Bosse sind nicht betroffen. Die Kugel bohrt sich ins Ziel und dreht sich 1 Sekunde darauf, wobei sie mit mehreren Ticks Schaden verursacht (ignoriert seine Unverwundbarkeit); jeder Tick verliert gegen Rüstung so viel wie der ganze Treffer mit einem einzigen Schlag. Jeder Abprall, an einem Block oder nach dem Drehen in einem Gegner, schickt sie dorthin, wohin deine Kamera blickt: Auf den nächsten Gegner zielst du selbst. Ohne verbleibende Abpraller kehrt sie in deine Hand zurück. Genau beim Ankommen klicken ist ein Perfekter Fang: mehr Drehung und du wirfst sie sofort erneut. Jeder Block, von dem sie vor dem Treffer abprallt, erhöht den Schaden.
+9 Drehung
+10 Leiste von 0 bis 100 %, die mit jedem Treffer steigt, mehr bei Treffern in Folge. Kehrt eine Kugel zurück, ohne einen Gegner getroffen zu haben, verlierst du die Hälfte; außerhalb des Kampfes sinkt sie langsam. Ab 33 %: ein Abprall mehr und goldene Spuren. Ab 66 %: stärkerer Materialeffekt und etwas mehr Schaden. Bei 100 %: Du kannst das Goldene Rechteck einsetzen (ab Gesamtstufe 30).
+11 Abprallroute
+12 Billardstoß: Deine Kugel schießt auf den Gegner, auf den du zielst, und springt von Gegner zu Gegner, trifft jeden im Vorbeiflug (jeder Treffer schlägt härter zu als der vorige), bis sie sich in den letzten bohrt. Bei nur einem Gegner prallt sie um ihn herum ab und kehrt zu ihm zurück. Jeder Treffer steigert deine Drehung.
+13 Umgekehrte Drehung
+14 Zieht an deiner steckenden Kugel (oder am zuletzt getroffenen Gegner, wenn es gerade erst war) und zerrt ihn zu dir. Bosse bewegen sich nicht. Zündet deine Minen.
+15 Drehschritt
+16 Spiralförmiger Sprint von etwa 6 Blöcken in deine Laufrichtung (oder Blickrichtung, wenn du stillstehst). Dein nächster Treffer kurz danach gibt mehr Drehung.
+17 Goldenes Rechteck
+18 Bei 100 % Drehung eine automatische Sequenz mit Kinokamera: Um dich herum bleibt die Zeit stehen, du scannst den Gegner, auf den du zielst, und wirfst eine goldene Kugel, die ihn in einer unendlichen Rotation festhält und ununterbrochen Schaden verursacht; selbst wenn er zu fliehen versucht, zieht ihn die Rotation zurück. Ein letzter kritischer Schlag rammt ihn in den Boden, und die Rotation springt auf Gegner in der Nähe über. Solange sie dauert, kannst du dich nicht bewegen, erleidest aber keinen Schaden.
+19 Wirft Kugeln aus verschiedenen Materialien, die sich drehend ins Ziel bohren, abprallen und in die Hand zurückkehren: Linksklick, gelenkt dorthin, wohin du zielst; Rechtsklick, gekrümmt und aufladbar; das Bandelier verwahrt die Kugeln, und eine Taste wechselt die benutzte. Hybrider Plänkler: trifft aus der Nähe und aus der Ferne und belohnt Rhythmus, Kombos und Präzision. Jeder Treffer in Folge steigert die Drehung, die die Kugeln verstärkt und das Goldene Rechteck auflädt.
+20 Deine Kugeln verursachen mehr Schadensticks, während sie sich im Ziel drehen (bei Einzeltreffern mehr Schaden), und deine Drehung steigt schneller.
+21 Mehr Abpraller, und Kugeln, die von einem Gegner zum nächsten springen, behalten mehr Schaden.
+22 Deine Kugeln sind nach der Rückkehr schneller bereit, und mit vollem Zweig kannst du eine mehr im Flug haben.
+23 Mehr kritische Trefferchance und kritischer Schaden; deine kritischen Kugeltreffer ignorieren einen Teil der Rüstung.
+24 Der Kurvenwurf (Rechtsklick) krümmt sich stärker und deine Kugeln fliegen weiter.
+25 Schwere Drehung
+26 Deine Kugeln verursachen mehr Schaden, während sie sich im Ziel drehen, aber die Drehung steigt etwas langsamer.
+27 Schnelle Drehung
+28 Die Drehung steigt viel schneller, aber deine Kugeln verursachen etwas weniger Schaden.
+29 Billard
+30 Ein Abprall mehr, aber jeder Abprall in Folge verursacht weniger Schaden als der vorige.
+31 Trockener Abprall
+32 Deine Kugeln prallen nicht mehr von Blöcken ab, springen aber zu zwei weiteren Gegnern.
+33 Doppelte Hand
+34 Eine Kugel mehr gleichzeitig im Flug, aber sie brauchen nach der Rückkehr länger, bis sie bereit sind.
+35 Schnelle Rückkehr
+36 Wenn sie treffen, kehren deine Kugeln sofort in die Hand zurück, aber du hast eine Kugel weniger im Flug (mindestens eine).
+37 Kaltes Auge
+38 Der erste Treffer auf jedes Ziel ist ein sicherer kritischer Treffer (ab und zu pro Ziel), aber deine allgemeine kritische Trefferchance sinkt.
+39 Ruhiges Auge
+40 Jeder weitere Treffer in Folge auf dasselbe Ziel verursacht mehr Schaden; der Bonus geht beim Zielwechsel verloren.
+41 Enge Kurve
+42 Der Kurvenwurf krümmt sich doppelt so stark, aber deine Kugeln fliegen weniger weit.
+43 Gelenkte Kugel
+44 Während eine Kugel fliegt, lenkt ein Rechtsklick sie einmal sofort in Blickrichtung um (statt eine weitere aufzuladen). Deine Kugeln sind etwas langsamer.
+45 Klassenmerkmal: etwas weniger maximale Gesundheit.
+46 Rotation
+47 Abprall
+48 Rückkehr
+49 Abtasten
+50 Kurve
+51 Schwere Drehung
+52 Schnelle Drehung
+53 Billard
+54 Trockener Abprall
+55 Doppelte Hand
+56 Schnelle Rückkehr
+57 Kaltes Auge
+58 Ruhiges Auge
+59 Enge Kurve
+60 Gelenkte Kugel
+61 Steckminen
+62 Drehungsgewinn
+63 Zusätzliche Abpraller
+64 Verbleibender Schaden beim Springen zwischen Gegnern
+65 Weniger Rückkehr-Abklingzeit
+66 Zusätzliche Kugeln im Flug
+67 Von deinen kritischen Treffern ignorierte Rüstung
+68 Zusätzliche Krümmung
+69 Zusätzliche Reichweite
+70 Weniger Schaden pro Abprall in Folge
+71 Zusätzliche Gegner, zu denen sie springt
+72 Änderung der Rückkehr-Abklingzeit
+73 Maximaler Bonus
+74 Krümmung x
+75 Änderung der Reichweite
+76 Änderung der Kugelgeschwindigkeit
+77 Mindestgeschwindigkeit (der maximalen)
+78 Dauer der Mine
+79 Auslöseradius (Blöcke)
+80 Minenschaden x
+81 Stufe der Langsamkeit
+82 Minen gleichzeitig
+83 Aufnahmeentfernung (Blöcke)
+84 Referenzschaden (Eisenschwert)
+85 Schaden eines Treffers der Eisenkugel (des Schwerts)
+86 Geschwindigkeit (Blöcke pro Tick)
+87 Reichweite (Blöcke)
+88 Rückkehrgeschwindigkeit (Blöcke pro Tick)
+89 Rückkehr-Abklingzeit
+90 Grundabpraller
+91 Verbleibende Geschwindigkeit beim Abprall
+92 Mindestzeit zwischen Würfen
+93 Grundkugeln im Flug
+94 Zusätzliche Kugel ab Gesamtstufe
+95 Obergrenze zusätzlicher Abpraller (Zweige und Verzauberungen)
+96 Obergrenze zusätzlicher Reichweite
+97 Mindestreichweite jedes Abpralls an einem Gegner (Blöcke)
+98 Schaden beim Springen zwischen Gegnern (ohne den Zweig)
+99 Krümmung des Kurvenwurfs (Grad pro Tick)
+100 Kinetischer Abprall: Schaden pro abgeprallten Block
+101 Kinetischer Abprall: Maximum
+102 Zeitfenster für den Perfekten Fang
+103 Drehung des Perfekten Fangs
+104 Mindestzeit zwischen Perfekten Fängen
+105 Schaden der Eisenkugel x
+106 Schaden der Diamantkugel x
+107 Schaden der Netheritkugel x
+108 Schleim-Verbesserung: Schaden x
+109 Kupfer-Verbesserung: Schaden x
+110 Amethyst-Verbesserung: Schaden x
+111 Enderperle-Verbesserung: Schaden x
+112 Gold-Verbesserung: Schaden x
+113 Redstone-Verbesserung: Schaden x
+114 Tropfstein-Verbesserung: Schaden x
+115 Eisen: Rückstoß
+116 Diamant: ignorierte Rüstung
+117 Netherit: Brennen
+118 Netherit: Rückstoß
+119 Schleim: zusätzliche Abpraller
+120 Schleim: verbleibende Geschwindigkeit beim Abprall
+121 Kupfer: Gegner, zu denen sie springt
+122 Kupfer: Sprungschaden
+123 Kupfer: Sprungweite (Blöcke)
+124 Kupfer: Blitzchance bei Gewitter
+125 Amethyst: Länge der Welle (Blöcke)
+126 Amethyst: Schaden der Welle
+127 Amethyst: Blindheit
+128 Enderperle: Rückkehr-Abklingzeit
+129 Gold: zusätzliche Geschwindigkeit
+130 Gold: Rückkehr-Abklingzeit
+131 Redstone: Signal-Ticks
+132 Redstone: Signal-Ticks mit Drehung II
+133 Tropfstein: Blöcke pro Wurf
+134 Tropfstein: maximale Härte
+135 Drehung pro Treffer
+136 Kette: Zeit zwischen Treffern
+137 Kette: Multiplikator pro Glied
+138 Kette: maximaler Multiplikator x
+139 Bei einem Fehlwurf verlorene Drehung
+140 Drehung I ab
+141 Drehung II ab
+142 Drehung I: zusätzliche Abpraller
+143 Drehung II: Materialeffekt x
+144 Drehung II: Zusatzschaden
+145 Zug (Blöcke)
+146 Zeit, die die Kugel stecken bleibt
+147 Schub nach oben
+148 Zusätzliche Drehung beim nächsten Treffer
+149 Zeit, um sie zu nutzen
+150 Entfernung, auf die deine Verbündeten sie sehen (Blöcke)
+151 Kugel
+152 Kugelsignal
+153 Goldene Drehung
+154 Kugelbandelier
+155 Kugeln
+156 %1$s fiel einer sich drehenden Kugel zum Opfer
+157 %1$s fiel der Kugel von %2$s zum Opfer
+158 %1$s wurde von der Drehung einer Kugel erfasst
+159 %1$s wurde von der Drehung der Kugel von %2$s erfasst
+160 Fähigkeit 4
+161 Kugel wechseln (Meister der Drehung)
+162 Experimentell
+163 Experimentelle Klasse
+164 Ihre Balance ist nicht garantiert und kann sich in jeder Version ändern.
+165 Achtung: Dies ist eine experimentelle Klasse. Ihre Balance ist nicht garantiert und kann sich in jeder Version ändern.
+166 %s: -%s fest (ab der Wahl der Klasse)
+167 Schaden: x%s
+168 Nur der Meister der Drehung kann sie werfen, aus dem Bandelier.
+169 Gewählte Kugel: %s
+170 %s/%s Kugeln
+171 Leer
+172 Rechtsklick mit einer Kugel am Cursor, um sie zu verstauen; Rechtsklick auf einen leeren Platz, um eine herauszunehmen.
+173 In der Hand: Linksklick gelenkt; Rechtsklick (halten zum Aufladen) gekrümmt; %s: Kugel wechseln.
+174 Drehung
+175 Goldenes Rechteck bereit! (%s)
+176 %s: %s/%s
+177 Nur der Meister der Drehung kann diese Kugeln werfen.
+178 Dein Bandelier ist leer.
+179 %s: gerade keine bereit.
+180 Du hast bereits %s Kugeln im Flug.
+181 Kugel: %s
+182 Zerbrochen: %s.
+183 Du brauchst die Drehung bei 100 %%.
+184 Du hast keine steckende Kugel und hast vor Kurzem niemanden getroffen.
+185 Du hast bereits %s Minen gesteckt.
+186 Du hebst die Mine auf.
+187 Perfekter Fang!
+188 Goldenes Rechteck!
+189 Eisenkugel
+190 Leichter Rückstoß.
+191 Diamantkugel
+192 Ignoriert einen Teil der Rüstung des Ziels.
+193 Netheritkugel
+194 Verbrennt und stößt stark zurück. Widersteht Feuer und Lava.
+195 Schleim: Prallt viel öfter ab und verliert kaum Geschwindigkeit.
+196 Kupfer: Springt zu nahen Gegnern. Bei Gewitter zieht sie Blitze an.
+197 Amethyst: Löst eine Schallwelle in einer Linie aus, die Blöcke durchdringt und blendet.
+198 Enderperle: Bei der Rückkehr bringt sie dich zum Einschlagpunkt.
+199 Gold: Sehr schnell und früher wieder bereit.
+200 Redstone: Aktiviert das Redstone, das sie trifft.
+201 Tropfstein: Zerbricht weiche Blöcke und bringt sie dir.
+202 Reibung
+203 Deine Kugeln setzen Gegner und die brennbaren Blöcke, die sie treffen, in Brand.
+204 Dichte
+205 Mehr Schaden, weniger Reichweite.
+206 Leichtigkeit
+207 Mehr Reichweite, weniger Schaden.
+208 Magnet
+209 Deine Kugeln sind nach der Rückkehr schneller bereit, verursachen aber etwas weniger Schaden.
+210 Kralle
+211 Die Kugel bleibt länger stecken und Umgekehrte Drehung zieht stärker, aber sie fliegt etwas langsamer.
+212 Elastizität
+213 Mehr Abpraller, aber jeder Abprall verursacht etwas weniger Schaden.
+214 Dauer des Drehens im Ziel
+215 Schaden alle
+216 Trefferpause beim Aufprall (Ticks)
+217 Linksklick: Lenkung zum Fadenkreuz (Grad pro Tick)
+218 Linksklick: Geschwindigkeit
+219 Linksklick: Reichweite
+220 Rechtsklick: Zeit bis zur vollen Ladung
+221 Aufgeladener Rechtsklick: Reichweite x
+222 Aufgeladener Rechtsklick: ignorierte Rüstung
+223 Aufgeladener Rechtsklick: Gebrochene Deckung und Schild deaktiviert
+224 Treffer der Route
+225 Reichweite für das erste Ziel (Blöcke)
+226 Abstand zwischen Gegnern der Route (Blöcke)
+227 Kegel des Fadenkreuzes (Grad)
+228 Abprall neben einem einzelnen Gegner (Blöcke)
+229 Treffer im Vorbeiflug (eines normalen Treffers)
+230 Zusätzlicher Schaden pro vorherigem Treffer
+231 Geschwindigkeit auf der Route (Blöcke pro Tick)
+232 Reichweite der Zielwahl (Blöcke)
+233 Radius, in dem die Zeit stillsteht (Blöcke)
+234 Schaden jedes Drehimpulses (des Schwerts)
+235 Letzter Schlag (des Schwerts)
+236 Gegner, auf die sie überspringt
+237 Reichweite des Überspringens (Blöcke)
+238 Schaden des Überspringens (des Schwerts)
+239 Kein Gegner in Sicht.
+240 Bohrer: Schaden x
+241 Hammerschlag: Schaden x
+242 Bohrer: Dauer im Ziel x
+243 Bohrer: Schaden pro Tick x
+244 Hammerschlag: Geschwindigkeit
+245 Hammerschlag: Rückkehr-Abklingzeit
+246 Hammerschlag: Rückstoß
+247 Zusätzliche Schadensticks
+248 Verbessere sie an einer Werkbank mit einigen Einheiten eines Materials (zum Beispiel 4 Kupferbarren).
+249 %s mit %s
+250 Schleim
+251 Kupfer
+252 Amethyst
+253 Enderperle
+254 Gold
+255 Redstone
+256 Tropfstein
+257 Feuerstein
+258 Obsidian
+259 Bohrer (Feuerstein): weniger Schaden pro Tick, aber sie steckt viel länger im Ziel und verursacht insgesamt mehr Schaden.
+260 Hammerschlag (Obsidian): der ganze Schaden mit einem einzigen Treffer, ohne im Ziel stecken zu bleiben; sie ist langsamer und braucht länger, bis sie wieder bereit ist.
+261 Engel (Kleriker): solange es anhält, kannst du fliegen, langsam und ohne Sprinten.
+262 Magier (Fluss): +30 % Bewegungsgeschwindigkeit nach dem Wirken eines Zaubers.
+263 Du bist in der Aura des Banners eines Paladins: mehr Rüstung und kürzere negative Effekte; je nach Banner auch mehr Schaden oder Regeneration für Verbündete.
+264 Berserkerwut (Barbar): du greifst schneller an und verursachst mehr Schaden, erleidest aber auch mehr.
+265 Bollwerk (Paladin): du erleidest viel weniger Schaden aus allen Quellen.
+266 Trank der Herausforderung: die Zonenschwierigkeit rechnet dir pro Effektstufe 20 % mehr Klassenstufe an, daher sind Mobs in der Nähe stärker. Milch entfernt ihn.
+267 Bezaubert (Barde): greift weder den Barden noch seine Verbündeten an und kämpft gegen andere Mobs.
+268 Verdammt (Paladin): erleidet mehr Schaden durch den Paladin, der es markiert hat.
+269 Korrosion (Säure-Drakonide): −5 % Rüstung und Rüstungshärte pro Stufe.
+270 Niedergestreckt (Wunder des Klerikers): ein tödlicher Treffer hat dich mit einem halben Herz zu Boden gebracht. Du kannst nichts tun, erleidest aber keinen Schaden; heilt dich ein Verbündeter mit einem Zauber oder einer Klerikerfähigkeit, stehst du auf. Läuft es ab, stirbst du.
+271 Ausdauer (Barbar): du erleidest weniger Schaden.
+272 Erzwungener Tanz (Barde): tanzt auf der Stelle und kann weder angreifen noch zaubern noch Gegenstände benutzen.
+273 Gigantismus (Elite-Mobs): die Kreatur ist größer; die Effektstufe zeigt ihre Größe.
+274 Goldene Drehung (Meister der Drehung): du bist mitten im Goldenen Rechteck. Du kannst dich nicht bewegen oder handeln, erleidest aber keinen Schaden.
+275 Jägermal (Waldläufer): das markierte Ziel erleidet mehr Schaden aus allen Quellen.
+276 Letzte Wut (Barbar): ein tödlicher Treffer hat dich für einige Sekunden unsterblich gemacht. Tötest du deinen Angreifer vorher, überlebst du.
+277 Eiserner Choral (Barde): du erleidest weniger Schaden.
+278 Manakadenz (Barde): du regenerierst schneller Mana (1 % pro Stufe).
+279 Marsch (Barde): du bewegst dich und greifst schneller an.
+280 Seuche (Barbar): Schaden über Zeit, der sogar Untote trifft. Milch entfernt sie.
+281 Eifer des Requiems (Barde): du verursachst nach dem Finalen Requiem einige Sekunden lang mehr Schaden.
+282 Ballade der Ruhe (Barde): du regenerierst jede Sekunde Leben.
+283 Rückzug (Waldläufer): +25 % Bewegungsgeschwindigkeit.
+284 Schuppen gegen Feuer (Barde): du erleidest 25 % weniger Feuerschaden.
+285 Schuppen gegen Eis (Barde): du erleidest 25 % weniger Eisschaden.
+286 Schuppen gegen Blitz (Barde): du erleidest 25 % weniger Blitzschaden.
+287 Geteilter Schritt (Barde): du bewegst dich schneller.
+288 Zum Schweigen gebracht (Barde): kann keine Zauber wirken.
+289 Spott: du erleidest weniger Schaden, während die verspotteten Mobs auf dich losgehen.
+290 Toxin (Schurke): langsamer Schaden über Zeit, der sich nicht stapelt. Milch entfernt es.
+291 Trank der Gelassenheit: die Zonenschwierigkeit rechnet dir pro Effektstufe 20 % weniger Klassenstufe an, daher sind Mobs in der Nähe schwächer. Milch entfernt ihn.
+292 Kriegshymne (Barde): du verursachst mehr Schaden.
+293 Kugel des Meisters der Drehung: wird aus dem Kugelbandelier geworfen. Kombiniere sie an einer Werkbank mit 4 Einheiten eines Materials (2 Enderperlen), um ihr eine Verbesserung zu geben: Schleim, Kupfer, Amethyst, Enderperle, Gold, Redstone, Tropfstein, Feuerstein (Bohrer) oder Obsidian (Hammerschlag). Eine neue Verbesserung ersetzt die vorige, und die Kugel behält Haltbarkeit und Verzauberungen.
+294 Fasst bis zu 9 Kugeln: Rechtsklick mit einer Kugel am Mauszeiger, um sie hineinzulegen, Rechtsklick auf einen leeren Platz, um eine herauszunehmen. Der Meister der Drehung hält es in der Hand, um die Kugeln zu werfen; die Taste zum Kugelwechsel wählt welche.
+295 Notenblatt des Barden. Wird an Iron's Schriftrollenschmiede mit einem Musikzauber hergestellt (wie eine Schriftrolle, mit einer Schallplatte, einem Notenblock oder einer Jukebox als Fokus). Es wird am Notenständer oder am Inschriftentisch in einem Instrument gespeichert und steigt an einer Werkbank mit der verlangten Tintenseltenheit eine Stufe auf.
+296 Legendäres Instrument des Barden: lassen Barako und Umvuthi (Mowzie's Mobs) fallen, wenn ein Spieler sie tötet.
+297 Lässt der Leviathan (L_Ender's Cataclysm) fallen, wenn ein Spieler ihn tötet. Damit wird an einem Schmiedetisch die Abgrundorgel hergestellt.
+298 Lässt die Netherit-Monstrosität (L_Ender's Cataclysm) fallen, wenn ein Spieler sie tötet. Damit wird an einem Schmiedetisch die Trommel des Kolosses hergestellt.
+299 Nur im Kreativmodus, zum Testen: solange es in deinem Inventar ist, sind alle Klassen- und Volks-Abklingzeiten 0.

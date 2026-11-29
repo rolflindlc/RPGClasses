@@ -64,8 +64,6 @@ public final class SpinMaster {
     public static final String STEADY_EYE = "steady_eye";
     public static final String TIGHT_CURVE = "tight_curve";
     public static final String GUIDED_BALL = "guided_ball";
-    public static final String SPIN_CHARGE = "spin_charge";
-    public static final String WEAK_POINT = "weak_point";
     public static final String SPIN_MINE = "spin_mine";
 
     public static final ResourceKey<DamageType> SPHERE_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, RpgClasses.id("sphere"));
@@ -80,6 +78,7 @@ public final class SpinMaster {
         AbilityService.register(SPIN_STEP, SpinAbilities::spinStep);
         AbilityService.register(GOLDEN_RECTANGLE, GoldenRectangle::start);
         MinecraftForge.EVENT_BUS.register(new SpinState());
+        MinecraftForge.EVENT_BUS.register(new SpinSubclasses());
         MinecraftForge.EVENT_BUS.addListener(SphereHits::onKnockback);
         MinecraftForge.EVENT_BUS.register(new MuscleSpin());
         MinecraftForge.EVENT_BUS.register(new GoldenRectangle());

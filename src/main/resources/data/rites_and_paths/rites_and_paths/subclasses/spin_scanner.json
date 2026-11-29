@@ -7,8 +7,15 @@
   "effects": [
     {
       "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:weak_point",
-      "duration_seconds": 6
+      "id": "rites_and_paths:scan_vision",
+      "scan_range": 24,
+      "spin_cost_per_second": 0.05,
+      "leg_seconds": 2,
+      "leg_level": 3,
+      "arm_seconds": 3,
+      "arm_level": 2,
+      "disarm_seconds": 0.5,
+      "head_blind_seconds": 1
     },
     {
       "type": "rites_and_paths:attribute",

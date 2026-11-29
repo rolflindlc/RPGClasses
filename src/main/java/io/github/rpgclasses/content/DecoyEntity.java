@@ -46,6 +46,8 @@ public class DecoyEntity extends PathfinderMob {
     private float blindSeconds = 3, blindRadius = 3, stealthLoss = 0.4f;
     private net.minecraft.world.phys.Vec3 runDir = net.minecraft.world.phys.Vec3.ZERO;
     /** Ya se ha cambiado el sitio con él (una vez por doble). */
+    /** Doble de Sombras: enemigos que ya recibieron su crítico asegurado (solo el primer golpe a cada perseguidor). */
+    public final java.util.Set<Integer> backstabbed = new java.util.HashSet<>();
     public boolean swapped;
 
     public DecoyEntity(EntityType<? extends DecoyEntity> type, Level level) {

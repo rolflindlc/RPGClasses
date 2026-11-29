@@ -100,13 +100,13 @@ SUBS = {
     # en línea, sin rebotes ni clavarse, +50 % de daño de un golpe y el doble de Giro). Montura +15 % de velocidad e
     # inmune al empuje. Contra: a pie, −15 % de daño de las bolas.
     "spin_rider": ("minecraft:saddle", [
-        mech("horse_energy", speed_threshold=.70, fill_seconds={"from": 4.0, "to": 3.0}, breaker_bonus=.50, breaker_spin=2,
-             mount_speed=.15, foot_penalty=-.15)], []),
+        mech("horse_energy", speed_threshold=.70, fill_seconds={"from": 4.0, "to": 3.0}, breaker_bonus=.60, breaker_spin=2,
+             mount_speed=.15, foot_penalty=-.10)], []),
     # Visión de Escaneo (antes Escáner; adenda 6.2): mientras cargas un lanzamiento ves a los enemigos a ≤24 bloques a
     # través de las paredes; pierna Lentitud III 2 s, brazo Debilidad II 3 s (y los jugadores no pueden usar el arma
     # 0,5 s), cabeza crítico y ceguera 1 s. +20 % de daño crítico. Contra: escanear gasta un 5 % de Giro por segundo.
     "spin_scanner": ("minecraft:spyglass", [
-        mech("scan_vision", scan_range=24, spin_cost_per_second=.05, leg_seconds=2, leg_level=3, arm_seconds=3, arm_level=2,
+        mech("scan_vision", scan_range=24, spin_cost_per_second=.05, leg_seconds=2, leg_level=3, arm_seconds=2, arm_level=1, arm_icd_seconds=6,
              disarm_seconds=.5, head_blind_seconds=1), attr([(R("crit_damage"), to(.20))])],
         [ms(5, "shared_weak_point", True)]),
     # Trampero de Giro: minas clavadas (agachado), Lentitud II 2 s; 2 minas (4 en el nivel 10). El daño de la mina es el
@@ -127,13 +127,13 @@ KIT = [{"item": R("sphere_bandolier"), "slot": "mainhand"}, {"item": R("iron_sph
 ABILITIES = {
     # Nivel Total 1 (pasivas que guardan los números base; funcionan desde el nivel 0).
     # Impacto: la bola se queda clavada 1 s con un pulso de daño cada 0,25 s (4 pulsos; más con Rotación). Daño total del
-    # impacto de la bola de hierro: 65 % de la espada de hierro (29-11-2026, pedido en la prueba de juego: el doble del
-    # 32 % del 26-11, que a su vez rebajó el 110 % original) (era 80 % en 3 tics; cada lanzamiento tarda ahora ~1,6
+    # impacto de la bola de hierro: 80 % de la espada de hierro (revisión de balance del 29-11-2026; antes, ese mismo día,
+    # 65 %: el doble del 32 % del 26-11, que a su vez rebajó el 110 % original) (era 80 % en 3 tics; cada lanzamiento tarda ahora ~1,6
     # veces más en volver, así que el daño por segundo queda en ~85 % del original). Clic izquierdo: guiado hacia la mira
     # (8°/tic), +15 % de alcance y −10 % de velocidad. Clic derecho: carga en 1 s hasta ×2 de alcance, ×2 de tiempo
     # clavada (2 s) y ×1,5 de daño. Barrena: ×2,5 de tiempo clavada a ×0,6 por tick (×1,5 en total). Mazazo: todo de un
     # golpe, −20 % de velocidad y +150 % de cooldown de retorno (deja su daño por segundo parecido al normal).
-    "sphere_throw": dict(passive=True, sword_damage=6, iron_fraction=.65, spin_seconds=1.0, pulse_seconds=.25, hit_stop_ticks=3,
+    "sphere_throw": dict(passive=True, sword_damage=6, iron_fraction=.80, spin_seconds=1.0, pulse_seconds=.25, hit_stop_ticks=3,
                          sphere_speed=1.3, sphere_range=16, aim_degrees=10, aimed_speed_change=-.10, aimed_range_change=.15,
                          full_charge_seconds=1.0, charge_range=1.5, charge_armor_ignore=.50, charge_guard_seconds=4, charge_slow=-.35, muscle_charge_seconds=2.0,
                          guard_break_armor=-.25, impact_knockback=.15,
@@ -232,7 +232,7 @@ PARAMS = {
     "foot_penalty": "Daño a pie|%", "scan_range": "Alcance del escaneo (bloques)",
     "spin_cost_per_second": "Giro que gasta escanear por segundo|%", "leg_seconds": "Pierna: Lentitud|s",
     "leg_level": "Pierna: nivel de Lentitud", "arm_seconds": "Brazo: Debilidad|s", "arm_level": "Brazo: nivel de Debilidad",
-    "disarm_seconds": "Brazo: arma bloqueada (jugadores)|s", "head_blind_seconds": "Cabeza: ceguera|s",
+    "disarm_seconds": "Brazo: arma bloqueada (jugadores)|s", "arm_icd_seconds": "Brazo: una vez por objetivo cada|s", "head_blind_seconds": "Cabeza: ceguera|s",
     "thread_range": "Hilo: distancia máxima entre minas (bloques)", "thread_damage": "Hilo: daño (de un impacto)|%",
     "thread_slow_seconds": "Hilo: Lentitud|s", "thread_slow_level": "Hilo: nivel de Lentitud",
     "mine_spin": "Giro por mina armada cada 2 s|%", "mine_spin_cap": "Giro máximo por mina|%",

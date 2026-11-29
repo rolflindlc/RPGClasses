@@ -33,7 +33,7 @@
       "sated_threshold": 0.6,
       "hungry_threshold": 0.2,
       "sated_reach": 2,
-      "sated_lifesteal": 0.1,
+      "sated_lifesteal": 0.06,
       "hungry_damage": 0.5,
       "hungry_bonus": 0.15
     }

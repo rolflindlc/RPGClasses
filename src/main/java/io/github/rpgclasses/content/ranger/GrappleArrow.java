@@ -49,6 +49,17 @@ public final class GrappleArrow {
         long suspendUntil;
         boolean used;
         long noFallUntil;
+        /** Revisión de balance del 29-11-2026: tiempo mínimo entre tirones. */
+        long nextPull;
+    }
+
+    /** ¿Puede tirar ya? Si sí, empieza la espera hasta el siguiente tirón. */
+    private static boolean takePull(ServerPlayer p, ActiveMechanic m) {
+        Air a = AIR.computeIfAbsent(p.getUUID(), k -> new Air());
+        long now = p.level().getGameTime();
+        if (now < a.nextPull) return false;
+        a.nextPull = now + Math.round(m.number("pull_cooldown_seconds", 3) * 20);
+        return true;
     }
 
     private static final Map<UUID, Air> AIR = SessionState.track(new HashMap<>());
@@ -61,7 +72,10 @@ public final class GrappleArrow {
     static void onBlock(AbstractArrow arrow, Vec3 at) {
         ServerPlayer p = shooter(arrow);
         if (p == null) return;
-        pull(p, at, MechanicService.find(p, MECH));
+        ActiveMechanic m = MechanicService.find(p, MECH);
+        Vec3 to = at.subtract(p.position());
+        if (to.length() < 1.5 || to.length() > m.number("range", 24) || !takePull(p, m)) return;
+        pull(p, at, m);
     }
 
     /** Clavada en un mob: los pequeños vienen hacia ti; los grandes y los jefes te llevan a ti. */
@@ -71,13 +85,19 @@ public final class GrappleArrow {
         ActiveMechanic m = MechanicService.find(p, MECH);
         double size = target.getBbWidth() * target.getBbWidth() * target.getBbHeight();
         if (Races.isBoss(target) || size > m.number("big_volume", 2.5)) {
-            pull(p, target.position().add(0, target.getBbHeight() / 2, 0), m);
+            Vec3 at = target.position().add(0, target.getBbHeight() / 2, 0);
+            double d = at.distanceTo(p.position());
+            if (d < 1.5 || d > m.number("range", 24) || !takePull(p, m)) return;
+            pull(p, at, m);
             return;
         }
         Vec3 to = p.position().subtract(target.position());
         double dist = to.length();
-        if (dist < 1 || dist > m.number("range", 24)) return;
-        Vec3 v = to.normalize().scale(Math.min(m.number("max_pull", 2.0), 0.4 + dist * 0.12)).add(0, 0.35, 0);
+        // Jugadores: nada si se cubren con el escudo; si no, con menos fuerza.
+        if (target instanceof net.minecraft.world.entity.player.Player pl && pl.isBlocking()) return;
+        if (dist < 1 || dist > m.number("range", 24) || !takePull(p, m)) return;
+        double factor = target instanceof net.minecraft.world.entity.player.Player ? m.number("player_pull_factor", 0.5) : 1;
+        Vec3 v = to.normalize().scale(Math.min(m.number("max_pull", 2.0), 0.4 + dist * 0.12) * factor).add(0, 0.35 * factor, 0);
         target.setDeltaMovement(v);
         target.hurtMarked = true;
         rope(p.serverLevel(), p.position().add(0, 1.2, 0), target.position().add(0, target.getBbHeight() / 2, 0));

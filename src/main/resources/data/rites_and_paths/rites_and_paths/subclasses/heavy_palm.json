@@ -25,8 +25,8 @@
       "id": "rites_and_paths:charged_palm",
       "charge_seconds": 1,
       "damage_bonus": {
-        "from": 0.2,
-        "to": 0.5
+        "from": 0.3,
+        "to": 0.7
       },
       "knockback_bonus": 1.0
     },
@@ -36,15 +36,15 @@
       "window_seconds": 1,
       "flat_damage": 2,
       "damage_fraction": {
-        "from": 0.2,
-        "to": 0.4
+        "from": 0.3,
+        "to": 0.5
       },
       "stun_seconds": 1
     },
     {
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:disabling_fist",
-      "icd_seconds": 6,
+      "icd_seconds": 4,
       "duration_seconds": 1.5
     }
   ],

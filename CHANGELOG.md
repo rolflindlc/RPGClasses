@@ -77,6 +77,28 @@
   - **Spin Master — Spin Trapper** (deepened): *Spin Threads* join mines within 8 blocks; crossing one deals 40% of
     an impact and Slowness II 1 s (once per second). Each armed mine gives +1% Spin every 2 s (up to +20% per mine).
     Reverse Spin detonates them in a chain, +25% damage per mine already detonated. Max mines 1/2/3 (were 2/3/4).
+- **Balance pass (29-11-2026)** after the subclass rework: everything the balance audit put at ±5% or more is brought
+  within ±4% (Spin Master stays experimental at −7 to −9% until it is measured in game).
+  - **Mage:** Power +50 → +40% spell power, Cadence −25 → −20% cooldowns, Reserve +250 → +200 mana (its regen bonus
+    now assumes 20 mana per point).
+  - **Shadow Illusionist:** −10% mob detection (was −25%); the double breaks after 1 mob hit (was 2); breaking it costs
+    60% of the Stealth bar (was 40%); only your first hit on each pursuer is a guaranteed backstab crit.
+  - **Arcane Blade:** a stored spell gets +20% power (+35% from invisibility), was +25% (+50%).
+  - **Grapple Arrow:** 3 s between pulls; players are pulled with half the strength and not at all while blocking.
+  - **Plague Host:** sated lifesteal 10 → 6%; *Release the Parasite* cooldown 30 → 45 s.
+  - **Artificer:** turrets use 60% of your stats (was 70%).
+  - **Scan Vision:** arm hits give Weakness I for 2 s, once every 6 s per target (was Weakness II for 3 s).
+  - **Centaur:** max speed +40/45/50/55% by rank (was +40/45/55/65%). **Unicorn:** mana aura +35% regen (was +50%),
+    +30% healing received (was +50%).
+  - **Engineer:** a perfect reload gives +20% damage for 6 s (was +15% for 4 s).
+  - **Heavy Palm:** Charged Palm +30-70% (was +20-50%), Impact 30-50% (was 20-40%), Disabling Fist every 4 s (was 6 s).
+  - **Elemental Fusion:** 9 max charges (was 8); charges decay ×1.33 faster (was ×2).
+  - **Consecrated Ground:** −10% speed (was −15%); allies heal 1 HP/s (was 0.5).
+  - **Enchanter:** control effects last up to +65% (was +50%); the dance spreads with a 65% chance (was 50%).
+  - **Artillerist:** Hot Barrel up to +30% fire rate (was +20%); Iron Arm +15% speed and 75% knockback resistance
+    (were +10% and 50%).
+  - **Horse Energy:** −10% damage on foot (was −15%); Ball Breaker +60% (was +50%).
+  - **Spin Master:** an iron ball impact deals 80% of an iron sword (was 65%).
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
   Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).

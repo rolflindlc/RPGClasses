@@ -65,8 +65,8 @@ SUBS = {
         [ms(5, "rhythmic_fury", True)]),
     # Encantador: los efectos de control duran +5 % por nivel; Contagio del baile; Hechizar en el nivel 5.
     "enchanter": ("minecraft:amethyst_cluster", [
-        mech("hypnotic_voice", control_duration={"to": .50}),
-        mech("dance_contagion", radius=3, chance=.50, max_extra=5)],
+        mech("hypnotic_voice", control_duration={"to": .65}),  # balance 29-11: +50 → +65 %
+        mech("dance_contagion", radius=3, chance=.65, max_extra=5)],
         [ms(5, "bewitch", True)]),
     # Juglar: +1 ranura en los niveles 3, 6 y 9; −1 de combo mínimo cada 2 niveles; Recital en el nivel 5.
     "minstrel": ("minecraft:jukebox", [

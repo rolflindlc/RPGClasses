@@ -102,7 +102,7 @@ M10_FIRE, M10_STONE, _ = monk(10)
 # 1,8 bloques/tic, alcance 20, vuelta 1,5, cooldown de retorno 0,6 s: ciclo de ~45 tics por bola). Ahora el impacto es
 # del 65 % (26-11: ÷3,4; 29-11: ×2) y el ciclo de ~40 tics (vuelo 1,3, alcance 16, vuelta 2,2, cooldown 0,35 s).
 
-SPIN_IMPACT_THEN, SPIN_IMPACT_NOW = 1.10, 0.65
+SPIN_IMPACT_THEN, SPIN_IMPACT_NOW = 1.10, 0.80  # 0,80: revisión de balance del 29-11-2026
 SPIN_IDX = 1.55 * SPIN_IMPACT_NOW / SPIN_IMPACT_THEN * 45 / 40
 
 # ---------------------------------------------------------------- clases (nivel 30)
@@ -227,7 +227,7 @@ RACES = [
     ("Slime", 1.0, 0.85 * 1.05, 1.0, 0, "sin caída, rebote y salto doble; −15 % de vida y +50 % de empuje recibido"),
     ("Coloso", -1.0, 2.0 * 0.85, 1.05, 1.0, "+100 % de vida, hitbox ×2 y +50 % de detección; minería en área y alcance"),
     ("Dracónido", 0, 1.08, 1.10, 0, "resistencia de su elemento (≈ +8 %) y aliento canalizado (con muro)"),
-    ("Centauro", 1.5, 0.95, 1.08, 0.5, "+65 % de velocidad sin tope y embestida; hitbox de caballo; lleva a un aliado"),
+    ("Centauro", 1.25, 0.95, 1.08, 0.5, "+55 % de velocidad sin tope (29-11: antes +65 %) y embestida; hitbox de caballo; lleva a un aliado"),
 ]
 
 SUBRACES = [
@@ -268,7 +268,7 @@ SUBRACES = [
     ("Dracónido", "Ácido", 0, 1.05, 1.08, 0),
     ("Dracónido", "Agua", 0.5, 1.05, 1.0, 0.5),
     ("Centauro", "Pegaso", 1.0, 1.0, 1.0, 0),
-    ("Centauro", "Unicornio", 0, 1.08, 1.03, 1.0),
+    ("Centauro", "Unicornio", 0, 1.05, 1.03, 0.75),  # 29-11: aura de maná +35 %, curación +30 % (antes +50/+50)
     ("Centauro", "Guerrero", 0, 1.0, 1.15, 0),
 ]
 
@@ -363,6 +363,30 @@ SUBCLASSES = [(g, apply_rev(apply_rev(apply_fix(apply_kit(apply_kit(r, kit_for(g
               for g, r in SUBCLASSES]
 SUBCLASSES = [(g, apply_rev(apply_rev(apply_rev(r, g, REV223_CLASS), r["name"], REV223_SUB), g, REVIA_CLASS))
               for g, r in SUBCLASSES]
+
+# Revisión de balance del 29-11-2026 (todo lo que salía en ±5 % o más): (movilidad +, ×vida, ×DPS, utilidad +).
+# Mago: Poder +50 → +40 % (×0,933), Cadencia −25 → −20 % (×0,97 y −0,25 de movilidad), Reserva +250 → +200 (×0,98).
+# Ingeniero: recarga perfecta +15 % 4 s → +20 % 6 s (≈60 → 80 % del tiempo): ×1,16 / 1,09.
+REV2911_CLASS = {"Mago": (-0.25, 1.0, (1.40 / 1.50) * 0.97 * 0.98, 0),
+                 "Ingeniero": (0, 1.0, 1.16 / 1.09, 0)}
+REV2911_SUB = {
+    "Hoja Arcana": (0, 1.0, 1.08 / 1.12, 0),                      # Hechizo en la hoja +25/+50 → +20/+35 %
+    # Ilusionista: detección −25 → −10 % (×0,90), el doble aguanta 1 golpe de mob (×0,97), crítico asegurado solo el
+    # primer golpe a cada perseguidor (DPS ×1,12 → ×1,05) y pierde el 60 % del Sigilo al romperse (−0,5 de utilidad).
+    "Ilusionista de Sombras": (0, 0.90 * 0.97 / 1.05, 1.05 / 1.12, -0.5),
+    "Huésped de la Plaga": (0, 1.06 / 1.10, 1.035 / 1.05, -0.5),  # robo 10 → 6 %; soltar el parásito 30 → 45 s
+    "Flecha Garfio": (-1.0, 1.0, 1.0, -0.5),                      # 3 s entre tirones; jugadores a la mitad, no si bloquean
+    "Palma Pesada (5 cargas)": (0, 1.08, 1.18 / 1.076, 0.5),      # Golpe Cargado +30-70 %, Impacto 30-50 %, Inhabilitar cada 4 s
+    "Fusión Elemental (5 cargas)": (0, 1.10 / 1.05, 1.12 / 1.07, 0),  # 9 cargas; se pierden ×1,33 (antes ×2)
+    "Tierra Consagrada": (0.25, 1.30 / 1.24, 1.0, 0),             # velocidad −15 → −10 %; 1 de vida/s (antes 0,5)
+    "Encantador": (0, 1.18 / 1.10, 1.05, 0),                      # control +50 → +65 %; contagio 50 → 65 %
+    "Artillero": (0.25, 1.12 / 1.08, 1.18 / 1.12, 0),             # Cañón Caliente +30 %; Brazo de Hierro +15 % y 75 %
+    "Artificiero": (0, 1.0, 1.34 / 1.40, 0),                      # torreta al 60 % de tus estadísticas (antes 70 %)
+    "Visión de Escaneo": (0, 1.15 / 1.30, 1.0, -0.5),             # Debilidad II 3 s → I 2 s, una vez cada 6 s por objetivo
+    "Energía del Caballo": (0, 1.0, 1.032, 0),                    # a pie −10 % (antes −15 %); Ball Breaker +60 % (antes +50 %)
+}
+CLASSES = [apply_rev(r, r["name"], REV2911_CLASS) for r in CLASSES]
+SUBCLASSES = [(g, apply_rev(apply_rev(r, g, REV2911_CLASS), r["name"], REV2911_SUB)) for g, r in SUBCLASSES]
 
 # ---------------------------------------------------------------- cálculo
 

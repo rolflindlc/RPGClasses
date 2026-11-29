@@ -13,10 +13,10 @@
         "from": 4.0,
         "to": 3.0
       },
-      "breaker_bonus": 0.5,
+      "breaker_bonus": 0.6,
       "breaker_spin": 2,
       "mount_speed": 0.15,
-      "foot_penalty": -0.15
+      "foot_penalty": -0.1
     }
   ],
   "milestones": []

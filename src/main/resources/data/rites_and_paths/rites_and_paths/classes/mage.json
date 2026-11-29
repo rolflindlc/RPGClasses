@@ -77,7 +77,7 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:spell_power",
-              "to": 0.5,
+              "to": 0.4,
               "operation": "multiply_base"
             }
           ]
@@ -124,22 +124,22 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:max_mana",
-              "to": 250,
+              "to": 200,
               "operation": "add"
             },
             {
               "attribute": "irons_spellbooks:mana_regen",
               "values": [
-                -0.2,
-                -0.325,
-                -0.411,
-                -0.473,
-                -0.52,
-                -0.557,
-                -0.587,
-                -0.612,
-                -0.632,
-                -0.65
+                -0.133,
+                -0.229,
+                -0.3,
+                -0.356,
+                -0.4,
+                -0.436,
+                -0.467,
+                -0.492,
+                -0.514,
+                -0.533
               ],
               "operation": "multiply_base"
             }
@@ -201,7 +201,7 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:cooldown_reduction",
-              "to": 0.25,
+              "to": 0.2,
               "operation": "multiply_base"
             }
           ]

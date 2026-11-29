@@ -72,6 +72,8 @@ public final class SpinSubclasses {
     private static final Map<UUID, Rider> RIDERS = SessionState.track(new HashMap<>());
     /** Hilos: último tic en que cada enemigo tocó un hilo de cada Trampero. */
     private static final Map<UUID, Map<Integer, Long>> THREAD_HITS = SessionState.track(new HashMap<>());
+    /** Visión de Escaneo: último tic en que cada enemigo recibió la Debilidad del brazo de cada Escáner. */
+    private static final Map<UUID, Map<Integer, Long>> ARM_HITS = SessionState.track(new HashMap<>());
 
     /** Instancia solo para el bus de eventos (SpinMaster.init). */
     public SpinSubclasses() {
@@ -181,8 +183,15 @@ public final class SpinSubclasses {
             case LEG -> target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN,
                     (int) Math.round(m.number("leg_seconds", 2) * 20), Math.max(0, (int) m.number("leg_level", 3) - 1)), owner);
             case ARM -> {
-                target.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, (int) Math.round(m.number("arm_seconds", 3) * 20),
-                        Math.max(0, (int) m.number("arm_level", 2) - 1)), owner);
+                // Revisión de balance del 29-11-2026: una vez cada pocos segundos por objetivo (antes, casi permanente).
+                long now = owner.level().getGameTime();
+                Map<Integer, Long> hits = ARM_HITS.computeIfAbsent(owner.getUUID(), k -> new HashMap<>());
+                hits.values().removeIf(t -> now - t > 20 * 60);
+                Long last = hits.get(target.getId());
+                if (last != null && now - last < Math.round(m.number("arm_icd_seconds", 6) * 20)) return;
+                hits.put(target.getId(), now);
+                target.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, (int) Math.round(m.number("arm_seconds", 2) * 20),
+                        Math.max(0, (int) m.number("arm_level", 1) - 1)), owner);
                 if (target instanceof Player pl && !pl.getMainHandItem().isEmpty()) {
                     pl.getCooldowns().addCooldown(pl.getMainHandItem().getItem(), (int) Math.round(m.number("disarm_seconds", 0.5) * 20));
                 }
@@ -302,6 +311,7 @@ public final class SpinSubclasses {
         Rider r = RIDERS.remove(event.getEntity().getUUID());
         if (r != null && r.mountId != -1 && event.getEntity().level().getEntity(r.mountId) instanceof LivingEntity old) mountBuff(old, 0);
         THREAD_HITS.remove(event.getEntity().getUUID());
+        ARM_HITS.remove(event.getEntity().getUUID());
     }
 
     // ------------------------------------------------------------------ red

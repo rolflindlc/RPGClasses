@@ -23,7 +23,9 @@
       "big_volume": 2.5,
       "suspend_seconds": 1.5,
       "air_shot_bonus": 0.25,
-      "ground_draw_penalty": -0.15
+      "ground_draw_penalty": -0.15,
+      "pull_cooldown_seconds": 3,
+      "player_pull_factor": 0.5
     }
   ],
   "milestones": [

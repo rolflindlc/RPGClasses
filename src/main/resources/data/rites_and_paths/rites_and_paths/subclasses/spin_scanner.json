@@ -12,8 +12,9 @@
       "spin_cost_per_second": 0.05,
       "leg_seconds": 2,
       "leg_level": 3,
-      "arm_seconds": 3,
-      "arm_level": 2,
+      "arm_seconds": 2,
+      "arm_level": 1,
+      "arm_icd_seconds": 6,
       "disarm_seconds": 0.5,
       "head_blind_seconds": 1
     },

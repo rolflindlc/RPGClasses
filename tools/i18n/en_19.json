@@ -41,8 +41,6 @@
   "param.rites_and_paths.wall_seconds": "Wall duration",
   "param.rites_and_paths.width": "Width (blocks)",
   "ability.rites_and_paths.decoy.name": "Shadow Double",
-  "ability.rites_and_paths.decoy.desc": "When you turn invisible your double appears, with your name and your gear: it keeps running where you were heading, repeats your last attack and the mobs that were after you go after it. It lasts a few seconds or until it is broken; when it breaks it blinds nearby enemies and you lose part of your Stealth bar. Crouch and attack the air to swap places with it (once per double). Your hits on whoever chases your double are backstab crits.",
-  "subclass.rites_and_paths.shadow_illusionist.desc": "Master of deceit: even harder to detect, and when it turns invisible it leaves a double that runs, attacks the air and draws enemies away. It can swap places with it, and whoever chases it takes backstab crits. If the double is broken, it loses part of its Stealth.",
   "subclass.rites_and_paths.arcane_blade.desc": "A rogue who also casts spells: loses the Magic wall and gains mana and power. With a light weapon in hand, its spells are stored in the blade and unleashed on the enemy when it stabs, with extra power (even more from invisibility). While it carries a stored spell it loses mana, and if it gets hit the spell blows up on it.",
   "mechanic.rites_and_paths.shadow_double.name": "Shadow Double",
   "mechanic.rites_and_paths.spell_blade.name": "Spell in the Blade",
@@ -62,7 +60,6 @@
   "subclass.rites_and_paths.breeze_master.name": "Aerial Dance",
   "subclass.rites_and_paths.breeze_master.desc": "Fights in the air. In Water stance its blows launch the enemy; in the air every blow keeps it floating for a moment and hits harder each time, and while crouching it slams the enemy into the ground with damage based on height. Keeps the Wind Dash. Hits a bit softer on the ground.",
   "subclass.rites_and_paths.triworld_guardian.name": "Elemental Fusion",
-  "subclass.rites_and_paths.triworld_guardian.desc": "Blends two stances: when it switches, the previous one stays as secondary with half its charges and discharges when another replaces it. While both have charges, its blows combine the elements: Steam (Fire and Water) blinds and burns, Magma (Fire and Stone) leaves a burning trail and strips armor, and Mud (Water and Stone) roots and slows. Has fewer max charges and loses them twice as fast.",
   "mechanic.rites_and_paths.aerial_dance.name": "Aerial Dance",
   "mechanic.rites_and_paths.elemental_fusion.name": "Elemental Fusion",
   "msg.rites_and_paths.fusion_secondary": "Secondary: %s (%s charges)",
@@ -87,7 +84,6 @@
   "subclass.rites_and_paths.plague_corruptor.name": "Plague Host",
   "subclass.rites_and_paths.plague_corruptor.desc": "Carries a parasite inside, with its own hunger: every kill feeds it and it empties over time. Sated, its blows reach further, steal life and spread the Plague; starving, the parasite bites it but it hits harder. It can release it onto an ally (symbiosis), an enemy (it gnaws on them) or an animal (it breeds larvae). Immune to hunger, poison and wither.",
   "subclass.rites_and_paths.agile_scout.name": "Grapple Arrow",
-  "subclass.rites_and_paths.agile_scout.desc": "Rope archer: its rope arrows pull it to where they stick or drag small enemies to it. Drawing the bow in the air keeps it suspended for a moment and that shot hits harder; on the ground it draws a bit slower. Keeps the speed and the triple jump.",
   "ability.rites_and_paths.release_parasite.name": "Release the Parasite",
   "ability.rites_and_paths.release_parasite.desc": "The parasite leaps onto the creature you look at. With an ally it forms a symbiosis: their hits steal life, but they get hungrier. An enemy gets gnawed: it loses health and hunger and you see it through walls (milk or a hit from you gets it out). In an animal it makes a nest: if it dies soon, larvae come out and attack your enemies. While it is out you lose its benefits and its hunger freezes; it comes back on its own with what it ate.",
   "entity.rites_and_paths.parasite_larva": "Larva",
@@ -155,5 +151,12 @@
   "param.rites_and_paths.thread_damage": "Thread: damage (of a hit)",
   "param.rites_and_paths.thread_range": "Thread: max distance between mines (blocks)",
   "param.rites_and_paths.thread_slow_level": "Thread: Slowness level",
-  "param.rites_and_paths.thread_slow_seconds": "Thread: Slowness"
+  "param.rites_and_paths.thread_slow_seconds": "Thread: Slowness",
+  "ability.rites_and_paths.decoy.desc": "When you turn invisible your double appears, with your name and your gear: it keeps running where you were heading, repeats your last attack and the mobs that were after you go after it. It lasts a few seconds or until it is broken; when it breaks it blinds nearby enemies and you lose part of your Stealth bar. Crouch and attack the air to swap places with it (once per double). Your first hit on each enemy chasing your double is a backstab crit.",
+  "subclass.rites_and_paths.shadow_illusionist.desc": "Master of deceit: even harder to detect, and when it turns invisible it leaves a double that runs, attacks the air and draws enemies away. It can swap places with it, and its first hit on each pursuer is a backstab crit. If the double is broken, it loses a good part of its Stealth.",
+  "subclass.rites_and_paths.agile_scout.desc": "Rope archer: its rope arrows (one pull every few seconds) pull it to where they stick or drag small enemies to it; players are pulled less, and not at all if they block with a shield. Drawing the bow in the air keeps it suspended for a moment and that shot hits harder; on the ground it draws a bit slower. Keeps the speed and the triple jump.",
+  "subclass.rites_and_paths.triworld_guardian.desc": "Blends two stances: when it switches, the previous one stays as secondary with half its charges and discharges when another replaces it. While both have charges, its blows combine the elements: Steam (Fire and Water) blinds and burns, Magma (Fire and Stone) leaves a burning trail and strips armor, and Mud (Water and Stone) roots and slows. Has fewer max charges and loses them faster.",
+  "param.rites_and_paths.pull_cooldown_seconds": "Time between pulls",
+  "param.rites_and_paths.player_pull_factor": "Pull strength on players",
+  "param.rites_and_paths.arm_icd_seconds": "Arm: once per target every"
 }

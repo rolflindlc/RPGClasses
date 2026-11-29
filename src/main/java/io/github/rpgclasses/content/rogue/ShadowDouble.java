@@ -23,7 +23,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 /**
  * Doble de Sombras (Ilusionista de Sombras, adenda de subclases del 29-11-2026, 2.1): el clon de
  * {@link DecoyEntity#configure}. Aquí, el intercambio de sitio (agachado + golpe, una vez por doble) y el crítico por la
- * espalda asegurado contra quien persigue al doble.
+ * espalda asegurado contra quien persigue al doble (el primer golpe a cada uno).
  */
 public final class ShadowDouble {
     public static final String MECH = "shadow_double";
@@ -44,10 +44,15 @@ public final class ShadowDouble {
         return null;
     }
 
-    /** ¿{@code target} va a por el Doble de {@code attacker}? Entonces el golpe es un crítico por la espalda asegurado. */
+    /**
+     * ¿{@code target} va a por el Doble de {@code attacker} y aún no ha recibido su crítico? Entonces este golpe es un
+     * crítico por la espalda asegurado (solo el primero a cada perseguidor: revisión de balance del 29-11-2026). Se
+     * llama una vez por golpe, al decidir el crítico, y gasta el crítico de ese objetivo.
+     */
     public static boolean distracted(ServerPlayer attacker, LivingEntity target) {
         if (!(target instanceof Mob mob) || !(mob.getTarget() instanceof DecoyEntity d) || !d.isShadowDouble()) return false;
-        return d.getOwnerUuid().filter(attacker.getUUID()::equals).isPresent() && MechanicService.has(attacker, MECH);
+        if (d.getOwnerUuid().filter(attacker.getUUID()::equals).isEmpty() || !MechanicService.has(attacker, MECH)) return false;
+        return d.backstabbed.add(target.getId());
     }
 
     /** Agachado + golpe: cambias el sitio con tu doble (una vez por doble, a ≤48 bloques). */

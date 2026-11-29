@@ -96,8 +96,8 @@ SUBS = {
     # Artillero (armas pesadas): Cañón Caliente y Brazo de Hierro. NTGL no frena con las armas pesadas, así que Brazo de
     # Hierro da +1 % de velocidad por nivel con un arma pesada en la mano (propuesta) y +5 % de resistencia al empuje.
     "artillerist": (CGS + "gatling", [
-        mech("artillerist_hot_barrel", rate_per_second=.02, cap={"to": .20}, cool_seconds=2),
-        mech("artillerist_iron_arm", speed={"to": .10}, knockback_resistance={"to": .50}),
+        mech("artillerist_hot_barrel", rate_per_second=.02, cap={"to": .30}, cool_seconds=2),  # balance 29-11: +20 → +30 %
+        mech("artillerist_iron_arm", speed={"to": .15}, knockback_resistance={"to": .75}),
     ], [ms(5, "bombardment", True), ms(10, "siege_mode", True)]),
     # Artificiero: cargas compartidas (1/2/3 a los niveles 1/4/8) para torretas, minas y trinchera.
     "artificer": ("minecraft:lightning_rod", [
@@ -114,7 +114,7 @@ KIT = [{"item": CGS + "flintlock", "slot": "mainhand"}, {"item": CGS + "paper_ca
 ABILITIES = {
     # Nivel Total 1: la recarga activa (zonas en fracción de la recarga) y el rasgo Armero.
     "active_reload": dict(passive=True, perfect_start=.55, perfect_end=.65, good_start=.40, good_end=.80,
-                          perfect_damage=.15, perfect_seconds=4, jam_slow=.50),
+                          perfect_damage=.20, perfect_seconds=6, jam_slow=.50),
     "armorer": dict(passive=True, ammo_bonus=.50),
     # Nivel Total 5: el golpe con el arma de fuego empuja y aturde (sustituye a la tecla: el Ingeniero solo tiene 4).
     "rifle_butt": dict(passive=True, knockback=1.6, stun_ticks=10, cooldown_seconds=12),
@@ -129,7 +129,7 @@ ABILITIES = {
                         cooldown_seconds=25),
     "siege_mode": dict(duration_seconds=10, rate=.40, area_damage=.25, damage_reduction=.30, cooldown_seconds=75),
     # Artificiero (teclas propias, no ocupan ranura de habilidad).
-    "deploy_turret": dict(passive=True, stats_factor=.70, range=24, ammo_range=32, charge_seconds=15),
+    "deploy_turret": dict(passive=True, stats_factor=.60, range=24, ammo_range=32, charge_seconds=15),
     "throw_mine": dict(passive=True, throw_speed=.9, arm_seconds=1, blast_radius=2, mines_per_charge=3),
     "dig_trench": dict(passive=True, radius=3, max_seconds=60, damage=1, damage_interval_seconds=.5, ally_slow=.5),
 }

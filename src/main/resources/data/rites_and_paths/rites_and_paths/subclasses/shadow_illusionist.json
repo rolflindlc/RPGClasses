@@ -10,7 +10,7 @@
       "modifiers": [
         {
           "attribute": "rites_and_paths:mob_detection",
-          "to": -0.25,
+          "to": -0.1,
           "operation": "add"
         }
       ]
@@ -19,12 +19,12 @@
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:shadow_double",
       "lifetime_seconds": 8,
-      "mob_hits": 2,
+      "mob_hits": 1,
       "player_hits": 1,
       "swing_seconds": 1,
       "blind_seconds": 3,
       "blind_radius": 3,
-      "stealth_loss": 0.4
+      "stealth_loss": 0.6
     }
   ],
   "milestones": [

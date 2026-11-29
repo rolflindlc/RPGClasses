@@ -10,7 +10,7 @@
       "id": "rites_and_paths:artillerist_hot_barrel",
       "rate_per_second": 0.02,
       "cap": {
-        "to": 0.2
+        "to": 0.3
       },
       "cool_seconds": 2
     },
@@ -18,10 +18,10 @@
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:artillerist_iron_arm",
       "speed": {
-        "to": 0.1
+        "to": 0.15
       },
       "knockback_resistance": {
-        "to": 0.5
+        "to": 0.75
       }
     }
   ],

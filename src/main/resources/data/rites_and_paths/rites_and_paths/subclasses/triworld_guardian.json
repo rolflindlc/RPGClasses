@@ -8,8 +8,8 @@
     {
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:elemental_fusion",
-      "max_charges": 8,
-      "decay_factor": 0.5,
+      "max_charges": 9,
+      "decay_factor": 0.75,
       "secondary_decay_seconds": 1.5,
       "vapor_radius": 2,
       "vapor_blind_seconds": 1,

@@ -10,8 +10,8 @@
       "modifiers": [
         {
           "attribute": "minecraft:generic.movement_speed",
-          "from": -0.15,
-          "to": -0.15,
+          "from": -0.1,
+          "to": -0.1,
           "operation": "multiply_base"
         }
       ]
@@ -27,7 +27,7 @@
       "move_tolerance": 1,
       "fade_seconds": 2,
       "ally_reduction": 0.2,
-      "ally_heal_per_second": 0.5,
+      "ally_heal_per_second": 1.0,
       "enemy_slow_level": 1,
       "undead_fire_seconds": 3
     }

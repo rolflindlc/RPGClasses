@@ -32,14 +32,17 @@ NOARM = "no_armor"
 
 # Iron's regenera un % del maná máximo: el bono de maná máximo ya acelera la regeneración. Este modificador
 # compensa para que la regeneración real (maná/s) suba solo un 4 % por punto (+40 % con 10) sobre 100 de maná base.
-RESERVE_REGEN = {"values": [round((1 + .04 * l) * 100 / (100 + 30 * l) - 1, 3) for l in range(1, 11)], "operation": "multiply_base"}
+# Revisión de balance del 29-11-2026: Reserva +250 → +200 de maná (20 por punto; antes la fórmula suponía 30).
+RESERVE_MANA = 200
+RESERVE_REGEN = {"values": [round((1 + .04 * l) * 100 / (100 + RESERVE_MANA / 10 * l) - 1, 3) for l in range(1, 11)], "operation": "multiply_base"}
 
 classes = {
  "mage": dict(icon="minecraft:enchanted_book", roles=["magia","daño"], kit="mage", crit=0.0,
    walls=dict(bow=.25, heavy=.5, light=.5, armor=.25, shield=.5),
-   branches=[("power",[attr([(IR+"spell_power", to(.5,"multiply_base"))])]),
-             ("reserve",[attr([(IR+"max_mana", to(250)), (IR+"mana_regen", RESERVE_REGEN)])]),
-             ("cadence",[attr([(IR+"cooldown_reduction", to(.25,"multiply_base"))])])],
+   # Revisión de balance del 29-11-2026 (Mago +8 %): Poder +50 → +40 %, Reserva +250 → +200, Cadencia −25 → −20 %.
+   branches=[("power",[attr([(IR+"spell_power", to(.4,"multiply_base"))])]),
+             ("reserve",[attr([(IR+"max_mana", to(RESERVE_MANA)), (IR+"mana_regen", RESERVE_REGEN)])]),
+             ("cadence",[attr([(IR+"cooldown_reduction", to(.20,"multiply_base"))])])],
    milestones=[ms(5,"free_cast_slot_1"), ms(15,"free_cast_slot_2"), ms(30,"free_cast_slot_3")],
    subs=["chronomancer","elementalist","battle_mage"]),
  "paladin": dict(icon="minecraft:shield", roles=["tanque","apoyo"], kit="paladin", crit=0.0,
@@ -224,9 +227,10 @@ subs = {
      mech("projected_aegis", distance=2, width=4, height=3, health_per_armor=3, min_health=10, refill_seconds=6,
           charges_for_stun=5, stun_seconds=1)],
      [ms(5,"dome_bulwark",True,"bulwark")]),
- "unyielding_bastion": ("paladin","minecraft:beacon",[attr([(MC+"movement_speed", fixed(-.15,"multiply_base"))]),
+ # Revisión de balance del 29-11-2026 (−5 %): velocidad −15 → −10 % y 0,5 → 1 de vida por segundo.
+ "unyielding_bastion": ("paladin","minecraft:beacon",[attr([(MC+"movement_speed", fixed(-.10,"multiply_base"))]),
      mech("consecrated_ground", radius={"from":4,"to":6}, grow_seconds=6, move_tolerance=1, fade_seconds=2, ally_reduction=.20,
-          ally_heal_per_second=.5, enemy_slow_level=1, undead_fire_seconds=3)], [ms(5,"light_wall_bulwark",True,"bulwark")]),
+          ally_heal_per_second=1.0, enemy_slow_level=1, undead_fire_seconds=3)], [ms(5,"light_wall_bulwark",True,"bulwark")]),
  # Juggernaut: +60 % de vida, Impulso (en línea recta) y la Embestida que arrastra y estampa; salta y nada peor.
  "charging_juggernaut": ("paladin","minecraft:anvil",[attr([(MC+"max_health", to(.6,"multiply_base")),
           (R("jump_bonus"), fixed(-.20)), ("forge:swim_speed", fixed(-.50,"multiply_base"))]),
@@ -242,19 +246,22 @@ subs = {
      mech("resistant_blood", effects=["minecraft:hunger","minecraft:poison","minecraft:wither"], duration_reduction={"to":1.0}),
      mech("afflicting_strike", damage_per_second=2, duration_seconds=6, boss_factor=.5, contagion_radius=5),
      mech("plague_host", kill_satiety=.20, decay_per_second=.01, sated_threshold=.6, hungry_threshold=.2, sated_reach=2,
-          sated_lifesteal=.10, hungry_damage=.5, hungry_bonus=.15)], [ms(1,"release_parasite",True)]),
+          sated_lifesteal=.06, hungry_damage=.5, hungry_bonus=.15)], [ms(1,"release_parasite",True)]),  # balance 29-11: robo 10 → 6 %
  # Cambiarrostros (sustituye al Caminante de Sombras): Catalejo de Espía y Disfraz.
  "face_changer": ("rogue","minecraft:spyglass",[], [ms(1,"spy_glass",True), ms(1,"disguise",True)]),
  # Ilusionista (adenda de subclases del 29-11-2026): el Señuelo pasa a ser el Doble de Sombras.
- "shadow_illusionist": ("rogue","minecraft:armor_stand",[attr([(R("mob_detection"), to(-.25))]),
-     mech("shadow_double", lifetime_seconds=8, mob_hits=2, player_hits=1, swing_seconds=1, blind_seconds=3, blind_radius=3,
-          stealth_loss=.40)], [ms(1,"decoy",True)]),
+ # Revisión de balance del 29-11-2026 (+9 %): detección −25 → −10 %, el doble aguanta 1 golpe de mob, pierde el 60 % del
+ # Sigilo al romperse y el crítico asegurado solo vale en el primer golpe a cada perseguidor.
+ "shadow_illusionist": ("rogue","minecraft:armor_stand",[attr([(R("mob_detection"), to(-.10))]),
+     mech("shadow_double", lifetime_seconds=8, mob_hits=1, player_hits=1, swing_seconds=1, blind_seconds=3, blind_radius=3,
+          stealth_loss=.60)], [ms(1,"decoy",True)]),
  "arcane_blade": ("rogue","minecraft:amethyst_shard",[
      attr([(IR+"cooldown_reduction", to(.15,"multiply_base")), (IR+"spell_power", to(.15,"multiply_base")),
            (IR+"mana_regen", to(.15,"multiply_base")), (IR+"max_mana", to(150))]),
      mech("wall_mitigation", disciplines=[R("magic")], mitigation={"to":1.0}),
      # Hoja Arcana (adenda de subclases del 29-11-2026): Hechizo en la hoja (sustituye a la Emboscada Arcana).
-     mech("spell_blade", max_stored={"values":[1,1,1,1,2,2,2,2,2,2]}, power_bonus=.25, stealth_bonus=.50, mana_drain=.02,
+     # Balance 29-11: +25/+50 % → +20/+35 %.
+     mech("spell_blade", max_stored={"values":[1,1,1,1,2,2,2,2,2,2]}, power_bonus=.20, stealth_bonus=.35, mana_drain=.02,
           backlash_fraction=.5)], []),
  "beast_master": ("ranger","minecraft:bone",[
      mech("wild_bond", health=.30, damage=.30, speed=.25, max_pets=8),
@@ -262,7 +269,9 @@ subs = {
  # Flecha Garfio (id agile_scout; adenda de subclases del 29-11-2026): flechas de cuerda y disparo suspendido.
  "agile_scout": ("ranger","minecraft:tripwire_hook",[
      attr([(MC+"movement_speed", to(.05,"multiply_base"))]),
-     mech("grapple_arrow", range=24, max_pull=2.0, big_volume=2.5, suspend_seconds=1.5, air_shot_bonus=.25, ground_draw_penalty=-.15)],
+     # Balance 29-11 (+9 %): 3 s entre tirones; a los jugadores, la mitad de fuerza y nada si bloquean con escudo.
+     mech("grapple_arrow", range=24, max_pull=2.0, big_volume=2.5, suspend_seconds=1.5, air_shot_bonus=.25, ground_draw_penalty=-.15,
+          pull_cooldown_seconds=3, player_pull_factor=.5)],
      [ms(1,"triple_jump",True,"double_jump")]),
  "sniper": ("ranger","minecraft:spyglass",[
      attr([(R("projectile_velocity"), to(2.0)), (R("bow_damage"), to(.45))]),
@@ -275,11 +284,13 @@ subs = {
  "heavy_palm": ("monk","minecraft:piston",[
      attr([(R("unarmed_knockback"), to(1.0)), ("forge:entity_reach", to(.5,"multiply_base"))]),
      # Rev. 2.14: Golpe Cargado e Impacto; el Puño de Inhabilitación sale con cada Impacto (ya no es una probabilidad).
-     mech("charged_palm", charge_seconds=1, damage_bonus={"from":.2,"to":.5}, knockback_bonus=1.0),
-     mech("palm_impact", window_seconds=1, flat_damage=2, damage_fraction={"from":.2,"to":.4}, stun_seconds=1),
-     mech("disabling_fist", icd_seconds=6, duration_seconds=1.5)], []),
+     # Balance 29-11 (−8 %): Golpe Cargado +20-50 → +30-70 %, Impacto 20-40 → 30-50 %, Inhabilitación cada 6 → 4 s.
+     mech("charged_palm", charge_seconds=1, damage_bonus={"from":.3,"to":.7}, knockback_bonus=1.0),
+     mech("palm_impact", window_seconds=1, flat_damage=2, damage_fraction={"from":.3,"to":.5}, stun_seconds=1),
+     mech("disabling_fist", icd_seconds=4, duration_seconds=1.5)], []),
  "triworld_guardian": ("monk","minecraft:heart_of_the_sea",[
-     mech("elemental_fusion", max_charges=8, decay_factor=.5, secondary_decay_seconds=1.5, vapor_radius=2, vapor_blind_seconds=1,
+     # Balance 29-11 (−5 %): 9 cargas como máximo (antes 8) y se pierden ×1,33 de rápido (antes ×2).
+     mech("elemental_fusion", max_charges=9, decay_factor=.75, secondary_decay_seconds=1.5, vapor_radius=2, vapor_blind_seconds=1,
           vapor_burn_seconds=2, magma_trail_seconds=3, magma_burn_seconds=2, magma_armor_reduction=.10, magma_armor_seconds=4,
           mud_root_seconds=1, mud_radius=3)], []),
 }

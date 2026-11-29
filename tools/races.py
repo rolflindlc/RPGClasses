@@ -375,14 +375,16 @@ RACES.update({
         mech("breath_water", breath_push=1.0), mech("deep_lungs", air_factor=3), mech("water_breathing", 2)])]),
  "centaur": ("minecraft:saddle", [
     attr((R("body"), 1, "add")),
-    mech("centaur", max_speed=V(.40, .45, .55, .65), accel_seconds=V(5, 4.3, 3.7, 3), ram_damage=V(6, 8, 10, 13),
+    mech("centaur", max_speed=V(.40, .45, .50, .55),  # balance 29-11: rango 3 +65 → +55 %
+         accel_seconds=V(5, 4.3, 3.7, 3), ram_damage=V(6, 8, 10, 13),
          ram_knockback=V(4, 5, 6, 7), ram_threshold=.40, ram_speed_loss=.75, jump_charge_seconds=V(1, .9, .75, .6),
          passengers=V(1, 1, 2, 2), passenger_penalty=.10, speed_limit=3.0, fall_height=6),
     mech("no_mount")], [
     ("pegasus", "minecraft:feather", True, [
         mech("glide", min_fall=V(8, 6, 4, 3), air_control=V(0, 0, 1, 1), flap_cooldown_seconds=V(0, 0, 0, 20))]),
     ("unicorn", "minecraft:amethyst_shard", True, [
-        mech("mana_aura", radius=V(8, 10, 12, 16), mana_regen=.50), mech("blessed", healing=.50),
+        mech("mana_aura", radius=V(8, 10, 12, 16), mana_regen=.35), mech("blessed", healing=.30),  # balance 29-11: .50/.50 → .35/.30
+        
         mech("horn", ram_bonus=V(.25, .33, .40, .50))]),
     ("warrior", "minecraft:iron_horse_armor", True, [
         mech("war_gallop", damage_bonus=V(.20, .30, .40, .50), ram_speed_loss=V(.60, .50, .40, .30))])]),

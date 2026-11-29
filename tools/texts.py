@@ -13,7 +13,7 @@ ABILITIES = {
     "steady_guard": dict(passive=True, damage_bonus=0.15),
     "bulwark": dict(damage_reduction_min=0.4, damage_reduction_max=0.5, duration_min_seconds=6, duration_max_seconds=8, cooldown_seconds=60),
     # Huésped de la Plaga (adenda de subclases del 29-11-2026): soltar el parásito sobre lo que miras.
-    "release_parasite": dict(cooldown_seconds=30, range=8, symbiosis_seconds=20, gnaw_seconds=15, nest_seconds=30, gnaw_damage=1,
+    "release_parasite": dict(cooldown_seconds=45, range=8, symbiosis_seconds=20, gnaw_seconds=15, nest_seconds=30, gnaw_damage=1,
                              boss_factor=.5, gnaw_satiety=.02, symbiosis_lifesteal=.10, symbiosis_satiety=.02, larvae=3,
                              larva_seconds=20, nest_satiety=.2),
     # Adenda de subclases del 29-11-2026: Baluarte de Luz (Tierra Consagrada) y de Cúpula (Égida Proyectada).
@@ -100,7 +100,7 @@ ABILITY_TEXT = {
     "divine_smite": ("Castigo Divino", "Cada pocos golpes cuerpo a cuerpo, tu arma descarga un castigo sagrado que añade daño al golpe; contra no-muertos y criaturas del Nether, el doble."),
     "camouflage": ("Camuflaje", "Agachado y quieto unos segundos, te vuelves invisible para mobs y jugadores hasta que te mueves, te levantas o disparas."),
     "sniper_mark": ("Marca de Mira", "Mira a un enemigo con un catalejo unos segundos seguidos para marcarlo (solo uno a la vez). Brilla para ti y tu siguiente disparo que lo alcance hace mucho más daño."),
-    "decoy": ("Doble de Sombras", "Al hacerte invisible aparece tu doble, con tu nombre y tu equipo: sigue corriendo hacia donde ibas, repite tu último ataque y los mobs que iban a por ti van a por él. Dura unos segundos o hasta que lo rompan; al romperse ciega a los enemigos cercanos y pierdes parte de tu barra de Sigilo. Agachado, golpea al aire para cambiar el sitio con él (una vez por doble). Tus golpes a quien persigue a tu doble son críticos por la espalda."),
+    "decoy": ("Doble de Sombras", "Al hacerte invisible aparece tu doble, con tu nombre y tu equipo: sigue corriendo hacia donde ibas, repite tu último ataque y los mobs que iban a por ti van a por él. Dura unos segundos o hasta que lo rompan; al romperse ciega a los enemigos cercanos y pierdes parte de tu barra de Sigilo. Agachado, golpea al aire para cambiar el sitio con él (una vez por doble). Tu primer golpe a cada enemigo que persigue a tu doble es un crítico por la espalda."),
     "ammo_conservation": ("Conservación de Munición", "Cada disparo con arco o ballesta tiene una probabilidad de no gastar munición."),
     "double_jump": ("Doble Salto", "Pulsa saltar otra vez en el aire para dar un segundo salto."),
     "heavy_shot": ("Disparo Pesado", "Mantener el arco tensado al máximo aumenta el daño del disparo por tramos de tiempo."),
@@ -246,14 +246,14 @@ SUBCLASS_DESC = {
     "suicidal_berserker": "Más daño, y al recibir un golpe mortal te vuelves inmortal unos segundos: si matas a tu agresor, vives.",
     "plague_corruptor": "Lleva un parásito dentro, con su propia hambre: cada muerte lo sacia y se vacía con el tiempo. Saciado, sus golpes llegan más lejos, roban vida y contagian la Plaga; hambriento, el parásito le muerde pero pega más fuerte. Puede soltarlo sobre un aliado (simbiosis), un enemigo (lo roe) o un animal (cría larvas). Inmune a hambre, veneno y wither.",
     "face_changer": "Espía y suplantador. Con un catalejo estudias a jugadores y a mobs humanoides hasta aprender su rostro, y luego te disfrazas de ellos: con un rostro de mob su facción te ignora, y con el de un jugador los demás te confunden con él.",
-    "shadow_illusionist": "Maestro del engaño: aún más difícil de detectar, y al volverte invisible deja un doble suyo que corre, ataca al aire y se lleva a los enemigos. Puede cambiarse de sitio con él, y quien lo persigue recibe críticos por la espalda. Si se lo rompen, pierde parte de su Sigilo.",
+    "shadow_illusionist": "Maestro del engaño: aún más difícil de detectar, y al volverte invisible deja un doble suyo que corre, ataca al aire y se lleva a los enemigos. Puede cambiarse de sitio con él, y su primer golpe a cada perseguidor es un crítico por la espalda. Si se lo rompen, pierde buena parte de su Sigilo.",
     "arcane_blade": "Pícaro que también lanza hechizos: pierde el muro de Magia y gana maná y poder. Con un arma ligera en la mano, sus conjuros se guardan en la hoja y se descargan sobre el enemigo al apuñalarlo, con más poder (aún más desde invisibilidad). Mientras lleva un conjuro guardado pierde maná, y si le golpean le estalla encima.",
     "beast_master": "Tus mascotas vinculadas son más fuertes, rápidas y resistentes, y se salvan de la muerte volviendo a tu punto de aparición, donde pierden sus efectos de poción no permanentes, se apagan si ardían y son invulnerables 5 s. Los vínculos se hacen y se rompen solo con el Libro de Vínculos.",
-    "agile_scout": "Arquero de cuerda: sus flechas de cuerda le llevan hasta donde se clavan o traen hacia él a los enemigos pequeños. Tensar el arco en el aire le deja suspendido un momento y ese disparo pega más; en el suelo tensa algo más despacio. Conserva la velocidad y el triple salto.",
+    "agile_scout": "Arquero de cuerda: sus flechas de cuerda (un tirón cada pocos segundos) le llevan hasta donde se clavan o traen hacia él a los enemigos pequeños; a los jugadores, con menos fuerza, y nada si se cubren con el escudo. Tensar el arco en el aire le deja suspendido un momento y ese disparo pega más; en el suelo tensa algo más despacio. Conserva la velocidad y el triple salto.",
     "sniper": "Flechas rapidísimas y mucho más daño por disparo, a cambio de tensar el arco más despacio. Te camuflas agachado y quieto, y marcas a tu presa con el catalejo para un disparo devastador.",
     "breeze_master": "Pelea en el aire. En postura de Agua sus golpes levantan al enemigo; en el aire cada golpe le deja flotando un momento y pega cada vez más fuerte, y agachado estrella al enemigo contra el suelo con daño según la altura. Conserva el Impulso de Viento. En el suelo pega algo menos.",
     "heavy_palm": "Golpes que empujan y llegan más lejos. Agachado cargas la palma (más daño y empuje; a carga completa rompe la guardia). Si el enemigo lanzado choca contra un bloque u otro enemigo, recibe daño extra y queda aturdido e inhabilitado.",
-    "triworld_guardian": "Mezcla dos posturas: al cambiar, la anterior se queda de secundaria con la mitad de sus cargas y se descarga cuando la sustituye otra. Mientras las dos tienen cargas, sus golpes combinan los elementos: Vapor (Fuego y Agua) ciega y quema, Magma (Fuego y Piedra) deja un rastro ardiente y quita armadura, y Barro (Agua y Piedra) enraíza y frena. Tiene menos cargas máximas y se le pierden el doble de rápido.",
+    "triworld_guardian": "Mezcla dos posturas: al cambiar, la anterior se queda de secundaria con la mitad de sus cargas y se descarga cuando la sustituye otra. Mientras las dos tienen cargas, sus golpes combinan los elementos: Vapor (Fuego y Agua) ciega y quema, Magma (Fuego y Piedra) deja un rastro ardiente y quita armadura, y Barro (Agua y Piedra) enraíza y frena. Tiene menos cargas máximas y se le pierden más rápido.",
 }
 
 MECHANIC_NAMES = {
@@ -293,6 +293,7 @@ DISCIPLINE_NAMES = {"magic": "Magia", "bow": "Arco", "heavy": "Armas pesadas", "
 
 # Nombre legible de cada parámetro numérico. "%": se muestra como porcentaje. "s": segundos.
 PARAMS = {
+    "pull_cooldown_seconds": "Tiempo entre tirones|s", "player_pull_factor": "Fuerza del tirón a jugadores|%",
     # Adenda de subclases del 29-11-2026 (Ranger y Bárbaro).
     "max_pull": "Fuerza máxima del tirón", "big_volume": "Tamaño desde el que el mob te arrastra a ti", "suspend_seconds": "Suspendido en el aire|s",
     "air_shot_bonus": "Daño del disparo suspendido|%", "ground_draw_penalty": "Tensado en el suelo|%", "kill_satiety": "Saciedad por muerte|%",

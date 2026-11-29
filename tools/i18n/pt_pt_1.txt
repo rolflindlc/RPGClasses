@@ -232,55 +232,54 @@
 231 Habilidade Racial 2
 232 Esquiva do Epic Fight
 233 Golpe Aflitivo (Praga)
-234 Emboscada Arcana
-235 Escudo Arcano
-236 Perfuração de Armadura
-237 Aura do Estandarte
-238 Proteção das Feras
-239 Magia de Sangue
-240 Carnívoro
-241 Sem Lentidão ao Lançar
-242 Passo Arcano
-243 Investida Aprimorada
-244 Golpe Carregado
-245 Condenação
-246 Fluxo Contínuo
-247 Investida Esmagadora
-248 Aposta com a Morte
-249 Furtividade Profunda
-250 Punho Incapacitante
-251 Poder pela Distância
-252 Contra-ataque
-253 Postura Dominante
-254 Esticar sem Lentidão
-255 Redução da Velocidade de Disparo
-256 Ignição Antecipada
-257 Imunidade a Efeitos
-258 Penalidades Elementais
-259 Manifestação Elemental
-260 Resistência
-261 Evasão
-262 Salto Evasivo
-263 Flecha Explosiva
-264 Queda de Pluma
-265 Potência das Cargas de Fogo
-266 Fúria (perk)
-267 Enrijecido
-268 Armadilha do Caçador
-269 Marca do Caçador
-270 Lâmina Imbuída
-271 Julgamento
-272 Última Fúria Imortal
-273 Estandarte da Vida
-274 Pés Leves
-275 Rolamento Longo
-276 Eco Marcial
-277 Meditação
-278 Meditação (perk)
-279 Atirador Móvel
-280 Impacto
-281 Perfuração
-282 Flechas de Poção
-283 Contragolpe Rápido
-284 Debaixo d'água, imune a Fadiga de Mineração, Cegueira e Escuridão.
-285 Filho do Abismo
+234 Escudo Arcano
+235 Perfuração de Armadura
+236 Aura do Estandarte
+237 Proteção das Feras
+238 Magia de Sangue
+239 Carnívoro
+240 Sem Lentidão ao Lançar
+241 Passo Arcano
+242 Investida Aprimorada
+243 Golpe Carregado
+244 Condenação
+245 Fluxo Contínuo
+246 Investida Esmagadora
+247 Aposta com a Morte
+248 Furtividade Profunda
+249 Punho Incapacitante
+250 Poder pela Distância
+251 Contra-ataque
+252 Postura Dominante
+253 Esticar sem Lentidão
+254 Redução da Velocidade de Disparo
+255 Ignição Antecipada
+256 Imunidade a Efeitos
+257 Penalidades Elementais
+258 Manifestação Elemental
+259 Resistência
+260 Evasão
+261 Salto Evasivo
+262 Flecha Explosiva
+263 Queda de Pluma
+264 Potência das Cargas de Fogo
+265 Fúria (perk)
+266 Enrijecido
+267 Armadilha do Caçador
+268 Marca do Caçador
+269 Lâmina Imbuída
+270 Julgamento
+271 Última Fúria Imortal
+272 Estandarte da Vida
+273 Pés Leves
+274 Rolamento Longo
+275 Eco Marcial
+276 Meditação
+277 Meditação (perk)
+278 Atirador Móvel
+279 Impacto
+280 Perfuração
+281 Flechas de Poção
+282 Contragolpe Rápido
+283 Debaixo d'água, imune a Fadiga de Mineração, Cegueira e Escuridão.
+284 Filho do Abismo

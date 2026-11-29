@@ -10,8 +10,6 @@
   "ability.rites_and_paths.charge.desc": "You charge in a straight line and crash into the first enemy: it takes low damage, is knocked back and stunned, and you rebound.",
   "ability.rites_and_paths.charge.name": "Charge",
   "ability.rites_and_paths.charging_bulwark.name": "Charging Bulwark",
-  "ability.rites_and_paths.decoy.desc": "When you turn invisible you leave behind a clone with your gear that draws in enemies and runs away.",
-  "ability.rites_and_paths.decoy.name": "Decoy",
   "ability.rites_and_paths.deflect.desc": "Automatic, with a cooldown. Reduces a projectile's damage by an amount equal to your Total Level. If you reduce it to zero, you send it back. Grants charges: +1 in Fire, +3 in Water and +1 in Stone.",
   "ability.rites_and_paths.deflect.name": "Projectile Deflection",
   "ability.rites_and_paths.double_jump.desc": "Press jump again in mid-air to perform a second jump.",

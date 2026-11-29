@@ -14,6 +14,17 @@
           "operation": "add"
         }
       ]
+    },
+    {
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:shadow_double",
+      "lifetime_seconds": 8,
+      "mob_hits": 2,
+      "player_hits": 1,
+      "swing_seconds": 1,
+      "blind_seconds": 3,
+      "blind_radius": 3,
+      "stealth_loss": 0.4
     }
   ],
   "milestones": [

@@ -242,12 +242,17 @@ subs = {
      mech("afflicting_strike", damage_per_second=2, duration_seconds=6, boss_factor=.5, contagion_radius=5)], []),
  # Cambiarrostros (sustituye al Caminante de Sombras): Catalejo de Espía y Disfraz.
  "face_changer": ("rogue","minecraft:spyglass",[], [ms(1,"spy_glass",True), ms(1,"disguise",True)]),
- "shadow_illusionist": ("rogue","minecraft:armor_stand",[attr([(R("mob_detection"), to(-.25))])], [ms(1,"decoy",True)]),
+ # Ilusionista (adenda de subclases del 29-11-2026): el Señuelo pasa a ser el Doble de Sombras.
+ "shadow_illusionist": ("rogue","minecraft:armor_stand",[attr([(R("mob_detection"), to(-.25))]),
+     mech("shadow_double", lifetime_seconds=8, mob_hits=2, player_hits=1, swing_seconds=1, blind_seconds=3, blind_radius=3,
+          stealth_loss=.40)], [ms(1,"decoy",True)]),
  "arcane_blade": ("rogue","minecraft:amethyst_shard",[
      attr([(IR+"cooldown_reduction", to(.15,"multiply_base")), (IR+"spell_power", to(.15,"multiply_base")),
            (IR+"mana_regen", to(.15,"multiply_base")), (IR+"max_mana", to(150))]),
      mech("wall_mitigation", disciplines=[R("magic")], mitigation={"to":1.0}),
-     mech("arcane_ambush", damage_bonus=.6, icd_seconds=8, stealth_cost=.4)], []),
+     # Hoja Arcana (adenda de subclases del 29-11-2026): Hechizo en la hoja (sustituye a la Emboscada Arcana).
+     mech("spell_blade", max_stored={"values":[1,1,1,1,2,2,2,2,2,2]}, power_bonus=.25, stealth_bonus=.50, mana_drain=.02,
+          backlash_fraction=.5)], []),
  "beast_master": ("ranger","minecraft:bone",[
      mech("wild_bond", health=.30, damage=.30, speed=.25, max_pets=8),
      mech("beast_safeguard", cooldown_seconds=300, idle_seconds=60, invulnerable_seconds=5)], []),

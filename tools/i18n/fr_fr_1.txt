@@ -232,55 +232,54 @@
 231 Capacité raciale 2
 232 Esquive d'Epic Fight
 233 Frappe affligeante (Peste)
-234 Embuscade arcanique
-235 Bouclier arcanique
-236 Perforation d'armure
-237 Aura d'étendard
-238 Protection des bêtes
-239 Magie du sang
-240 Carnivore
-241 Pas de ralentissement en lançant des sorts
-242 Pas arcanique
-243 Charge améliorée
-244 Frappe chargée
-245 Condamnation
-246 Flux continu
-247 Charge écrasante
-248 Pari avec la mort
-249 Discrétion profonde
-250 Poing paralysant
-251 Puissance selon la distance
-252 Contre-attaque
-253 Posture dominante
-254 Tension sans ralentissement
-255 Réduction de la vitesse de tension
-256 Allumage précoce
-257 Immunité aux effets
-258 Affaiblissements élémentaires
-259 Manifestation élémentaire
-260 Endurance
-261 Esquive
-262 Saut d'esquive
-263 Flèche explosive
-264 Chute de plume
-265 Puissance des charges de Feu
-266 Fureur (perk)
-267 Endurci
-268 Piège du chasseur
-269 Marque du chasseur
-270 Lame imprégnée
-271 Jugement
-272 Dernière fureur immortelle
-273 Étendard de vie
-274 Pieds légers
-275 Longue roulade
-276 Écho martial
-277 Méditation
-278 Méditation (perk)
-279 Tireur mobile
-280 Impact
-281 Perforation
-282 Flèches de potion
-283 Contre rapide
-284 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
-285 Enfant de l'abîme
+234 Bouclier arcanique
+235 Perforation d'armure
+236 Aura d'étendard
+237 Protection des bêtes
+238 Magie du sang
+239 Carnivore
+240 Pas de ralentissement en lançant des sorts
+241 Pas arcanique
+242 Charge améliorée
+243 Frappe chargée
+244 Condamnation
+245 Flux continu
+246 Charge écrasante
+247 Pari avec la mort
+248 Discrétion profonde
+249 Poing paralysant
+250 Puissance selon la distance
+251 Contre-attaque
+252 Posture dominante
+253 Tension sans ralentissement
+254 Réduction de la vitesse de tension
+255 Allumage précoce
+256 Immunité aux effets
+257 Affaiblissements élémentaires
+258 Manifestation élémentaire
+259 Endurance
+260 Esquive
+261 Saut d'esquive
+262 Flèche explosive
+263 Chute de plume
+264 Puissance des charges de Feu
+265 Fureur (perk)
+266 Endurci
+267 Piège du chasseur
+268 Marque du chasseur
+269 Lame imprégnée
+270 Jugement
+271 Dernière fureur immortelle
+272 Étendard de vie
+273 Pieds légers
+274 Longue roulade
+275 Écho martial
+276 Méditation
+277 Méditation (perk)
+278 Tireur mobile
+279 Impact
+280 Perforation
+281 Flèches de potion
+282 Contre rapide
+283 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
+284 Enfant de l'abîme

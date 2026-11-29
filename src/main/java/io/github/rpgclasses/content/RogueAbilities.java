@@ -204,6 +204,17 @@ public final class RogueAbilities {
         if (st != null && st.active) spend(player, st, amount);
     }
 
+    /** Quita barra de Sigilo aunque no esté en sigilo (Doble de Sombras roto). */
+    public static void loseBar(ServerPlayer player, double amount) {
+        State st = state(player);
+        if (st.active) {
+            spend(player, st, amount);
+            return;
+        }
+        st.bar = Math.max(0, st.bar - amount);
+        publish(player, st, false);
+    }
+
     private static void spend(ServerPlayer player, State st, double amount) {
         st.bar -= amount;
         if (st.bar <= 0) {
@@ -236,6 +247,18 @@ public final class RogueAbilities {
         decoy.moveTo(pos.x, pos.y, pos.z, player.getYRot(), 0);
         decoy.setOwner(player.getUUID());
         decoy.setCustomName(player.getName());
+        io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic shadow =
+                io.github.rpgclasses.server.MechanicService.find(player, io.github.rpgclasses.content.rogue.ShadowDouble.MECH);
+        if (shadow != null) {
+            // Doble de Sombras: corre hacia donde ibas (o hacia donde miras si estabas quieto).
+            Vec3 run = new Vec3(player.getX() - player.xo, 0, player.getZ() - player.zo);
+            if (run.lengthSqr() < 1.0E-4) run = player.getLookAngle();
+            decoy.configure((int) Math.round(shadow.number("lifetime_seconds", 8) * 20), (int) shadow.number("mob_hits", 2),
+                    (int) shadow.number("player_hits", 1), (int) Math.round(shadow.number("swing_seconds", 1) * 20),
+                    (float) shadow.number("blind_seconds", 3), (float) shadow.number("blind_radius", 3),
+                    (float) shadow.number("stealth_loss", 0.4), run);
+            io.github.rpgclasses.content.rogue.ShadowDouble.track(player, decoy);
+        }
         decoy.setScale(io.github.rpgclasses.content.race.RaceTraits.scale(player));
         // El clon lleva lo mismo que el jugador (armas en ambas manos y armadura); no suelta nada al morir.
         for (net.minecraft.world.entity.EquipmentSlot slot : net.minecraft.world.entity.EquipmentSlot.values()) {

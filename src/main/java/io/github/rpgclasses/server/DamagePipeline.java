@@ -352,7 +352,9 @@ public final class DamagePipeline {
             double chance = StatMath.critChance(ServerConfig.BASE_CRIT_CHANCE.get(),
                     classDef.critChanceBonus() + ModAttributes.value(attacker, ModAttributes.CRIT_CHANCE), false);
             // Pícaro: todo golpe desde invisibilidad es crítico seguro y suma su bonus de Backstab.
-            boolean backstab = sphereCrit == null && RogueAbilities.isStealthed(attacker);
+            // Ilusionista: también contra quien persigue a tu Doble de Sombras.
+            boolean backstab = sphereCrit == null && (RogueAbilities.isStealthed(attacker)
+                    || io.github.rpgclasses.content.rogue.ShadowDouble.distracted(attacker, target));
             boolean roll = sphereCrit != null ? sphereCrit : (backstab || attacker.getRandom().nextDouble() < chance);
             if (roll) {
                 critHit = true;

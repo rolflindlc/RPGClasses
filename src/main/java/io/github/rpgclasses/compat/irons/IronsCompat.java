@@ -68,7 +68,7 @@ import java.util.UUID;
  *   <li>Regla 14: anula los conjuros de escuelas con muro de −100 % (sagrada salvo Paladín).</li>
  *   <li>Mago: Convocación (summon_bonus), Legión/Élite (summon_count), Paso Arcano (cast_speed_burst),
  *       Poder a Distancia/Quemarropa (distance_power) y Magia de Sangre (blood_magic).</li>
- *   <li>Pícaro: lanzar desde Sigilo gasta barra; Hoja Arcana: Emboscada Arcana (arcane_ambush).</li>
+ *   <li>Pícaro: lanzar desde Sigilo gasta barra; Hoja Arcana: Hechizo en la hoja ({@link SpellBlade}).</li>
  *   <li>Mago: Conjuros Gratuitos por Cargas ({@link FreeCasts}), kit con libro, Escudo Arcano y
  *       Concentración Inquebrantable (Mago de Batalla).</li>
  *   <li>Cronomante: maná y recargas para el Retroceso Temporal y la Parada Temporal ({@link io.github.rpgclasses.content.Chronomancy}).
@@ -80,7 +80,6 @@ public final class IronsCompat {
     public static final String IRONS = "irons_spellbooks";
 
     private static final String CD_ARCANE_STEP = "rites_and_paths:arcane_step";
-    private static final String CD_AMBUSH = "rites_and_paths:arcane_ambush";
     private static final String TAG_SUMMON_DONE = "rites_and_paths:summon_done";
     private static final String TAG_SUMMON_DAMAGE = "rites_and_paths:summon_damage";
     private static final String TAG_CLONE_OF = "rites_and_paths:clone_of";
@@ -105,20 +104,24 @@ public final class IronsCompat {
     private static final Map<UUID, Float> BLOOD_MANA = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     /** Escudo Arcano: absorción propia de cada jugador (aparte de la de manzanas, etc.). */
     private static final Map<UUID, Shield> SHIELDS = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
-    /** Emboscada Arcana preparada: conjuro y tick de caducidad. */
-    private static final Map<UUID, Ambush> AMBUSHES = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     /** Invocaciones extra de Legión → su original (desaparecen con ella). */
     private static final Map<UUID, Clone> CLONES = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+
+    /** ¿Hay un préstamo de Magia de Sangre en curso? (entonces el Hechizo en la hoja no se mete por medio). */
+    static boolean hasLoan(ServerPlayer player) {
+        return LOANS.containsKey(player.getUUID());
+    }
 
     /** Maná adelantado para pasar la comprobación de Iron's: con vida (Magia de Sangre) o por una carga gratuita (slot > 0). */
     private record Loan(long tick, String spellId, float mana, float health, int slot) {}
     private record FreeCast(String spellId, int slot, long expires) {}
     private static final class Shield { float own; long lastSpend; }
-    private record Ambush(String spellId, long expires) {}
     private record Clone(ServerLevel level, UUID original) {}
 
     public static void init() {
         MinecraftForge.EVENT_BUS.register(new IronsCompat());
+        // Hoja Arcana: Hechizo en la hoja.
+        MinecraftForge.EVENT_BUS.register(new SpellBlade());
         KitService.spellInscriber = IronsCompat::inscribe;
         MinecraftForge.EVENT_BUS.register(new RacialSpells());
         MinecraftForge.EVENT_BUS.register(new Pyromaniac());
@@ -297,16 +300,9 @@ public final class IronsCompat {
             AbilityService.setCooldown(player, CD_ARCANE_STEP, (int) Math.round(step.number("icd_seconds", 4) * 20));
         }
 
-        // Sigilo: lanzar gasta barra como un ataque; con Emboscada Arcana lista, gasta su coste y prepara el bono.
-        if (RogueAbilities.isStealthed(player)) {
-            ActiveMechanic ambush = MechanicService.find(player, "arcane_ambush");
-            if (ambush != null && AbilityService.remainingTicks(player, CD_AMBUSH) <= 0) {
-                AMBUSHES.put(player.getUUID(), new Ambush(spellId, tick + 20 * 5));
-                AbilityService.setCooldown(player, CD_AMBUSH, (int) Math.round(ambush.number("icd_seconds", 8) * 20));
-                RogueAbilities.spend(player, ambush.number("stealth_cost", 0.4));
-            } else {
-                RogueAbilities.spend(player, AbilityService.number(AbilityService.params(RogueAbilities.STEALTH), "action_cost", 0.4));
-            }
+        // Sigilo: lanzar gasta barra como un ataque (un Hechizo en la hoja ya la gastó con la puñalada).
+        if (RogueAbilities.isStealthed(player) && !SpellBlade.releasing()) {
+            RogueAbilities.spend(player, AbilityService.number(AbilityService.params(RogueAbilities.STEALTH), "action_cost", 0.4));
         }
     }
 
@@ -423,7 +419,7 @@ public final class IronsCompat {
     private static final String COOLDOWN_INSTANCE = "io.redspace.ironsspellbooks.capabilities.magic.CooldownInstance";
 
     /** Como hace el comando de maná de Iron's: la barra del cliente se actualiza al momento (por reflexión: no es API). */
-    private static void syncMana(ServerPlayer player, MagicData magic) {
+    static void syncMana(ServerPlayer player, MagicData magic) {
         try {
             Class<?> packet = Class.forName("io.redspace.ironsspellbooks.network.SyncManaPacket", true, IronsCompat.class.getClassLoader());
             Object msg = packet.getConstructor(MagicData.class).newInstance(magic);
@@ -538,13 +534,8 @@ public final class IronsCompat {
             factor *= 1 + nearBonus + (farBonus - nearBonus) * t;
         }
 
-        Ambush ambush = AMBUSHES.get(player.getUUID());
-        if (ambush != null && tick <= ambush.expires()) {
-            String spellId = spellId(source);
-            if (spellId == null || spellId.equals(ambush.spellId())) {
-                factor *= 1 + MechanicService.number(player, "arcane_ambush", "damage_bonus", 0.6);
-            }
-        }
+        // Hoja Arcana: el conjuro descargado desde la hoja pega más (más aún desde invisibilidad).
+        factor *= SpellBlade.damageFactor(player, spellId(source));
 
         if (factor != 1) event.setAmount((float) Math.max(0, event.getAmount() * factor));
         ElementalDebuffs.onSpellHit(player, event.getEntity(), source, event.getAmount(), tick);
@@ -615,7 +606,6 @@ public final class IronsCompat {
                 unsummon(clone);
                 return true;
             });
-            AMBUSHES.values().removeIf(a -> tick > a.expires());
             ElementalDebuffs.cleanup(tick);
             SUMMON_CASTS.values().removeIf(t -> t < tick - 1);
         }

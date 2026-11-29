@@ -95,7 +95,7 @@ ABILITY_TEXT = {
     "divine_smite": ("Castigo Divino", "Cada pocos golpes cuerpo a cuerpo, tu arma descarga un castigo sagrado que añade daño al golpe; contra no-muertos y criaturas del Nether, el doble."),
     "camouflage": ("Camuflaje", "Agachado y quieto unos segundos, te vuelves invisible para mobs y jugadores hasta que te mueves, te levantas o disparas."),
     "sniper_mark": ("Marca de Mira", "Mira a un enemigo con un catalejo unos segundos seguidos para marcarlo (solo uno a la vez). Brilla para ti y tu siguiente disparo que lo alcance hace mucho más daño."),
-    "decoy": ("Señuelo", "Al hacerte invisible dejas un clon con tu equipo que atrae a los enemigos y huye."),
+    "decoy": ("Doble de Sombras", "Al hacerte invisible aparece tu doble, con tu nombre y tu equipo: sigue corriendo hacia donde ibas, repite tu último ataque y los mobs que iban a por ti van a por él. Dura unos segundos o hasta que lo rompan; al romperse ciega a los enemigos cercanos y pierdes parte de tu barra de Sigilo. Agachado, golpea al aire para cambiar el sitio con él (una vez por doble). Tus golpes a quien persigue a tu doble son críticos por la espalda."),
     "ammo_conservation": ("Conservación de Munición", "Cada disparo con arco o ballesta tiene una probabilidad de no gastar munición."),
     "double_jump": ("Doble Salto", "Pulsa saltar otra vez en el aire para dar un segundo salto."),
     "heavy_shot": ("Disparo Pesado", "Mantener el arco tensado al máximo aumenta el daño del disparo por tramos de tiempo."),
@@ -241,8 +241,8 @@ SUBCLASS_DESC = {
     "suicidal_berserker": "Más daño, y al recibir un golpe mortal te vuelves inmortal unos segundos: si matas a tu agresor, vives.",
     "plague_corruptor": "Inmune a hambre, veneno y wither. Tus golpes contagian la Plaga, que daña con el tiempo incluso a los no-muertos.",
     "face_changer": "Espía y suplantador. Con un catalejo estudias a jugadores y a mobs humanoides hasta aprender su rostro, y luego te disfrazas de ellos: con un rostro de mob su facción te ignora, y con el de un jugador los demás te confunden con él.",
-    "shadow_illusionist": "Aún más difícil de detectar, y al volverte invisible dejas un señuelo que distrae a los enemigos.",
-    "arcane_blade": "Pícaro que también lanza hechizos: pierde el muro de Magia, gana maná y poder, y su primer hechizo desde invisibilidad golpea más fuerte.",
+    "shadow_illusionist": "Maestro del engaño: aún más difícil de detectar, y al volverte invisible deja un doble suyo que corre, ataca al aire y se lleva a los enemigos. Puede cambiarse de sitio con él, y quien lo persigue recibe críticos por la espalda. Si se lo rompen, pierde parte de su Sigilo.",
+    "arcane_blade": "Pícaro que también lanza hechizos: pierde el muro de Magia y gana maná y poder. Con un arma ligera en la mano, sus conjuros se guardan en la hoja y se descargan sobre el enemigo al apuñalarlo, con más poder (aún más desde invisibilidad). Mientras lleva un conjuro guardado pierde maná, y si le golpean le estalla encima.",
     "beast_master": "Tus mascotas vinculadas son más fuertes, rápidas y resistentes, y se salvan de la muerte volviendo a tu punto de aparición, donde pierden sus efectos de poción no permanentes, se apagan si ardían y son invulnerables 5 s. Los vínculos se hacen y se rompen solo con el Libro de Vínculos.",
     "agile_scout": "Explorador veloz: más velocidad, triple salto y escalada de paredes.",
     "sniper": "Flechas rapidísimas y mucho más daño por disparo, a cambio de tensar el arco más despacio. Te camuflas agachado y quieto, y marcas a tu presa con el catalejo para un disparo devastador.",
@@ -256,7 +256,7 @@ MECHANIC_NAMES = {
     "unbreakable_concentration": "Concentración Inquebrantable", "wall_mitigation": "Armonía (reduce muros)",
     "arcane_shield": "Escudo Arcano", "consecrated_ground": "Tierra Consagrada", "projected_aegis": "Égida Proyectada", "juggernaut_momentum": "Impulso", "death_gamble": "Apuesta con la Muerte",
     "last_immortal_fury": "Última Furia Inmortal", "resistant_blood": "Sangre Resistente",
-    "afflicting_strike": "Golpe Aflictivo (Plaga)", "arcane_ambush": "Emboscada Arcana", "wild_bond": "Vínculo Salvaje",
+    "afflicting_strike": "Golpe Aflictivo (Plaga)", "shadow_double": "Doble de Sombras", "spell_blade": "Hechizo en la hoja", "wild_bond": "Vínculo Salvaje",
     "beast_safeguard": "Salvaguarda de Bestias", "draw_speed_cut": "Recorte de velocidad de carga",
     "disabling_fist": "Puño de Inhabilitación", "stance_affinity": "Afinidad Corporal de Postura",
     "elemental_manifest": "Manifiesto de los Elementos", "imbued_blade": "Filo Imbuido", "martial_echo": "Eco Marcial",
@@ -288,6 +288,12 @@ DISCIPLINE_NAMES = {"magic": "Magia", "bow": "Arco", "heavy": "Armas pesadas", "
 
 # Nombre legible de cada parámetro numérico. "%": se muestra como porcentaje. "s": segundos.
 PARAMS = {
+    # Adenda de subclases del 29-11-2026 (Pícaro).
+    "lifetime_seconds": "Duración del doble|s", "mob_hits": "Golpes de mob que aguanta", "player_hits": "Golpes de jugador que aguanta",
+    "swing_seconds": "Ataque al aire cada|s", "blind_seconds": "Ceguera al romperse|s", "blind_radius": "Radio de la ceguera (bloques)",
+    "stealth_loss": "Barra de Sigilo que pierdes si lo rompen|%", "max_stored": "Conjuros guardados a la vez", "power_bonus": "Poder extra al descargar|%",
+    "stealth_bonus": "Poder extra desde invisibilidad|%", "mana_drain": "Maná que pierdes por segundo (del máximo)|%",
+    "backlash_fraction": "Estallido si te golpean (del poder del conjuro)|%",
     # Adenda de subclases del 29-11-2026 (Paladín).
     "grow_seconds": "Tiempo en crecer del todo|s", "move_tolerance": "Margen para moverse (bloques)", "fade_seconds": "Tiempo en apagarse|s",
     "ally_reduction": "Menos daño a los aliados|%", "enemy_slow_level": "Nivel de Lentitud a los enemigos", "undead_fire_seconds": "Fuego a los no-muertos|s",
@@ -502,6 +508,7 @@ UI = {
     "effect.rites_and_paths.charging_bulwark": "Baluarte de Embestida",
     "effect.rites_and_paths.taunt_guard": "Provocación",
     "effect.rites_and_paths.consecrated": "Tierra Consagrada",
+    "message.rites_and_paths.spell_blade_stored": "Conjuro guardado en la hoja: %s",
     "message.rites_and_paths.aegis_broken": "¡Tu Égida se ha roto! Baja el escudo para que se recargue.",
     "effect.rites_and_paths.immortal_fury": "Última Furia",
     "effect.rites_and_paths.plague": "Plaga",

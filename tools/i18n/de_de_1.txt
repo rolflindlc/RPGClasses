@@ -232,55 +232,54 @@
 231 Rassenfähigkeit 2
 232 Epic-Fight-Ausweichen
 233 Leidzufügender Schlag (Seuche)
-234 Arkaner Hinterhalt
-235 Arkaner Schild
-236 Rüstungsdurchdringung
-237 Bannerlaura
-238 Schutz der Bestien
-239 Blutmagie
-240 Fleischfresser
-241 Keine Verlangsamung beim Zaubern
-242 Arkaner Schritt
-243 Verbesserter Sturmangriff
-244 Geladener Schlag
-245 Verdammung
-246 Stetiger Fluss
-247 Zermalmender Sturmangriff
-248 Spiel mit dem Tod
-249 Tiefe Tarnung
-250 Lähmende Faust
-251 Entfernungsabhängige Macht
-252 Gegenangriff
-253 Dominante Haltung
-254 Spannen ohne Verlangsamung
-255 Verringerte Spanngeschwindigkeit
-256 Frühzündung
-257 Effektimmunität
-258 Elementare Schwächungen
-259 Elementare Manifestation
-260 Ausdauer
-261 Ausweichen
-262 Ausweichsprung
-263 Explosionspfeil
-264 Federfall
-265 Stärke der Feuerladungen
-266 Wut (Perk)
-267 Abgehärtet
-268 Jägerfalle
-269 Jägermal
-270 Durchdrungene Klinge
-271 Urteil
-272 Letzte unsterbliche Wut
-273 Banner des Lebens
-274 Leichte Füße
-275 Lange Rolle
-276 Kampfecho
-277 Meditation
-278 Meditation (Perk)
-279 Beweglicher Schütze
-280 Wucht
-281 Durchbohrung
-282 Trankpfeile
-283 Schneller Konter
-284 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
-285 Kind des Abgrunds
+234 Arkaner Schild
+235 Rüstungsdurchdringung
+236 Bannerlaura
+237 Schutz der Bestien
+238 Blutmagie
+239 Fleischfresser
+240 Keine Verlangsamung beim Zaubern
+241 Arkaner Schritt
+242 Verbesserter Sturmangriff
+243 Geladener Schlag
+244 Verdammung
+245 Stetiger Fluss
+246 Zermalmender Sturmangriff
+247 Spiel mit dem Tod
+248 Tiefe Tarnung
+249 Lähmende Faust
+250 Entfernungsabhängige Macht
+251 Gegenangriff
+252 Dominante Haltung
+253 Spannen ohne Verlangsamung
+254 Verringerte Spanngeschwindigkeit
+255 Frühzündung
+256 Effektimmunität
+257 Elementare Schwächungen
+258 Elementare Manifestation
+259 Ausdauer
+260 Ausweichen
+261 Ausweichsprung
+262 Explosionspfeil
+263 Federfall
+264 Stärke der Feuerladungen
+265 Wut (Perk)
+266 Abgehärtet
+267 Jägerfalle
+268 Jägermal
+269 Durchdrungene Klinge
+270 Urteil
+271 Letzte unsterbliche Wut
+272 Banner des Lebens
+273 Leichte Füße
+274 Lange Rolle
+275 Kampfecho
+276 Meditation
+277 Meditation (Perk)
+278 Beweglicher Schütze
+279 Wucht
+280 Durchbohrung
+281 Trankpfeile
+282 Schneller Konter
+283 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
+284 Kind des Abgrunds

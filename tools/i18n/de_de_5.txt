@@ -104,174 +104,172 @@
 103 Wasser
 104 Flinker Späher: mehr Geschwindigkeit, Dreifachsprung und Wandklettern.
 105 Agiler Späher
-106 Ein Schurke, der auch zaubert: verliert die Magie-Mauer, gewinnt Mana und Macht, und sein erster Zauber aus der Unsichtbarkeit trifft härter.
-107 Arkane Klinge
-108 Ein Frontlinien-Magier, der zwischen Schwert und Zauber wechselt. Jeder Zauber durchdringt deine Waffe mit seiner Schule (Feuer brennt, Eis verlangsamt, Blitz springt, Blut heilt, Natur vergiftet, Ender bringt dich hinter das Ziel, Hervorrufung lässt Fangzähne entstehen, Unheimlich setzt eine Schallwelle in einer Linie frei und Wasser stößt zurück); alle 3 aufeinanderfolgenden Treffer kostet dein nächster Zauber weniger Mana. Du wirst beim Zaubern nicht unterbrochen, verlierst die Mauern der Nahkampfwaffen, und das ausgegebene Mana verleiht dir einen Schild.
-109 Kampfmagier
-110 Deine gebundenen Tiere sind stärker, schneller und zäher und entgehen dem Tod, indem sie zu deinem Spawnpunkt zurückkehren, wo sie ihre nicht dauerhaften Trankeffekte verlieren, gelöscht werden, falls sie brennen, und 5 s lang unverwundbar sind. Bänder werden nur mit dem Buch der Bande geknüpft und gelöst.
-111 Tiermeister
-112 Der Schnellste und der am höchsten Springende, mit einem Luftsprint.
-113 Brisenmeister
-114 Stürmender Koloss
-115 Deine Zauber bauen Ladungen auf Feinden auf; wenn sie voll sind, detonieren sie je nach Schule: Feuer explodiert, Eis friert ein, Blitz springt in Bögen, Blut raubt Leben, Ender teleportiert, Hervorrufung lässt Fangzähne entstehen, Natur verwurzelt und vergiftet, Unheimlich hinterlässt das Mal der Leere (speichert den erlittenen Schaden und implodiert dann), und Wasser (mit T.O Magic 'n Extras) schickt eine Welle, die zurückstößt und durchnässt.
-116 Elementarist
-117 Treffer, die zurückstoßen und weiter reichen. Beim Ducken lädst du die Handfläche auf (mehr Schaden und Rückstoß; bei voller Ladung durchbricht sie die Deckung). Prallt der weggeschleuderte Feind gegen einen Block oder einen anderen Feind, erleidet er zusätzlichen Schaden und wird betäubt und außer Gefecht gesetzt.
-118 Schwere Handfläche
-119 Mehr Gesundheit und das Spiel mit dem Tod: Bei einem tödlichen Treffer wird eine Münze geworfen; bei Ankh überlebst du (beim ersten Mal 75 %, danach 50 %).
-120 Unzerstörbar
-121 Immun gegen Hunger, Gift und Wither. Deine Treffer verbreiten die Seuche, die mit der Zeit Schaden verursacht, selbst bei Untoten.
-122 Seuchenverderber
-123 Noch schwerer zu entdecken, und wenn du unsichtbar wirst, hinterlässt du einen Köder, der Feinde ablenkt.
-124 Schattenillusionist
-125 Blitzschnelle Pfeile und viel mehr Schaden pro Schuss, dafür spannst du den Bogen langsamer. Du tarnst dich schleichend und reglos und markierst deine Beute mit dem Fernrohr für einen verheerenden Schuss.
-126 Scharfschütze
-127 Mehr Schaden, und wenn du einen tödlichen Treffer einsteckst, wirst du einige Sekunden lang unsterblich: Tötest du deinen Angreifer, lebst du.
-128 Selbstmörderischer Berserker
-129 Jede Haltung schützt dich vor einer Schadensart und fügt ihren eigenen Effekt hinzu: Feuer, Wasser oder Stein.
-130 Wächter der drei Welten
-131 Du siehst unter der Erde im Dunkeln und bist immun gegen Dunkelheit. Steinsinn (Rassentaste 1, Rang 1) hebt Erze und Lava in der Nähe hervor.
-132 der Tiefe
-133 Dein eigenes TNT verletzt dich nicht und explodiert mit 25 % größerem Radius. Ab Rang 1 baut das Abbauen eines Erzes auch die verbundenen mit ab (nicht beim Ducken). Auf Rang 3 baust du geduckt Stein in einem 3×3-Tunnel ab (verbraucht mehr Hunger).
-134 Sprengmeister
-135 Was du herstellst oder reparierst, hält länger (+20 %, +40 % auf Rang 2). Ab Rang 1 kostet dich der Amboss die Hälfte der Stufen. Auf Rang 3 haben hergestellte Dinge Haltbarkeit +1 (maximal III).
-136 Schmied
-137 Der Verzauberungstisch zählt, als wäre seine Stufe höher, und Verzaubern (am Tisch oder Amboss) kostet dich weniger Erfahrung. Auf Rang 3 verschmilzt du am Amboss zwei identische Verzauberungen auf Höchststufe, um dieses Maximum um 1 zu übertreffen.
-138 Arkan
-139 Du siehst in jeder Dunkelheit. Rauchwolke (Rassentaste 1, Rang 1): Du und deine Verbündeten darin seid unsichtbar, und Mobs außerhalb verlieren dich aus den Augen. Wird durch Nähe nicht verraten.
-140 Dunkel
-141 Deine Feldfrüchte geben mehr Ertrag; mit Rängen sättigt pflanzliche Nahrung stärker, und du kannst Pflanzen mit leerer Hand wachsen lassen.
-142 Sylvan
-143 Flinke Finger: Wenn du im Nahkampf triffst, kannst du einen Gegenstand aus der Beute eines Mobs (ohne ihn zu töten) oder aus dem Inventar eines Spielers stehlen (nie aus der Schnellleiste oder dem Set).
-144 Dieb
-145 Schlinge (Rassentaste 1): Du legst eine Falle, die nie verfällt; nur du kannst sie sehen, und der erste Feind, der hineintritt, erleidet Schaden und wird festgesetzt.
-146 Fallensteller
-147 Rechtsklicke deinen Wolf mit leerer Hand, um ihn zu reiten (Ducken: ihn wie üblich sitzen lassen). Mit Rängen: Deine Wölfe haben mehr Gesundheit, der gerittene Wolf beißt, was du triffst, und regeneriert, während du ihn reitest.
-148 Wolfsreiter
-149 Du verlierst beim Zurücksetzen deiner Klasse oder Unterklasse weniger EP: Der Verlust wird um den Prozentsatz deines Rangs verringert.
-150 Autodidakt
-151 Wähle eine zweite Mauer, die die Hälfte der Verringerung erhält.
-152 Vielseitig
-153 Die Verringerung deiner gewählten Mauer ist 50 % größer (bis zu −75 % auf Rang 3).
-154 Spezialist
-155 Piglins, Brutes und Hoglins sind dir gegenüber neutral, solange du sie nicht angreifst. Mit Rängen: immun gegen Wither, besserer Tauschhandel mit Piglins und Höllenkompass (Rassentaste 1, Rang 3).
-156 Einheimischer
-157 Dein rassischer Feuerschuss durchbohrt Feinde. Mit Rängen hinterlässt deine rassische Magmabombe eine Flammenlache und auf Rang 3 Lava, die verlangsamt. Benötigt Iron's Spells.
-158 Pyromane
-159 Du gehst auf Lava. Mit Rängen arbeiten Öfen in der Nähe schneller, abgebaute Erze kommen geschmolzen heraus, und du schmilzt sofort, was du in der Hand hältst (Rassentaste 1, Rang 3).
-160 Schmelzer
-161 Du isst rohes Fleisch und rohen Fisch ohne negative Effekte, und sie sättigen, als wären sie gegart. Mit Rängen nährt dich das Töten und gewährt Kampfeffekte.
-162 Verschlinger
-163 Dicke Haut: Jeder Treffer, den du einsteckst, verursacht um einen festen Wert weniger Schaden, ohne Minimum.
-164 Steinhaut
-165 Stimme des Kriegsherrn (Rassentaste 1): Entfernt Kontrolleffekte von dir und Verbündeten in der Nähe.
-166 Kriegsherr
-167 Ertrunkene und Wächter sind dir gegenüber neutral, solange du sie nicht angreifst. Mit Rängen: Unterwasser-Immunitäten, Tarnung und eine Wächter-Eskorte.
-168 Abgrundtief
-169 Fische beißen früher an, und beim Angeln hast du rassisches Glück des Meeres; mit Rängen zusätzlicher Fang, mehr Schätze und mehr Erfahrung.
-170 Fischer
-171 Rassische Wasserzauber immer im Iron's-Rad: Wasserschuss; Überlauf (Stufe 3) auf Rang 1; Dampfstrahl auf Rang 2 und Gezeitengriff auf Rang 3. Sie kosten Mana und leiden unter der Magie-Mauer deiner Klasse. Benötigt T.O Magic 'n Extras.
-172 Former
-173 Skelette sind dir gegenüber neutral, solange du sie nicht angreifst, und du erleidest weniger Projektilschaden. Auf Rang 3 wird deine Regeneration kürzer unterbrochen.
-174 Skelett
-175 Du erleidest keinen Fallschaden und fällst langsam (Ducken verhindert das). Ätherische Gestalt (Rassentaste 1, Rang 1): einige Sekunden, in denen du weder Schaden erleiden noch angreifen kannst; schützt nicht vor der Sonne.
-176 Spektrum
-177 Durst: Töten heilt dich, und mit Rängen raubst du Leben aus dem von dir verursachten Schaden (mit einer Grenze pro Sekunde).
-178 Vampir
-179 Zwergenschmiede: +%s %% Haltbarkeit
-180 Fähigkeiten
-181 Verwandte Disziplinen (kein Malus): %s
-182 Verbündeten markieren
-183  · hat dich als Verbündeten
-184 Verbündete
-185 Verbündete: %s · Seite %s/%s
-186 Es sind keine anderen Spieler online.
-187 Deine Unterstützung erreicht nur deine Verbündeten, und deine Angriffe betreffen sie nicht. Alle anderen zählen als Feinde.
-188  · offline
-189 Verbündeten entfernen
-190 Verbündeter
-191 Feind
-192 Verbündete
-193 Das Tragen eines beliebigen Rüstungsteils schaltet deine „Ohne Rüstung“-Passiven ab, außer deiner Klassenausrüstung (Barbarengeschirre oder Mönchsroben).
-194 Gebunden (%s/%s)
-195 Lösen
-196 Ziel beim Tod
-197 Spawnpunkt
-198 Band
-199 In der Nähe, ungebunden
-200 Du hast keine ungebundenen Tiere im Umkreis von %s Blöcken.
-201 Du hast noch keine gebundenen Tiere.
-202 Punkt %s: leer
-203 Punkt %s: %s, %s, %s (%s)
-204 Hier speichern
-205 Gesundheit %s/%s · Schaden %s · Tempo %s
-206 Buch der Bande
-207 Nicht geladen: Geh näher heran, um es zu sehen oder freizulassen
-208 Benutzen
-209 Gesperrt: Du nutzt bereits 3 Zweige. Wird beim Zurücksetzen deiner Klasse freigeschaltet.
-210 Zweige (je 10 Punkte; jeder Punkt erhöht alle ihre Passiven). Du kannst 3 der 5 nutzen: Wenn du Punkte in drei steckst, sind die anderen beiden gesperrt, bis du deine Klasse zurücksetzt.
-211 %s wählen
-212 Schließen
-213 Den Perk %s wählen?
-214 Er ist kostenlos, aber du kannst ihn erst ändern, wenn du deine Klasse zurücksetzt.
-215 %s wählen?
-216 Du kannst nur eine Unterklasse gleichzeitig haben. Du kannst sie zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
-217 Du kannst nur eine Klasse haben. Du kannst sie später zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
-218 %s wählen?
-219 (nur ohne Rüstung)
-220 Kritisch: %s Chance, ×%s Schaden plus die Zweigboni
-221 %s: %s
-222 Keine Zahlenwerte.
-223 %s: %s pro Punkt, %s bei 10
-224 (Perk, fester Wert)
-225 %s: von %s (Stufe 1) bis %s (Stufe 10)
-226 Passiven (Unterklassenstufe 1 bis 10)
-227 %s pro Stufe: %s
-228 EP-Kosten
-229 Stufe n: %s EP. Gesamt: %s bis Stufe 30 und %s für die 10 Unterklassenstufen.
-230 Deine Unterklasse
-231 Startausrüstung mit unendlicher Haltbarkeit.
-232 Du musst eine Klasse wählen, um mit dem Spielen zu beginnen.
-233 Keine Startausrüstung.
-234 keine Taste
-235 Wähle einen Perk:
-236 %s: %s
-237 Perk bei vollem Zweig (du wählst einen, kostenlos, bis du die Klasse zurücksetzt):
-238 Gesamtstufe %s/40  |  EP: %s  |  %s
-239 Rasse
-240 Merkmale der Unterrasse. R0–R3 = Wert auf jedem Rang (Ränge 1–3 werden durch Rituale verdient).
-241 Rasse und Unterrasse sind DAUERHAFT. Sie können nicht geändert oder zurückgesetzt werden, auch nicht beim Zurücksetzen deiner Klasse.
-242  (ab Rang %s)
-243 Deine Rasse · Rang %s
-244 Unterrasse
-245 Deine Rasse. Unterrasse: %s. Rang %s.
-246 Rasse und Unterrasse sind dauerhaft: Sie können nicht geändert werden.
-247 Wähle deine Rasse und Unterrasse
-248 Rassen
-249 Mensch: Wähle deine Mauer
-250 Rassenmerkmale (Rang 0)
-251 Noch nicht verfügbar: Ihre Merkmale sind in Entwicklung.
-252 %s: −%s %% → −%s (bei 30 Punkten)
-253 Anpassungsfähig verringert den Malus der Mauer, die du wählst. Sie wird bei der Klassenwahl gewählt und ändert sich nur beim Zurücksetzen der Klasse.
-254 Vielseitig: Wähle eine zweite Mauer, die die Hälfte der Verringerung erhält.
-255 Klasse zurücksetzen
-256 Unterklasse zurücksetzen
-257 Du verlierst %s der für das Zurückgesetzte ausgegebenen EP; der Rest wird erstattet. Im Kampf nicht möglich.
-258 Rolle: %s
-259 Stufe %s (aktuelle Grenze %s, Maximum 10)
-260 Die Unterklasse wird bei %s Basisklassenpunkten freigeschaltet (du hast %s).
-261 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet. Sie hat 10 Stufen.
-262 Wähle deine Unterklasse:
-263 Zweige und Fähigkeiten
-264 Genaue Daten
-265 Talentbaum
-266 Unterklassen
-267 Übersicht
-268 Klassen
-269 Wähle deine Klasse
-270 Basisklassenmerkmal (voll ab der Klassenwahl)
-271 Unterklassenstufe %s
-272 Gesamtstufe %s
-273 Verbessert %s: bleibt ruhend, bis du es hast.
-274 %s: -%s im Maximum
-275 Disziplinmauern
-276 Die Mauer wächst mit deinen Basisklassenpunkten und erreicht bei 30 ihr Maximum. Mit %s Punkten hättest du %s.
+106 Arkane Klinge
+107 Ein Frontlinien-Magier, der zwischen Schwert und Zauber wechselt. Jeder Zauber durchdringt deine Waffe mit seiner Schule (Feuer brennt, Eis verlangsamt, Blitz springt, Blut heilt, Natur vergiftet, Ender bringt dich hinter das Ziel, Hervorrufung lässt Fangzähne entstehen, Unheimlich setzt eine Schallwelle in einer Linie frei und Wasser stößt zurück); alle 3 aufeinanderfolgenden Treffer kostet dein nächster Zauber weniger Mana. Du wirst beim Zaubern nicht unterbrochen, verlierst die Mauern der Nahkampfwaffen, und das ausgegebene Mana verleiht dir einen Schild.
+108 Kampfmagier
+109 Deine gebundenen Tiere sind stärker, schneller und zäher und entgehen dem Tod, indem sie zu deinem Spawnpunkt zurückkehren, wo sie ihre nicht dauerhaften Trankeffekte verlieren, gelöscht werden, falls sie brennen, und 5 s lang unverwundbar sind. Bänder werden nur mit dem Buch der Bande geknüpft und gelöst.
+110 Tiermeister
+111 Der Schnellste und der am höchsten Springende, mit einem Luftsprint.
+112 Brisenmeister
+113 Stürmender Koloss
+114 Deine Zauber bauen Ladungen auf Feinden auf; wenn sie voll sind, detonieren sie je nach Schule: Feuer explodiert, Eis friert ein, Blitz springt in Bögen, Blut raubt Leben, Ender teleportiert, Hervorrufung lässt Fangzähne entstehen, Natur verwurzelt und vergiftet, Unheimlich hinterlässt das Mal der Leere (speichert den erlittenen Schaden und implodiert dann), und Wasser (mit T.O Magic 'n Extras) schickt eine Welle, die zurückstößt und durchnässt.
+115 Elementarist
+116 Treffer, die zurückstoßen und weiter reichen. Beim Ducken lädst du die Handfläche auf (mehr Schaden und Rückstoß; bei voller Ladung durchbricht sie die Deckung). Prallt der weggeschleuderte Feind gegen einen Block oder einen anderen Feind, erleidet er zusätzlichen Schaden und wird betäubt und außer Gefecht gesetzt.
+117 Schwere Handfläche
+118 Mehr Gesundheit und das Spiel mit dem Tod: Bei einem tödlichen Treffer wird eine Münze geworfen; bei Ankh überlebst du (beim ersten Mal 75 %, danach 50 %).
+119 Unzerstörbar
+120 Immun gegen Hunger, Gift und Wither. Deine Treffer verbreiten die Seuche, die mit der Zeit Schaden verursacht, selbst bei Untoten.
+121 Seuchenverderber
+122 Schattenillusionist
+123 Blitzschnelle Pfeile und viel mehr Schaden pro Schuss, dafür spannst du den Bogen langsamer. Du tarnst dich schleichend und reglos und markierst deine Beute mit dem Fernrohr für einen verheerenden Schuss.
+124 Scharfschütze
+125 Mehr Schaden, und wenn du einen tödlichen Treffer einsteckst, wirst du einige Sekunden lang unsterblich: Tötest du deinen Angreifer, lebst du.
+126 Selbstmörderischer Berserker
+127 Jede Haltung schützt dich vor einer Schadensart und fügt ihren eigenen Effekt hinzu: Feuer, Wasser oder Stein.
+128 Wächter der drei Welten
+129 Du siehst unter der Erde im Dunkeln und bist immun gegen Dunkelheit. Steinsinn (Rassentaste 1, Rang 1) hebt Erze und Lava in der Nähe hervor.
+130 der Tiefe
+131 Dein eigenes TNT verletzt dich nicht und explodiert mit 25 % größerem Radius. Ab Rang 1 baut das Abbauen eines Erzes auch die verbundenen mit ab (nicht beim Ducken). Auf Rang 3 baust du geduckt Stein in einem 3×3-Tunnel ab (verbraucht mehr Hunger).
+132 Sprengmeister
+133 Was du herstellst oder reparierst, hält länger (+20 %, +40 % auf Rang 2). Ab Rang 1 kostet dich der Amboss die Hälfte der Stufen. Auf Rang 3 haben hergestellte Dinge Haltbarkeit +1 (maximal III).
+134 Schmied
+135 Der Verzauberungstisch zählt, als wäre seine Stufe höher, und Verzaubern (am Tisch oder Amboss) kostet dich weniger Erfahrung. Auf Rang 3 verschmilzt du am Amboss zwei identische Verzauberungen auf Höchststufe, um dieses Maximum um 1 zu übertreffen.
+136 Arkan
+137 Du siehst in jeder Dunkelheit. Rauchwolke (Rassentaste 1, Rang 1): Du und deine Verbündeten darin seid unsichtbar, und Mobs außerhalb verlieren dich aus den Augen. Wird durch Nähe nicht verraten.
+138 Dunkel
+139 Deine Feldfrüchte geben mehr Ertrag; mit Rängen sättigt pflanzliche Nahrung stärker, und du kannst Pflanzen mit leerer Hand wachsen lassen.
+140 Sylvan
+141 Flinke Finger: Wenn du im Nahkampf triffst, kannst du einen Gegenstand aus der Beute eines Mobs (ohne ihn zu töten) oder aus dem Inventar eines Spielers stehlen (nie aus der Schnellleiste oder dem Set).
+142 Dieb
+143 Schlinge (Rassentaste 1): Du legst eine Falle, die nie verfällt; nur du kannst sie sehen, und der erste Feind, der hineintritt, erleidet Schaden und wird festgesetzt.
+144 Fallensteller
+145 Rechtsklicke deinen Wolf mit leerer Hand, um ihn zu reiten (Ducken: ihn wie üblich sitzen lassen). Mit Rängen: Deine Wölfe haben mehr Gesundheit, der gerittene Wolf beißt, was du triffst, und regeneriert, während du ihn reitest.
+146 Wolfsreiter
+147 Du verlierst beim Zurücksetzen deiner Klasse oder Unterklasse weniger EP: Der Verlust wird um den Prozentsatz deines Rangs verringert.
+148 Autodidakt
+149 Wähle eine zweite Mauer, die die Hälfte der Verringerung erhält.
+150 Vielseitig
+151 Die Verringerung deiner gewählten Mauer ist 50 % größer (bis zu −75 % auf Rang 3).
+152 Spezialist
+153 Piglins, Brutes und Hoglins sind dir gegenüber neutral, solange du sie nicht angreifst. Mit Rängen: immun gegen Wither, besserer Tauschhandel mit Piglins und Höllenkompass (Rassentaste 1, Rang 3).
+154 Einheimischer
+155 Dein rassischer Feuerschuss durchbohrt Feinde. Mit Rängen hinterlässt deine rassische Magmabombe eine Flammenlache und auf Rang 3 Lava, die verlangsamt. Benötigt Iron's Spells.
+156 Pyromane
+157 Du gehst auf Lava. Mit Rängen arbeiten Öfen in der Nähe schneller, abgebaute Erze kommen geschmolzen heraus, und du schmilzt sofort, was du in der Hand hältst (Rassentaste 1, Rang 3).
+158 Schmelzer
+159 Du isst rohes Fleisch und rohen Fisch ohne negative Effekte, und sie sättigen, als wären sie gegart. Mit Rängen nährt dich das Töten und gewährt Kampfeffekte.
+160 Verschlinger
+161 Dicke Haut: Jeder Treffer, den du einsteckst, verursacht um einen festen Wert weniger Schaden, ohne Minimum.
+162 Steinhaut
+163 Stimme des Kriegsherrn (Rassentaste 1): Entfernt Kontrolleffekte von dir und Verbündeten in der Nähe.
+164 Kriegsherr
+165 Ertrunkene und Wächter sind dir gegenüber neutral, solange du sie nicht angreifst. Mit Rängen: Unterwasser-Immunitäten, Tarnung und eine Wächter-Eskorte.
+166 Abgrundtief
+167 Fische beißen früher an, und beim Angeln hast du rassisches Glück des Meeres; mit Rängen zusätzlicher Fang, mehr Schätze und mehr Erfahrung.
+168 Fischer
+169 Rassische Wasserzauber immer im Iron's-Rad: Wasserschuss; Überlauf (Stufe 3) auf Rang 1; Dampfstrahl auf Rang 2 und Gezeitengriff auf Rang 3. Sie kosten Mana und leiden unter der Magie-Mauer deiner Klasse. Benötigt T.O Magic 'n Extras.
+170 Former
+171 Skelette sind dir gegenüber neutral, solange du sie nicht angreifst, und du erleidest weniger Projektilschaden. Auf Rang 3 wird deine Regeneration kürzer unterbrochen.
+172 Skelett
+173 Du erleidest keinen Fallschaden und fällst langsam (Ducken verhindert das). Ätherische Gestalt (Rassentaste 1, Rang 1): einige Sekunden, in denen du weder Schaden erleiden noch angreifen kannst; schützt nicht vor der Sonne.
+174 Spektrum
+175 Durst: Töten heilt dich, und mit Rängen raubst du Leben aus dem von dir verursachten Schaden (mit einer Grenze pro Sekunde).
+176 Vampir
+177 Zwergenschmiede: +%s %% Haltbarkeit
+178 Fähigkeiten
+179 Verwandte Disziplinen (kein Malus): %s
+180 Verbündeten markieren
+181  · hat dich als Verbündeten
+182 Verbündete
+183 Verbündete: %s · Seite %s/%s
+184 Es sind keine anderen Spieler online.
+185 Deine Unterstützung erreicht nur deine Verbündeten, und deine Angriffe betreffen sie nicht. Alle anderen zählen als Feinde.
+186  · offline
+187 Verbündeten entfernen
+188 Verbündeter
+189 Feind
+190 Verbündete
+191 Das Tragen eines beliebigen Rüstungsteils schaltet deine „Ohne Rüstung“-Passiven ab, außer deiner Klassenausrüstung (Barbarengeschirre oder Mönchsroben).
+192 Gebunden (%s/%s)
+193 Lösen
+194 Ziel beim Tod
+195 Spawnpunkt
+196 Band
+197 In der Nähe, ungebunden
+198 Du hast keine ungebundenen Tiere im Umkreis von %s Blöcken.
+199 Du hast noch keine gebundenen Tiere.
+200 Punkt %s: leer
+201 Punkt %s: %s, %s, %s (%s)
+202 Hier speichern
+203 Gesundheit %s/%s · Schaden %s · Tempo %s
+204 Buch der Bande
+205 Nicht geladen: Geh näher heran, um es zu sehen oder freizulassen
+206 Benutzen
+207 Gesperrt: Du nutzt bereits 3 Zweige. Wird beim Zurücksetzen deiner Klasse freigeschaltet.
+208 Zweige (je 10 Punkte; jeder Punkt erhöht alle ihre Passiven). Du kannst 3 der 5 nutzen: Wenn du Punkte in drei steckst, sind die anderen beiden gesperrt, bis du deine Klasse zurücksetzt.
+209 %s wählen
+210 Schließen
+211 Den Perk %s wählen?
+212 Er ist kostenlos, aber du kannst ihn erst ändern, wenn du deine Klasse zurücksetzt.
+213 %s wählen?
+214 Du kannst nur eine Unterklasse gleichzeitig haben. Du kannst sie zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
+215 Du kannst nur eine Klasse haben. Du kannst sie später zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
+216 %s wählen?
+217 (nur ohne Rüstung)
+218 Kritisch: %s Chance, ×%s Schaden plus die Zweigboni
+219 %s: %s
+220 Keine Zahlenwerte.
+221 %s: %s pro Punkt, %s bei 10
+222 (Perk, fester Wert)
+223 %s: von %s (Stufe 1) bis %s (Stufe 10)
+224 Passiven (Unterklassenstufe 1 bis 10)
+225 %s pro Stufe: %s
+226 EP-Kosten
+227 Stufe n: %s EP. Gesamt: %s bis Stufe 30 und %s für die 10 Unterklassenstufen.
+228 Deine Unterklasse
+229 Startausrüstung mit unendlicher Haltbarkeit.
+230 Du musst eine Klasse wählen, um mit dem Spielen zu beginnen.
+231 Keine Startausrüstung.
+232 keine Taste
+233 Wähle einen Perk:
+234 %s: %s
+235 Perk bei vollem Zweig (du wählst einen, kostenlos, bis du die Klasse zurücksetzt):
+236 Gesamtstufe %s/40  |  EP: %s  |  %s
+237 Rasse
+238 Merkmale der Unterrasse. R0–R3 = Wert auf jedem Rang (Ränge 1–3 werden durch Rituale verdient).
+239 Rasse und Unterrasse sind DAUERHAFT. Sie können nicht geändert oder zurückgesetzt werden, auch nicht beim Zurücksetzen deiner Klasse.
+240  (ab Rang %s)
+241 Deine Rasse · Rang %s
+242 Unterrasse
+243 Deine Rasse. Unterrasse: %s. Rang %s.
+244 Rasse und Unterrasse sind dauerhaft: Sie können nicht geändert werden.
+245 Wähle deine Rasse und Unterrasse
+246 Rassen
+247 Mensch: Wähle deine Mauer
+248 Rassenmerkmale (Rang 0)
+249 Noch nicht verfügbar: Ihre Merkmale sind in Entwicklung.
+250 %s: −%s %% → −%s (bei 30 Punkten)
+251 Anpassungsfähig verringert den Malus der Mauer, die du wählst. Sie wird bei der Klassenwahl gewählt und ändert sich nur beim Zurücksetzen der Klasse.
+252 Vielseitig: Wähle eine zweite Mauer, die die Hälfte der Verringerung erhält.
+253 Klasse zurücksetzen
+254 Unterklasse zurücksetzen
+255 Du verlierst %s der für das Zurückgesetzte ausgegebenen EP; der Rest wird erstattet. Im Kampf nicht möglich.
+256 Rolle: %s
+257 Stufe %s (aktuelle Grenze %s, Maximum 10)
+258 Die Unterklasse wird bei %s Basisklassenpunkten freigeschaltet (du hast %s).
+259 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet. Sie hat 10 Stufen.
+260 Wähle deine Unterklasse:
+261 Zweige und Fähigkeiten
+262 Genaue Daten
+263 Talentbaum
+264 Unterklassen
+265 Übersicht
+266 Klassen
+267 Wähle deine Klasse
+268 Basisklassenmerkmal (voll ab der Klassenwahl)
+269 Unterklassenstufe %s
+270 Gesamtstufe %s
+271 Verbessert %s: bleibt ruhend, bis du es hast.
+272 %s: -%s im Maximum
+273 Disziplinmauern
+274 Die Mauer wächst mit deinen Basisklassenpunkten und erreicht bei 30 ihr Maximum. Mit %s Punkten hättest du %s.

@@ -129,6 +129,8 @@ public final class ClientSetup {
         io.github.rpgclasses.client.rogue.DisguiseClient.register(modBus);
         // Ingeniero: barra de recarga activa, racha y balas especiales, cargas del Artificiero, torretas y minas.
         io.github.rpgclasses.client.engineer.EngineerClient.register(modBus);
+        // Ilusionista de Sombras: agachado + golpe cambia el sitio con tu Doble de Sombras.
+        io.github.rpgclasses.client.rogue.ShadowDoubleClient.register();
         modBus.addListener((EntityRenderersEvent.RegisterRenderers event) -> {
             event.registerEntityRenderer(ModEntities.DECOY.get(), DecoyRenderer::new);
             event.registerEntityRenderer(ModEntities.SWARM_SLIME.get(), SwarmSlimeRenderer::new);

@@ -42,10 +42,25 @@
     },
     {
       "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:arcane_ambush",
-      "damage_bonus": 0.6,
-      "icd_seconds": 8,
-      "stealth_cost": 0.4
+      "id": "rites_and_paths:spell_blade",
+      "max_stored": {
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "power_bonus": 0.25,
+      "stealth_bonus": 0.5,
+      "mana_drain": 0.02,
+      "backlash_fraction": 0.5
     }
   ],
   "milestones": []

@@ -232,55 +232,54 @@
 231 Abilità razziale 2
 232 Schivata di Epic Fight
 233 Colpo afflittivo (Peste)
-234 Imboscata arcana
-235 Scudo arcano
-236 Perforazione dell'armatura
-237 Aura dello stendardo
-238 Protezione delle bestie
-239 Magia del sangue
-240 Carnivoro
-241 Nessun rallentamento nel lancio
-242 Passo arcano
-243 Carica potenziata
-244 Colpo caricato
-245 Condanna
-246 Flusso continuo
-247 Carica schiacciante
-248 Scommessa con la morte
-249 Furtività profonda
-250 Pugno invalidante
-251 Potenza in base alla distanza
-252 Contrattacco
-253 Postura dominante
-254 Tensione senza rallentamento
-255 Riduzione della velocità di tensione
-256 Accensione anticipata
-257 Immunità agli effetti
-258 Indebolimenti elementali
-259 Manifestazione elementale
-260 Resistenza
-261 Evasione
-262 Balzo evasivo
-263 Freccia esplosiva
-264 Caduta morbida
-265 Potenza delle cariche di Fuoco
-266 Furia (perk)
-267 Temprato
-268 Trappola del cacciatore
-269 Marchio del cacciatore
-270 Lama infusa
-271 Giudizio
-272 Ultima furia immortale
-273 Stendardo della vita
-274 Piedi leggeri
-275 Rotolata lunga
-276 Eco marziale
-277 Meditazione
-278 Meditazione (perk)
-279 Tiratore mobile
-280 Impatto
-281 Perforazione
-282 Frecce con pozione
-283 Contrattacco rapido
-284 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
-285 Figlio dell'abisso
+234 Scudo arcano
+235 Perforazione dell'armatura
+236 Aura dello stendardo
+237 Protezione delle bestie
+238 Magia del sangue
+239 Carnivoro
+240 Nessun rallentamento nel lancio
+241 Passo arcano
+242 Carica potenziata
+243 Colpo caricato
+244 Condanna
+245 Flusso continuo
+246 Carica schiacciante
+247 Scommessa con la morte
+248 Furtività profonda
+249 Pugno invalidante
+250 Potenza in base alla distanza
+251 Contrattacco
+252 Postura dominante
+253 Tensione senza rallentamento
+254 Riduzione della velocità di tensione
+255 Accensione anticipata
+256 Immunità agli effetti
+257 Indebolimenti elementali
+258 Manifestazione elementale
+259 Resistenza
+260 Evasione
+261 Balzo evasivo
+262 Freccia esplosiva
+263 Caduta morbida
+264 Potenza delle cariche di Fuoco
+265 Furia (perk)
+266 Temprato
+267 Trappola del cacciatore
+268 Marchio del cacciatore
+269 Lama infusa
+270 Giudizio
+271 Ultima furia immortale
+272 Stendardo della vita
+273 Piedi leggeri
+274 Rotolata lunga
+275 Eco marziale
+276 Meditazione
+277 Meditazione (perk)
+278 Tiratore mobile
+279 Impatto
+280 Perforazione
+281 Frecce con pozione
+282 Contrattacco rapido
+283 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
+284 Figlio dell'abisso

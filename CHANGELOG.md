@@ -39,6 +39,14 @@
   - **Paladin — Charging Juggernaut:** keeps +60% health and gains *Momentum* (walking straight fills it in 2 s; at 50%
     it shoves mobs aside, and the next hit deals up to +40%). *Charging Bulwark* now drags enemies in front of the shield
     and slams them into walls (stun 1.5 s, 10% of your max health as damage). −20% jump height, −50% swim speed.
+  - **Rogue — Shadow Illusionist:** the decoy becomes a *Shadow Double* that keeps running where you were heading,
+    swings at the air and draws the mobs that chased you. It lasts 8 s (even after you leave Stealth) or until it takes
+    1 player hit or 2 mob hits; then it bursts into blinding smoke and you lose 40% of the Stealth bar. Crouch and attack
+    the air to swap places with it once. Your hits on whoever chases it are guaranteed backstab crits.
+  - **Rogue — Arcane Blade:** *Spell in the Blade* replaces Arcane Ambush: with a light weapon in hand, casting a spell
+    stores it in the blade (paying mana and cooldown; 2 spells from level 5) and your next melee hit unleashes it on the
+    target with +25% power (+50% from invisibility). A stored spell drains 2% max mana per second and blows up on you
+    (half its power) if you get hit.
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
   Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).

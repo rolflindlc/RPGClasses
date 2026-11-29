@@ -117,12 +117,13 @@ KIT = [{"item": R("sphere_bandolier"), "slot": "mainhand"}, {"item": R("iron_sph
 ABILITIES = {
     # Nivel Total 1 (pasivas que guardan los números base; funcionan desde el nivel 0).
     # Impacto: la bola se queda clavada 1 s con un pulso de daño cada 0,25 s (4 pulsos; más con Rotación). Daño total del
-    # impacto de la bola de hierro: 110 % de la espada de hierro (era 80 % en 3 tics; cada lanzamiento tarda ahora ~1,6
+    # impacto de la bola de hierro: 65 % de la espada de hierro (29-11-2026, pedido en la prueba de juego: el doble del
+    # 32 % del 26-11, que a su vez rebajó el 110 % original) (era 80 % en 3 tics; cada lanzamiento tarda ahora ~1,6
     # veces más en volver, así que el daño por segundo queda en ~85 % del original). Clic izquierdo: guiado hacia la mira
     # (8°/tic), +15 % de alcance y −10 % de velocidad. Clic derecho: carga en 1 s hasta ×2 de alcance, ×2 de tiempo
     # clavada (2 s) y ×1,5 de daño. Barrena: ×2,5 de tiempo clavada a ×0,6 por tick (×1,5 en total). Mazazo: todo de un
     # golpe, −20 % de velocidad y +150 % de cooldown de retorno (deja su daño por segundo parecido al normal).
-    "sphere_throw": dict(passive=True, sword_damage=6, iron_fraction=.32, spin_seconds=1.0, pulse_seconds=.25, hit_stop_ticks=3,
+    "sphere_throw": dict(passive=True, sword_damage=6, iron_fraction=.65, spin_seconds=1.0, pulse_seconds=.25, hit_stop_ticks=3,
                          sphere_speed=1.3, sphere_range=16, aim_degrees=10, aimed_speed_change=-.10, aimed_range_change=.15,
                          full_charge_seconds=1.0, charge_range=1.5, charge_armor_ignore=.50, charge_guard_seconds=4, charge_slow=-.35, muscle_charge_seconds=2.0,
                          guard_break_armor=-.25, impact_knockback=.15,
@@ -150,11 +151,12 @@ ABILITIES = {
     "reverse_spin": dict(pull_blocks=4, stuck_window_seconds=1.5, cooldown_seconds=14),
     "spin_step": dict(dash_speed=1.1, dash_lift=.25, step_spin=.06, step_window_seconds=1.5, dash_lock_seconds=.5,
                       cooldown_seconds=12),
-    # Nivel Total 30 (ulti): secuencia automática de ~5,7 s. Daño (de la espada de hierro, con los bonus de daño de
+    # Nivel Total 30 (ulti): secuencia automática de ~5,7 s. 29-11-2026: pulsos del 24 %, golpe final del 180 % y
+    # propagación del 90 % (el doble que el 26-11; los números de abajo son los originales). Daño (de la espada de hierro, con los bonus de daño de
     # Rotación): 14 pulsos del 40 % y golpe final crítico del 300 % al objetivo (~8,6 espadas); la rotación se propaga
     # al 150 % a hasta 6 enemigos a 12 bloques.
-    "golden_rectangle": dict(target_range=24, freeze_radius=20, pulse_damage=.12, final_damage=.9, spread_targets=6,
-                             spread_radius=12, spread_damage=.45, cooldown_seconds=120),
+    "golden_rectangle": dict(target_range=24, freeze_radius=20, pulse_damage=.24, final_damage=1.8, spread_targets=6,
+                             spread_radius=12, spread_damage=.9, cooldown_seconds=120),
     # Escáner, nivel de subclase 5.
     "shared_weak_point": dict(passive=True, visible_range=32),
 }

@@ -28,6 +28,8 @@
 
 ### Changed
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
+- **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
+  Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).
 - **Epic Fight compatibility:** the mod is now compiled against Epic Fight 20.14.17, the latest stable release (was
   the 20.15.2 beta), and requires 20.14.17 or newer when Epic Fight is installed (was any 20.x). This keeps the
   integration from calling methods that only exist in beta builds.
@@ -54,6 +56,10 @@
   **Suicidal Berserker:** +15% damage (was +25%) and *Last Immortal Fury* lasts a fixed 5 s (was 7–17 s).
   **Breeze Master:** +30% speed without armor (was +40%). **Centaur** max speed 0.40/0.45/0.55/0.65 by rank (was
   0.40/0.50/0.60/0.75). **Colossus Titan:** *Grow* absorption 0.40/0.55/0.70/0.80 (was 0.50/0.70/0.85/1.00).
+
+### Fixed
+- **Centaur passengers:** the ridden Centaur now sees its riders (the game only told other players, so riders stayed
+  where they mounted until a teleport), and riders sit on the horse back instead of floating half a block above it.
 
 ### Added
 - **Balance rev. 2.22:** **Paladin** gains *Divine Smite* (every 4th melee hit deals +40% holy damage, ×2 against

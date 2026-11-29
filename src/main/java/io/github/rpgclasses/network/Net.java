@@ -140,6 +140,7 @@ public final class Net {
         id = io.github.rpgclasses.engineer.EngineerPackets.register(CHANNEL, id);
         // Subclases rehechas tras la prueba de juego (protocolo 26).
         id = io.github.rpgclasses.content.rogue.ShadowDouble.register(CHANNEL, id);
+        id = io.github.rpgclasses.content.barbarian.PlagueHost.register(CHANNEL, id);
     }
 
     public static void toPlayer(ServerPlayer player, Object message) {

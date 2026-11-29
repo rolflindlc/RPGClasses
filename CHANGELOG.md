@@ -55,6 +55,15 @@
     secondary with half its charges (it discharges when replaced). While both have charges: Steam (Fire + Water) blinds
     and burns, Magma (Fire + Stone) leaves a burning trail and strips 10% armor, Mud (Water + Stone) roots 1 s and slows
     nearby enemies. 8 max charges and they decay twice as fast. The stance damage reductions are gone.
+  - **Ranger — Grapple Arrow** (replaces Agile Scout; same id): new *Rope Arrow* (4 arrows + string → 4). Stuck in a
+    block it pulls you to it (up to 24 blocks, no fall damage for 3 s); in a small mob it drags the mob to you, in a big
+    one or a boss it pulls you. Drawing a bow in the air keeps you suspended up to 1.5 s once per jump and that shot
+    deals +25%. −15% draw speed on the ground. Keeps +5% speed and triple jump; wall climbing is gone.
+  - **Barbarian — Plague Host** (replaces Plague Corruptor; same id): a parasite with a Satiety bar (HUD): +20% per
+    kill, −1%/s. Sated (>60%): +2 reach, 10% lifesteal and the Plague spreads only then; starving (<20%): it bites you
+    (0.5/s) but you deal +15%. *Release the Parasite* (new key, 30 s): onto an ally (symbiosis: their hits steal 10%,
+    Hunger I, 20 s), an enemy (gnaws 1/s, Hunger II on players, glows for you; milk or your hit removes it, 15 s) or an
+    animal (nest: if it dies within 30 s, 3 larvae fight for you for 20 s). It comes back with what it ate.
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
   Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).

@@ -237,9 +237,12 @@ subs = {
           area_damage=1, radius=3, knockback_blocks=5)], []),
  "suicidal_berserker": ("barbarian","minecraft:netherite_axe",[attr([(MC+"attack_damage", to(.15,"multiply_base"))]),
      mech("last_immortal_fury", min_seconds=5, max_seconds=5, cooldown_seconds=300, weakness_seconds=10)], []),
+ # Huésped de la Plaga (id plague_corruptor; adenda de subclases del 29-11-2026): parásito con Saciedad y tecla propia.
  "plague_corruptor": ("barbarian","minecraft:rotten_flesh",[
      mech("resistant_blood", effects=["minecraft:hunger","minecraft:poison","minecraft:wither"], duration_reduction={"to":1.0}),
-     mech("afflicting_strike", damage_per_second=2, duration_seconds=6, boss_factor=.5, contagion_radius=5)], []),
+     mech("afflicting_strike", damage_per_second=2, duration_seconds=6, boss_factor=.5, contagion_radius=5),
+     mech("plague_host", kill_satiety=.20, decay_per_second=.01, sated_threshold=.6, hungry_threshold=.2, sated_reach=2,
+          sated_lifesteal=.10, hungry_damage=.5, hungry_bonus=.15)], [ms(1,"release_parasite",True)]),
  # Cambiarrostros (sustituye al Caminante de Sombras): Catalejo de Espía y Disfraz.
  "face_changer": ("rogue","minecraft:spyglass",[], [ms(1,"spy_glass",True), ms(1,"disguise",True)]),
  # Ilusionista (adenda de subclases del 29-11-2026): el Señuelo pasa a ser el Doble de Sombras.
@@ -256,9 +259,11 @@ subs = {
  "beast_master": ("ranger","minecraft:bone",[
      mech("wild_bond", health=.30, damage=.30, speed=.25, max_pets=8),
      mech("beast_safeguard", cooldown_seconds=300, idle_seconds=60, invulnerable_seconds=5)], []),
- "agile_scout": ("ranger","minecraft:feather",[
-     attr([(MC+"movement_speed", to(.05,"multiply_base"))])],
-     [ms(1,"triple_jump",True,"double_jump"), ms(1,"wall_climb",True)]),
+ # Flecha Garfio (id agile_scout; adenda de subclases del 29-11-2026): flechas de cuerda y disparo suspendido.
+ "agile_scout": ("ranger","minecraft:tripwire_hook",[
+     attr([(MC+"movement_speed", to(.05,"multiply_base"))]),
+     mech("grapple_arrow", range=24, max_pull=2.0, big_volume=2.5, suspend_seconds=1.5, air_shot_bonus=.25, ground_draw_penalty=-.15)],
+     [ms(1,"triple_jump",True,"double_jump")]),
  "sniper": ("ranger","minecraft:spyglass",[
      attr([(R("projectile_velocity"), to(2.0)), (R("bow_damage"), to(.45))]),
      attr([(R("draw_speed"), to(-1.0,"multiply_total"))])],
@@ -381,9 +386,9 @@ names = {
            spin.CLASS_ID: spin.CLASS_NAME, druid.CLASS_ID: druid.CLASS_NAME, engineer.CLASS_ID: engineer.CLASS_NAME},
  "subclass": {"chronomancer":"Cronomante","elementalist":"Elementalista","battle_mage":"Mago de Batalla",
    "blessed_guardian":"Égida Proyectada","unyielding_bastion":"Tierra Consagrada","charging_juggernaut":"Juggernaut de Carga",
-   "indestructible":"Indestructible","suicidal_berserker":"Berserker Suicida","plague_corruptor":"Corruptor de Plagas",
+   "indestructible":"Indestructible","suicidal_berserker":"Berserker Suicida","plague_corruptor":"Huésped de la Plaga",
    "face_changer":"Cambiarrostros","shadow_illusionist":"Ilusionista de Sombras","arcane_blade":"Hoja Arcana",
-   "beast_master":"Maestro de Bestias","agile_scout":"Explorador Ágil","sniper":"Francotirador",
+   "beast_master":"Maestro de Bestias","agile_scout":"Flecha Garfio","sniper":"Francotirador",
    "breeze_master":"Danza Aérea","heavy_palm":"Palma Pesada","triworld_guardian":"Fusión Elemental"},
 }
 branch_names = {"mage":{"power":"Poder","reserve":"Reserva","cadence":"Cadencia"},
@@ -567,6 +572,14 @@ for key in druid_lang: assert key not in lang, key
 lang.update(druid_lang)
 # Ingeniero: tags de armas y munición, tipos de daño, alambre de espino y textos de interfaz.
 engineer_lang = engineer.build(dump, out)
+# Flecha Garfio (adenda de subclases del 29-11-2026): flecha de cuerda (modelo, receta y etiqueta de flechas).
+dump(os.path.join(out, "assets", NS, "models", "item", "rope_arrow.json"),
+     {"parent": "minecraft:item/generated", "textures": {"layer0": f"{NS}:item/rope_arrow"}})
+dump(os.path.join(out, "data", NS, "recipes", "rope_arrow.json"),
+     {"type": "minecraft:crafting_shapeless", "category": "equipment",
+      "ingredients": [{"item": "minecraft:arrow"}] * 4 + [{"item": "minecraft:string"}],
+      "result": {"item": f"{NS}:rope_arrow", "count": 4}})
+dump(os.path.join(out, "data", "minecraft", "tags", "items", "arrows.json"), {"replace": False, "values": [f"{NS}:rope_arrow"]})
 for key in engineer_lang: assert key not in lang, key
 lang.update(engineer_lang)
 # Dificultad por zona: tag de mobs que nunca la reciben.

@@ -47,7 +47,8 @@ import java.util.UUID;
  * <ul>
  *   <li>Indestructible — Apuesta con la Muerte ({@code death_gamble}): moneda; 75 % la primera vez y luego 50 %; se restablece al morir.</li>
  *   <li>Berserker Suicida — Última Furia Inmortal ({@code last_immortal_fury}): 7–17 s inmortal para matar al agresor.</li>
- *   <li>Corruptor de Plagas — Sangre Resistente (en EffectRules) y Golpe Aflictivo ({@code afflicting_strike}): Plaga con contagio.</li>
+ *   <li>Huésped de la Plaga (id {@code plague_corruptor}) — Sangre Resistente (en EffectRules), Golpe Aflictivo
+ *       ({@code afflicting_strike}, solo saciado) y el parásito ({@code content.barbarian.PlagueHost}).</li>
  * </ul>
  * La supervivencia va en LivingDamageEvent (después de armadura y absorción), antes de que vanilla mire el Tótem.
  */
@@ -189,6 +190,9 @@ public final class BarbarianSubclasses {
     public static void onMeleeHit(ServerPlayer attacker, LivingEntity target) {
         ActiveMechanic m = MechanicService.find(attacker, AFFLICTING_STRIKE);
         if (m == null) return;
+        // Huésped de la Plaga: solo contagia con el parásito dentro y saciado.
+        if (MechanicService.has(attacker, io.github.rpgclasses.content.barbarian.PlagueHost.MECH)
+                && !io.github.rpgclasses.content.barbarian.PlagueHost.sated(attacker)) return;
         if (!target.isAlive() || target.hasEffect(ModEffects.PLAGUE.get())) {
             io.github.rpgclasses.server.DebugLog.event(attacker, "Plaga", "no se aplica a {}: {}", io.github.rpgclasses.server.DebugLog.describe(target),
                     target.isAlive() ? "ya tiene Plaga" : "ha muerto con el golpe");

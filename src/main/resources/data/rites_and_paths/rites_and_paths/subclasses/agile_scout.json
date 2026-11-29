@@ -2,7 +2,7 @@
   "schema_version": 1,
   "class": "rites_and_paths:ranger",
   "display": {
-    "icon": "minecraft:feather"
+    "icon": "minecraft:tripwire_hook"
   },
   "effects": [
     {
@@ -14,6 +14,16 @@
           "operation": "multiply_base"
         }
       ]
+    },
+    {
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:grapple_arrow",
+      "range": 24,
+      "max_pull": 2.0,
+      "big_volume": 2.5,
+      "suspend_seconds": 1.5,
+      "air_shot_bonus": 0.25,
+      "ground_draw_penalty": -0.15
     }
   ],
   "milestones": [
@@ -21,10 +31,6 @@
       "subclass_level": 1,
       "grants": "rites_and_paths:triple_jump",
       "upgrades": "rites_and_paths:double_jump"
-    },
-    {
-      "subclass_level": 1,
-      "grants": "rites_and_paths:wall_climb"
     }
   ]
 }

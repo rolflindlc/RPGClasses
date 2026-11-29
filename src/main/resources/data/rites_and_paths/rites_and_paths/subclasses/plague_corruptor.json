@@ -24,7 +24,24 @@
       "duration_seconds": 6,
       "boss_factor": 0.5,
       "contagion_radius": 5
+    },
+    {
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:plague_host",
+      "kill_satiety": 0.2,
+      "decay_per_second": 0.01,
+      "sated_threshold": 0.6,
+      "hungry_threshold": 0.2,
+      "sated_reach": 2,
+      "sated_lifesteal": 0.1,
+      "hungry_damage": 0.5,
+      "hungry_bonus": 0.15
     }
   ],
-  "milestones": []
+  "milestones": [
+    {
+      "subclass_level": 1,
+      "grants": "rites_and_paths:release_parasite"
+    }
+  ]
 }

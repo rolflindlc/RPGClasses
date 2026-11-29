@@ -131,6 +131,8 @@ public final class ClientSetup {
         io.github.rpgclasses.client.engineer.EngineerClient.register(modBus);
         // Ilusionista de Sombras: agachado + golpe cambia el sitio con tu Doble de Sombras.
         io.github.rpgclasses.client.rogue.ShadowDoubleClient.register();
+        // Huésped de la Plaga (barra de Saciedad), flecha de cuerda y larvas.
+        io.github.rpgclasses.client.barbarian.PlagueHostClient.register(modBus);
         modBus.addListener((EntityRenderersEvent.RegisterRenderers event) -> {
             event.registerEntityRenderer(ModEntities.DECOY.get(), DecoyRenderer::new);
             event.registerEntityRenderer(ModEntities.SWARM_SLIME.get(), SwarmSlimeRenderer::new);

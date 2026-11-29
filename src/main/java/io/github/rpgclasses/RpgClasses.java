@@ -137,6 +137,9 @@ public class RpgClasses {
         MinecraftForge.EVENT_BUS.register(new PaladinSubclasses());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ConsecratedGround());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ProjectedAegis());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.ranger.GrappleArrow());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.barbarian.PlagueHost());
+        io.github.rpgclasses.content.barbarian.PlagueHost.register();
         MinecraftForge.EVENT_BUS.register(new BannerAura());
         MinecraftForge.EVENT_BUS.register(new RangerPerks());
         MinecraftForge.EVENT_BUS.register(new RangerSubclasses());
@@ -180,6 +183,8 @@ public class RpgClasses {
         io.github.rpgclasses.druid.Druid.register(modBus);
         // Ingeniero (adenda del Ingeniero): recarga activa, ramas, activas, Artificiero (torretas, minas, trincheras).
         io.github.rpgclasses.engineer.Engineer.register(modBus);
+        // Objetos y entidades de las subclases rehechas tras la prueba de juego (flecha de cuerda, larvas).
+        io.github.rpgclasses.registry.ReworkRegistry.register(modBus);
     }
 
     private void commonSetup(FMLCommonSetupEvent event) {

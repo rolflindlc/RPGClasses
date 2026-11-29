@@ -17,6 +17,7 @@ public abstract class HealerGlowMixin {
     @Inject(method = "shouldEntityAppearGlowing", at = @At("HEAD"), cancellable = true, require = 0)
     private void rites_and_paths$healerGlow(Entity entity, CallbackInfoReturnable<Boolean> cir) {
         if (ClericClient.glows(entity) || io.github.rpgclasses.client.druid.DruidClient.glows(entity)
-                || io.github.rpgclasses.client.engineer.EngineerClient.glows(entity)) cir.setReturnValue(true);
+                || io.github.rpgclasses.client.engineer.EngineerClient.glows(entity)
+                || io.github.rpgclasses.client.barbarian.PlagueHostClient.glows(entity)) cir.setReturnValue(true);
     }
 }

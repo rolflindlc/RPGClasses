@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "cooldown_seconds": 30,
+  "range": 8,
+  "symbiosis_seconds": 20,
+  "gnaw_seconds": 15,
+  "nest_seconds": 30,
+  "gnaw_damage": 1,
+  "boss_factor": 0.5,
+  "gnaw_satiety": 0.02,
+  "symbiosis_lifesteal": 0.1,
+  "symbiosis_satiety": 0.02,
+  "larvae": 3,
+  "larva_seconds": 20,
+  "nest_satiety": 0.2
+}

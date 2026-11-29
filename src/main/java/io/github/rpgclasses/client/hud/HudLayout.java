@@ -159,6 +159,7 @@ public final class HudLayout {
             case "engineer_reload" -> new Box(w / 2 - 51, h / 2 + 12, 102, 20);
             case "engineer_ammo" -> new Box(w / 2 + 96, h - 42, 90, 40);
             case "artificer_charges" -> new Box(w / 2 - 141, h - 21, 45, 18);
+            case "plague_host" -> new Box(w / 2 - 158, h - 40, 62, 16);
             default -> new Box(w / 2 - 20, h / 2 - 5, 40, 10);
         };
     }

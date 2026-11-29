@@ -27,6 +27,7 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Epic Fight compatibility:** the mod is now compiled against Epic Fight 20.14.17, the latest stable release (was
   the 20.15.2 beta), and requires 20.14.17 or newer when Epic Fight is installed (was any 20.x). This keeps the
   integration from calling methods that only exist in beta builds.

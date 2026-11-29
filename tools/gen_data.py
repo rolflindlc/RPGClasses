@@ -61,7 +61,7 @@ classes = {
    branches=[("shadow",[attr([(R("mob_detection"), to(-.5)), (R("backstab_crit_damage"), to(1.0))])]),
              ("edge",[attr([(MC+"attack_speed", to(.25,"multiply_base")), (R("crit_damage"), to(.75))])]),
              ("wind",[attr([(MC+"movement_speed", to(.35,"multiply_base"))])])],
-   milestones=[ms(5,"stealth")],
+   milestones=[ms(0,"stealth")],
    subs=["face_changer","shadow_illusionist","arcane_blade"]),
  "ranger": dict(icon="minecraft:bow", roles=["distancia","daño"], kit="ranger", crit=0.0,
    walls=dict(magic=.4, heavy=.45, light=.35, shield=.30),

@@ -162,6 +162,10 @@
   0.40/0.50/0.60/0.75). **Colossus Titan:** *Grow* absorption 0.40/0.55/0.70/0.80 (was 0.50/0.70/0.85/1.00).
 
 ### Fixed
+- **NTGL 3.1.2 compatibility:** the Engineer's gun mechanics (ballistics for turrets) were switched off because NTGL moved
+  projectile speed, life and damage falloff from `AmmoConfig` to `ProjectileConfig`; the bridge now reads them there.
+- **Music school models:** added the `scroll_music` and `affinity_ring_music` item models and textures that Iron's
+  Spellbooks looks up for every school, which removes two missing-model warnings at startup.
 - **Centaur passengers:** the ridden Centaur now sees its riders (the game only told other players, so riders stayed
   where they mounted until a teleport), and riders sit on the horse back instead of floating half a block above it.
 

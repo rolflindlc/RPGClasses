@@ -109,167 +109,163 @@
 108 Mago da battaglia
 109 I tuoi animali legati sono più forti, più veloci e più resistenti, ed evitano la morte tornando al tuo punto di rinascita, dove perdono gli effetti delle pozioni non permanenti, si spengono se stanno bruciando e sono invulnerabili per 5 s. I legami si creano e si sciolgono solo con il Libro dei legami.
 110 Domatore
-111 Il più veloce e quello che salta più in alto, con uno scatto in aria.
-112 Maestro della brezza
-113 Colosso della carica
-114 I tuoi incantesimi accumulano cariche sui nemici; quando sono piene, detonano secondo la scuola: il fuoco esplode, il ghiaccio congela, il fulmine rimbalza ad archi, il sangue ruba vita, l'ender teletrasporta, l'evocazione fa sorgere zanne, la natura immobilizza e avvelena, il sovrannaturale lascia il Marchio del Vuoto (accumula il danno che subisce e poi implode) e l'acqua (con T.O Magic 'n Extras) lancia un'onda che respinge e bagna.
-115 Elementalista
-116 Colpi che respingono e hanno più portata. Da accovacciato carichi il palmo (più danno e contraccolpo; a carica piena rompe la guardia). Se il nemico scagliato colpisce un blocco o un altro nemico, subisce danno extra ed è stordito e neutralizzato.
-117 Palmo pesante
-118 Più salute e la Scommessa con la morte: su un colpo mortale viene lanciata una moneta; se esce l'ankh sopravvivi (75% la prima volta, poi 50%).
-119 Indistruttibile
-120 Immune a fame, veleno e wither. I tuoi colpi diffondono la Peste, che infligge danno nel tempo anche ai non morti.
-121 Corruttore della peste
-122 Illusionista delle ombre
-123 Frecce velocissime e molto più danno per tiro, al prezzo di tendere l'arco più lentamente. Ti mimetizzi accovacciato e immobile, e marchi la preda con il cannocchiale per un tiro devastante.
-124 Cecchino
-125 Più danno, e quando subisci un colpo mortale diventi immortale per alcuni secondi: se uccidi l'aggressore, vivi.
-126 Berserker suicida
-127 Ogni postura ti protegge da un tipo di danno e aggiunge il suo effetto: fuoco, acqua o pietra.
-128 Guardiano dei tre mondi
-129 Vedi al buio sottoterra e sei immune all'Oscurità. Il Senso della pietra (tasto razziale 1, Rango 1) evidenzia minerali e lava vicini.
-130 delle Profondità
-131 Il tuo TNT non ti ferisce ed esplode con un raggio maggiore del 25%. Dal Rango 1, rompere un minerale rompe anche quelli collegati (non da accovacciato). Al Rango 3, da accovacciato scavi la pietra in un tunnel 3×3 (consuma più fame).
-132 Demolitore
-133 Ciò che fabbrichi o ripari dura di più (+20%, +40% al Rango 2). Dal Rango 1 l'incudine ti costa metà dei livelli. Al Rango 3 ciò che fabbrichi esce con Integrità +1 (massimo III).
-134 Fabbro
-135 Il tavolo degli incantesimi conta come se il suo livello fosse più alto e incantare (al tavolo o all'incudine) ti costa meno esperienza. Al Rango 3, fondi all'incudine due incantesimi identici di livello massimo per superare quel massimo di 1.
-136 Arcano
-137 Vedi in qualsiasi oscurità. Nube di fumo (tasto razziale 1, Rango 1): tu e i tuoi alleati al suo interno siete invisibili e i mob all'esterno ti perdono di vista. Non viene rivelata dalla vicinanza.
-138 Oscuro
-139 I tuoi raccolti rendono di più; con i ranghi il cibo vegetale sazia di più e puoi far crescere le colture a mani nude.
-140 Silvano
-141 Dita agili: colpendo in mischia puoi rubare un oggetto dal bottino di un mob (senza ucciderlo) o dall'inventario di un giocatore (mai dalla barra rapida né dal kit).
-142 Borsaiolo
-143 Tagliola (tasto razziale 1): piazzi una trappola che non scade mai, visibile solo a te; il primo nemico che ci passa sopra subisce danno ed è immobilizzato.
-144 Trappolatore
-145 Fai clic destro sul tuo lupo a mani nude per cavalcarlo (accovacciato: farlo sedere, come al solito). Con i ranghi: i tuoi lupi hanno più salute, il lupo cavalcato morde ciò che colpisci e rigenera mentre lo cavalchi.
-146 Cavalcalupi
-147 Perdi meno XP quando reimposti la classe o la sottoclasse: la perdita è ridotta della percentuale del tuo Rango.
-148 Autodidatta
-149 Scegli un secondo muro, che riceve metà della riduzione.
-150 Tuttofare
-151 La riduzione del muro che hai scelto è maggiore del 50% (fino a −75% al Rango 3).
-152 Specialista
-153 Piglin, brute e hoglin sono neutrali nei tuoi confronti finché non li attacchi. Con i ranghi: immune al Wither, baratto migliore con i piglin e Bussola infernale (tasto razziale 1, Rango 3).
-154 Nativo
-155 Il tuo Colpo di fuoco razziale trapassa i nemici. Con i ranghi, la tua Bomba di magma razziale lascia una pozza di fiamme e, al Rango 3, lava che rallenta. Richiede Iron's Spells.
-156 Piromane
-157 Cammini sulla lava. Con i ranghi, le fornaci vicine lavorano più in fretta, i minerali che estrai escono già fusi e fondi all'istante ciò che tieni in mano (tasto razziale 1, Rango 3).
-158 Fonditore
-159 Mangi carne e pesce crudi senza effetti negativi e saziano come se fossero cotti. Con i ranghi, uccidere ti sazia e concede effetti di combattimento.
-160 Divoratore
-161 Pelle spessa: ogni colpo che subisci infligge un valore fisso di danno in meno, senza minimo.
-162 Pelle di pietra
-163 Voce del signore della guerra (tasto razziale 1): rimuove gli effetti di controllo da te e dagli alleati vicini.
-164 Signore della guerra
-165 Annegati e guardiani sono neutrali nei tuoi confronti finché non li attacchi. Con i ranghi: immunità sott'acqua, mimetismo e scorta di guardiani.
-166 Abissale
-167 I pesci abboccano prima e quando peschi hai la Fortuna del mare razziale; con i ranghi, pescate extra, più tesori e più esperienza.
-168 Pescatore
-169 Gli incantesimi d'acqua razziali sono sempre nella ruota di Iron's: Idrogetto; Straripamento (livello 3) al Rango 1; Getto al Rango 2 e Presa della marea al Rango 3. Costano mana e subiscono il muro di Magia della tua classe. Richiede T.O Magic 'n Extras.
-170 Plasmatore
-171 Gli scheletri sono neutrali nei tuoi confronti finché non li attacchi e subisci meno danno dai proiettili. Al Rango 3 la tua rigenerazione viene interrotta per meno tempo.
-172 Scheletro
-173 Non subisci danno da caduta e cadi lentamente (accovacciarsi lo impedisce). Forma eterea (tasto razziale 1, Rango 1): per alcuni secondi non puoi né subire danno né attaccare; non protegge dal sole.
-174 Spettro
-175 Sete: uccidere ti cura e, con i ranghi, rubi vita dal danno che infliggi (con un limite al secondo).
-176 Vampiro
-177 Forgia nanica: +%s%% di integrità
-178 Abilità
-179 Discipline affini (senza penalità): %s
-180 Segna alleato
-181  · ti considera suo alleato
-182 Alleati
-183 Alleati: %s · pagina %s/%s
-184 Non ci sono altri giocatori online.
-185 Il tuo supporto raggiunge solo i tuoi alleati e i tuoi attacchi non li colpiscono. Tutti gli altri contano come nemici.
-186  · offline
-187 Rimuovi alleato
-188 Alleato
-189 Nemico
-190 Alleati
-191 Indossare qualsiasi pezzo di armatura disattiva le tue passive «senza armatura», tranne l'equipaggiamento della tua classe (finimenti da Barbaro o vesti da Monaco).
-192 Legato (%s/%s)
-193 Spezza
-194 Destinazione alla morte
-195 Punto di rinascita
-196 Legame
-197 Vicini, non legati
-198 Non hai animali non legati entro %s blocchi.
-199 Non hai ancora animali legati.
-200 Punto %s: vuoto
-201 Punto %s: %s, %s, %s (%s)
-202 Salva qui
-203 Salute %s/%s · Danno %s · Vel. %s
-204 Libro dei legami
-205 Non caricato: avvicinati per vederlo o liberarlo
-206 Usa
-207 Bloccato: usi già 3 rami. Si sblocca quando reimposti la classe.
-208 Rami (10 punti ciascuno; ogni punto potenzia tutte le sue passive). Puoi usarne 3 su 5: quando investi punti in tre, gli altri due restano bloccati finché non reimposti la classe.
-209 Scegli %s
-210 Chiudi
-211 Scegliere il perk %s?
-212 È gratuito, ma non potrai cambiarlo finché non reimposti la classe.
-213 Scegliere %s?
-214 Puoi avere una sola sottoclasse alla volta. Puoi reimpostarla, ma ogni reimpostazione fa perdere parte dell'XP speso.
-215 Puoi avere una sola classe. Potrai reimpostarla in seguito, ma ogni reimpostazione fa perdere parte dell'XP speso.
-216 Scegliere %s?
-217 (solo senza armatura)
-218 Critico: %s di probabilità, ×%s di danno più i bonus dei rami
-219 %s: %s
-220 Nessun valore numerico.
-221 %s: %s per punto, %s a 10
-222 (perk, valore fisso)
-223 %s: da %s (livello 1) a %s (livello 10)
-224 Passive (livelli di sottoclasse da 1 a 10)
-225 %s per livello: %s
-226 Costo in XP
-227 Livello n: %s XP. Totale: %s fino al livello 30 e %s per i 10 livelli di sottoclasse.
-228 La tua sottoclasse
-229 Equipaggiamento iniziale con durabilità infinita.
-230 Devi scegliere una classe per iniziare a giocare.
-231 Nessun equipaggiamento iniziale.
-232 nessun tasto
-233 Scegli un perk:
-234 %s: %s
-235 Perk a ramo completo (ne scegli uno, gratis, finché non reimposti la classe):
-236 Livello totale %s/40  |  XP: %s  |  %s
-237 Razza
-238 Tratti della sottorazza. R0–R3 = valore a ogni Rango (i Ranghi 1–3 si ottengono con i riti).
-239 Razza e sottorazza sono PERMANENTI. Non possono essere cambiate né reimpostate, nemmeno reimpostando la classe.
-240  (dal Rango %s)
-241 La tua razza · Rango %s
-242 Sottorazza
-243 La tua razza. Sottorazza: %s. Rango %s.
-244 Razza e sottorazza sono permanenti: non possono essere cambiate.
-245 Scegli la tua razza e sottorazza
-246 Razze
-247 Umano: scegli il tuo muro
-248 Tratti della razza (Rango 0)
-249 Non ancora disponibile: i suoi tratti sono in sviluppo.
-250 %s: −%s%% → −%s (a 30 punti)
-251 Adattabile riduce la penalità del muro che scegli. Si sceglie quando scegli la classe e cambia solo se la reimposti.
-252 Tuttofare: scegli un secondo muro, che riceve metà della riduzione.
-253 Reimposta classe
-254 Reimposta sottoclasse
-255 Perderai il %s dell'XP speso per ciò che reimposti; il resto viene rimborsato. Non è possibile in combattimento.
-256 Ruolo: %s
-257 livello %s (limite attuale %s, massimo 10)
-258 La sottoclasse si sblocca a %s punti di classe base (ne hai %s).
-259 La sottoclasse si sblocca a 15 punti di classe base. Ha 10 livelli.
-260 Scegli la tua sottoclasse:
-261 Rami e abilità
-262 Dati esatti
-263 Albero
-264 Sottoclassi
-265 Riepilogo
-266 Classi
-267 Scegli la tua classe
-268 Tratto della classe base (completo dalla scelta della classe)
-269 Livello di sottoclasse %s
-270 Livello totale %s
-271 Potenzia %s: resta inattivo finché non lo possiedi.
-272 %s: -%s al massimo
-273 Muri delle discipline
-274 Il muro cresce con i tuoi punti di classe base e raggiunge il massimo a 30. Con %s punti avresti %s.
+111 Colosso della carica
+112 I tuoi incantesimi accumulano cariche sui nemici; quando sono piene, detonano secondo la scuola: il fuoco esplode, il ghiaccio congela, il fulmine rimbalza ad archi, il sangue ruba vita, l'ender teletrasporta, l'evocazione fa sorgere zanne, la natura immobilizza e avvelena, il sovrannaturale lascia il Marchio del Vuoto (accumula il danno che subisce e poi implode) e l'acqua (con T.O Magic 'n Extras) lancia un'onda che respinge e bagna.
+113 Elementalista
+114 Colpi che respingono e hanno più portata. Da accovacciato carichi il palmo (più danno e contraccolpo; a carica piena rompe la guardia). Se il nemico scagliato colpisce un blocco o un altro nemico, subisce danno extra ed è stordito e neutralizzato.
+115 Palmo pesante
+116 Più salute e la Scommessa con la morte: su un colpo mortale viene lanciata una moneta; se esce l'ankh sopravvivi (75% la prima volta, poi 50%).
+117 Indistruttibile
+118 Immune a fame, veleno e wither. I tuoi colpi diffondono la Peste, che infligge danno nel tempo anche ai non morti.
+119 Corruttore della peste
+120 Illusionista delle ombre
+121 Frecce velocissime e molto più danno per tiro, al prezzo di tendere l'arco più lentamente. Ti mimetizzi accovacciato e immobile, e marchi la preda con il cannocchiale per un tiro devastante.
+122 Cecchino
+123 Più danno, e quando subisci un colpo mortale diventi immortale per alcuni secondi: se uccidi l'aggressore, vivi.
+124 Berserker suicida
+125 Vedi al buio sottoterra e sei immune all'Oscurità. Il Senso della pietra (tasto razziale 1, Rango 1) evidenzia minerali e lava vicini.
+126 delle Profondità
+127 Il tuo TNT non ti ferisce ed esplode con un raggio maggiore del 25%. Dal Rango 1, rompere un minerale rompe anche quelli collegati (non da accovacciato). Al Rango 3, da accovacciato scavi la pietra in un tunnel 3×3 (consuma più fame).
+128 Demolitore
+129 Ciò che fabbrichi o ripari dura di più (+20%, +40% al Rango 2). Dal Rango 1 l'incudine ti costa metà dei livelli. Al Rango 3 ciò che fabbrichi esce con Integrità +1 (massimo III).
+130 Fabbro
+131 Il tavolo degli incantesimi conta come se il suo livello fosse più alto e incantare (al tavolo o all'incudine) ti costa meno esperienza. Al Rango 3, fondi all'incudine due incantesimi identici di livello massimo per superare quel massimo di 1.
+132 Arcano
+133 Vedi in qualsiasi oscurità. Nube di fumo (tasto razziale 1, Rango 1): tu e i tuoi alleati al suo interno siete invisibili e i mob all'esterno ti perdono di vista. Non viene rivelata dalla vicinanza.
+134 Oscuro
+135 I tuoi raccolti rendono di più; con i ranghi il cibo vegetale sazia di più e puoi far crescere le colture a mani nude.
+136 Silvano
+137 Dita agili: colpendo in mischia puoi rubare un oggetto dal bottino di un mob (senza ucciderlo) o dall'inventario di un giocatore (mai dalla barra rapida né dal kit).
+138 Borsaiolo
+139 Tagliola (tasto razziale 1): piazzi una trappola che non scade mai, visibile solo a te; il primo nemico che ci passa sopra subisce danno ed è immobilizzato.
+140 Trappolatore
+141 Fai clic destro sul tuo lupo a mani nude per cavalcarlo (accovacciato: farlo sedere, come al solito). Con i ranghi: i tuoi lupi hanno più salute, il lupo cavalcato morde ciò che colpisci e rigenera mentre lo cavalchi.
+142 Cavalcalupi
+143 Perdi meno XP quando reimposti la classe o la sottoclasse: la perdita è ridotta della percentuale del tuo Rango.
+144 Autodidatta
+145 Scegli un secondo muro, che riceve metà della riduzione.
+146 Tuttofare
+147 La riduzione del muro che hai scelto è maggiore del 50% (fino a −75% al Rango 3).
+148 Specialista
+149 Piglin, brute e hoglin sono neutrali nei tuoi confronti finché non li attacchi. Con i ranghi: immune al Wither, baratto migliore con i piglin e Bussola infernale (tasto razziale 1, Rango 3).
+150 Nativo
+151 Il tuo Colpo di fuoco razziale trapassa i nemici. Con i ranghi, la tua Bomba di magma razziale lascia una pozza di fiamme e, al Rango 3, lava che rallenta. Richiede Iron's Spells.
+152 Piromane
+153 Cammini sulla lava. Con i ranghi, le fornaci vicine lavorano più in fretta, i minerali che estrai escono già fusi e fondi all'istante ciò che tieni in mano (tasto razziale 1, Rango 3).
+154 Fonditore
+155 Mangi carne e pesce crudi senza effetti negativi e saziano come se fossero cotti. Con i ranghi, uccidere ti sazia e concede effetti di combattimento.
+156 Divoratore
+157 Pelle spessa: ogni colpo che subisci infligge un valore fisso di danno in meno, senza minimo.
+158 Pelle di pietra
+159 Voce del signore della guerra (tasto razziale 1): rimuove gli effetti di controllo da te e dagli alleati vicini.
+160 Signore della guerra
+161 Annegati e guardiani sono neutrali nei tuoi confronti finché non li attacchi. Con i ranghi: immunità sott'acqua, mimetismo e scorta di guardiani.
+162 Abissale
+163 I pesci abboccano prima e quando peschi hai la Fortuna del mare razziale; con i ranghi, pescate extra, più tesori e più esperienza.
+164 Pescatore
+165 Gli incantesimi d'acqua razziali sono sempre nella ruota di Iron's: Idrogetto; Straripamento (livello 3) al Rango 1; Getto al Rango 2 e Presa della marea al Rango 3. Costano mana e subiscono il muro di Magia della tua classe. Richiede T.O Magic 'n Extras.
+166 Plasmatore
+167 Gli scheletri sono neutrali nei tuoi confronti finché non li attacchi e subisci meno danno dai proiettili. Al Rango 3 la tua rigenerazione viene interrotta per meno tempo.
+168 Scheletro
+169 Non subisci danno da caduta e cadi lentamente (accovacciarsi lo impedisce). Forma eterea (tasto razziale 1, Rango 1): per alcuni secondi non puoi né subire danno né attaccare; non protegge dal sole.
+170 Spettro
+171 Sete: uccidere ti cura e, con i ranghi, rubi vita dal danno che infliggi (con un limite al secondo).
+172 Vampiro
+173 Forgia nanica: +%s%% di integrità
+174 Abilità
+175 Discipline affini (senza penalità): %s
+176 Segna alleato
+177  · ti considera suo alleato
+178 Alleati
+179 Alleati: %s · pagina %s/%s
+180 Non ci sono altri giocatori online.
+181 Il tuo supporto raggiunge solo i tuoi alleati e i tuoi attacchi non li colpiscono. Tutti gli altri contano come nemici.
+182  · offline
+183 Rimuovi alleato
+184 Alleato
+185 Nemico
+186 Alleati
+187 Indossare qualsiasi pezzo di armatura disattiva le tue passive «senza armatura», tranne l'equipaggiamento della tua classe (finimenti da Barbaro o vesti da Monaco).
+188 Legato (%s/%s)
+189 Spezza
+190 Destinazione alla morte
+191 Punto di rinascita
+192 Legame
+193 Vicini, non legati
+194 Non hai animali non legati entro %s blocchi.
+195 Non hai ancora animali legati.
+196 Punto %s: vuoto
+197 Punto %s: %s, %s, %s (%s)
+198 Salva qui
+199 Salute %s/%s · Danno %s · Vel. %s
+200 Libro dei legami
+201 Non caricato: avvicinati per vederlo o liberarlo
+202 Usa
+203 Bloccato: usi già 3 rami. Si sblocca quando reimposti la classe.
+204 Rami (10 punti ciascuno; ogni punto potenzia tutte le sue passive). Puoi usarne 3 su 5: quando investi punti in tre, gli altri due restano bloccati finché non reimposti la classe.
+205 Scegli %s
+206 Chiudi
+207 Scegliere il perk %s?
+208 È gratuito, ma non potrai cambiarlo finché non reimposti la classe.
+209 Scegliere %s?
+210 Puoi avere una sola sottoclasse alla volta. Puoi reimpostarla, ma ogni reimpostazione fa perdere parte dell'XP speso.
+211 Puoi avere una sola classe. Potrai reimpostarla in seguito, ma ogni reimpostazione fa perdere parte dell'XP speso.
+212 Scegliere %s?
+213 (solo senza armatura)
+214 Critico: %s di probabilità, ×%s di danno più i bonus dei rami
+215 %s: %s
+216 Nessun valore numerico.
+217 %s: %s per punto, %s a 10
+218 (perk, valore fisso)
+219 %s: da %s (livello 1) a %s (livello 10)
+220 Passive (livelli di sottoclasse da 1 a 10)
+221 %s per livello: %s
+222 Costo in XP
+223 Livello n: %s XP. Totale: %s fino al livello 30 e %s per i 10 livelli di sottoclasse.
+224 La tua sottoclasse
+225 Equipaggiamento iniziale con durabilità infinita.
+226 Devi scegliere una classe per iniziare a giocare.
+227 Nessun equipaggiamento iniziale.
+228 nessun tasto
+229 Scegli un perk:
+230 %s: %s
+231 Perk a ramo completo (ne scegli uno, gratis, finché non reimposti la classe):
+232 Livello totale %s/40  |  XP: %s  |  %s
+233 Razza
+234 Tratti della sottorazza. R0–R3 = valore a ogni Rango (i Ranghi 1–3 si ottengono con i riti).
+235 Razza e sottorazza sono PERMANENTI. Non possono essere cambiate né reimpostate, nemmeno reimpostando la classe.
+236  (dal Rango %s)
+237 La tua razza · Rango %s
+238 Sottorazza
+239 La tua razza. Sottorazza: %s. Rango %s.
+240 Razza e sottorazza sono permanenti: non possono essere cambiate.
+241 Scegli la tua razza e sottorazza
+242 Razze
+243 Umano: scegli il tuo muro
+244 Tratti della razza (Rango 0)
+245 Non ancora disponibile: i suoi tratti sono in sviluppo.
+246 %s: −%s%% → −%s (a 30 punti)
+247 Adattabile riduce la penalità del muro che scegli. Si sceglie quando scegli la classe e cambia solo se la reimposti.
+248 Tuttofare: scegli un secondo muro, che riceve metà della riduzione.
+249 Reimposta classe
+250 Reimposta sottoclasse
+251 Perderai il %s dell'XP speso per ciò che reimposti; il resto viene rimborsato. Non è possibile in combattimento.
+252 Ruolo: %s
+253 livello %s (limite attuale %s, massimo 10)
+254 La sottoclasse si sblocca a %s punti di classe base (ne hai %s).
+255 La sottoclasse si sblocca a 15 punti di classe base. Ha 10 livelli.
+256 Scegli la tua sottoclasse:
+257 Rami e abilità
+258 Dati esatti
+259 Albero
+260 Sottoclassi
+261 Riepilogo
+262 Classi
+263 Scegli la tua classe
+264 Tratto della classe base (completo dalla scelta della classe)
+265 Livello di sottoclasse %s
+266 Livello totale %s
+267 Potenzia %s: resta inattivo finché non lo possiedi.
+268 %s: -%s al massimo
+269 Muri delle discipline
+270 Il muro cresce con i tuoi punti di classe base e raggiunge il massimo a 30. Con %s punti avresti %s.

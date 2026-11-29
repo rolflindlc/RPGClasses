@@ -246,9 +246,9 @@ SUBCLASS_DESC = {
     "beast_master": "Tus mascotas vinculadas son más fuertes, rápidas y resistentes, y se salvan de la muerte volviendo a tu punto de aparición, donde pierden sus efectos de poción no permanentes, se apagan si ardían y son invulnerables 5 s. Los vínculos se hacen y se rompen solo con el Libro de Vínculos.",
     "agile_scout": "Explorador veloz: más velocidad, triple salto y escalada de paredes.",
     "sniper": "Flechas rapidísimas y mucho más daño por disparo, a cambio de tensar el arco más despacio. Te camuflas agachado y quieto, y marcas a tu presa con el catalejo para un disparo devastador.",
-    "breeze_master": "El más rápido y el que más alto salta, con un impulso aéreo.",
+    "breeze_master": "Pelea en el aire. En postura de Agua sus golpes levantan al enemigo; en el aire cada golpe le deja flotando un momento y pega cada vez más fuerte, y agachado estrella al enemigo contra el suelo con daño según la altura. Conserva el Impulso de Viento. En el suelo pega algo menos.",
     "heavy_palm": "Golpes que empujan y llegan más lejos. Agachado cargas la palma (más daño y empuje; a carga completa rompe la guardia). Si el enemigo lanzado choca contra un bloque u otro enemigo, recibe daño extra y queda aturdido e inhabilitado.",
-    "triworld_guardian": "Cada postura te protege de un tipo de daño y añade un efecto propio: fuego, agua o piedra.",
+    "triworld_guardian": "Mezcla dos posturas: al cambiar, la anterior se queda de secundaria con la mitad de sus cargas y se descarga cuando la sustituye otra. Mientras las dos tienen cargas, sus golpes combinan los elementos: Vapor (Fuego y Agua) ciega y quema, Magma (Fuego y Piedra) deja un rastro ardiente y quita armadura, y Barro (Agua y Piedra) enraíza y frena. Tiene menos cargas máximas y se le pierden el doble de rápido.",
 }
 
 MECHANIC_NAMES = {
@@ -258,8 +258,8 @@ MECHANIC_NAMES = {
     "last_immortal_fury": "Última Furia Inmortal", "resistant_blood": "Sangre Resistente",
     "afflicting_strike": "Golpe Aflictivo (Plaga)", "shadow_double": "Doble de Sombras", "spell_blade": "Hechizo en la hoja", "wild_bond": "Vínculo Salvaje",
     "beast_safeguard": "Salvaguarda de Bestias", "draw_speed_cut": "Recorte de velocidad de carga",
-    "disabling_fist": "Puño de Inhabilitación", "stance_affinity": "Afinidad Corporal de Postura",
-    "elemental_manifest": "Manifiesto de los Elementos", "imbued_blade": "Filo Imbuido", "martial_echo": "Eco Marcial",
+    "disabling_fist": "Puño de Inhabilitación", "aerial_dance": "Danza Aérea",
+    "elemental_fusion": "Fusión Elemental", "imbued_blade": "Filo Imbuido", "martial_echo": "Eco Marcial",
     "charged_palm": "Golpe Cargado", "palm_impact": "Impacto",
     "summon_bonus": "Invocaciones reforzadas", "cast_no_slow": "Sin ralentización al lanzar", "banner_aura": "Aura de Estandarte",
     "smite": "Castigo", "charge_upgrade": "Embestida mejorada", "hardened": "Curtido", "toxin": "Toxina",
@@ -288,6 +288,13 @@ DISCIPLINE_NAMES = {"magic": "Magia", "bow": "Arco", "heavy": "Armas pesadas", "
 
 # Nombre legible de cada parámetro numérico. "%": se muestra como porcentaje. "s": segundos.
 PARAMS = {
+    # Adenda de subclases del 29-11-2026 (Monje).
+    "launch_velocity": "Fuerza al levantar", "float_seconds": "Flotas tras cada golpe|s", "air_per_hit": "Daño extra por golpe en el aire|%",
+    "air_max_bonus": "Daño extra máximo en el aire|%", "slam_per_block": "Daño al estrellar por bloque de altura", "slam_max": "Daño máximo al estrellar",
+    "ground_penalty": "Daño en el suelo|%", "decay_factor": "Tiempo que aguantan las cargas|%", "secondary_decay_seconds": "La secundaria pierde 1 carga cada|s",
+    "vapor_radius": "Radio del vapor (bloques)", "vapor_blind_seconds": "Ceguera del vapor|s", "vapor_burn_seconds": "Fuego del vapor|s",
+    "magma_trail_seconds": "Duración del rastro de magma|s", "magma_burn_seconds": "Fuego del rastro|s", "magma_armor_reduction": "Armadura que quita el magma|%",
+    "magma_armor_seconds": "Duración de la armadura quitada|s", "mud_root_seconds": "Enraizar|s", "mud_radius": "Radio del barro (bloques)",
     # Adenda de subclases del 29-11-2026 (Pícaro).
     "lifetime_seconds": "Duración del doble|s", "mob_hits": "Golpes de mob que aguanta", "player_hits": "Golpes de jugador que aguanta",
     "swing_seconds": "Ataque al aire cada|s", "blind_seconds": "Ceguera al romperse|s", "blind_radius": "Radio de la ceguera (bloques)",
@@ -508,6 +515,7 @@ UI = {
     "effect.rites_and_paths.charging_bulwark": "Baluarte de Embestida",
     "effect.rites_and_paths.taunt_guard": "Provocación",
     "effect.rites_and_paths.consecrated": "Tierra Consagrada",
+    "msg.rites_and_paths.fusion_secondary": "Secundaria: %s (%s cargas)",
     "message.rites_and_paths.spell_blade_stored": "Conjuro guardado en la hoja: %s",
     "message.rites_and_paths.aegis_broken": "¡Tu Égida se ha roto! Baja el escudo para que se recargue.",
     "effect.rites_and_paths.immortal_fury": "Última Furia",

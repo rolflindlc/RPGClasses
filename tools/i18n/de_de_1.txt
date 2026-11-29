@@ -256,30 +256,29 @@
 255 Frühzündung
 256 Effektimmunität
 257 Elementare Schwächungen
-258 Elementare Manifestation
-259 Ausdauer
-260 Ausweichen
-261 Ausweichsprung
-262 Explosionspfeil
-263 Federfall
-264 Stärke der Feuerladungen
-265 Wut (Perk)
-266 Abgehärtet
-267 Jägerfalle
-268 Jägermal
-269 Durchdrungene Klinge
-270 Urteil
-271 Letzte unsterbliche Wut
-272 Banner des Lebens
-273 Leichte Füße
-274 Lange Rolle
-275 Kampfecho
-276 Meditation
-277 Meditation (Perk)
-278 Beweglicher Schütze
-279 Wucht
-280 Durchbohrung
-281 Trankpfeile
-282 Schneller Konter
-283 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
-284 Kind des Abgrunds
+258 Ausdauer
+259 Ausweichen
+260 Ausweichsprung
+261 Explosionspfeil
+262 Federfall
+263 Stärke der Feuerladungen
+264 Wut (Perk)
+265 Abgehärtet
+266 Jägerfalle
+267 Jägermal
+268 Durchdrungene Klinge
+269 Urteil
+270 Letzte unsterbliche Wut
+271 Banner des Lebens
+272 Leichte Füße
+273 Lange Rolle
+274 Kampfecho
+275 Meditation
+276 Meditation (Perk)
+277 Beweglicher Schütze
+278 Wucht
+279 Durchbohrung
+280 Trankpfeile
+281 Schneller Konter
+282 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
+283 Kind des Abgrunds

@@ -149,129 +149,128 @@
 148 Schockwelle
 149 Niederstrecken
 150 Geisterhaut
-151 Haltungs-Körperaffinität
-152 Wirksamkeit von Entladung und Haltungseffekt
-153 Stete Flamme
-154 Stetiger Schütze
-155 Tarnungsverlust
-156 Klebepfeil
-157 Steinecho
-158 Stärke der Steinladungen
-159 Verstärkte Beschwörungen
-160 Beschwörungen pro Zauber
-161 Toxin
-162 Toxindosis
-163 Heimtückischer Schlag
-164 Unerschütterliche Konzentration
-165 Unaufhaltsamer Sturmangriff
-166 Harmonie (verringert Mauern)
-167 Kriegsbanner
-168 Stärke der Wasserladungen
-169 Wildes Band
-170 Du hast das Band zu %s gelöst
-171 Wildes Band mit %s
-172 Fleischfresser: Du kannst nur Fleisch essen
-173 Höllenkompass: Struktur bei X %s, Z %s (%s Blöcke entfernt)
-174 Der Höllenkompass funktioniert nur im Nether
-175 In der Nähe gibt es keine Festung oder Bastion
-176 Ankh! Du überlebst das Spiel mit dem Tod (nächstes: %s)
-177 Totenkopf: Der Tod gewinnt die Wette
-178 %s-Detonation!
-179 %s: %s/%s Ladungen
-180 Elfen essen weder Fleisch noch Fisch
-181 Platz %s hat bereits %s gebunden (ändert sich beim Zurücksetzen deiner Klasse)
-182 %s an Platz %s gebunden (kostenlos, wenn die Kosten höchstens %s Mana betragen)
-183 Dieser Zauber ist bereits an einen anderen Platz gebunden
-184 Du hast den Platz für freies Wirken %s noch nicht
-185 Wähle zuerst einen Zauber im Iron's-Rad aus
-186 Freies Wirken (Platz %s): %s/%s Ladungen übrig
-187 Tragbarer Ofen: Du hast nicht genug Brennstoff
-188 Letzte Wut! Töte %s, bevor die Zeit abläuft
-189 Letztes Gefecht! Du überlebst mit einem halben Herzen
-190 Deine Unterrasse hat keine aktive Fähigkeit (oder du hast den Rang noch nicht)
-191 %s hat dir einen Gegenstand gestohlen!
-192 Deine Klasse kann die Schule %s nicht nutzen
-193 Du hast gestohlen: %s
-194 Steinsinn: %s Blöcke hervorgehoben
-195 %s: %s s
-196 %s ist in dieser Version der Mod noch nicht verfügbar.
-197 %s
-198 %s ist jetzt dein Verbündeter.
-199 %s ist bereits dein Verbündeter.
-200 Du hast deine %s Verbündeten entfernt.
-201 Du hast bereits die maximale Anzahl an Verbündeten (%s).
-202  Seine Verbündeten: %s
-203  Hat ihn als Verbündeten: %s
-204 Verbündete von %s (%s):
-205  ★ = gegenseitiger Verbündeter. /aliados agregar|quitar <Spieler>, /aliados limpiar oder die Taste J.
-206 [Als Verbündeten markieren]
-207 %s hat dich als Verbündeten markiert.
-208 niemand
-209 %s ist nicht dein Verbündeter.
-210 %s ist nicht mehr dein Verbündeter: Er zählt als Feind.
-211 Du kannst dich nicht selbst markieren: Du zählst bereits als dein eigener Verbündeter.
-212 %s hat dich nicht mehr als Verbündeten.
-213 Du hast bereits die maximale Anzahl an Bändern (%s).
-214 Du hast das Buch der Bande erhalten.
-215 Geh näher an das Tier heran (weniger als %s Blöcke).
-216 Nur der Tiermeister kann dieses Buch benutzen.
-217 Punkt %s hier gespeichert.
-218 Wähle deine Klasse (klicke eine an):
-219 %s: +%s %% Schaden
-220 Klasse: %s | Basis: %s/30 | Unterklasse: %s (%s/%s) | %s
-221 Kampfecho: Dein nächster Zauber kostet weniger Mana
-222 Maximale Stufe erreicht
-223 Haltungseffekt bereit: Dein nächster unbewaffneter Treffer verbraucht die Ladungen
-224 Nächste Stufe: %s EP
-225 keine
-226 %s — Rasse: %s | Unterrasse: %s | Rang %s%s
-227 %s hat noch keine Rasse gewählt.
-228 Die Klasse von %s wurde zurückgesetzt.
-229 Du hast bereits eine Klasse. Setze sie zurück, um eine andere zu wählen.
-230 Du hast bereits eine Rasse: Sie ist dauerhaft.
-231 Du hast bereits eine Unterklasse. Setze sie zurück, um eine andere zu wählen.
-232 Dieser Zweig hat bereits 10 Punkte.
-233 Du nutzt bereits 3 Zweige: Die anderen sind gesperrt, bis du deine Klasse zurücksetzt.
-234 Diese Klasse ist auf diesem Server deaktiviert.
-235 Das kannst du im Kampf nicht tun.
-236 Du hast noch keine Klasse gewählt.
-237 Du musst eine Rasse wählen, bevor du eine Klasse wählst.
-238 Du hast noch keine Unterklasse gewählt.
-239 Du hast nicht genug EP.
-240 Nur Menschen wählen eine Mauer.
-241 Erledigt.
-242 Du hast den Perk dieses Zweigs bereits gewählt. Er ändert sich erst beim Zurücksetzen deiner Klasse.
-243 Fülle den Zweig (10 Punkte), um seinen Perk zu wählen.
-244 Du brauchst mehr Basisklassenpunkte, um die Unterklasse aufzustufen.
-245 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet.
-246 Diese Unterrasse ist noch nicht verfügbar.
-247 Dieser Zweig existiert in deiner Klasse nicht.
-248 Diese Klasse existiert nicht oder ist deaktiviert.
-249 Dieser Perk existiert in diesem Zweig nicht.
-250 Diese Rasse oder Unterrasse existiert nicht.
-251 Diese Unterklasse gehört nicht zu deiner Klasse.
-252 Diese Unterrasse gehört nicht zu dieser Rasse.
-253 Diese Mauer kann nicht gewählt werden (deine Klasse hat sie nicht oder du hast sie schon gewählt).
-254 Du hast deine Mauern bereits gewählt. Sie ändern sich beim Zurücksetzen deiner Klasse.
-255 Dein Ritual-Boss lebt noch.
-256 Du kannst noch keinen weiteren Ritual-Boss beschwören (%s s).
-257 Der Ritual-Boss ist gefallen, aber die Bedingung wurde nicht erfüllt: %s
-258 Dein Ritual-Boss ist verschwunden.
-259 Dich ducken und den Altar rechtsklicken, um den Ritual-Boss zu beschwören.
-260 Ritual-Boss: %s
-261 Neben dem Altar ist kein freier Platz für den Boss.
-262 Kein Ritual-Boss verfügbar.
-263 %s folgt deinem Ruf! Er zählt nur für dich.
-264 Ritual abgeschlossen: %s! Du bist jetzt Rang %s.
-265 ✔
-266 Ritual für Rang %s: %s
-267 Rituale: Rechtsklicke den Rassenaltar, um das Ritual zu sehen und Opfergaben abzugeben; ducken + klicken, um den Boss zu beschwören.
-268 Für die Opfergabe fehlt: %s
-269 Der Altar steht nicht an dem Ort, den das Ritual verlangt: %s
-270 Du hast keine offenen Rituale (keine Rasse oder maximaler Rang).
-271 Dieses Ritual braucht gerade keinen Boss.
-272  %s %s: %s/%s
-273 Ritual: %s ✔
-274 Opfergabe angenommen: %s
-275 %s: %s/%s
-276 Struktur angenommen: %s
+151 Wirksamkeit von Entladung und Haltungseffekt
+152 Stete Flamme
+153 Stetiger Schütze
+154 Tarnungsverlust
+155 Klebepfeil
+156 Steinecho
+157 Stärke der Steinladungen
+158 Verstärkte Beschwörungen
+159 Beschwörungen pro Zauber
+160 Toxin
+161 Toxindosis
+162 Heimtückischer Schlag
+163 Unerschütterliche Konzentration
+164 Unaufhaltsamer Sturmangriff
+165 Harmonie (verringert Mauern)
+166 Kriegsbanner
+167 Stärke der Wasserladungen
+168 Wildes Band
+169 Du hast das Band zu %s gelöst
+170 Wildes Band mit %s
+171 Fleischfresser: Du kannst nur Fleisch essen
+172 Höllenkompass: Struktur bei X %s, Z %s (%s Blöcke entfernt)
+173 Der Höllenkompass funktioniert nur im Nether
+174 In der Nähe gibt es keine Festung oder Bastion
+175 Ankh! Du überlebst das Spiel mit dem Tod (nächstes: %s)
+176 Totenkopf: Der Tod gewinnt die Wette
+177 %s-Detonation!
+178 %s: %s/%s Ladungen
+179 Elfen essen weder Fleisch noch Fisch
+180 Platz %s hat bereits %s gebunden (ändert sich beim Zurücksetzen deiner Klasse)
+181 %s an Platz %s gebunden (kostenlos, wenn die Kosten höchstens %s Mana betragen)
+182 Dieser Zauber ist bereits an einen anderen Platz gebunden
+183 Du hast den Platz für freies Wirken %s noch nicht
+184 Wähle zuerst einen Zauber im Iron's-Rad aus
+185 Freies Wirken (Platz %s): %s/%s Ladungen übrig
+186 Tragbarer Ofen: Du hast nicht genug Brennstoff
+187 Letzte Wut! Töte %s, bevor die Zeit abläuft
+188 Letztes Gefecht! Du überlebst mit einem halben Herzen
+189 Deine Unterrasse hat keine aktive Fähigkeit (oder du hast den Rang noch nicht)
+190 %s hat dir einen Gegenstand gestohlen!
+191 Deine Klasse kann die Schule %s nicht nutzen
+192 Du hast gestohlen: %s
+193 Steinsinn: %s Blöcke hervorgehoben
+194 %s: %s s
+195 %s ist in dieser Version der Mod noch nicht verfügbar.
+196 %s
+197 %s ist jetzt dein Verbündeter.
+198 %s ist bereits dein Verbündeter.
+199 Du hast deine %s Verbündeten entfernt.
+200 Du hast bereits die maximale Anzahl an Verbündeten (%s).
+201  Seine Verbündeten: %s
+202  Hat ihn als Verbündeten: %s
+203 Verbündete von %s (%s):
+204  ★ = gegenseitiger Verbündeter. /aliados agregar|quitar <Spieler>, /aliados limpiar oder die Taste J.
+205 [Als Verbündeten markieren]
+206 %s hat dich als Verbündeten markiert.
+207 niemand
+208 %s ist nicht dein Verbündeter.
+209 %s ist nicht mehr dein Verbündeter: Er zählt als Feind.
+210 Du kannst dich nicht selbst markieren: Du zählst bereits als dein eigener Verbündeter.
+211 %s hat dich nicht mehr als Verbündeten.
+212 Du hast bereits die maximale Anzahl an Bändern (%s).
+213 Du hast das Buch der Bande erhalten.
+214 Geh näher an das Tier heran (weniger als %s Blöcke).
+215 Nur der Tiermeister kann dieses Buch benutzen.
+216 Punkt %s hier gespeichert.
+217 Wähle deine Klasse (klicke eine an):
+218 %s: +%s %% Schaden
+219 Klasse: %s | Basis: %s/30 | Unterklasse: %s (%s/%s) | %s
+220 Kampfecho: Dein nächster Zauber kostet weniger Mana
+221 Maximale Stufe erreicht
+222 Haltungseffekt bereit: Dein nächster unbewaffneter Treffer verbraucht die Ladungen
+223 Nächste Stufe: %s EP
+224 keine
+225 %s — Rasse: %s | Unterrasse: %s | Rang %s%s
+226 %s hat noch keine Rasse gewählt.
+227 Die Klasse von %s wurde zurückgesetzt.
+228 Du hast bereits eine Klasse. Setze sie zurück, um eine andere zu wählen.
+229 Du hast bereits eine Rasse: Sie ist dauerhaft.
+230 Du hast bereits eine Unterklasse. Setze sie zurück, um eine andere zu wählen.
+231 Dieser Zweig hat bereits 10 Punkte.
+232 Du nutzt bereits 3 Zweige: Die anderen sind gesperrt, bis du deine Klasse zurücksetzt.
+233 Diese Klasse ist auf diesem Server deaktiviert.
+234 Das kannst du im Kampf nicht tun.
+235 Du hast noch keine Klasse gewählt.
+236 Du musst eine Rasse wählen, bevor du eine Klasse wählst.
+237 Du hast noch keine Unterklasse gewählt.
+238 Du hast nicht genug EP.
+239 Nur Menschen wählen eine Mauer.
+240 Erledigt.
+241 Du hast den Perk dieses Zweigs bereits gewählt. Er ändert sich erst beim Zurücksetzen deiner Klasse.
+242 Fülle den Zweig (10 Punkte), um seinen Perk zu wählen.
+243 Du brauchst mehr Basisklassenpunkte, um die Unterklasse aufzustufen.
+244 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet.
+245 Diese Unterrasse ist noch nicht verfügbar.
+246 Dieser Zweig existiert in deiner Klasse nicht.
+247 Diese Klasse existiert nicht oder ist deaktiviert.
+248 Dieser Perk existiert in diesem Zweig nicht.
+249 Diese Rasse oder Unterrasse existiert nicht.
+250 Diese Unterklasse gehört nicht zu deiner Klasse.
+251 Diese Unterrasse gehört nicht zu dieser Rasse.
+252 Diese Mauer kann nicht gewählt werden (deine Klasse hat sie nicht oder du hast sie schon gewählt).
+253 Du hast deine Mauern bereits gewählt. Sie ändern sich beim Zurücksetzen deiner Klasse.
+254 Dein Ritual-Boss lebt noch.
+255 Du kannst noch keinen weiteren Ritual-Boss beschwören (%s s).
+256 Der Ritual-Boss ist gefallen, aber die Bedingung wurde nicht erfüllt: %s
+257 Dein Ritual-Boss ist verschwunden.
+258 Dich ducken und den Altar rechtsklicken, um den Ritual-Boss zu beschwören.
+259 Ritual-Boss: %s
+260 Neben dem Altar ist kein freier Platz für den Boss.
+261 Kein Ritual-Boss verfügbar.
+262 %s folgt deinem Ruf! Er zählt nur für dich.
+263 Ritual abgeschlossen: %s! Du bist jetzt Rang %s.
+264 ✔
+265 Ritual für Rang %s: %s
+266 Rituale: Rechtsklicke den Rassenaltar, um das Ritual zu sehen und Opfergaben abzugeben; ducken + klicken, um den Boss zu beschwören.
+267 Für die Opfergabe fehlt: %s
+268 Der Altar steht nicht an dem Ort, den das Ritual verlangt: %s
+269 Du hast keine offenen Rituale (keine Rasse oder maximaler Rang).
+270 Dieses Ritual braucht gerade keinen Boss.
+271  %s %s: %s/%s
+272 Ritual: %s ✔
+273 Opfergabe angenommen: %s
+274 %s: %s/%s
+275 Struktur angenommen: %s

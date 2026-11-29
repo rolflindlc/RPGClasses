@@ -7,19 +7,19 @@
   "effects": [
     {
       "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:stance_affinity",
-      "fire_damage_reduction": {
-        "to": 0.75
-      },
-      "projectile_reduction": 0.33,
-      "melee_reduction": 0.2
-    },
-    {
-      "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:elemental_manifest",
-      "ignite_seconds": 6,
-      "swim_bonus": 1.0,
-      "reflect_fraction": 0.15
+      "id": "rites_and_paths:elemental_fusion",
+      "max_charges": 8,
+      "decay_factor": 0.5,
+      "secondary_decay_seconds": 1.5,
+      "vapor_radius": 2,
+      "vapor_blind_seconds": 1,
+      "vapor_burn_seconds": 2,
+      "magma_trail_seconds": 3,
+      "magma_burn_seconds": 2,
+      "magma_armor_reduction": 0.1,
+      "magma_armor_seconds": 4,
+      "mud_root_seconds": 1,
+      "mud_radius": 3
     }
   ],
   "milestones": []

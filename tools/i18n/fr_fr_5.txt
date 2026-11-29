@@ -109,167 +109,163 @@
 108 Mage de bataille
 109 Vos animaux liés sont plus forts, plus rapides et plus robustes, et échappent à la mort en retournant à votre point d'apparition, où ils perdent leurs effets de potion non permanents, sont éteints s'ils brûlent et sont invulnérables pendant 5 s. Les liens ne se créent et ne se rompent qu'avec le Livre des liens.
 110 Maître des bêtes
-111 Le plus rapide et celui qui saute le plus haut, avec un élan aérien.
-112 Maître de la brise
-113 Mastodonte de charge
-114 Vos sorts accumulent des charges sur les ennemis ; une fois pleines, elles détonent selon l'école : le feu explose, la glace gèle, la foudre rebondit en arcs, le sang vole la vie, l'ender téléporte, l'évocation fait surgir des crocs, la nature enracine et empoisonne, le surnaturel laisse la Marque du Vide (stocke les dégâts qu'elle subit puis implose) et l'eau (avec T.O Magic 'n Extras) lance une onde qui repousse et trempe.
-115 Élémentaliste
-116 Des coups qui repoussent et portent plus loin. Accroupi, vous chargez la paume (plus de dégâts et de recul ; à pleine charge, elle brise la garde). Si l'ennemi projeté percute un bloc ou un autre ennemi, il subit des dégâts supplémentaires et est étourdi et neutralisé.
-117 Paume lourde
-118 Plus de santé et le Pari avec la mort : sur un coup mortel, une pièce est lancée ; sur l'ankh, vous survivez (75 % la première fois, puis 50 %).
-119 Indestructible
-120 Immunisé contre la faim, le poison et le wither. Vos coups propagent la Peste, qui inflige des dégâts avec le temps, même aux morts-vivants.
-121 Corrupteur de peste
-122 Illusionniste des ombres
-123 Des flèches ultrarapides et beaucoup plus de dégâts par tir, au prix d'une tension de l'arc plus lente. Tu te camoufles accroupi et immobile, et tu marques ta proie à la longue-vue pour un tir dévastateur.
-124 Sniper
-125 Plus de dégâts, et quand vous subissez un coup mortel, vous devenez immortel quelques secondes : si vous tuez votre agresseur, vous vivez.
-126 Berserker suicidaire
-127 Chaque posture vous protège d'un type de dégâts et ajoute son propre effet : feu, eau ou pierre.
-128 Gardien des trois mondes
-129 Vous voyez dans le noir sous terre et êtes immunisé contre les Ténèbres. Le Sens de la pierre (touche raciale 1, Rang 1) met en évidence les minerais et la lave proches.
-130 des Profondeurs
-131 Votre propre TNT ne vous blesse pas et explose avec un rayon 25 % plus grand. À partir du Rang 1, casser un minerai casse aussi ceux qui lui sont connectés (pas en étant accroupi). Au Rang 3, accroupi, vous minez la pierre dans un tunnel 3×3 (consomme plus de faim).
-132 Démolisseur
-133 Ce que vous fabriquez ou réparez dure plus longtemps (+20 %, +40 % au Rang 2). À partir du Rang 1, l'enclume vous coûte la moitié des niveaux. Au Rang 3, ce que vous fabriquez sort avec Solidité +1 (maximum III).
-134 Forgeron
-135 La table d'enchantement compte comme si son niveau était plus élevé et enchanter (à la table ou à l'enclume) vous coûte moins d'expérience. Au Rang 3, fusionnez à l'enclume deux enchantements identiques de niveau maximal pour dépasser ce maximum de 1.
-136 Arcanique
-137 Vous voyez dans n'importe quelle obscurité. Nuage de fumée (touche raciale 1, Rang 1) : vous et vos alliés à l'intérieur êtes invisibles et les monstres à l'extérieur vous perdent de vue. N'est pas révélé par la proximité.
-138 Ténébreux
-139 Vos cultures donnent plus de rendement ; avec les rangs, la nourriture végétale vous rassasie davantage et vous pouvez faire pousser les cultures à mains nues.
-140 Sylvestre
-141 Doigts agiles : en frappant en mêlée, vous pouvez voler un objet du butin d'un monstre (sans le tuer) ou de l'inventaire d'un joueur (jamais de la barre rapide ni du kit).
-142 Voleur
-143 Collet (touche raciale 1) : vous posez un piège qui n'expire jamais ; vous seul le voyez et le premier ennemi à marcher dessus subit des dégâts et est immobilisé.
-144 Piégeur
-145 Faites un clic droit sur votre loup à mains nues pour le monter (accroupi : le faire s'asseoir, comme d'habitude). Avec les rangs : vos loups ont plus de santé, le loup monté mord ce que vous frappez et régénère pendant que vous le montez.
-146 Cavalier de loup
-147 Vous perdez moins d'XP en réinitialisant votre classe ou sous-classe : la perte est réduite du pourcentage de votre Rang.
-148 Autodidacte
-149 Choisissez un second mur, qui reçoit la moitié de la réduction.
-150 Polyvalent
-151 La réduction de votre mur choisi est 50 % plus grande (jusqu'à −75 % au Rang 3).
-152 Spécialiste
-153 Les piglins, brutes et hoglins sont neutres envers vous tant que vous ne les attaquez pas. Avec les rangs : immunisé contre le Wither, meilleur troc avec les piglins et Boussole infernale (touche raciale 1, Rang 3).
-154 Natif
-155 Votre Tir de feu racial transperce les ennemis. Avec les rangs, votre Bombe de magma raciale laisse une flaque de flammes et, au Rang 3, de la lave qui ralentit. Nécessite Iron's Spells.
-156 Pyromane
-157 Vous marchez sur la lave. Avec les rangs, les fourneaux proches fonctionnent plus vite, les minerais que vous minez sortent fondus et vous faites fondre instantanément ce que vous tenez en main (touche raciale 1, Rang 3).
-158 Fondeur
-159 Vous mangez viande et poisson crus sans effets négatifs et ils vous rassasient comme s'ils étaient cuits. Avec les rangs, tuer vous nourrit et accorde des effets de combat.
-160 Dévoreur
-161 Peau épaisse : chaque coup que vous subissez inflige un montant fixe de dégâts en moins, sans minimum.
-162 Peau de pierre
-163 Voix du seigneur de guerre (touche raciale 1) : retire les effets de contrôle de vous et des alliés proches.
-164 Seigneur de guerre
-165 Les noyés et les gardiens sont neutres envers vous tant que vous ne les attaquez pas. Avec les rangs : immunités sous l'eau, camouflage et escorte de gardiens.
-166 Abyssal
-167 Les poissons mordent plus tôt et vous avez la Chance de la mer raciale en pêchant ; avec les rangs, prises supplémentaires, plus de trésors et plus d'expérience.
-168 Pêcheur
-169 Sorts d'eau raciaux toujours dans la roue d'Iron's : Tir hydraulique ; Débordement (niveau 3) au Rang 1 ; Jet de vapeur au Rang 2 et Étreinte des marées au Rang 3. Ils coûtent du mana et subissent le mur de Magie de votre classe. Nécessite T.O Magic 'n Extras.
-170 Façonneur
-171 Les squelettes sont neutres envers vous tant que vous ne les attaquez pas et vous subissez moins de dégâts de projectiles. Au Rang 3, votre régénération est interrompue moins longtemps.
-172 Squelette
-173 Vous ne subissez pas de dégâts de chute et tombez lentement (s'accroupir l'empêche). Forme éthérée (touche raciale 1, Rang 1) : quelques secondes sans pouvoir subir de dégâts ni attaquer ; ne protège pas du soleil.
-174 Spectre
-175 Soif : tuer vous soigne et, avec les rangs, vous volez de la vie sur les dégâts que vous infligez (avec un plafond par seconde).
-176 Vampire
-177 Forge naine : +%s %% de solidité
-178 Capacités
-179 Disciplines affines (sans pénalité) : %s
-180 Marquer comme allié
-181  · vous a pour allié
-182 Alliés
-183 Alliés : %s · page %s/%s
-184 Il n'y a aucun autre joueur en ligne.
-185 Votre soutien n'atteint que vos alliés et vos attaques ne les affectent pas. Tous les autres comptent comme des ennemis.
-186  · hors ligne
-187 Retirer l'allié
-188 Allié
-189 Ennemi
-190 Alliés
-191 Porter la moindre pièce d'armure désactive vos passifs « sans armure », sauf l'équipement de votre classe (harnais de Barbare ou robes de Moine).
-192 Lié (%s/%s)
-193 Rompre
-194 Destination à la mort
-195 Point d'apparition
-196 Lien
-197 À proximité, non lié
-198 Vous n'avez aucun animal non lié à moins de %s blocs.
-199 Vous n'avez pas encore d'animal lié.
-200 Point %s : vide
-201 Point %s : %s, %s, %s (%s)
-202 Enregistrer ici
-203 Santé %s/%s · Dégâts %s · Vit. %s
-204 Livre des liens
-205 Non chargé : rapprochez-vous pour le voir ou le libérer
-206 Utiliser
-207 Verrouillé : vous utilisez déjà 3 branches. Il se déverrouille quand vous réinitialisez votre classe.
-208 Branches (10 points chacune ; chaque point augmente tous ses passifs). Vous pouvez en utiliser 3 sur 5 : quand vous investissez des points dans trois, les deux autres sont verrouillées jusqu'à la réinitialisation de votre classe.
-209 Choisir %s
-210 Fermer
-211 Choisir le perk %s ?
-212 C'est gratuit, mais vous ne pourrez pas le changer avant de réinitialiser votre classe.
-213 Choisir %s ?
-214 Vous ne pouvez avoir qu'une seule sous-classe à la fois. Vous pouvez la réinitialiser, mais chaque réinitialisation fait perdre une partie de l'XP dépensée.
-215 Vous ne pouvez avoir qu'une seule classe. Vous pourrez la réinitialiser plus tard, mais chaque réinitialisation fait perdre une partie de l'XP dépensée.
-216 Choisir %s ?
-217 (sans armure uniquement)
-218 Critique : %s de chances, ×%s de dégâts plus les bonus des branches
-219 %s : %s
-220 Aucune valeur numérique.
-221 %s : %s par point, %s à 10
-222 (perk, valeur fixe)
-223 %s : de %s (niveau 1) à %s (niveau 10)
-224 Passifs (niveau de sous-classe 1 à 10)
-225 %s par niveau : %s
-226 Coût en XP
-227 Niveau n : %s XP. Total : %s jusqu'au niveau 30 et %s pour les 10 niveaux de sous-classe.
-228 Votre sous-classe
-229 Équipement de départ à durabilité infinie.
-230 Vous devez choisir une classe pour commencer à jouer.
-231 Pas d'équipement de départ.
-232 sans touche
-233 Choisissez un perk :
-234 %s : %s
-235 Perk quand la branche est pleine (vous en choisissez un, gratuitement, jusqu'à la réinitialisation de la classe) :
-236 Niveau total %s/40  |  XP : %s  |  %s
-237 Race
-238 Traits de la sous-race. R0–R3 = valeur à chaque Rang (les Rangs 1–3 se gagnent par des rites).
-239 La race et la sous-race sont PERMANENTES. Elles ne peuvent être ni changées ni réinitialisées, même en réinitialisant votre classe.
-240  (à partir du Rang %s)
-241 Votre race · Rang %s
-242 Sous-race
-243 Votre race. Sous-race : %s. Rang %s.
-244 La race et la sous-race sont permanentes : elles ne peuvent pas être changées.
-245 Choisissez votre race et votre sous-race
-246 Races
-247 Humain : choisissez votre mur
-248 Traits de la race (Rang 0)
-249 Pas encore disponible : ses traits sont en développement.
-250 %s : −%s %% → −%s (à 30 points)
-251 Adaptable réduit la pénalité du mur que vous choisissez. Il se choisit en choisissant une classe et ne change qu'à sa réinitialisation.
-252 Polyvalent : choisissez un second mur, qui reçoit la moitié de la réduction.
-253 Réinitialiser la classe
-254 Réinitialiser la sous-classe
-255 Vous perdrez %s de l'XP dépensée pour ce que vous réinitialisez ; le reste est remboursé. Impossible en combat.
-256 Rôle : %s
-257 niveau %s (plafond actuel %s, maximum 10)
-258 La sous-classe se débloque à %s points de classe de base (vous en avez %s).
-259 La sous-classe se débloque à 15 points de classe de base. Elle a 10 niveaux.
-260 Choisissez votre sous-classe :
-261 Branches et capacités
-262 Données exactes
-263 Arbre
-264 Sous-classes
-265 Résumé
-266 Classes
-267 Choisissez votre classe
-268 Trait de la classe de base (complet dès le choix de la classe)
-269 Niveau de sous-classe %s
-270 Niveau total %s
-271 Améliore %s : reste dormant tant que vous ne l'avez pas.
-272 %s : -%s au maximum
-273 Murs de disciplines
-274 Le mur croît avec vos points de classe de base et atteint son maximum à 30. Avec %s points, vous auriez %s.
+111 Mastodonte de charge
+112 Vos sorts accumulent des charges sur les ennemis ; une fois pleines, elles détonent selon l'école : le feu explose, la glace gèle, la foudre rebondit en arcs, le sang vole la vie, l'ender téléporte, l'évocation fait surgir des crocs, la nature enracine et empoisonne, le surnaturel laisse la Marque du Vide (stocke les dégâts qu'elle subit puis implose) et l'eau (avec T.O Magic 'n Extras) lance une onde qui repousse et trempe.
+113 Élémentaliste
+114 Des coups qui repoussent et portent plus loin. Accroupi, vous chargez la paume (plus de dégâts et de recul ; à pleine charge, elle brise la garde). Si l'ennemi projeté percute un bloc ou un autre ennemi, il subit des dégâts supplémentaires et est étourdi et neutralisé.
+115 Paume lourde
+116 Plus de santé et le Pari avec la mort : sur un coup mortel, une pièce est lancée ; sur l'ankh, vous survivez (75 % la première fois, puis 50 %).
+117 Indestructible
+118 Immunisé contre la faim, le poison et le wither. Vos coups propagent la Peste, qui inflige des dégâts avec le temps, même aux morts-vivants.
+119 Corrupteur de peste
+120 Illusionniste des ombres
+121 Des flèches ultrarapides et beaucoup plus de dégâts par tir, au prix d'une tension de l'arc plus lente. Tu te camoufles accroupi et immobile, et tu marques ta proie à la longue-vue pour un tir dévastateur.
+122 Sniper
+123 Plus de dégâts, et quand vous subissez un coup mortel, vous devenez immortel quelques secondes : si vous tuez votre agresseur, vous vivez.
+124 Berserker suicidaire
+125 Vous voyez dans le noir sous terre et êtes immunisé contre les Ténèbres. Le Sens de la pierre (touche raciale 1, Rang 1) met en évidence les minerais et la lave proches.
+126 des Profondeurs
+127 Votre propre TNT ne vous blesse pas et explose avec un rayon 25 % plus grand. À partir du Rang 1, casser un minerai casse aussi ceux qui lui sont connectés (pas en étant accroupi). Au Rang 3, accroupi, vous minez la pierre dans un tunnel 3×3 (consomme plus de faim).
+128 Démolisseur
+129 Ce que vous fabriquez ou réparez dure plus longtemps (+20 %, +40 % au Rang 2). À partir du Rang 1, l'enclume vous coûte la moitié des niveaux. Au Rang 3, ce que vous fabriquez sort avec Solidité +1 (maximum III).
+130 Forgeron
+131 La table d'enchantement compte comme si son niveau était plus élevé et enchanter (à la table ou à l'enclume) vous coûte moins d'expérience. Au Rang 3, fusionnez à l'enclume deux enchantements identiques de niveau maximal pour dépasser ce maximum de 1.
+132 Arcanique
+133 Vous voyez dans n'importe quelle obscurité. Nuage de fumée (touche raciale 1, Rang 1) : vous et vos alliés à l'intérieur êtes invisibles et les monstres à l'extérieur vous perdent de vue. N'est pas révélé par la proximité.
+134 Ténébreux
+135 Vos cultures donnent plus de rendement ; avec les rangs, la nourriture végétale vous rassasie davantage et vous pouvez faire pousser les cultures à mains nues.
+136 Sylvestre
+137 Doigts agiles : en frappant en mêlée, vous pouvez voler un objet du butin d'un monstre (sans le tuer) ou de l'inventaire d'un joueur (jamais de la barre rapide ni du kit).
+138 Voleur
+139 Collet (touche raciale 1) : vous posez un piège qui n'expire jamais ; vous seul le voyez et le premier ennemi à marcher dessus subit des dégâts et est immobilisé.
+140 Piégeur
+141 Faites un clic droit sur votre loup à mains nues pour le monter (accroupi : le faire s'asseoir, comme d'habitude). Avec les rangs : vos loups ont plus de santé, le loup monté mord ce que vous frappez et régénère pendant que vous le montez.
+142 Cavalier de loup
+143 Vous perdez moins d'XP en réinitialisant votre classe ou sous-classe : la perte est réduite du pourcentage de votre Rang.
+144 Autodidacte
+145 Choisissez un second mur, qui reçoit la moitié de la réduction.
+146 Polyvalent
+147 La réduction de votre mur choisi est 50 % plus grande (jusqu'à −75 % au Rang 3).
+148 Spécialiste
+149 Les piglins, brutes et hoglins sont neutres envers vous tant que vous ne les attaquez pas. Avec les rangs : immunisé contre le Wither, meilleur troc avec les piglins et Boussole infernale (touche raciale 1, Rang 3).
+150 Natif
+151 Votre Tir de feu racial transperce les ennemis. Avec les rangs, votre Bombe de magma raciale laisse une flaque de flammes et, au Rang 3, de la lave qui ralentit. Nécessite Iron's Spells.
+152 Pyromane
+153 Vous marchez sur la lave. Avec les rangs, les fourneaux proches fonctionnent plus vite, les minerais que vous minez sortent fondus et vous faites fondre instantanément ce que vous tenez en main (touche raciale 1, Rang 3).
+154 Fondeur
+155 Vous mangez viande et poisson crus sans effets négatifs et ils vous rassasient comme s'ils étaient cuits. Avec les rangs, tuer vous nourrit et accorde des effets de combat.
+156 Dévoreur
+157 Peau épaisse : chaque coup que vous subissez inflige un montant fixe de dégâts en moins, sans minimum.
+158 Peau de pierre
+159 Voix du seigneur de guerre (touche raciale 1) : retire les effets de contrôle de vous et des alliés proches.
+160 Seigneur de guerre
+161 Les noyés et les gardiens sont neutres envers vous tant que vous ne les attaquez pas. Avec les rangs : immunités sous l'eau, camouflage et escorte de gardiens.
+162 Abyssal
+163 Les poissons mordent plus tôt et vous avez la Chance de la mer raciale en pêchant ; avec les rangs, prises supplémentaires, plus de trésors et plus d'expérience.
+164 Pêcheur
+165 Sorts d'eau raciaux toujours dans la roue d'Iron's : Tir hydraulique ; Débordement (niveau 3) au Rang 1 ; Jet de vapeur au Rang 2 et Étreinte des marées au Rang 3. Ils coûtent du mana et subissent le mur de Magie de votre classe. Nécessite T.O Magic 'n Extras.
+166 Façonneur
+167 Les squelettes sont neutres envers vous tant que vous ne les attaquez pas et vous subissez moins de dégâts de projectiles. Au Rang 3, votre régénération est interrompue moins longtemps.
+168 Squelette
+169 Vous ne subissez pas de dégâts de chute et tombez lentement (s'accroupir l'empêche). Forme éthérée (touche raciale 1, Rang 1) : quelques secondes sans pouvoir subir de dégâts ni attaquer ; ne protège pas du soleil.
+170 Spectre
+171 Soif : tuer vous soigne et, avec les rangs, vous volez de la vie sur les dégâts que vous infligez (avec un plafond par seconde).
+172 Vampire
+173 Forge naine : +%s %% de solidité
+174 Capacités
+175 Disciplines affines (sans pénalité) : %s
+176 Marquer comme allié
+177  · vous a pour allié
+178 Alliés
+179 Alliés : %s · page %s/%s
+180 Il n'y a aucun autre joueur en ligne.
+181 Votre soutien n'atteint que vos alliés et vos attaques ne les affectent pas. Tous les autres comptent comme des ennemis.
+182  · hors ligne
+183 Retirer l'allié
+184 Allié
+185 Ennemi
+186 Alliés
+187 Porter la moindre pièce d'armure désactive vos passifs « sans armure », sauf l'équipement de votre classe (harnais de Barbare ou robes de Moine).
+188 Lié (%s/%s)
+189 Rompre
+190 Destination à la mort
+191 Point d'apparition
+192 Lien
+193 À proximité, non lié
+194 Vous n'avez aucun animal non lié à moins de %s blocs.
+195 Vous n'avez pas encore d'animal lié.
+196 Point %s : vide
+197 Point %s : %s, %s, %s (%s)
+198 Enregistrer ici
+199 Santé %s/%s · Dégâts %s · Vit. %s
+200 Livre des liens
+201 Non chargé : rapprochez-vous pour le voir ou le libérer
+202 Utiliser
+203 Verrouillé : vous utilisez déjà 3 branches. Il se déverrouille quand vous réinitialisez votre classe.
+204 Branches (10 points chacune ; chaque point augmente tous ses passifs). Vous pouvez en utiliser 3 sur 5 : quand vous investissez des points dans trois, les deux autres sont verrouillées jusqu'à la réinitialisation de votre classe.
+205 Choisir %s
+206 Fermer
+207 Choisir le perk %s ?
+208 C'est gratuit, mais vous ne pourrez pas le changer avant de réinitialiser votre classe.
+209 Choisir %s ?
+210 Vous ne pouvez avoir qu'une seule sous-classe à la fois. Vous pouvez la réinitialiser, mais chaque réinitialisation fait perdre une partie de l'XP dépensée.
+211 Vous ne pouvez avoir qu'une seule classe. Vous pourrez la réinitialiser plus tard, mais chaque réinitialisation fait perdre une partie de l'XP dépensée.
+212 Choisir %s ?
+213 (sans armure uniquement)
+214 Critique : %s de chances, ×%s de dégâts plus les bonus des branches
+215 %s : %s
+216 Aucune valeur numérique.
+217 %s : %s par point, %s à 10
+218 (perk, valeur fixe)
+219 %s : de %s (niveau 1) à %s (niveau 10)
+220 Passifs (niveau de sous-classe 1 à 10)
+221 %s par niveau : %s
+222 Coût en XP
+223 Niveau n : %s XP. Total : %s jusqu'au niveau 30 et %s pour les 10 niveaux de sous-classe.
+224 Votre sous-classe
+225 Équipement de départ à durabilité infinie.
+226 Vous devez choisir une classe pour commencer à jouer.
+227 Pas d'équipement de départ.
+228 sans touche
+229 Choisissez un perk :
+230 %s : %s
+231 Perk quand la branche est pleine (vous en choisissez un, gratuitement, jusqu'à la réinitialisation de la classe) :
+232 Niveau total %s/40  |  XP : %s  |  %s
+233 Race
+234 Traits de la sous-race. R0–R3 = valeur à chaque Rang (les Rangs 1–3 se gagnent par des rites).
+235 La race et la sous-race sont PERMANENTES. Elles ne peuvent être ni changées ni réinitialisées, même en réinitialisant votre classe.
+236  (à partir du Rang %s)
+237 Votre race · Rang %s
+238 Sous-race
+239 Votre race. Sous-race : %s. Rang %s.
+240 La race et la sous-race sont permanentes : elles ne peuvent pas être changées.
+241 Choisissez votre race et votre sous-race
+242 Races
+243 Humain : choisissez votre mur
+244 Traits de la race (Rang 0)
+245 Pas encore disponible : ses traits sont en développement.
+246 %s : −%s %% → −%s (à 30 points)
+247 Adaptable réduit la pénalité du mur que vous choisissez. Il se choisit en choisissant une classe et ne change qu'à sa réinitialisation.
+248 Polyvalent : choisissez un second mur, qui reçoit la moitié de la réduction.
+249 Réinitialiser la classe
+250 Réinitialiser la sous-classe
+251 Vous perdrez %s de l'XP dépensée pour ce que vous réinitialisez ; le reste est remboursé. Impossible en combat.
+252 Rôle : %s
+253 niveau %s (plafond actuel %s, maximum 10)
+254 La sous-classe se débloque à %s points de classe de base (vous en avez %s).
+255 La sous-classe se débloque à 15 points de classe de base. Elle a 10 niveaux.
+256 Choisissez votre sous-classe :
+257 Branches et capacités
+258 Données exactes
+259 Arbre
+260 Sous-classes
+261 Résumé
+262 Classes
+263 Choisissez votre classe
+264 Trait de la classe de base (complet dès le choix de la classe)
+265 Niveau de sous-classe %s
+266 Niveau total %s
+267 Améliore %s : reste dormant tant que vous ne l'avez pas.
+268 %s : -%s au maximum
+269 Murs de disciplines
+270 Le mur croît avec vos points de classe de base et atteint son maximum à 30. Avec %s points, vous auriez %s.

@@ -263,8 +263,10 @@ subs = {
      attr([(R("projectile_velocity"), to(2.0)), (R("bow_damage"), to(.45))]),
      attr([(R("draw_speed"), to(-1.0,"multiply_total"))])],
      [ms(1,"lethal_shot",True,"heavy_shot"), ms(1,"camouflage",True), ms(1,"sniper_mark",True)]),
+ # Adenda de subclases del 29-11-2026: el id breeze_master es ahora la Danza Aérea y triworld_guardian la Fusión Elemental.
  "breeze_master": ("monk","minecraft:phantom_membrane",[
-     attr([(MC+"movement_speed", to(.3,"multiply_base")), (R("jump_bonus"), to(.8))], NOARM)], [ms(1,"wind_dash",True)]),
+     mech("aerial_dance", launch_velocity=.55, float_seconds=.5, air_per_hit=.08, air_max_bonus=.40, slam_per_block=1, slam_max=8,
+          ground_penalty=-.15)], [ms(1,"wind_dash",True)]),
  "heavy_palm": ("monk","minecraft:piston",[
      attr([(R("unarmed_knockback"), to(1.0)), ("forge:entity_reach", to(.5,"multiply_base"))]),
      # Rev. 2.14: Golpe Cargado e Impacto; el Puño de Inhabilitación sale con cada Impacto (ya no es una probabilidad).
@@ -272,8 +274,9 @@ subs = {
      mech("palm_impact", window_seconds=1, flat_damage=2, damage_fraction={"from":.2,"to":.4}, stun_seconds=1),
      mech("disabling_fist", icd_seconds=6, duration_seconds=1.5)], []),
  "triworld_guardian": ("monk","minecraft:heart_of_the_sea",[
-     mech("stance_affinity", fire_damage_reduction={"to":.75}, projectile_reduction=.33, melee_reduction=.2),
-     mech("elemental_manifest", ignite_seconds=6, swim_bonus=1.0, reflect_fraction=.15)], []),
+     mech("elemental_fusion", max_charges=8, decay_factor=.5, secondary_decay_seconds=1.5, vapor_radius=2, vapor_blind_seconds=1,
+          vapor_burn_seconds=2, magma_trail_seconds=3, magma_burn_seconds=2, magma_armor_reduction=.10, magma_armor_seconds=4,
+          mud_root_seconds=1, mud_radius=3)], []),
 }
 
 for _sid, (_icon, _effects, _miles) in bard.SUBS.items(): subs[_sid] = ("bard", _icon, _effects, _miles)
@@ -381,7 +384,7 @@ names = {
    "indestructible":"Indestructible","suicidal_berserker":"Berserker Suicida","plague_corruptor":"Corruptor de Plagas",
    "face_changer":"Cambiarrostros","shadow_illusionist":"Ilusionista de Sombras","arcane_blade":"Hoja Arcana",
    "beast_master":"Maestro de Bestias","agile_scout":"Explorador Ágil","sniper":"Francotirador",
-   "breeze_master":"Maestro de la Brisa","heavy_palm":"Palma Pesada","triworld_guardian":"Guardián Trimundial"},
+   "breeze_master":"Danza Aérea","heavy_palm":"Palma Pesada","triworld_guardian":"Fusión Elemental"},
 }
 branch_names = {"mage":{"power":"Poder","reserve":"Reserva","cadence":"Cadencia"},
  "paladin":{"cuirass":"Coraza","will":"Voluntad","push":"Empuje"},

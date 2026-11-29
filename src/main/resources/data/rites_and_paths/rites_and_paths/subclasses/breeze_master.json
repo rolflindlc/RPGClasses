@@ -6,20 +6,15 @@
   },
   "effects": [
     {
-      "type": "rites_and_paths:attribute",
-      "condition": "rites_and_paths:no_armor",
-      "modifiers": [
-        {
-          "attribute": "minecraft:generic.movement_speed",
-          "to": 0.3,
-          "operation": "multiply_base"
-        },
-        {
-          "attribute": "rites_and_paths:jump_bonus",
-          "to": 0.8,
-          "operation": "add"
-        }
-      ]
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:aerial_dance",
+      "launch_velocity": 0.55,
+      "float_seconds": 0.5,
+      "air_per_hit": 0.08,
+      "air_max_bonus": 0.4,
+      "slam_per_block": 1,
+      "slam_max": 8,
+      "ground_penalty": -0.15
     }
   ],
   "milestones": [

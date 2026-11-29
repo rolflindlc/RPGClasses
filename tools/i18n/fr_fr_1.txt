@@ -256,30 +256,29 @@
 255 Allumage précoce
 256 Immunité aux effets
 257 Affaiblissements élémentaires
-258 Manifestation élémentaire
-259 Endurance
-260 Esquive
-261 Saut d'esquive
-262 Flèche explosive
-263 Chute de plume
-264 Puissance des charges de Feu
-265 Fureur (perk)
-266 Endurci
-267 Piège du chasseur
-268 Marque du chasseur
-269 Lame imprégnée
-270 Jugement
-271 Dernière fureur immortelle
-272 Étendard de vie
-273 Pieds légers
-274 Longue roulade
-275 Écho martial
-276 Méditation
-277 Méditation (perk)
-278 Tireur mobile
-279 Impact
-280 Perforation
-281 Flèches de potion
-282 Contre rapide
-283 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
-284 Enfant de l'abîme
+258 Endurance
+259 Esquive
+260 Saut d'esquive
+261 Flèche explosive
+262 Chute de plume
+263 Puissance des charges de Feu
+264 Fureur (perk)
+265 Endurci
+266 Piège du chasseur
+267 Marque du chasseur
+268 Lame imprégnée
+269 Jugement
+270 Dernière fureur immortelle
+271 Étendard de vie
+272 Pieds légers
+273 Longue roulade
+274 Écho martial
+275 Méditation
+276 Méditation (perk)
+277 Tireur mobile
+278 Impact
+279 Perforation
+280 Flèches de potion
+281 Contre rapide
+282 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
+283 Enfant de l'abîme

@@ -149,129 +149,128 @@
 148 Onda d'urto
 149 Punizione
 150 Pelle spirituale
-151 Affinità del corpo di postura
-152 Efficacia di scarica ed effetti di postura
-153 Fiamma costante
-154 Tiratore costante
-155 Consumo di Furtività
-156 Freccia appiccicosa
-157 Eco di pietra
-158 Potenza delle cariche di Pietra
-159 Evocazioni potenziate
-160 Evocazioni per incantesimo
-161 Tossina
-162 Dose di tossina
-163 Colpo a tradimento
-164 Concentrazione incrollabile
-165 Carica inarrestabile
-166 Armonia (riduce i muri)
-167 Stendardo di guerra
-168 Potenza delle cariche d'Acqua
-169 Legame selvaggio
-170 Hai spezzato il legame con %s
-171 Legame selvaggio con %s
-172 Carnivoro: puoi mangiare solo carne
-173 Bussola infernale: struttura a X %s, Z %s (a %s blocchi)
-174 La Bussola infernale funziona solo nel Nether
-175 Non ci sono fortezze né bastioni nelle vicinanze
-176 Ankh! Sopravvivi alla Scommessa con la morte (prossima: %s)
-177 Teschio: la Morte vince la scommessa
-178 Detonazione di %s!
-179 %s: %s/%s cariche
-180 Gli elfi non mangiano carne né pesce
-181 Lo slot %s ha già %s legato (cambia quando reimposti la classe)
-182 %s legato allo slot %s (gratis se il suo costo è al massimo %s di mana)
-183 Quell'incantesimo è già legato a un altro slot
-184 Non hai ancora lo slot di Lancio libero %s
-185 Seleziona prima un incantesimo nella ruota di Iron's
-186 Lancio libero (slot %s): %s/%s cariche rimaste
-187 Fornace portatile: non hai abbastanza combustibile
-188 Ultima furia! Uccidi %s prima che finisca
-189 Ultima resistenza! Sopravvivi con mezzo cuore
-190 La tua sottorazza non ha un'abilità attiva (o non hai ancora il Rango)
-191 %s ti ha rubato un oggetto!
-192 La tua classe non può usare la scuola %s
-193 Hai rubato: %s
-194 Senso della pietra: %s blocchi evidenziati
-195 %s: %s s
-196 %s non è ancora disponibile in questa versione del mod.
-197 %s
-198 %s è ora tuo alleato.
-199 %s è già tuo alleato.
-200 Hai rimosso i tuoi %s alleati.
-201 Hai già il numero massimo di alleati (%s).
-202  I suoi alleati: %s
-203  Ti ha come alleato: %s
-204 Alleati di %s (%s):
-205  ★ = alleato reciproco. /aliados agregar|quitar <giocatore>, /aliados limpiar, o il tasto J.
-206 [Segna come alleato]
-207 %s ti ha segnato come alleato.
-208 nessuno
-209 %s non è tuo alleato.
-210 %s non è più tuo alleato: conta come nemico.
-211 Non puoi segnare te stesso: conti già come alleato di te stesso.
-212 %s non ti ha più come alleato.
-213 Hai già il numero massimo di legami (%s).
-214 Hai ricevuto il Libro dei legami.
-215 Avvicinati all'animale (meno di %s blocchi).
-216 Solo il Domatore può usare questo libro.
-217 Punto %s salvato qui.
-218 Scegli la tua classe (clicca su una):
-219 %s: +%s%% di danno
-220 Classe: %s | Base: %s/30 | Sottoclasse: %s (%s/%s) | %s
-221 Eco marziale: il tuo prossimo incantesimo costa meno mana
-222 Livello massimo raggiunto
-223 Effetto di postura pronto: il tuo prossimo colpo a mani nude consuma le cariche
-224 Livello successivo: %s XP
-225 nessuna
-226 %s — Razza: %s | Sottorazza: %s | Rango %s%s
-227 %s non ha ancora scelto una razza.
-228 La classe di %s è stata reimpostata.
-229 Hai già una classe. Reimpostala per sceglierne un'altra.
-230 Hai già una razza: è permanente.
-231 Hai già una sottoclasse. Reimpostala per sceglierne un'altra.
-232 Quel ramo ha già 10 punti.
-233 Usi già 3 rami: gli altri sono bloccati finché non reimposti la classe.
-234 Quella classe è disabilitata su questo server.
-235 Non puoi farlo in combattimento.
-236 Non hai ancora scelto una classe.
-237 Devi scegliere una razza prima di scegliere una classe.
-238 Non hai ancora scelto una sottoclasse.
-239 Non hai abbastanza XP.
-240 Solo gli umani scelgono un muro.
-241 Fatto.
-242 Hai già scelto il perk di quel ramo. Cambia solo quando reimposti la classe.
-243 Completa il ramo (10 punti) per scegliere il suo perk.
-244 Servono più punti di classe base per far salire di livello la sottoclasse.
-245 La sottoclasse si sblocca a 15 punti di classe base.
-246 Quella sottorazza non è ancora disponibile.
-247 Quel ramo non esiste nella tua classe.
-248 Quella classe non esiste o è disabilitata.
-249 Quel perk non esiste in quel ramo.
-250 Quella razza o sottorazza non esiste.
-251 Quella sottoclasse non appartiene alla tua classe.
-252 Quella sottorazza non appartiene a quella razza.
-253 Quel muro non può essere scelto (la tua classe non lo ha o lo hai già scelto).
-254 Hai già scelto i tuoi muri. Cambiano quando reimposti la classe.
-255 Il tuo boss del rito è ancora vivo.
-256 Non puoi ancora evocare un altro boss del rito (%s s).
-257 Il boss del rito è caduto, ma la condizione non è stata soddisfatta: %s
-258 Il tuo boss del rito è svanito.
-259 Accovacciati e fai clic destro sull'altare per evocare il boss del rito.
-260 Boss del rito: %s
-261 Non c'è spazio libero accanto all'altare per il boss.
-262 Nessun boss del rito è disponibile.
-263 %s risponde alla tua chiamata! Conta solo per te.
-264 Rito completato: %s! Ora sei Rango %s.
-265 ✔
-266 Rito per il Rango %s: %s
-267 Riti: fai clic destro sull'Altare della razza per vedere il rito e consegnare le offerte; accovacciato + clic per evocare il boss.
-268 Manca per l'offerta: %s
-269 L'altare non è nel luogo richiesto dal rito: %s
-270 Non hai riti in sospeso (nessuna razza o Rango massimo).
-271 Questo rito non ha bisogno di un boss in questo momento.
-272  %s %s: %s/%s
-273 Rito: %s ✔
-274 Offerta accettata: %s
-275 %s: %s/%s
-276 Struttura accettata: %s
+151 Efficacia di scarica ed effetti di postura
+152 Fiamma costante
+153 Tiratore costante
+154 Consumo di Furtività
+155 Freccia appiccicosa
+156 Eco di pietra
+157 Potenza delle cariche di Pietra
+158 Evocazioni potenziate
+159 Evocazioni per incantesimo
+160 Tossina
+161 Dose di tossina
+162 Colpo a tradimento
+163 Concentrazione incrollabile
+164 Carica inarrestabile
+165 Armonia (riduce i muri)
+166 Stendardo di guerra
+167 Potenza delle cariche d'Acqua
+168 Legame selvaggio
+169 Hai spezzato il legame con %s
+170 Legame selvaggio con %s
+171 Carnivoro: puoi mangiare solo carne
+172 Bussola infernale: struttura a X %s, Z %s (a %s blocchi)
+173 La Bussola infernale funziona solo nel Nether
+174 Non ci sono fortezze né bastioni nelle vicinanze
+175 Ankh! Sopravvivi alla Scommessa con la morte (prossima: %s)
+176 Teschio: la Morte vince la scommessa
+177 Detonazione di %s!
+178 %s: %s/%s cariche
+179 Gli elfi non mangiano carne né pesce
+180 Lo slot %s ha già %s legato (cambia quando reimposti la classe)
+181 %s legato allo slot %s (gratis se il suo costo è al massimo %s di mana)
+182 Quell'incantesimo è già legato a un altro slot
+183 Non hai ancora lo slot di Lancio libero %s
+184 Seleziona prima un incantesimo nella ruota di Iron's
+185 Lancio libero (slot %s): %s/%s cariche rimaste
+186 Fornace portatile: non hai abbastanza combustibile
+187 Ultima furia! Uccidi %s prima che finisca
+188 Ultima resistenza! Sopravvivi con mezzo cuore
+189 La tua sottorazza non ha un'abilità attiva (o non hai ancora il Rango)
+190 %s ti ha rubato un oggetto!
+191 La tua classe non può usare la scuola %s
+192 Hai rubato: %s
+193 Senso della pietra: %s blocchi evidenziati
+194 %s: %s s
+195 %s non è ancora disponibile in questa versione del mod.
+196 %s
+197 %s è ora tuo alleato.
+198 %s è già tuo alleato.
+199 Hai rimosso i tuoi %s alleati.
+200 Hai già il numero massimo di alleati (%s).
+201  I suoi alleati: %s
+202  Ti ha come alleato: %s
+203 Alleati di %s (%s):
+204  ★ = alleato reciproco. /aliados agregar|quitar <giocatore>, /aliados limpiar, o il tasto J.
+205 [Segna come alleato]
+206 %s ti ha segnato come alleato.
+207 nessuno
+208 %s non è tuo alleato.
+209 %s non è più tuo alleato: conta come nemico.
+210 Non puoi segnare te stesso: conti già come alleato di te stesso.
+211 %s non ti ha più come alleato.
+212 Hai già il numero massimo di legami (%s).
+213 Hai ricevuto il Libro dei legami.
+214 Avvicinati all'animale (meno di %s blocchi).
+215 Solo il Domatore può usare questo libro.
+216 Punto %s salvato qui.
+217 Scegli la tua classe (clicca su una):
+218 %s: +%s%% di danno
+219 Classe: %s | Base: %s/30 | Sottoclasse: %s (%s/%s) | %s
+220 Eco marziale: il tuo prossimo incantesimo costa meno mana
+221 Livello massimo raggiunto
+222 Effetto di postura pronto: il tuo prossimo colpo a mani nude consuma le cariche
+223 Livello successivo: %s XP
+224 nessuna
+225 %s — Razza: %s | Sottorazza: %s | Rango %s%s
+226 %s non ha ancora scelto una razza.
+227 La classe di %s è stata reimpostata.
+228 Hai già una classe. Reimpostala per sceglierne un'altra.
+229 Hai già una razza: è permanente.
+230 Hai già una sottoclasse. Reimpostala per sceglierne un'altra.
+231 Quel ramo ha già 10 punti.
+232 Usi già 3 rami: gli altri sono bloccati finché non reimposti la classe.
+233 Quella classe è disabilitata su questo server.
+234 Non puoi farlo in combattimento.
+235 Non hai ancora scelto una classe.
+236 Devi scegliere una razza prima di scegliere una classe.
+237 Non hai ancora scelto una sottoclasse.
+238 Non hai abbastanza XP.
+239 Solo gli umani scelgono un muro.
+240 Fatto.
+241 Hai già scelto il perk di quel ramo. Cambia solo quando reimposti la classe.
+242 Completa il ramo (10 punti) per scegliere il suo perk.
+243 Servono più punti di classe base per far salire di livello la sottoclasse.
+244 La sottoclasse si sblocca a 15 punti di classe base.
+245 Quella sottorazza non è ancora disponibile.
+246 Quel ramo non esiste nella tua classe.
+247 Quella classe non esiste o è disabilitata.
+248 Quel perk non esiste in quel ramo.
+249 Quella razza o sottorazza non esiste.
+250 Quella sottoclasse non appartiene alla tua classe.
+251 Quella sottorazza non appartiene a quella razza.
+252 Quel muro non può essere scelto (la tua classe non lo ha o lo hai già scelto).
+253 Hai già scelto i tuoi muri. Cambiano quando reimposti la classe.
+254 Il tuo boss del rito è ancora vivo.
+255 Non puoi ancora evocare un altro boss del rito (%s s).
+256 Il boss del rito è caduto, ma la condizione non è stata soddisfatta: %s
+257 Il tuo boss del rito è svanito.
+258 Accovacciati e fai clic destro sull'altare per evocare il boss del rito.
+259 Boss del rito: %s
+260 Non c'è spazio libero accanto all'altare per il boss.
+261 Nessun boss del rito è disponibile.
+262 %s risponde alla tua chiamata! Conta solo per te.
+263 Rito completato: %s! Ora sei Rango %s.
+264 ✔
+265 Rito per il Rango %s: %s
+266 Riti: fai clic destro sull'Altare della razza per vedere il rito e consegnare le offerte; accovacciato + clic per evocare il boss.
+267 Manca per l'offerta: %s
+268 L'altare non è nel luogo richiesto dal rito: %s
+269 Non hai riti in sospeso (nessuna razza o Rango massimo).
+270 Questo rito non ha bisogno di un boss in questo momento.
+271  %s %s: %s/%s
+272 Rito: %s ✔
+273 Offerta accettata: %s
+274 %s: %s/%s
+275 Struttura accettata: %s

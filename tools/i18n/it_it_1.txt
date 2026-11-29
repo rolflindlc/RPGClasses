@@ -256,30 +256,29 @@
 255 Accensione anticipata
 256 Immunità agli effetti
 257 Indebolimenti elementali
-258 Manifestazione elementale
-259 Resistenza
-260 Evasione
-261 Balzo evasivo
-262 Freccia esplosiva
-263 Caduta morbida
-264 Potenza delle cariche di Fuoco
-265 Furia (perk)
-266 Temprato
-267 Trappola del cacciatore
-268 Marchio del cacciatore
-269 Lama infusa
-270 Giudizio
-271 Ultima furia immortale
-272 Stendardo della vita
-273 Piedi leggeri
-274 Rotolata lunga
-275 Eco marziale
-276 Meditazione
-277 Meditazione (perk)
-278 Tiratore mobile
-279 Impatto
-280 Perforazione
-281 Frecce con pozione
-282 Contrattacco rapido
-283 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
-284 Figlio dell'abisso
+258 Resistenza
+259 Evasione
+260 Balzo evasivo
+261 Freccia esplosiva
+262 Caduta morbida
+263 Potenza delle cariche di Fuoco
+264 Furia (perk)
+265 Temprato
+266 Trappola del cacciatore
+267 Marchio del cacciatore
+268 Lama infusa
+269 Giudizio
+270 Ultima furia immortale
+271 Stendardo della vita
+272 Piedi leggeri
+273 Rotolata lunga
+274 Eco marziale
+275 Meditazione
+276 Meditazione (perk)
+277 Tiratore mobile
+278 Impatto
+279 Perforazione
+280 Frecce con pozione
+281 Contrattacco rapido
+282 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
+283 Figlio dell'abisso

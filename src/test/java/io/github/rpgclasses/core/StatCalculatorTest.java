@@ -93,11 +93,14 @@ public class StatCalculatorTest {
     }
 
     @Test
-    public void monkBreezeMasterReachesDesignTotals() {
-        Map<Key, Double> t = totals(player("monk", 10, "breeze_master", 10), NO_ARMOR);
-        // Rev. 2.23: Cefiro Marcial +30% de velocidad (era +40%) y +80% de salto.
-        assertEquals(0.3, t.get(new Key("minecraft:generic.movement_speed", "multiply_base")), EPS);
-        assertEquals(0.8, t.get(new Key("rites_and_paths:jump_bonus", "add")), EPS);
+    public void monkAerialDanceHasNoFlatMobility() {
+        // Adenda de subclases del 29-11-2026: la Danza Aérea (id breeze_master) ya no da velocidad ni salto planos.
+        Key speed = new Key("minecraft:generic.movement_speed", "multiply_base");
+        Key jump = new Key("rites_and_paths:jump_bonus", "add");
+        Map<Key, Double> dance = totals(player("monk", 10, "breeze_master", 10), NO_ARMOR);
+        Map<Key, Double> none = totals(player("monk", 10, null, 0), NO_ARMOR);
+        assertEquals(none.get(speed), dance.get(speed));
+        assertEquals(none.get(jump), dance.get(jump));
     }
 
     @Test
@@ -121,11 +124,11 @@ public class StatCalculatorTest {
         ProgressState breeze = player("monk", 10, "breeze_master", 10);
         Map<Key, Double> water = StatCalculator.attributeTotals(breeze, c, STORE.subclassDef(breeze.subclassId),
                 new Context(false, Map.of(), Map.of("rites_and_paths:unarmed_damage", 0.75),
-                        Map.of(new Key("minecraft:generic.movement_speed", "multiply_base"), 0.8,
-                               new Key("rites_and_paths:jump_bonus", "add"), 0.8)));
+                        Map.of(new Key("minecraft:generic.movement_speed", "multiply_base"), 1.2,
+                               new Key("rites_and_paths:jump_bonus", "add"), 1.6)));
         assertEquals(3.0, water.get(new Key("rites_and_paths:unarmed_damage", "add")), EPS);
-        assertEquals(1.0, water.get(new Key("minecraft:generic.movement_speed", "multiply_base")), EPS); // 0,4 + 0,8 → tope +100%
-        assertEquals(1.5, water.get(new Key("rites_and_paths:jump_bonus", "add")), EPS); // 0,8 + 0,8 → tope +150%
+        assertEquals(1.0, water.get(new Key("minecraft:generic.movement_speed", "multiply_base")), EPS); // 1,2 → tope +100%
+        assertEquals(1.5, water.get(new Key("rites_and_paths:jump_bonus", "add")), EPS); // 1,6 → tope +150%
     }
 
     @Test

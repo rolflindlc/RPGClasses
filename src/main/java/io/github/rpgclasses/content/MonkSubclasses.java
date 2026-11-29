@@ -44,24 +44,32 @@ import java.util.UUID;
 /**
  * Subclases del Monje (rev. 2.7d) y la Marcha Elemental de Paso Ligero:
  * <ul>
- *   <li>Maestro de la Brisa — Impulso de Viento: activa, dash horizontal en el aire (1 carga = cooldown de recarga).</li>
+ *   <li>Danza Aérea (id {@code breeze_master}; adenda de subclases del 29-11-2026, 3.1) — en Agua los golpes levantan al
+ *       enemigo; en el aire cada golpe te deja flotando y suma daño; agachado en el aire lo estrellas contra el suelo.
+ *       Impulso de Viento: dash horizontal en el aire.</li>
  *   <li>Palma Pesada — empuje desarmado (atributo unarmed_knockback) y Puño de Inhabilitación ({@code disabling_fist}).</li>
- *   <li>Guardián Trimundial — Afinidad Corporal ({@code stance_affinity}) y Manifiesto ({@code elemental_manifest}) por postura.</li>
+ *   <li>Fusión Elemental (id {@code triworld_guardian}) — en {@code MonkCharges} y {@code content.monk.ElementalFusion}.</li>
  *   <li>Paso Ligero (Nivel Total 30): caminar sobre el agua, y sobre la lava en Postura de Fuego. El movimiento es del cliente.</li>
  * </ul>
  */
 public final class MonkSubclasses {
     public static final String WIND_DASH = Ids.NS + ":wind_dash";
     public static final String DISABLING_FIST = "disabling_fist";
-    public static final String AFFINITY = "stance_affinity";
-    public static final String MANIFEST = "elemental_manifest";
+    public static final String AERIAL = "aerial_dance";
+    private static final UUID FLOAT_ID = UUID.fromString("2b7d0c4e-61a9-4f83-9d2e-5c8a1f3b7e04");
 
-    private static final UUID SWIM_ID = UUID.fromString("6e1f3a9c-4b2d-4f7e-8c05-a9d3b7e1f240");
-    private static final String SWIM_NAME = "rites_and_paths_ability:elemental_manifest";
+    /** Danza Aérea: golpes seguidos en el aire y hasta cuándo flota. */
+    private static final class Air {
+        int hits;
+        long floatUntil;
+    }
+
+    private static final Map<UUID, Air> AIR = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Golpes de este tic que levantan o estrellan al objetivo (se aplica al final del tic, tras el empuje vanilla). */
+    private static final Map<LivingEntity, Double> LAUNCH = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     private static final String TAG_FIST_UNTIL = "rites_and_paths.disabling_fist.";
     /** Golpe desarmado de este tick: el empuje se multiplica en LivingKnockBackEvent. */
     private static final Map<Integer, Double> KNOCKBACK = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
-    private static final Map<UUID, Boolean> REFLECTING = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
 
     public static void register() {
         AbilityService.register(WIND_DASH, MonkSubclasses::windDash);
@@ -127,11 +135,59 @@ public final class MonkSubclasses {
                     attacker.level().getGameTime() + Math.round(impact.number("window_seconds", 1) * 20), hit * factor));
         }
 
-        ActiveMechanic manifest = MechanicService.find(attacker, MANIFEST);
-        if (manifest != null && "fire".equals(stance(attacker)) && target.isAlive()) {
-            MonkCharges.addBurn(target, manifest.number("ignite_seconds", 6)); // regla 7: se suma a la quemadura
-        }
+        ActiveMechanic aerial = MechanicService.find(attacker, AERIAL);
+        if (aerial != null) factor *= aerialDance(attacker, target, hit * factor, aerial);
         return factor;
+    }
+
+    /**
+     * Danza Aérea: en el suelo −15 %; en Agua el golpe levanta al enemigo (los jefes no); en el aire cada golpe suma daño
+     * (hasta +40 %) y te deja flotando un momento; agachado en el aire lo estrella contra el suelo con daño por altura.
+     */
+    private static double aerialDance(ServerPlayer attacker, LivingEntity target, double hit, ActiveMechanic m) {
+        long now = attacker.level().getGameTime();
+        Air air = AIR.computeIfAbsent(attacker.getUUID(), k -> new Air());
+        if (attacker.onGround()) {
+            air.hits = 0;
+            if ("water".equals(stance(attacker)) && !Races.isBoss(target)) LAUNCH.put(target, m.number("launch_velocity", 0.55));
+            return 1 + m.number("ground_penalty", -0.15);
+        }
+        if (attacker.isShiftKeyDown() && !Races.isBoss(target)) {
+            double height = heightAboveGround(target);
+            double slam = Math.min(m.number("slam_max", 8), height * m.number("slam_per_block", 1));
+            LAUNCH.put(target, -1.6);
+            air.hits = 0;
+            ClassFx.burst(target, ParticleTypes.EXPLOSION, 1, 0);
+            attacker.level().playSound(null, target.blockPosition(), SoundEvents.GENERIC_EXPLODE, SoundSource.PLAYERS, 0.6f, 1.3f);
+            return hit <= 0 ? 1 : (hit + slam) / hit;
+        }
+        air.hits++;
+        air.floatUntil = now + Math.round(m.number("float_seconds", 0.5) * 20);
+        floating(attacker, true);
+        Vec3 v = attacker.getDeltaMovement();
+        attacker.setDeltaMovement(v.x, Math.max(v.y, 0.05), v.z);
+        attacker.hurtMarked = true;
+        if ("water".equals(stance(attacker)) && !Races.isBoss(target)) LAUNCH.put(target, 0.3);
+        return 1 + Math.min(m.number("air_max_bonus", 0.4), air.hits * m.number("air_per_hit", 0.08));
+    }
+
+    private static double heightAboveGround(LivingEntity e) {
+        BlockPos pos = e.blockPosition();
+        for (int i = 0; i < 12; i++) {
+            BlockPos below = pos.below(i + 1);
+            if (!e.level().getBlockState(below).getCollisionShape(e.level(), below).isEmpty()) return Math.max(0, e.getY() - (below.getY() + 1));
+        }
+        return 12;
+    }
+
+    /** Flotar: casi sin gravedad mientras dura (el atributo se sincroniza con el cliente, que es quien mueve al jugador). */
+    private static void floating(ServerPlayer p, boolean on) {
+        AttributeInstance gravity = p.getAttribute(ForgeMod.ENTITY_GRAVITY.get());
+        if (gravity == null) return;
+        boolean has = gravity.getModifier(FLOAT_ID) != null;
+        if (on && !has) gravity.addTransientModifier(new AttributeModifier(FLOAT_ID, "rites_and_paths:aerial_float", -0.9,
+                AttributeModifier.Operation.MULTIPLY_TOTAL));
+        else if (!on && has) gravity.removeModifier(FLOAT_ID);
     }
 
     /** Cada tic: los objetivos lanzados que chocan contra un bloque u otro enemigo sufren el Impacto. */
@@ -195,51 +251,6 @@ public final class MonkSubclasses {
         if (factor != null) event.setStrength((float) (event.getStrength() * factor));
     }
 
-    // --- Daño recibido: Afinidad Corporal y reflejo de Piedra ---
-
-    @SubscribeEvent(priority = EventPriority.LOW)
-    public void onDefend(LivingHurtEvent event) {
-        if (!(event.getEntity() instanceof ServerPlayer player) || player instanceof FakePlayer || event.getAmount() <= 0) return;
-        DamageSource source = event.getSource();
-        if (source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return;
-        String stance = stance(player);
-        ActiveMechanic affinity = MechanicService.find(player, AFFINITY);
-        if (affinity != null) {
-            double reduction = switch (stance) {
-                case "fire" -> source.is(DamageTypeTags.IS_FIRE) ? affinity.number("fire_damage_reduction", 0) : 0;
-                case "water" -> source.is(DamageTypeTags.IS_PROJECTILE) ? affinity.number("projectile_reduction", 0) : 0;
-                case "stone" -> isMelee(source) ? affinity.number("melee_reduction", 0) : 0;
-                default -> 0;
-            };
-            if (reduction > 0) event.setAmount((float) (event.getAmount() * Math.max(0, 1 - reduction)));
-        }
-        ActiveMechanic manifest = MechanicService.find(player, MANIFEST);
-        if (manifest != null && "stone".equals(stance) && isPhysical(source) && source.getEntity() instanceof LivingEntity attacker
-                && attacker != player && !REFLECTING.containsKey(player.getUUID())) {
-            float reflected = (float) (event.getAmount() * manifest.number("reflect_fraction", 0.15));
-            if (reflected > 0) {
-                REFLECTING.put(player.getUUID(), true);
-                try {
-                    attacker.hurt(player.damageSources().thorns(player), reflected);
-                } finally {
-                    REFLECTING.remove(player.getUUID());
-                }
-            }
-        }
-    }
-
-    private static boolean isMelee(DamageSource source) {
-        return source.getEntity() instanceof LivingEntity && source.getDirectEntity() == source.getEntity()
-                && !source.is(DamageTypeTags.IS_EXPLOSION) && !source.is(DamageTypes.THORNS);
-    }
-
-    /** Daño físico: golpes y proyectiles (no magia, fuego, explosiones ni espinas). */
-    private static boolean isPhysical(DamageSource source) {
-        if (source.is(DamageTypes.THORNS) || source.is(DamageTypes.MAGIC) || source.is(DamageTypes.INDIRECT_MAGIC)
-                || source.is(DamageTypeTags.IS_FIRE) || source.is(DamageTypeTags.IS_EXPLOSION)) return false;
-        return isMelee(source) || source.getDirectEntity() instanceof Projectile;
-    }
-
     // --- Estado por postura (cada segundo) y lava ---
 
     @SubscribeEvent
@@ -252,35 +263,12 @@ public final class MonkSubclasses {
         } else {
             CROUCH.remove(player.getUUID());
         }
-        if (player.server.getTickCount() % 20 != 0) return;
-        ActiveMechanic manifest = MechanicService.find(player, MANIFEST);
-        String stance = manifest == null ? "none" : stance(player);
-        // Agua: nado +100 % y Respiración Acuática.
-        AttributeInstance swim = player.getAttribute(ForgeMod.SWIM_SPEED.get());
-        double swimBonus = "water".equals(stance) ? manifest.number("swim_bonus", 1.0) : 0;
-        if (swim != null) {
-            AttributeModifier old = swim.getModifier(SWIM_ID);
-            if (old == null || Math.abs(old.getAmount() - swimBonus) > 1.0E-6) {
-                if (old != null) swim.removeModifier(SWIM_ID);
-                if (swimBonus != 0) swim.addTransientModifier(new AttributeModifier(SWIM_ID, SWIM_NAME, swimBonus,
-                        AttributeModifier.Operation.MULTIPLY_BASE));
-            }
+        // Danza Aérea: al tocar el suelo se reinicia la racha; la flotación dura lo suyo.
+        Air air = AIR.get(player.getUUID());
+        if (air != null) {
+            if (player.onGround()) air.hits = 0;
+            if (player.level().getGameTime() >= air.floatUntil) floating(player, false);
         }
-        if ("water".equals(stance)) {
-            player.addEffect(new MobEffectInstance(MobEffects.WATER_BREATHING, 40, 0, true, false, true));
-        }
-        // Piedra: sin Veneno, Wither ni Hambre.
-        if ("stone".equals(stance)) {
-            player.removeEffect(MobEffects.POISON);
-            player.removeEffect(MobEffects.WITHER);
-            player.removeEffect(MobEffects.HUNGER);
-        }
-    }
-
-    /** Piedra: inmune a Veneno, Wither y Hambre (no llegan a aplicarse). */
-    public static boolean stoneImmune(ServerPlayer player, net.minecraft.world.effect.MobEffect effect) {
-        return (effect == MobEffects.POISON || effect == MobEffects.WITHER || effect == MobEffects.HUNGER)
-                && MechanicService.has(player, MANIFEST) && "stone".equals(stance(player));
     }
 
     /** Marcha Elemental: sobre la lava en Postura de Fuego no hay daño de lava ni de quemadura. */
@@ -346,11 +334,21 @@ public final class MonkSubclasses {
 
     @SubscribeEvent
     public void onServerTick(TickEvent.ServerTickEvent event) {
-        if (event.phase == TickEvent.Phase.END) KNOCKBACK.clear();
+        if (event.phase != TickEvent.Phase.END) return;
+        KNOCKBACK.clear();
+        // Danza Aérea: levantar o estrellar tras el empuje vanilla del golpe.
+        LAUNCH.forEach((e, vy) -> {
+            if (!e.isAlive()) return;
+            Vec3 v = e.getDeltaMovement();
+            e.setDeltaMovement(v.x * 0.3, vy, v.z * 0.3);
+            e.hurtMarked = true;
+        });
+        LAUNCH.clear();
     }
 
     @SubscribeEvent
     public void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
-        REFLECTING.remove(event.getEntity().getUUID());
+        AIR.remove(event.getEntity().getUUID());
+        if (event.getEntity() instanceof ServerPlayer p) floating(p, false);
     }
 }

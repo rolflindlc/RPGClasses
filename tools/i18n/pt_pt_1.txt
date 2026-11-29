@@ -256,30 +256,29 @@
 255 Ignição Antecipada
 256 Imunidade a Efeitos
 257 Penalidades Elementais
-258 Manifestação Elemental
-259 Resistência
-260 Evasão
-261 Salto Evasivo
-262 Flecha Explosiva
-263 Queda de Pluma
-264 Potência das Cargas de Fogo
-265 Fúria (perk)
-266 Enrijecido
-267 Armadilha do Caçador
-268 Marca do Caçador
-269 Lâmina Imbuída
-270 Julgamento
-271 Última Fúria Imortal
-272 Estandarte da Vida
-273 Pés Leves
-274 Rolamento Longo
-275 Eco Marcial
-276 Meditação
-277 Meditação (perk)
-278 Atirador Móvel
-279 Impacto
-280 Perfuração
-281 Flechas de Poção
-282 Contragolpe Rápido
-283 Debaixo d'água, imune a Fadiga de Mineração, Cegueira e Escuridão.
-284 Filho do Abismo
+258 Resistência
+259 Evasão
+260 Salto Evasivo
+261 Flecha Explosiva
+262 Queda de Pluma
+263 Potência das Cargas de Fogo
+264 Fúria (perk)
+265 Enrijecido
+266 Armadilha do Caçador
+267 Marca do Caçador
+268 Lâmina Imbuída
+269 Julgamento
+270 Última Fúria Imortal
+271 Estandarte da Vida
+272 Pés Leves
+273 Rolamento Longo
+274 Eco Marcial
+275 Meditação
+276 Meditação (perk)
+277 Atirador Móvel
+278 Impacto
+279 Perfuração
+280 Flechas de Poção
+281 Contragolpe Rápido
+282 Debaixo d'água, imune a Fadiga de Mineração, Cegueira e Escuridão.
+283 Filho do Abismo

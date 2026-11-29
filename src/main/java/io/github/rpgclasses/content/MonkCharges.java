@@ -74,6 +74,7 @@ public final class MonkCharges {
     public static final String CONTINUOUS_FLOW = "continuous_flow";
     public static final String MASTERY = "stance_mastery";
     public static final String DOMINANT = "dominant_stance";
+    public static final String FUSION = io.github.rpgclasses.content.monk.ElementalFusion.MECH;
 
     private static final String TAG_STUN = "rites_and_paths.monk_stun.";
 
@@ -98,6 +99,16 @@ public final class MonkCharges {
         double pendingArmorIgnore;
         /** Fracción de carga de Fuego acumulada con armas marciales lentas (rev. 2.20). */
         double fireFraction;
+        /** Fusión Elemental: postura secundaria (la anterior), sus cargas y su última pérdida. */
+        int secondary;
+        int secondaryCharges;
+        long secondaryLastDecay;
+    }
+
+    /** Fusión Elemental: postura secundaria y sus cargas (para el HUD y la ayuda). */
+    public static int secondary(ServerPlayer player) {
+        State st = STATES.get(player.getUUID());
+        return st == null || st.secondaryCharges <= 0 ? NONE : st.secondary;
     }
 
     private static final Map<UUID, State> STATES = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
@@ -138,6 +149,8 @@ public final class MonkCharges {
      * dan eficacia a la descarga y al efecto propio, ver {@link #efficacy}).
      */
     public static int maxCharges(ServerPlayer player, int stance) {
+        ActiveMechanic fusion = MechanicService.find(player, FUSION);
+        if (fusion != null) return Math.max(1, (int) Math.round(fusion.number("max_charges", 8)));
         return Math.max(1, (int) Math.round(num("max_charges", 10)));
     }
 
@@ -268,9 +281,23 @@ public final class MonkCharges {
         int n = st.charges;
         ActiveMechanic flow = MechanicService.find(player, CONTINUOUS_FLOW);
         int kept = flow == null ? 0 : (int) Math.floor(n * flow.number("keep_fraction", 0.3));
-        if (current != NONE && n - kept > 0) discharge(player, st, current, n - kept);
-        data.counters.put(MonkAbilities.STANCE_COUNTER, next);
         long now = player.server.getTickCount();
+        ActiveMechanic fusion = MechanicService.find(player, FUSION);
+        if (fusion != null && current != NONE) {
+            // Fusión Elemental: la que dejas se queda de secundaria con la mitad de sus cargas; la secundaria anterior
+            // se descarga ahora.
+            if (st.secondary != NONE && st.secondaryCharges > 0) discharge(player, st, st.secondary, st.secondaryCharges);
+            st.secondary = current;
+            st.secondaryCharges = (n - kept) / 2;
+            st.secondaryLastDecay = now;
+            if (st.secondaryCharges > 0) {
+                player.displayClientMessage(Component.translatable("msg.rites_and_paths.fusion_secondary",
+                        Component.translatable("stance.rites_and_paths." + MonkAbilities.STANCE_NAMES[current]), st.secondaryCharges), false);
+            }
+        } else if (current != NONE && n - kept > 0) {
+            discharge(player, st, current, n - kept);
+        }
+        data.counters.put(MonkAbilities.STANCE_COUNTER, next);
         st.stance = next;
         st.charges = Math.min(kept + io.github.rpgclasses.gear.SetEffects.stanceEntryCharges(player, kept), maxCharges(player, next));
         st.armed = false;
@@ -393,6 +420,11 @@ public final class MonkCharges {
             int whole = (int) Math.floor(st.fireFraction + 1.0E-9);
             st.fireFraction -= whole;
             if (whole > 0) gain(attacker, st, whole);
+        }
+        ActiveMechanic fusion = MechanicService.find(attacker, FUSION);
+        if (fusion != null && n > 0 && st.secondaryCharges > 0) {
+            int pair = io.github.rpgclasses.content.monk.ElementalFusion.pair(stance, st.secondary);
+            if (pair != 0) io.github.rpgclasses.content.monk.ElementalFusion.onHit(attacker, target, pair, fusion);
         }
         return factor;
     }
@@ -555,6 +587,7 @@ public final class MonkCharges {
             StatEngine.recompute(player);
         }
         if (armored) {
+            st.secondaryCharges = 0;
             if (st.charges > 0) {
                 st.charges = 0;
                 st.armed = false;
@@ -567,6 +600,8 @@ public final class MonkCharges {
             st.stance = stance;
             st.charges = 0;
             st.armed = false;
+            st.secondary = NONE;
+            st.secondaryCharges = 0;
             StatEngine.recompute(player);
         }
         if (st.charges > maxCharges(player, stance)) {
@@ -588,11 +623,26 @@ public final class MonkCharges {
         }
 
         if (st.charges > 0 && now >= st.holdUntil) decay(player, st, stance, now, moved);
+        ActiveMechanic fusion = MechanicService.find(player, FUSION);
+        if (fusion == null) {
+            st.secondary = NONE;
+            st.secondaryCharges = 0;
+        } else if (st.secondaryCharges > 0) {
+            if (now - st.secondaryLastDecay >= fusion.number("secondary_decay_seconds", 1.5) * 20) {
+                st.secondaryCharges--;
+                st.secondaryLastDecay = now;
+            }
+            io.github.rpgclasses.content.monk.ElementalFusion.tick(player, st.charges > 0 ? io.github.rpgclasses.content.monk.ElementalFusion.pair(stance, st.secondary) : 0, fusion);
+        } else {
+            io.github.rpgclasses.content.monk.ElementalFusion.tick(player, 0, fusion);
+        }
         sync(player, st);
     }
 
     private static void decay(ServerPlayer player, State st, int stance, long now, boolean moved) {
         double gear = io.github.rpgclasses.gear.SetEffects.monkDecayFactor(player, stance); // equipo de clase (rev. 2.20)
+        // Fusión Elemental: las cargas se pierden el doble de rápido.
+        gear *= MechanicService.number(player, FUSION, "decay_factor", 1);
         switch (stance) {
             case FIRE -> {
                 double slow = gear / Math.max(0.1, 1 - MechanicService.number(player, STEADY_FLAME, "decay_slowdown", 0));

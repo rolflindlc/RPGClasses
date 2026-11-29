@@ -47,6 +47,14 @@
     stores it in the blade (paying mana and cooldown; 2 spells from level 5) and your next melee hit unleashes it on the
     target with +25% power (+50% from invisibility). A stored spell drains 2% max mana per second and blows up on you
     (half its power) if you get hit.
+  - **Monk — Aerial Dance** (replaces Breeze Master; same id): in Water stance unarmed hits launch the enemy; in the
+    air every hit keeps you floating 0.5 s and adds +8% damage (up to +40%); crouch-hitting in the air slams the enemy
+    into the ground (1 damage per block, up to 8). Keeps Wind Dash; −15% unarmed damage on the ground. The flat speed
+    and jump bonuses are gone.
+  - **Monk — Elemental Fusion** (replaces Triworld Guardian; same id): switching stance keeps the previous one as
+    secondary with half its charges (it discharges when replaced). While both have charges: Steam (Fire + Water) blinds
+    and burns, Magma (Fire + Stone) leaves a burning trail and strips 10% armor, Mud (Water + Stone) roots 1 s and slows
+    nearby enemies. 8 max charges and they decay twice as fast. The stance damage reductions are gone.
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
   Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).

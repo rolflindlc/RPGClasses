@@ -12,8 +12,29 @@
           "attribute": "minecraft:generic.max_health",
           "to": 0.6,
           "operation": "multiply_base"
+        },
+        {
+          "attribute": "rites_and_paths:jump_bonus",
+          "from": -0.2,
+          "to": -0.2,
+          "operation": "add"
+        },
+        {
+          "attribute": "forge:swim_speed",
+          "from": -0.5,
+          "to": -0.5,
+          "operation": "multiply_base"
         }
       ]
+    },
+    {
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:juggernaut_momentum",
+      "build_seconds": 2,
+      "turn_degrees": 45,
+      "shove_threshold": 0.5,
+      "shove_strength": 0.5,
+      "hit_bonus": 0.4
     }
   ],
   "milestones": [

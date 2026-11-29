@@ -2,24 +2,26 @@
   "schema_version": 1,
   "class": "rites_and_paths:paladin",
   "display": {
-    "icon": "minecraft:golden_apple"
+    "icon": "minecraft:shield"
   },
   "effects": [
     {
-      "type": "rites_and_paths:attribute",
-      "modifiers": [
-        {
-          "attribute": "rites_and_paths:healing_received",
-          "to": 0.5,
-          "operation": "add"
-        }
-      ]
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:projected_aegis",
+      "distance": 2,
+      "width": 4,
+      "height": 3,
+      "health_per_armor": 3,
+      "min_health": 10,
+      "refill_seconds": 6,
+      "charges_for_stun": 5,
+      "stun_seconds": 1
     }
   ],
   "milestones": [
     {
       "subclass_level": 5,
-      "grants": "rites_and_paths:healing_bulwark",
+      "grants": "rites_and_paths:dome_bulwark",
       "upgrades": "rites_and_paths:bulwark"
     }
   ]

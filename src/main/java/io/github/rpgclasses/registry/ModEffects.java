@@ -44,6 +44,9 @@ public final class ModEffects {
                             net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.MULTIPLY_TOTAL));
     public static final RegistryObject<MobEffect> PLAGUE =
             EFFECTS.register("plague", () -> new CurableEffect(MobEffectCategory.HARMFUL, 0x6B7A2A));
+    /** Tierra Consagrada (Paladín): aliado dentro del círculo; la reducción la aplica content.paladin.ConsecratedGround. */
+    public static final RegistryObject<MobEffect> CONSECRATED =
+            EFFECTS.register("consecrated", () -> new StateEffect(MobEffectCategory.BENEFICIAL, 0xF5D77A));
     /** Reducción de daño de Provocación. */
     public static final RegistryObject<MobEffect> TAUNT_GUARD =
             EFFECTS.register("taunt_guard", () -> new StateEffect(MobEffectCategory.BENEFICIAL, 0x78AAF0));

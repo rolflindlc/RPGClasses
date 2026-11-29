@@ -2,31 +2,40 @@
   "schema_version": 1,
   "class": "rites_and_paths:paladin",
   "display": {
-    "icon": "minecraft:obsidian"
+    "icon": "minecraft:beacon"
   },
   "effects": [
     {
       "type": "rites_and_paths:attribute",
       "modifiers": [
         {
-          "attribute": "minecraft:generic.knockback_resistance",
-          "to": 1.0,
-          "operation": "add"
+          "attribute": "minecraft:generic.movement_speed",
+          "from": -0.15,
+          "to": -0.15,
+          "operation": "multiply_base"
         }
       ]
     },
     {
       "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:tenacity",
-      "window_ticks": 20,
-      "reduction": 0.5,
-      "reflect": 0.2
+      "id": "rites_and_paths:consecrated_ground",
+      "radius": {
+        "from": 4,
+        "to": 6
+      },
+      "grow_seconds": 6,
+      "move_tolerance": 1,
+      "fade_seconds": 2,
+      "ally_reduction": 0.2,
+      "ally_heal_per_second": 0.5,
+      "enemy_slow_level": 1,
+      "undead_fire_seconds": 3
     }
   ],
   "milestones": [
     {
       "subclass_level": 5,
-      "grants": "rites_and_paths:incorruptible_bulwark",
+      "grants": "rites_and_paths:light_wall_bulwark",
       "upgrades": "rites_and_paths:bulwark"
     }
   ]

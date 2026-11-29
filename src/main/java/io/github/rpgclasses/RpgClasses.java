@@ -135,6 +135,8 @@ public class RpgClasses {
         MinecraftForge.EVENT_BUS.register(new BarbarianSubclasses());
         MinecraftForge.EVENT_BUS.register(new PaladinPerks());
         MinecraftForge.EVENT_BUS.register(new PaladinSubclasses());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ConsecratedGround());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ProjectedAegis());
         MinecraftForge.EVENT_BUS.register(new BannerAura());
         MinecraftForge.EVENT_BUS.register(new RangerPerks());
         MinecraftForge.EVENT_BUS.register(new RangerSubclasses());

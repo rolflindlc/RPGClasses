@@ -26,7 +26,8 @@ public final class ModAttributes {
     /** Bonus extra al multiplicador de crítico en golpes desde invisibilidad (fase 4). */
     public static final RegistryObject<Attribute> BACKSTAB_CRIT_DAMAGE = register("backstab_crit_damage", 0, 0, 100);
     /** Altura de salto extra, como fracción (0,4 = +40%). */
-    public static final RegistryObject<Attribute> JUMP_BONUS = register("jump_bonus", 0, 0, 10);
+    /** Fracción de altura de salto extra; negativa = saltas menos (Juggernaut de Carga). */
+    public static final RegistryObject<Attribute> JUMP_BONUS = register("jump_bonus", 0, -0.9, 10);
     /** Daño plano añadido a los golpes con la mano vacía. */
     public static final RegistryObject<Attribute> UNARMED_DAMAGE = register("unarmed_damage", 0, 0, 1024);
     public static final RegistryObject<Attribute> UNARMED_KNOCKBACK = register("unarmed_knockback", 0, 0, 100);

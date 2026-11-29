@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "passive": true,
+  "wall_seconds": 5,
+  "push_strength": 0.9
+}

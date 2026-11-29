@@ -25,9 +25,9 @@ public final class AttributeHandlers {
     public void onJump(LivingEvent.LivingJumpEvent event) {
         if (!(event.getEntity() instanceof Player player)) return;
         double bonus = ModAttributes.value(player, ModAttributes.JUMP_BONUS);
-        if (bonus <= 0) return;
+        if (bonus == 0) return;
         Vec3 v = player.getDeltaMovement();
-        player.setDeltaMovement(v.x, v.y * Math.sqrt(1 + bonus), v.z);
+        player.setDeltaMovement(v.x, v.y * Math.sqrt(Math.max(0.1, 1 + bonus)), v.z);
     }
 
     @SubscribeEvent

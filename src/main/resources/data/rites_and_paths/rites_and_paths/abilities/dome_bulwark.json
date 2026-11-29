@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "passive": true,
+  "dome_seconds": 5,
+  "dome_radius": 3
+}

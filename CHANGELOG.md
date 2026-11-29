@@ -27,6 +27,18 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Subclass rework after the playtest (29-11-2026).** Boring stat-stick subclasses get real mechanics:
+  - **Paladin — Consecrated Ground** (replaces Unyielding Bastion; same id): standing still grows a circle (up to 6
+    blocks in 6 s) where allies take −20% damage and heal, enemies are slowed and the undead burn; you are immune to
+    knockback inside. −15% speed. *Bulwark of Light* (level 5): the edge becomes a wall that stops enemy projectiles and
+    pushes enemies out. Tenacity and Incorruptible Bulwark are gone.
+  - **Paladin — Projected Aegis** (replaces Blessed Guardian; same id): a raised shield projects a 4×3 wall of light
+    that stops enemy projectiles and enemies, also for allies behind; health = armor × 3, recharges with the shield
+    lowered. 5 stopped projectiles make your next hit stun. *Dome Bulwark* (level 5) closes it into a dome. The healing
+    bonus and Healing Bulwark are gone.
+  - **Paladin — Charging Juggernaut:** keeps +60% health and gains *Momentum* (walking straight fills it in 2 s; at 50%
+    it shoves mobs aside, and the next hit deals up to +40%). *Charging Bulwark* now drags enemies in front of the shield
+    and slams them into walls (stun 1.5 s, 10% of your max health as damage). −20% jump height, −50% swim speed.
 - **Rogue:** *Stealth* is available from level 0 (was Total Level 5), as asked in the playtest.
 - **Spin Master damage ×2** (playtest): an iron ball impact deals 65% of an iron sword (was 32%); mines, Bounce
   Route, copper and amethyst scale with it. *Golden Rectangle*: pulses 24%, final blow 180%, spread 90% (were 12/90/45%).

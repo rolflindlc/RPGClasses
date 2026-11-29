@@ -1,8 +1,0 @@
-{
-  "schema_version": 1,
-  "passive": true,
-  "heal_fraction_min": 0.3,
-  "heal_fraction_max": 0.5,
-  "radius": 12,
-  "max_allies": 6
-}

@@ -159,120 +159,119 @@
 158 Puissance des charges de Pierre
 159 Invocations renforcées
 160 Invocations par sort
-161 Ténacité
-162 Toxine
-163 Dose de toxine
-164 Frappe perfide
-165 Concentration inébranlable
-166 Charge irrésistible
-167 Harmonie (réduit les murs)
-168 Étendard de guerre
-169 Puissance des charges d'Eau
-170 Lien sauvage
-171 Vous avez rompu le lien avec %s
-172 Lien sauvage avec %s
-173 Carnivore : vous ne pouvez manger que de la viande
-174 Boussole infernale : structure en X %s, Z %s (à %s blocs)
-175 La Boussole infernale ne fonctionne que dans le Nether
-176 Il n'y a ni forteresse ni bastion à proximité
-177 Ankh ! Vous survivez au Pari avec la mort (prochain : %s)
-178 Crâne : la Mort remporte le pari
-179 Détonation de %s !
-180 %s : %s/%s charges
-181 Les elfes ne mangent ni viande ni poisson
-182 L'emplacement %s a déjà %s lié (il change quand vous réinitialisez votre classe)
-183 %s lié à l'emplacement %s (gratuit si son coût est d'au plus %s de mana)
-184 Ce sort est déjà lié à un autre emplacement
-185 Vous n'avez pas encore l'emplacement d'Incantation libre %s
-186 Sélectionnez d'abord un sort dans la roue d'Iron's
-187 Incantation libre (emplacement %s) : %s/%s charges restantes
-188 Fourneau portable : vous n'avez pas assez de combustible
-189 Dernière fureur ! Tuez %s avant la fin du temps
-190 Dernier Combat ! Vous survivez avec un demi-cœur
-191 Votre sous-race n'a pas de capacité active (ou vous n'avez pas encore le Rang)
-192 %s vous a volé un objet !
-193 Votre classe ne peut pas utiliser l'école %s
-194 Vous avez volé : %s
-195 Sens de la pierre : %s blocs mis en évidence
-196 %s : %s s
-197 %s n'est pas encore disponible dans cette version du mod.
-198 %s
-199 %s est maintenant votre allié.
-200 %s est déjà votre allié.
-201 Vous avez retiré vos %s alliés.
-202 Vous avez déjà le nombre maximal d'alliés (%s).
-203  Ses alliés : %s
-204  L'a pour allié : %s
-205 Alliés de %s (%s) :
-206  ★ = allié mutuel. /aliados agregar|quitar <joueur>, /aliados limpiar ou la touche J.
-207 [Marquer comme allié]
-208 %s vous a marqué comme allié.
-209 personne
-210 %s n'est pas votre allié.
-211 %s n'est plus votre allié : il compte comme un ennemi.
-212 Vous ne pouvez pas vous marquer vous-même : vous comptez déjà comme votre propre allié.
-213 %s ne vous a plus pour allié.
-214 Vous avez déjà le nombre maximal de liens (%s).
-215 Vous avez reçu le Livre des liens.
-216 Rapprochez-vous de l'animal (moins de %s blocs).
-217 Seul le Maître des bêtes peut utiliser ce livre.
-218 Point %s enregistré ici.
-219 Choisissez votre classe (cliquez sur l'une) :
-220 %s : +%s %% de dégâts
-221 Classe : %s | Base : %s/30 | Sous-classe : %s (%s/%s) | %s
-222 Écho martial : votre prochain sort coûte moins de mana
-223 Niveau maximal atteint
-224 Effet de posture prêt : votre prochain coup à mains nues dépense les charges
-225 Niveau suivant : %s XP
-226 aucun
-227 %s — Race : %s | Sous-race : %s | Rang %s%s
-228 %s n'a pas encore choisi de race.
-229 La classe de %s a été réinitialisée.
-230 Vous avez déjà une classe. Réinitialisez-la pour en choisir une autre.
-231 Vous avez déjà une race : elle est permanente.
-232 Vous avez déjà une sous-classe. Réinitialisez-la pour en choisir une autre.
-233 Cette branche a déjà 10 points.
-234 Vous utilisez déjà 3 branches : les autres sont verrouillées jusqu'à la réinitialisation de votre classe.
-235 Cette classe est désactivée sur ce serveur.
-236 Vous ne pouvez pas faire cela en combat.
-237 Vous n'avez pas encore choisi de classe.
-238 Vous devez choisir une race avant de choisir une classe.
-239 Vous n'avez pas encore choisi de sous-classe.
-240 Vous n'avez pas assez d'XP.
-241 Seuls les humains choisissent un mur.
-242 Fait.
-243 Vous avez déjà choisi le perk de cette branche. Il ne change qu'à la réinitialisation de votre classe.
-244 Remplissez la branche (10 points) pour choisir son perk.
-245 Il vous faut plus de points de classe de base pour monter la sous-classe de niveau.
-246 La sous-classe se débloque à 15 points de classe de base.
-247 Cette sous-race n'est pas encore disponible.
-248 Cette branche n'existe pas dans votre classe.
-249 Cette classe n'existe pas ou est désactivée.
-250 Ce perk n'existe pas dans cette branche.
-251 Cette race ou sous-race n'existe pas.
-252 Cette sous-classe n'appartient pas à votre classe.
-253 Cette sous-race n'appartient pas à cette race.
-254 Ce mur ne peut pas être choisi (votre classe ne l'a pas ou vous l'avez déjà choisi).
-255 Vous avez déjà choisi vos murs. Ils changent à la réinitialisation de votre classe.
-256 Le boss de votre rite est toujours en vie.
-257 Vous ne pouvez pas encore invoquer un autre boss de rite (%s s).
-258 Le boss du rite est tombé, mais la condition n'a pas été remplie : %s
-259 Le boss de votre rite a disparu.
-260 Accroupissez-vous et faites un clic droit sur l'autel pour invoquer le boss du rite.
-261 Boss du rite : %s
-262 Il n'y a pas de place libre à côté de l'autel pour le boss.
-263 Aucun boss de rite disponible.
-264 %s répond à votre appel ! Il ne compte que pour vous.
-265 Rite accompli : %s ! Vous êtes maintenant Rang %s.
-266 ✔
-267 Rite pour le Rang %s : %s
-268 Rites : faites un clic droit sur l'Autel de race pour voir le rite et remettre des offrandes ; accroupi + clic pour invoquer le boss.
-269 Il manque pour l'offrande : %s
-270 L'autel n'est pas à l'endroit exigé par le rite : %s
-271 Vous n'avez aucun rite en attente (pas de race ou Rang maximal).
-272 Ce rite n'a pas besoin de boss pour le moment.
-273  %s %s : %s/%s
-274 Rite : %s ✔
-275 Offrande acceptée : %s
-276 %s : %s/%s
-277 Structure acceptée : %s
+161 Toxine
+162 Dose de toxine
+163 Frappe perfide
+164 Concentration inébranlable
+165 Charge irrésistible
+166 Harmonie (réduit les murs)
+167 Étendard de guerre
+168 Puissance des charges d'Eau
+169 Lien sauvage
+170 Vous avez rompu le lien avec %s
+171 Lien sauvage avec %s
+172 Carnivore : vous ne pouvez manger que de la viande
+173 Boussole infernale : structure en X %s, Z %s (à %s blocs)
+174 La Boussole infernale ne fonctionne que dans le Nether
+175 Il n'y a ni forteresse ni bastion à proximité
+176 Ankh ! Vous survivez au Pari avec la mort (prochain : %s)
+177 Crâne : la Mort remporte le pari
+178 Détonation de %s !
+179 %s : %s/%s charges
+180 Les elfes ne mangent ni viande ni poisson
+181 L'emplacement %s a déjà %s lié (il change quand vous réinitialisez votre classe)
+182 %s lié à l'emplacement %s (gratuit si son coût est d'au plus %s de mana)
+183 Ce sort est déjà lié à un autre emplacement
+184 Vous n'avez pas encore l'emplacement d'Incantation libre %s
+185 Sélectionnez d'abord un sort dans la roue d'Iron's
+186 Incantation libre (emplacement %s) : %s/%s charges restantes
+187 Fourneau portable : vous n'avez pas assez de combustible
+188 Dernière fureur ! Tuez %s avant la fin du temps
+189 Dernier Combat ! Vous survivez avec un demi-cœur
+190 Votre sous-race n'a pas de capacité active (ou vous n'avez pas encore le Rang)
+191 %s vous a volé un objet !
+192 Votre classe ne peut pas utiliser l'école %s
+193 Vous avez volé : %s
+194 Sens de la pierre : %s blocs mis en évidence
+195 %s : %s s
+196 %s n'est pas encore disponible dans cette version du mod.
+197 %s
+198 %s est maintenant votre allié.
+199 %s est déjà votre allié.
+200 Vous avez retiré vos %s alliés.
+201 Vous avez déjà le nombre maximal d'alliés (%s).
+202  Ses alliés : %s
+203  L'a pour allié : %s
+204 Alliés de %s (%s) :
+205  ★ = allié mutuel. /aliados agregar|quitar <joueur>, /aliados limpiar ou la touche J.
+206 [Marquer comme allié]
+207 %s vous a marqué comme allié.
+208 personne
+209 %s n'est pas votre allié.
+210 %s n'est plus votre allié : il compte comme un ennemi.
+211 Vous ne pouvez pas vous marquer vous-même : vous comptez déjà comme votre propre allié.
+212 %s ne vous a plus pour allié.
+213 Vous avez déjà le nombre maximal de liens (%s).
+214 Vous avez reçu le Livre des liens.
+215 Rapprochez-vous de l'animal (moins de %s blocs).
+216 Seul le Maître des bêtes peut utiliser ce livre.
+217 Point %s enregistré ici.
+218 Choisissez votre classe (cliquez sur l'une) :
+219 %s : +%s %% de dégâts
+220 Classe : %s | Base : %s/30 | Sous-classe : %s (%s/%s) | %s
+221 Écho martial : votre prochain sort coûte moins de mana
+222 Niveau maximal atteint
+223 Effet de posture prêt : votre prochain coup à mains nues dépense les charges
+224 Niveau suivant : %s XP
+225 aucun
+226 %s — Race : %s | Sous-race : %s | Rang %s%s
+227 %s n'a pas encore choisi de race.
+228 La classe de %s a été réinitialisée.
+229 Vous avez déjà une classe. Réinitialisez-la pour en choisir une autre.
+230 Vous avez déjà une race : elle est permanente.
+231 Vous avez déjà une sous-classe. Réinitialisez-la pour en choisir une autre.
+232 Cette branche a déjà 10 points.
+233 Vous utilisez déjà 3 branches : les autres sont verrouillées jusqu'à la réinitialisation de votre classe.
+234 Cette classe est désactivée sur ce serveur.
+235 Vous ne pouvez pas faire cela en combat.
+236 Vous n'avez pas encore choisi de classe.
+237 Vous devez choisir une race avant de choisir une classe.
+238 Vous n'avez pas encore choisi de sous-classe.
+239 Vous n'avez pas assez d'XP.
+240 Seuls les humains choisissent un mur.
+241 Fait.
+242 Vous avez déjà choisi le perk de cette branche. Il ne change qu'à la réinitialisation de votre classe.
+243 Remplissez la branche (10 points) pour choisir son perk.
+244 Il vous faut plus de points de classe de base pour monter la sous-classe de niveau.
+245 La sous-classe se débloque à 15 points de classe de base.
+246 Cette sous-race n'est pas encore disponible.
+247 Cette branche n'existe pas dans votre classe.
+248 Cette classe n'existe pas ou est désactivée.
+249 Ce perk n'existe pas dans cette branche.
+250 Cette race ou sous-race n'existe pas.
+251 Cette sous-classe n'appartient pas à votre classe.
+252 Cette sous-race n'appartient pas à cette race.
+253 Ce mur ne peut pas être choisi (votre classe ne l'a pas ou vous l'avez déjà choisi).
+254 Vous avez déjà choisi vos murs. Ils changent à la réinitialisation de votre classe.
+255 Le boss de votre rite est toujours en vie.
+256 Vous ne pouvez pas encore invoquer un autre boss de rite (%s s).
+257 Le boss du rite est tombé, mais la condition n'a pas été remplie : %s
+258 Le boss de votre rite a disparu.
+259 Accroupissez-vous et faites un clic droit sur l'autel pour invoquer le boss du rite.
+260 Boss du rite : %s
+261 Il n'y a pas de place libre à côté de l'autel pour le boss.
+262 Aucun boss de rite disponible.
+263 %s répond à votre appel ! Il ne compte que pour vous.
+264 Rite accompli : %s ! Vous êtes maintenant Rang %s.
+265 ✔
+266 Rite pour le Rang %s : %s
+267 Rites : faites un clic droit sur l'Autel de race pour voir le rite et remettre des offrandes ; accroupi + clic pour invoquer le boss.
+268 Il manque pour l'offrande : %s
+269 L'autel n'est pas à l'endroit exigé par le rite : %s
+270 Vous n'avez aucun rite en attente (pas de race ou Rang maximal).
+271 Ce rite n'a pas besoin de boss pour le moment.
+272  %s %s : %s/%s
+273 Rite : %s ✔
+274 Offrande acceptée : %s
+275 %s : %s/%s
+276 Structure acceptée : %s

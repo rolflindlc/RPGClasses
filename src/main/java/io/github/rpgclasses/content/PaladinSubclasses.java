@@ -3,18 +3,13 @@ package io.github.rpgclasses.content;
 import com.google.gson.JsonObject;
 import io.github.rpgclasses.core.Ids;
 import io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic;
-import io.github.rpgclasses.player.PlayerClassData;
-import io.github.rpgclasses.player.PlayerClassDataProvider;
 import io.github.rpgclasses.registry.ModEffects;
 import io.github.rpgclasses.server.AbilityService;
-import io.github.rpgclasses.server.EffectRules;
 import io.github.rpgclasses.server.MechanicService;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
-import net.minecraft.world.effect.MobEffect;
-import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
@@ -27,121 +22,131 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 
-import java.util.ArrayList;
-import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 
 /**
- * Subclases del Paladín (rev. 2.7d):
+ * Subclases del Paladín (adenda de subclases del 29-11-2026):
  * <ul>
- *   <li>Guardián Bendito — Baluarte Sanador: parte del daño que mitiga Baluarte cura al Paladín y a sus aliados.</li>
- *   <li>Bastión Inflexible — Tenacidad (mecánica {@code tenacity}) y Baluarte Incorruptible (purga + inmunidad).</li>
- *   <li>Juggernaut de Carga — Baluarte de Embestida: Velocidad III, carrera forzada (cliente) y daño de contacto en área.</li>
+ *   <li>Tierra Consagrada (id {@code unyielding_bastion}) — {@link io.github.rpgclasses.content.paladin.ConsecratedGround}.</li>
+ *   <li>Égida Proyectada (id {@code blessed_guardian}) — {@link io.github.rpgclasses.content.paladin.ProjectedAegis}.</li>
+ *   <li>Juggernaut de Carga — Impulso (mecánica {@code juggernaut_momentum}) y Baluarte de Embestida: Velocidad III,
+ *       carrera forzada (cliente), arrastra a los enemigos delante del escudo y los estampa contra las paredes.</li>
  * </ul>
- * La reducción de Baluarte y de Tenacidad se aplica en DamagePipeline.onDefend; la inmunidad, en EffectRules.
+ * Los ids de las dos primeras se conservan para no perder el nivel de subclase de quien ya la tenía.
  */
 public final class PaladinSubclasses {
-    public static final String HEALING_BULWARK = Ids.NS + ":healing_bulwark";
-    public static final String INCORRUPTIBLE_BULWARK = Ids.NS + ":incorruptible_bulwark";
     public static final String CHARGING_BULWARK = Ids.NS + ":charging_bulwark";
-    public static final String TENACITY = "tenacity";
+    public static final String MOMENTUM = "juggernaut_momentum";
     private static final UUID CHARGE_STEP_ID = UUID.fromString("3c1f6e2a-8b47-4d5e-9a02-7f4b1c8d6e93");
 
-    /** Tenacidad: tick en que se abrió la ventana de reducción. */
-    private static final Map<UUID, Long> TENACITY_OPENED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Impulso del Juggernaut: valor 0..1 y dirección de la marcha. */
+    private static final class Momentum {
+        double value;
+        Vec3 dir;
+        final Map<Integer, Long> shoved = new HashMap<>();
+    }
+
+    private static final Map<UUID, Momentum> MOMENTUM_STATE = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Embestida: enemigos que lleva delante el escudo (id → tic en que se cogieron), por Paladín. */
+    private static final Map<UUID, Map<Integer, Long>> CARRIED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     /** Baluarte de Embestida: último tick en que cada entidad fue arrollada, por Paladín. */
     private static final Map<UUID, Map<Integer, Long>> TRAMPLED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
 
     /** Llamado al activar Baluarte (ya aplicado su efecto). */
     public static void onBulwark(ServerPlayer player, int ticks) {
-        if (AbilityService.has(player, INCORRUPTIBLE_BULWARK)) purge(player);
+        io.github.rpgclasses.content.paladin.ConsecratedGround.onBulwark(player, ticks);
+        io.github.rpgclasses.content.paladin.ProjectedAegis.onBulwark(player, ticks);
         if (AbilityService.has(player, CHARGING_BULWARK)) {
             int level = (int) AbilityService.number(AbilityService.params(CHARGING_BULWARK), "speed_level", 3);
             player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ticks, Math.max(0, level - 1)));
             player.addEffect(new MobEffectInstance(ModEffects.CHARGING_BULWARK.get(), ticks, 0));
             TRAMPLED.remove(player.getUUID());
+            CARRIED.remove(player.getUUID());
         }
     }
 
-    /** Quita todos los efectos negativos (incluidos los de otros mods del tag) y el fuego. */
-    private static void purge(ServerPlayer player) {
-        List<MobEffect> harmful = new ArrayList<>();
-        for (MobEffectInstance i : player.getActiveEffects()) {
-            if (EffectRules.isNegative(i.getEffect())) harmful.add(i.getEffect());
-        }
-        harmful.forEach(player::removeEffect);
-        player.clearFire();
-    }
-
-    /** Baluarte Incorruptible activo: inmune a efectos negativos nuevos. */
-    public static boolean incorruptible(ServerPlayer player) {
-        return player.hasEffect(ModEffects.BULWARK.get()) && AbilityService.has(player, INCORRUPTIBLE_BULWARK);
-    }
+    // ------------------------------------------------------------------ Impulso (Juggernaut)
 
     /**
-     * Baluarte Sanador: {@code mitigated} es el daño que ha quitado Baluarte en este golpe.
-     * Cura una fracción (30–50 % según el nivel de subclase) al Paladín y a cada aliado en el radio (cantidad entera, máx. 6).
+     * Impulso: andar o correr en línea recta lo sube hasta 1 en {@code build_seconds}; girar más de {@code turn_degrees}
+     * de golpe o pararse lo pierde (las curvas suaves no, porque la dirección de referencia sigue a la marcha).
      */
-    public static void healingBulwark(ServerPlayer paladin, double mitigated) {
-        if (mitigated <= 0 || !AbilityService.has(paladin, HEALING_BULWARK)) return;
-        JsonObject p = AbilityService.params(HEALING_BULWARK);
-        double fraction = lerp(AbilityService.number(p, "heal_fraction_min", 0.3), AbilityService.number(p, "heal_fraction_max", 0.5),
-                subclassProgress(paladin));
-        float heal = (float) (mitigated * fraction);
-        if (heal <= 0) return;
-        double radius = AbilityService.number(p, "radius", 12);
-        int maxAllies = (int) AbilityService.number(p, "max_allies", 6);
-        paladin.heal(heal);
-        List<net.minecraft.world.entity.LivingEntity> allies = new ArrayList<>();
-        for (net.minecraft.world.entity.LivingEntity other : io.github.rpgclasses.server.Allies.alliesAround(paladin, radius, false)) {
-            if (other.getHealth() < other.getMaxHealth()) allies.add(other); // jugadores y mascotas aliadas
+    private static void momentumTick(ServerPlayer player, ActiveMechanic m) {
+        Momentum mo = MOMENTUM_STATE.computeIfAbsent(player.getUUID(), k -> new Momentum());
+        Vec3 move = new Vec3(player.getX() - player.xo, 0, player.getZ() - player.zo);
+        double speed = move.length();
+        if (speed < 0.06 || player.isPassenger() || player.getAbilities().flying) {
+            mo.value = Math.max(0, mo.value - 0.1);
+            if (mo.value == 0) mo.dir = null;
+            return;
         }
-        allies.sort(Comparator.comparingDouble(o -> o.distanceToSqr(paladin)));
-        for (int i = 0; i < Math.min(maxAllies, allies.size()); i++) {
-            net.minecraft.world.entity.LivingEntity ally = allies.get(i);
-            ally.heal(heal);
-            ((net.minecraft.server.level.ServerLevel) ally.level()).sendParticles(ParticleTypes.HEART, ally.getX(), ally.getY() + 1.8, ally.getZ(), 1, 0.2, 0.1, 0.2, 0);
+        Vec3 d = move.normalize();
+        if (mo.dir != null && Math.toDegrees(Math.acos(Math.max(-1, Math.min(1, d.dot(mo.dir))))) > m.number("turn_degrees", 45)) {
+            mo.value = 0;
+            mo.dir = d;
         }
+        mo.dir = mo.dir == null ? d : mo.dir.scale(0.8).add(d.scale(0.2)).normalize();
+        double before = mo.value;
+        mo.value = Math.min(1, mo.value + 1 / (m.number("build_seconds", 2) * 20));
+        net.minecraft.server.level.ServerLevel level = player.serverLevel();
+        if (before < 1 && mo.value >= 1) {
+            level.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.RAVAGER_STEP, SoundSource.PLAYERS, 0.8f, 0.8f);
+        }
+        if (mo.value < m.number("shove_threshold", 0.5)) return;
+        if (player.tickCount % 4 == 0) {
+            level.sendParticles(ParticleTypes.CLOUD, player.getX() - mo.dir.x * 0.6, player.getY() + 0.1, player.getZ() - mo.dir.z * 0.6,
+                    2, 0.2, 0.05, 0.2, 0.01);
+        }
+        // Aparta a los mobs que se cruzan (empujón lateral, sin daño). Los jefes no.
+        long now = level.getGameTime();
+        Vec3 side = new Vec3(-mo.dir.z, 0, mo.dir.x);
+        double strength = m.number("shove_strength", 0.5);
+        net.minecraft.world.phys.AABB ahead = player.getBoundingBox().move(mo.dir.scale(0.8)).inflate(0.4, 0, 0.4);
+        for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, ahead, e -> CombatAbilities.canHit(player, e) && !io.github.rpgclasses.content.race.Races.isBoss(e))) {
+            Long last = mo.shoved.get(e.getId());
+            if (last != null && now - last < 10) continue;
+            mo.shoved.put(e.getId(), now);
+            double sign = e.position().subtract(player.position()).dot(side) >= 0 ? 1 : -1;
+            Vec3 v = side.scale(sign * strength).add(mo.dir.scale(0.15));
+            e.setDeltaMovement(v.x, Math.max(e.getDeltaMovement().y, 0.1), v.z);
+            e.hurtMarked = true;
+        }
+        mo.shoved.values().removeIf(t -> now - t > 40);
     }
 
-    /**
-     * Tenacidad: tras un golpe se abre una ventana (1 s) en la que los golpes siguientes hacen −50 %.
-     * Los golpes reducidos no alargan la ventana: un daño continuo no queda reducido para siempre.
-     */
-    public static double tenacityFactor(ServerPlayer victim) {
-        ActiveMechanic m = MechanicService.find(victim, TENACITY);
-        if (m == null) return 1;
-        long now = victim.level().getGameTime();
-        Long opened = TENACITY_OPENED.get(victim.getUUID());
-        long window = (long) m.number("window_ticks", 20);
-        if (opened != null && now > opened && now - opened <= window) return 1 - m.number("reduction", 0.5);
-        TENACITY_OPENED.put(victim.getUUID(), now);
-        return 1;
+    /** Impulso actual (0..1) del Juggernaut. */
+    public static double momentum(ServerPlayer player) {
+        Momentum mo = MOMENTUM_STATE.get(player.getUUID());
+        return mo == null ? 0 : mo.value;
     }
 
-    /** Tenacidad (rev. 2.22): un golpe reducido devuelve {@code reflect} (20 %) del golpe al atacante, como espinas. */
-    public static void tenacityReflect(ServerPlayer victim, net.minecraft.world.damagesource.DamageSource source, float amount) {
-        ActiveMechanic m = MechanicService.find(victim, TENACITY);
-        if (m == null || source.is(net.minecraft.world.damagesource.DamageTypes.THORNS)) return;
-        double reflect = m.number("reflect", 0);
-        if (reflect <= 0 || !(source.getEntity() instanceof net.minecraft.world.entity.LivingEntity attacker) || attacker == victim
-                || !CombatAbilities.canHit(victim, attacker)) return;
-        attacker.hurt(victim.damageSources().thorns(victim), (float) (amount * reflect));
+    /** Golpe cuerpo a cuerpo con Impulso: hasta +40 % según el impulso, y lo gasta. */
+    @SubscribeEvent
+    public void onMomentumHit(net.minecraftforge.event.entity.living.LivingHurtEvent event) {
+        if (!(event.getSource().getEntity() instanceof ServerPlayer player) || event.getSource().getDirectEntity() != player) return;
+        ActiveMechanic m = MechanicService.find(player, MOMENTUM);
+        Momentum mo = MOMENTUM_STATE.get(player.getUUID());
+        if (m == null || mo == null || mo.value < m.number("shove_threshold", 0.5)) return;
+        event.setAmount((float) (event.getAmount() * (1 + m.number("hit_bonus", 0.4) * mo.value)));
+        mo.value = 0;
+        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ANVIL_LAND, SoundSource.PLAYERS, 0.5f, 0.7f);
     }
 
     /** Baluarte de Embestida: daño y empuje en área a lo que el Paladín arrolla mientras corre. */
     @SubscribeEvent
     public void onPlayerTick(TickEvent.PlayerTickEvent event) {
         if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer player) || player instanceof FakePlayer) return;
-        // Incorruptible: algunos mods ponen efectos sin pasar por Applicable; se purgan cada medio segundo.
-        if (player.tickCount % 10 == 0 && incorruptible(player)) purge(player);
+        ActiveMechanic jm = MechanicService.find(player, MOMENTUM);
+        if (jm != null) momentumTick(player, jm);
+        else MOMENTUM_STATE.remove(player.getUUID());
         boolean charging = player.hasEffect(ModEffects.CHARGING_BULWARK.get());
         chargeStep(player, charging);
         if (!charging) {
             TRAMPLED.remove(player.getUUID());
+            CARRIED.remove(player.getUUID());
             return;
         }
         if (!player.isAlive()) return;
@@ -154,6 +159,7 @@ public final class PaladinSubclasses {
         long now = player.level().getGameTime();
         chargeWind(player, now);
         smashBlocks(player, p);
+        carry(player, p, now);
 
         List<LivingEntity> touched = player.level().getEntitiesOfClass(LivingEntity.class, player.getBoundingBox().inflate(0.6),
                 e -> CombatAbilities.canHit(player, e));
@@ -171,14 +177,67 @@ public final class PaladinSubclasses {
             if (dealt <= 0) continue;
             any = true;
             if (damage > 0) target.hurt(CombatAbilities.chargeDamage(player), Math.min(damage, dealt));
-            Vec3 away = target.position().subtract(player.position());
-            if (strength > 0 && away.horizontalDistanceSqr() > 1.0E-4) target.knockback(strength, -away.x, -away.z);
+            // Los jefes salen empujados; los demás se quedan delante del escudo (ver carry).
+            if (io.github.rpgclasses.content.race.Races.isBoss(target)) {
+                Vec3 away = target.position().subtract(player.position());
+                if (strength > 0 && away.horizontalDistanceSqr() > 1.0E-4) target.knockback(strength, -away.x, -away.z);
+            } else {
+                CARRIED.computeIfAbsent(player.getUUID(), k -> new HashMap<>()).putIfAbsent(target.getId(), now);
+            }
         }
         if (any) {
             player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.PLAYER_ATTACK_KNOCKBACK,
                     SoundSource.PLAYERS, 1.0f, 0.8f);
             hits.values().removeIf(t -> now - t > 200);
         }
+    }
+
+    /**
+     * Embestida del Juggernaut: los enemigos arrollados se quedan delante del escudo y se mueven con el Paladín. Si
+     * chocan contra una pared quedan aturdidos, reciben daño según la vida máxima del Paladín y se sueltan. Nadie va
+     * arrastrado más de 3 s.
+     */
+    private static void carry(ServerPlayer player, JsonObject p, long now) {
+        Map<Integer, Long> carried = CARRIED.get(player.getUUID());
+        if (carried == null || carried.isEmpty()) return;
+        Vec3 look = player.getLookAngle();
+        Vec3 dir = new Vec3(look.x, 0, look.z);
+        if (dir.lengthSqr() < 1.0E-4) return;
+        dir = dir.normalize();
+        double ahead = AbilityService.number(p, "carry_distance", 1.3);
+        double push = Math.max(0.3, new Vec3(player.getX() - player.xo, 0, player.getZ() - player.zo).length());
+        var it = carried.entrySet().iterator();
+        while (it.hasNext()) {
+            var entry = it.next();
+            net.minecraft.world.entity.Entity e = player.level().getEntity(entry.getKey());
+            if (!(e instanceof LivingEntity target) || !target.isAlive() || now - entry.getValue() > 60 || target.distanceToSqr(player) > 16) {
+                it.remove();
+                continue;
+            }
+            Vec3 want = player.position().add(dir.scale(ahead + target.getBbWidth() / 2));
+            Vec3 pull = want.subtract(target.position()).multiply(0.5, 0, 0.5).add(dir.scale(push));
+            target.setDeltaMovement(pull.x, Math.min(target.getDeltaMovement().y, 0.1), pull.z);
+            target.hurtMarked = true;
+            if (target.horizontalCollision || blocked(target, dir)) {
+                it.remove();
+                slam(player, target, p);
+            }
+        }
+    }
+
+    private static boolean blocked(LivingEntity target, Vec3 dir) {
+        net.minecraft.world.phys.AABB next = target.getBoundingBox().move(dir.scale(0.35)).deflate(0.05, 0.1, 0.05).move(0, 0.1, 0);
+        return !target.level().noCollision(target, next);
+    }
+
+    private static void slam(ServerPlayer player, LivingEntity target, JsonObject p) {
+        float damage = (float) (player.getMaxHealth() * AbilityService.number(p, "slam_health_fraction", 0.10));
+        target.invulnerableTime = 0;
+        target.hurt(CombatAbilities.chargeDamage(player), damage);
+        CombatAbilities.stun(target, (int) Math.round(AbilityService.number(p, "slam_stun_seconds", 1.5) * 20));
+        player.level().playSound(null, target.getX(), target.getY(), target.getZ(), SoundEvents.ANVIL_LAND, SoundSource.PLAYERS, 1f, 0.6f);
+        ((net.minecraft.server.level.ServerLevel) player.level()).sendParticles(ParticleTypes.EXPLOSION, target.getX(), target.getY(0.5),
+                target.getZ(), 1, 0, 0, 0, 0);
     }
 
     /** Bloques débiles que el Juggernaut rompe al embestir (hojas, cristal, puertas y vallas de madera...). Por datapack. */
@@ -259,17 +318,8 @@ public final class PaladinSubclasses {
 
     @SubscribeEvent
     public void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
-        TENACITY_OPENED.remove(event.getEntity().getUUID());
         TRAMPLED.remove(event.getEntity().getUUID());
-    }
-
-    /** 0 sin subclase, 1 con la subclase al nivel 10. */
-    private static double subclassProgress(ServerPlayer player) {
-        PlayerClassData data = PlayerClassDataProvider.get(player);
-        return data == null ? 0 : Math.min(1.0, data.state.subclassLevel / 10.0);
-    }
-
-    private static double lerp(double a, double b, double t) {
-        return a + (b - a) * t;
+        CARRIED.remove(event.getEntity().getUUID());
+        MOMENTUM_STATE.remove(event.getEntity().getUUID());
     }
 }

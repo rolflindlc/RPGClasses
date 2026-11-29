@@ -82,6 +82,8 @@ classes = {
 
 # --- Rev. 2.7c: rasgos base (regla 12), ramas extra (regla 13) y perks (regla 11) ---
 def mb(v): return to(v, "multiply_base")
+# Valor fijo en todos los niveles de subclase (contrapartidas que no crecen con el nivel).
+def fixed(v, op="add"): return {"from": v, "to": v, "operation": op}
 TRAITS = {
  "mage": [attr([(MC+"max_health", mb(-.2))])],
  "paladin": [attr([(MC+"max_health", mb(.2))])],  # Revisión Improved Armor: sin −5 % de velocidad
@@ -216,11 +218,19 @@ subs = {
      mech("imbued_blade", damage_fraction={"from":.15,"to":.35}, window_seconds=5, burn_seconds=3, slow_seconds=2, arc_range=4, arc_fraction=.5, blood_heal=.25,
           poison_seconds=3, fangs=3, sonic_length=6, sonic_fraction=1.0, push=.8),
      mech("martial_echo", hits=3, window_seconds=4, mana_discount=.3)], []),
- "blessed_guardian": ("paladin","minecraft:golden_apple",[attr([(R("healing_received"), to(.5))])],
-     [ms(5,"healing_bulwark",True,"bulwark")]),
- "unyielding_bastion": ("paladin","minecraft:obsidian",[attr([(MC+"knockback_resistance", to(1.0))]),
-     mech("tenacity", window_ticks=20, reduction=.5, reflect=.2)], [ms(5,"incorruptible_bulwark",True,"bulwark")]),
- "charging_juggernaut": ("paladin","minecraft:anvil",[attr([(MC+"max_health", to(.6,"multiply_base"))])],
+ # Adenda de subclases del 29-11-2026: el id blessed_guardian es ahora la Égida Proyectada y unyielding_bastion la
+ # Tierra Consagrada (se conservan los ids para no perder el nivel de subclase de quien ya las tenía).
+ "blessed_guardian": ("paladin","minecraft:shield",[
+     mech("projected_aegis", distance=2, width=4, height=3, health_per_armor=3, min_health=10, refill_seconds=6,
+          charges_for_stun=5, stun_seconds=1)],
+     [ms(5,"dome_bulwark",True,"bulwark")]),
+ "unyielding_bastion": ("paladin","minecraft:beacon",[attr([(MC+"movement_speed", fixed(-.15,"multiply_base"))]),
+     mech("consecrated_ground", radius={"from":4,"to":6}, grow_seconds=6, move_tolerance=1, fade_seconds=2, ally_reduction=.20,
+          ally_heal_per_second=.5, enemy_slow_level=1, undead_fire_seconds=3)], [ms(5,"light_wall_bulwark",True,"bulwark")]),
+ # Juggernaut: +60 % de vida, Impulso (en línea recta) y la Embestida que arrastra y estampa; salta y nada peor.
+ "charging_juggernaut": ("paladin","minecraft:anvil",[attr([(MC+"max_health", to(.6,"multiply_base")),
+          (R("jump_bonus"), fixed(-.20)), ("forge:swim_speed", fixed(-.50,"multiply_base"))]),
+     mech("juggernaut_momentum", build_seconds=2, turn_degrees=45, shove_threshold=.5, shove_strength=.5, hit_bonus=.40)],
      [ms(5,"charging_bulwark",True,"bulwark")]),
  "indestructible": ("barbarian","minecraft:totem_of_undying",[attr([(MC+"max_health", to(10))]),
      mech("death_gamble", first_chance=.75, chance=.5, flip_seconds=1.6, result_seconds=1.5, immortal_seconds=1,
@@ -362,7 +372,7 @@ names = {
  "class": {"mage":"Mago","paladin":"Paladín","barbarian":"Bárbaro","rogue":"Pícaro","ranger":"Ranger","monk":"Monje","bard":bard.CLASS_NAME,"cleric":cleric.CLASS_NAME,
            spin.CLASS_ID: spin.CLASS_NAME, druid.CLASS_ID: druid.CLASS_NAME, engineer.CLASS_ID: engineer.CLASS_NAME},
  "subclass": {"chronomancer":"Cronomante","elementalist":"Elementalista","battle_mage":"Mago de Batalla",
-   "blessed_guardian":"Guardián Bendito","unyielding_bastion":"Bastión Inflexible","charging_juggernaut":"Juggernaut de Carga",
+   "blessed_guardian":"Égida Proyectada","unyielding_bastion":"Tierra Consagrada","charging_juggernaut":"Juggernaut de Carga",
    "indestructible":"Indestructible","suicidal_berserker":"Berserker Suicida","plague_corruptor":"Corruptor de Plagas",
    "face_changer":"Cambiarrostros","shadow_illusionist":"Ilusionista de Sombras","arcane_blade":"Hoja Arcana",
    "beast_master":"Maestro de Bestias","agile_scout":"Explorador Ágil","sniper":"Francotirador",

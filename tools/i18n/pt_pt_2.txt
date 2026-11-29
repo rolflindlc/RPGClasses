@@ -159,120 +159,119 @@
 158 Potência das Cargas de Pedra
 159 Invocações Reforçadas
 160 Invocações por Feitiço
-161 Tenacidade
-162 Toxina
-163 Dose de Toxina
-164 Golpe Traiçoeiro
-165 Concentração Inquebrável
-166 Investida Imparável
-167 Harmonia (reduz muralhas)
-168 Estandarte de Guerra
-169 Potência das Cargas de Água
-170 Vínculo Selvagem
-171 Rompeu o vínculo com %s
-172 Vínculo Selvagem com %s
-173 Carnívoro: só pode comer carne
-174 Bússola Infernal: estrutura em X %s, Z %s (a %s blocos)
-175 A Bússola Infernal só funciona no Nether
-176 Não há fortaleza ou bastião por perto
-177 Ankh! Sobrevive à Aposta com a Morte (próxima: %s)
-178 Caveira: a Morte vence a aposta
-179 Detonação de %s!
-180 %s: %s/%s cargas
-181 Elfos não comem carne nem peixe
-182 O espaço %s já tem %s vinculado (muda quando reinicia sua classe)
-183 %s vinculado ao espaço %s (grátis se seu custo for no máximo %s de mana)
-184 Esse feitiço já está vinculado a outro espaço
-185 Ainda não tem o espaço de Lançamento Livre %s
-186 Primeiro selecione um feitiço na roda do Iron's
-187 Lançamento livre (espaço %s): restam %s/%s cargas
-188 Fornalha Portátil: não tem combustível suficiente
-189 Última Fúria! Mate %s antes que acabe
-190 Última Resistência! Sobrevive com meio coração
-191 Sua sub-raça não tem habilidade ativa (ou ainda não tem o Rank)
-192 %s roubou um item de si!
-193 Sua classe não pode usar a escola %s
-194 Roubou: %s
-195 Sentido da Pedra: %s blocos destacados
-196 %s: %s s
-197 %s ainda não está disponível nesta versão do mod.
-198 %s
-199 %s agora é seu aliado.
-200 %s já é seu aliado.
-201 Removeu seus %s aliados.
-202 Já tem o número máximo de aliados (%s).
-203  Aliados dele: %s
-204  Tem ele como aliado: %s
-205 Aliados de %s (%s):
-206  ★ = aliado mútuo. /aliados agregar|quitar <jogador>, /aliados limpiar ou a tecla J.
-207 [Marcar como aliado]
-208 %s marcou como aliado.
-209 ninguém
-210 %s não é seu aliado.
-211 %s não é mais seu aliado: conta como inimigo.
-212 Não pode marcar a si mesmo: já conta como seu próprio aliado.
-213 %s não tem mais como aliado.
-214 Já tem o número máximo de vínculos (%s).
-215 Recebeu o Livro dos Vínculos.
-216 Aproxime-se do animal (menos de %s blocos).
-217 Só o Mestre das Feras pode usar este livro.
-218 Ponto %s salvo aqui.
-219 Escolha sua classe (clique em uma):
-220 %s: +%s%% de dano
-221 Classe: %s | Base: %s/30 | Subclasse: %s (%s/%s) | %s
-222 Eco Marcial: seu próximo feitiço custa menos mana
-223 Nível máximo alcançado
-224 Efeito de postura pronto: seu próximo golpe desarmado gasta as cargas
-225 Próximo nível: %s de XP
-226 nenhum
-227 %s — Raça: %s | Sub-raça: %s | Rank %s%s
-228 %s ainda não escolheu uma raça.
-229 A classe de %s foi reiniciada.
-230 Já tem uma classe. Reinicie-a para escolher outra.
-231 Já tem uma raça: ela é permanente.
-232 Já tem uma subclasse. Reinicie-a para escolher outra.
-233 Esse ramo já tem 10 pontos.
-234 Já usa 3 ramos: os outros ficam bloqueados até reiniciar sua classe.
-235 Essa classe está desativada neste servidor.
-236 Não pode fazer isso em combate.
-237 Ainda não escolheu uma classe.
-238 Precisa escolher uma raça antes de escolher uma classe.
-239 Ainda não escolheu uma subclasse.
-240 Não tem XP suficiente.
-241 Só humanos escolhem uma muralha.
-242 Pronto.
-243 Já escolheu o perk desse ramo. Ele só muda quando reinicia sua classe.
-244 Preencha o ramo (10 pontos) para escolher o perk dele.
-245 Precisa de mais pontos de classe base para subir o nível da subclasse.
-246 A subclasse é liberada com 15 pontos de classe base.
-247 Essa sub-raça ainda não está disponível.
-248 Esse ramo não existe na sua classe.
-249 Essa classe não existe ou está desativada.
-250 Esse perk não existe nesse ramo.
-251 Essa raça ou sub-raça não existe.
-252 Essa subclasse não pertence à sua classe.
-253 Essa sub-raça não pertence a essa raça.
-254 Essa muralha não pode ser escolhida (sua classe não a tem ou já a escolheu).
-255 Já escolheu suas muralhas. Elas mudam quando reinicia sua classe.
-256 O chefe do seu rito ainda está vivo.
-257 Ainda não pode invocar outro chefe de rito (%s s).
-258 O chefe do rito caiu, mas a condição não foi cumprida: %s
-259 O chefe do seu rito desapareceu.
-260 Agache e clique com o botão direito no altar para invocar o chefe do rito.
-261 Chefe do rito: %s
-262 Não há espaço livre ao lado do altar para o chefe.
-263 Nenhum chefe de rito disponível.
-264 %s atende ao seu chamado! Ele só conta para si.
-265 Rito concluído: %s! Agora é Rank %s.
-266 ✔
-267 Rito para o Rank %s: %s
-268 Ritos: clique com o botão direito no Altar de Raça para ver o rito e entregar oferendas; agache + clique para invocar o chefe.
-269 Falta para a oferenda: %s
-270 O altar não está no lugar que o rito exige: %s
-271 Não tem ritos pendentes (sem raça ou Rank máximo).
-272 Este rito não precisa de um chefe agora.
-273  %s %s: %s/%s
-274 Rito: %s ✔
-275 Oferenda aceita: %s
-276 %s: %s/%s
-277 Estrutura aceita: %s
+161 Toxina
+162 Dose de Toxina
+163 Golpe Traiçoeiro
+164 Concentração Inquebrável
+165 Investida Imparável
+166 Harmonia (reduz muralhas)
+167 Estandarte de Guerra
+168 Potência das Cargas de Água
+169 Vínculo Selvagem
+170 Rompeu o vínculo com %s
+171 Vínculo Selvagem com %s
+172 Carnívoro: só pode comer carne
+173 Bússola Infernal: estrutura em X %s, Z %s (a %s blocos)
+174 A Bússola Infernal só funciona no Nether
+175 Não há fortaleza ou bastião por perto
+176 Ankh! Sobrevive à Aposta com a Morte (próxima: %s)
+177 Caveira: a Morte vence a aposta
+178 Detonação de %s!
+179 %s: %s/%s cargas
+180 Elfos não comem carne nem peixe
+181 O espaço %s já tem %s vinculado (muda quando reinicia sua classe)
+182 %s vinculado ao espaço %s (grátis se seu custo for no máximo %s de mana)
+183 Esse feitiço já está vinculado a outro espaço
+184 Ainda não tem o espaço de Lançamento Livre %s
+185 Primeiro selecione um feitiço na roda do Iron's
+186 Lançamento livre (espaço %s): restam %s/%s cargas
+187 Fornalha Portátil: não tem combustível suficiente
+188 Última Fúria! Mate %s antes que acabe
+189 Última Resistência! Sobrevive com meio coração
+190 Sua sub-raça não tem habilidade ativa (ou ainda não tem o Rank)
+191 %s roubou um item de si!
+192 Sua classe não pode usar a escola %s
+193 Roubou: %s
+194 Sentido da Pedra: %s blocos destacados
+195 %s: %s s
+196 %s ainda não está disponível nesta versão do mod.
+197 %s
+198 %s agora é seu aliado.
+199 %s já é seu aliado.
+200 Removeu seus %s aliados.
+201 Já tem o número máximo de aliados (%s).
+202  Aliados dele: %s
+203  Tem ele como aliado: %s
+204 Aliados de %s (%s):
+205  ★ = aliado mútuo. /aliados agregar|quitar <jogador>, /aliados limpiar ou a tecla J.
+206 [Marcar como aliado]
+207 %s marcou como aliado.
+208 ninguém
+209 %s não é seu aliado.
+210 %s não é mais seu aliado: conta como inimigo.
+211 Não pode marcar a si mesmo: já conta como seu próprio aliado.
+212 %s não tem mais como aliado.
+213 Já tem o número máximo de vínculos (%s).
+214 Recebeu o Livro dos Vínculos.
+215 Aproxime-se do animal (menos de %s blocos).
+216 Só o Mestre das Feras pode usar este livro.
+217 Ponto %s salvo aqui.
+218 Escolha sua classe (clique em uma):
+219 %s: +%s%% de dano
+220 Classe: %s | Base: %s/30 | Subclasse: %s (%s/%s) | %s
+221 Eco Marcial: seu próximo feitiço custa menos mana
+222 Nível máximo alcançado
+223 Efeito de postura pronto: seu próximo golpe desarmado gasta as cargas
+224 Próximo nível: %s de XP
+225 nenhum
+226 %s — Raça: %s | Sub-raça: %s | Rank %s%s
+227 %s ainda não escolheu uma raça.
+228 A classe de %s foi reiniciada.
+229 Já tem uma classe. Reinicie-a para escolher outra.
+230 Já tem uma raça: ela é permanente.
+231 Já tem uma subclasse. Reinicie-a para escolher outra.
+232 Esse ramo já tem 10 pontos.
+233 Já usa 3 ramos: os outros ficam bloqueados até reiniciar sua classe.
+234 Essa classe está desativada neste servidor.
+235 Não pode fazer isso em combate.
+236 Ainda não escolheu uma classe.
+237 Precisa escolher uma raça antes de escolher uma classe.
+238 Ainda não escolheu uma subclasse.
+239 Não tem XP suficiente.
+240 Só humanos escolhem uma muralha.
+241 Pronto.
+242 Já escolheu o perk desse ramo. Ele só muda quando reinicia sua classe.
+243 Preencha o ramo (10 pontos) para escolher o perk dele.
+244 Precisa de mais pontos de classe base para subir o nível da subclasse.
+245 A subclasse é liberada com 15 pontos de classe base.
+246 Essa sub-raça ainda não está disponível.
+247 Esse ramo não existe na sua classe.
+248 Essa classe não existe ou está desativada.
+249 Esse perk não existe nesse ramo.
+250 Essa raça ou sub-raça não existe.
+251 Essa subclasse não pertence à sua classe.
+252 Essa sub-raça não pertence a essa raça.
+253 Essa muralha não pode ser escolhida (sua classe não a tem ou já a escolheu).
+254 Já escolheu suas muralhas. Elas mudam quando reinicia sua classe.
+255 O chefe do seu rito ainda está vivo.
+256 Ainda não pode invocar outro chefe de rito (%s s).
+257 O chefe do rito caiu, mas a condição não foi cumprida: %s
+258 O chefe do seu rito desapareceu.
+259 Agache e clique com o botão direito no altar para invocar o chefe do rito.
+260 Chefe do rito: %s
+261 Não há espaço livre ao lado do altar para o chefe.
+262 Nenhum chefe de rito disponível.
+263 %s atende ao seu chamado! Ele só conta para si.
+264 Rito concluído: %s! Agora é Rank %s.
+265 ✔
+266 Rito para o Rank %s: %s
+267 Ritos: clique com o botão direito no Altar de Raça para ver o rito e entregar oferendas; agache + clique para invocar o chefe.
+268 Falta para a oferenda: %s
+269 O altar não está no lugar que o rito exige: %s
+270 Não tem ritos pendentes (sem raça ou Rank máximo).
+271 Este rito não precisa de um chefe agora.
+272  %s %s: %s/%s
+273 Rito: %s ✔
+274 Oferenda aceita: %s
+275 %s: %s/%s
+276 Estrutura aceita: %s

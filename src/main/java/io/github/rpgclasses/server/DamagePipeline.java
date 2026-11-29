@@ -9,7 +9,6 @@ import io.github.rpgclasses.content.CombatAbilities;
 import io.github.rpgclasses.content.MonkPerks;
 import io.github.rpgclasses.content.MonkSubclasses;
 import io.github.rpgclasses.content.PaladinPerks;
-import io.github.rpgclasses.content.PaladinSubclasses;
 import io.github.rpgclasses.content.Toxins;
 import io.github.rpgclasses.content.RangerAbilities;
 import io.github.rpgclasses.content.RangerPerks;
@@ -431,17 +430,8 @@ public final class DamagePipeline {
         double cleric = io.github.rpgclasses.cleric.ClericSubclasses.damageFactor(victim);
         factor *= cleric;
         if (cleric != 1) log.add(" | resolución/oración x%.2f", cleric);
-        double tenacity = PaladinSubclasses.tenacityFactor(victim);
-        factor *= tenacity;
-        if (tenacity != 1) {
-            log.add(" | tenacidad x%.2f", tenacity);
-            PaladinSubclasses.tenacityReflect(victim, event.getSource(), event.getAmount());
-        }
         if (victim.hasEffect(ModEffects.BULWARK.get())) {
             double reduction = CombatAbilities.bulwarkReduction(victim);
-            // Baluarte Sanador: cura con lo que Baluarte ha quitado de este golpe.
-            float prevented = (float) (event.getAmount() * factor * reduction);
-            DebugLog.guard(victim, "Baluarte Sanador", () -> PaladinSubclasses.healingBulwark(victim, prevented));
             factor *= 1 - reduction;
             log.add(" | baluarte -%.0f%%", reduction * 100);
         }

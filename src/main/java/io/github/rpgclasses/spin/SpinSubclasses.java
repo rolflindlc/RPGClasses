@@ -73,7 +73,8 @@ public final class SpinSubclasses {
     /** Hilos: último tic en que cada enemigo tocó un hilo de cada Trampero. */
     private static final Map<UUID, Map<Integer, Long>> THREAD_HITS = SessionState.track(new HashMap<>());
 
-    private SpinSubclasses() {
+    /** Instancia solo para el bus de eventos (SpinMaster.init). */
+    public SpinSubclasses() {
     }
 
     // ------------------------------------------------------------------ Energía del Caballo

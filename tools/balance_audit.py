@@ -97,6 +97,14 @@ def monk(charges):
 M5_FIRE, M5_STONE, _ = monk(5)
 M10_FIRE, M10_STONE, _ = monk(10)
 
+# ---------------------------------------------------------------- Maestro del Giro (29-11-2026)
+# La fila del 25-11 (índice 1,55) se midió con el impacto al 110 % de la espada de hierro y el manejo de entonces (vuelo
+# 1,8 bloques/tic, alcance 20, vuelta 1,5, cooldown de retorno 0,6 s: ciclo de ~45 tics por bola). Ahora el impacto es
+# del 65 % (26-11: ÷3,4; 29-11: ×2) y el ciclo de ~40 tics (vuelo 1,3, alcance 16, vuelta 2,2, cooldown 0,35 s).
+
+SPIN_IMPACT_THEN, SPIN_IMPACT_NOW = 1.10, 0.65
+SPIN_IDX = 1.55 * SPIN_IMPACT_NOW / SPIN_IMPACT_THEN * 45 / 40
+
 # ---------------------------------------------------------------- clases (nivel 30)
 # (nombre, movilidad, vida efectiva, índice DPS, utilidad, nota)
 
@@ -111,7 +119,13 @@ CLASSES = [
     row("Bardo", 4.5, ehp_geared(18, .30, .55), 1.35, 9, "combo medio 20, Compás e instrumento raro; auras de grupo"),
     row("Druida", 5, ehp_geared(13, .30, .70) + 48 * 0.8 * 1.3 / 1.6, 1.45, 8,
         "rev. 2.23: vida −35 %; forma de bestia de ~30 HP ×1,3 al nivel 30 (+1 %/nivel, vida aparte)"),
-    row("Maestro del Giro (exp.)", 6, ehp_geared(18, .30, .60), 1.55, 6, "experimental: fuera de la media"),
+    # Ingeniero (27-11-2026, sin medir): Racha Perfecta (+15 % de media), recarga perfecta (+15 % el 60 % del tiempo),
+    # Puntería y Cartuchera, y las activas del tronco. El índice es frente a un jugador sin clase con la misma arma: la
+    # ventaja propia de las armas de Create: Gunsmithing (gatling) queda fuera (ver la lectura).
+    row("Ingeniero", 4.5, ehp_geared(20, .20, .50), 1.15 * (1 + .15 * .6) * 1.05 * 1.10 * 1.05, 7,
+        "sin medir; munición fabricada (+50 % a mano) para el servidor"),
+    row("Maestro del Giro (exp.)", 6, ehp_geared(18, .30, .60), SPIN_IDX, 6,
+        "experimental: fuera de la media; impacto al 65 % de la espada (29-11)"),
 ]
 
 # ---------------------------------------------------------------- subclases (nivel 40)
@@ -120,22 +134,48 @@ SUBCLASSES = [
     ("Mago", row("Cronomante", 3.5, 30.3 * geared_ratio(wall=.25), 2.10, 7.5)),
     ("Mago", row("Elementalista", 3, 28.2 * geared_ratio(wall=.25), 2.30, 7.5, "sin naturaleza ni sagrada (−0,1 de DPS)")),
     ("Mago", row("Mago de Batalla", 3, 44.0 * geared_ratio(wall=.25), 2.00, 6.5, "sin naturaleza en Filo Imbuido")),
-    ("Paladín", row("Guardián Bendito", 2.5, 140.9 * geared_ratio(1.45, 1.6), 1.15, 9)),
-    ("Paladín", row("Bastión Inflexible", 3.5, 153.1 * geared_ratio(1.45, 1.6), 1.15, 7)),
-    ("Paladín", row("Juggernaut de Carga", 4.5, 183.8 * geared_ratio(1.45, 1.6), 1.20, 6)),
+    # Subclases rehechas el 29-11-2026 (adenda de subclases tras la prueba de juego); estimaciones sin medir.
+    # Égida Proyectada: muro frontal de armadura × 3 de vida (~60 con diamante) que para proyectiles y mobs, también para
+    # los aliados de detrás; cúpula 5 s con el Baluarte; 5 cargas = aturdir. Con el muro vas al 30 % y no atacas.
+    ("Paladín", row("Égida Proyectada", 2.5, 122.5 * 1.22 * geared_ratio(1.45, 1.6), 1.12, 9.5,
+                    "muro de luz frontal; protege al grupo; no ataca con él puesto")),
+    # Tierra Consagrada: quieto, aliados −20 % de daño y 0,5 de vida/s, enemigos −30 % de velocidad, sin empuje; muralla
+    # de luz 5 s con el Baluarte. −15 % de velocidad y nada fuera del círculo (~75 % del combate dentro).
+    ("Paladín", row("Tierra Consagrada", 2.0, 122.5 * (1 + .75 * .32) * geared_ratio(1.45, 1.6), 1.15, 9,
+                    "zona de grupo; sin Tenacidad")),
+    # Juggernaut: +60 % de vida; Impulso (hasta +40 % al siguiente golpe, ~+6 % de DPS) y estampar 10 % de la vida máxima
+    # con aturdimiento de 1,5 s; −20 % de salto y nada peor (−0,5 de movilidad).
+    ("Paladín", row("Juggernaut de Carga", 4.0, 183.8 * geared_ratio(1.45, 1.6), 1.20 * 1.06, 6.5,
+                    "Impulso y estampar contra paredes")),
     ("Bárbaro", row("Indestructible", 5, 110.1 * armor_ratio(17, 6, EPF), 1.75, 6)),
     ("Bárbaro", row("Berserker Suicida", 6, 67.7 * armor_ratio(17, 6, EPF), 2.16, 5)),
-    ("Bárbaro", row("Corruptor de Plagas", 5, 62.1 * armor_ratio(17, 6, EPF), 2.00, 5)),
+    # Huésped de la Plaga: saciado, +2 de alcance y 10 % de robo de vida; hambriento, −0,5/s y +15 %; el parásito
+    # suelto (simbiosis, roer, nido) vale utilidad.
+    ("Bárbaro", row("Huésped de la Plaga", 5, 62.1 * 1.10 * armor_ratio(17, 6, EPF), 2.00 * 1.05, 6.5,
+                    "robo de vida saciado; parásito suelto")),
     ("Pícaro", row("Cambiarrostros", 6, ehp_geared(17, .40, .70) * 1.1, 1.49, 9,
                    "rev. 2.20: sin Paso de Sombra; infiltración e información (+10 % de vida efectiva por agro evitado)")),
-    ("Pícaro", row("Ilusionista de Sombras", 7, 35.4 * geared_ratio(wall=.40), 1.48, 8)),
-    ("Pícaro", row("Hoja Arcana", 6, 23.5 * geared_ratio(wall=.40), 1.55, 8)),
+    # Doble de sombras: 8 s de agro, cambio de sitio y crítico por la espalda asegurado contra quien lo persigue (~+12 %);
+    # si lo rompen, −40 % de la barra de Sigilo.
+    ("Pícaro", row("Ilusionista de Sombras", 7.5, 35.4 * 1.05 * geared_ratio(wall=.40), 1.48 * 1.12, 8.5,
+                   "Doble de sombras")),
+    # Hechizo en la hoja: el conjuro guardado sale sin fallo con +25 % (+50 % desde invisibilidad); 2 % de maná/s y el
+    # contragolpe al recibir un golpe.
+    ("Pícaro", row("Hoja Arcana", 6, 23.5 * 0.95 * geared_ratio(wall=.40), 1.55 * 1.12, 8, "Hechizo en la hoja")),
     ("Ranger", row("Maestro de Bestias", 5, 65.2 * geared_ratio(), 2.14, 7)),
-    ("Ranger", row("Explorador Ágil", 8, 57.6 * geared_ratio(), 1.61, 7)),
+    # Flecha Garfio: tirones de hasta 24 bloques (te lleva o trae al mob), suspendido 1,5 s al tensar en el aire (+25 %
+    # ese disparo, ~30 % de los disparos); en el suelo tensa un 15 % más despacio.
+    ("Ranger", row("Flecha Garfio", 9, 57.6 * 1.05 * geared_ratio(), 1.61 * (.3 * 1.25 + .7 / 1.15), 7.5,
+                   "antes Explorador Ágil")),
     ("Ranger", row("Francotirador", 5, 50.1 * geared_ratio(), 2.05, 5)),
-    ("Monje", row("Maestro de la Brisa (5 cargas)", 8, M5_STONE * 52.4 / 47.4, M5_FIRE, 7.5)),
+    # Danza Aérea: sin el +30 % de velocidad ni el salto extra; levanta en Agua, +8 %/golpe en el aire (hasta +40 %) y
+    # estrellar hasta 8; −15 % en el suelo (~60 % del combate en el aire).
+    ("Monje", row("Danza Aérea (5 cargas)", 6.0, M5_STONE * 1.10, M5_FIRE * (.6 * 1.25 + .4 * .85) * 1.03, 8,
+                  "antes Maestro de la Brisa")),
     ("Monje", row("Palma Pesada (5 cargas)", 5.5, M5_STONE * 54.7 / 47.4, M5_FIRE * 1.13 / 1.05, 7.5)),
-    ("Monje", row("Guardián Trimundial (5 cargas)", 5.5, M5_STONE * 59.5 / 47.4, M5_FIRE * 1.18 / 1.05, 8.5)),
+    # Fusión Elemental: postura secundaria con media carga y efecto de pareja (Vapor, Magma −10 % de armadura, Barro
+    # enraíza); sin las reducciones del Trimundial; 8 cargas como máximo que se pierden el doble de rápido.
+    ("Monje", row("Fusión Elemental (5 cargas)", 5.5, M5_STONE * 1.05, M5_FIRE * 1.07, 8.5, "antes Guardián Trimundial")),
     ("Clérigo", row("Ángel", 5, ehp_geared(22, .25, .50) * 1.15, 1.2, 9.5, "vuelo 10 s, Halo y purga")),
     ("Clérigo", row("Mártir", 3, ehp_geared(24.2, .25, .50) * 1.1, 1.2, 9.5, "Sacrificio sin cooldown; Resolución")),
     ("Clérigo", row("Intercesor", 4, ehp_geared(22, .25, .50) * 1.2, 1.2, 9, "cura a distancia; cuerpo −40 % de daño")),
@@ -147,9 +187,29 @@ SUBCLASSES = [
     ("Druida", row("Forma Sobrenatural", 5, ehp_geared(13, .30, .70) + 48 * 0.8 * 1.4 / 1.6 * 0.85, 1.75, 8.5,
                    "conjuros en forma; formas −15 %")),
     ("Druida", row("Escultor", 5.5, ehp_geared(13, .30, .70) + 60 * 0.8 * 1.4 / 1.6, 1.6, 8, "quimeras de 4 partes")),
-    ("Maestro del Giro (exp.)", row("Jinete", 7, ehp_geared(18, .30, .60), 1.6, 7, "aturde a velocidad")),
-    ("Maestro del Giro (exp.)", row("Escáner", 6, ehp_geared(18, .30, .60), 1.8, 6.5, "críticos seguros con marca")),
-    ("Maestro del Giro (exp.)", row("Trampero de Giro", 6, ehp_geared(18, .30, .60) * 1.1, 1.65, 7, "minas")),
+    # Energía del Caballo: Ball Breaker (+50 % de un golpe, atraviesa la fila, doble de Giro) cada ~4 s de galope;
+    # a pie −15 % (~60 % del combate montado).
+    ("Maestro del Giro (exp.)", row("Energía del Caballo", 7.5, ehp_geared(18, .30, .60), SPIN_IDX * (.6 * 1.12 + .4 * .85), 6.5,
+                                    "montado; Ball Breaker")),
+    # Visión de Escaneo: la cabeza es crítico seguro (~+12 % con +20 % de daño crítico), el brazo pone Debilidad II 3 s
+    # (−8 de daño cuerpo a cuerpo: casi anula a los mobs de cuerpo a cuerpo) y la pierna Lentitud III; ve a través de
+    # las paredes; escanear gasta Giro (−3 %).
+    ("Maestro del Giro (exp.)", row("Visión de Escaneo", 6, ehp_geared(18, .30, .60) * 1.30, SPIN_IDX * 1.12 * 0.97, 8,
+                                    "Debilidad II casi permanente al objetivo")),
+    # Trampero: hilos (40 % y Lentitud II), Giro por mina, cadena +25 % por mina; una mina menos.
+    ("Maestro del Giro (exp.)", row("Trampero de Giro", 6, ehp_geared(18, .30, .60) * 1.15, SPIN_IDX * 1.065 * 1.10, 7.5,
+                                    "minas e hilos")),
+    # Ingeniero (sin medir). Pistolero: +20 % de cadencia con armas ligeras, Duelista +20 % al retado (~60 % del daño),
+    # −10 % de su daño; Abanico y Ojo Muerto.
+    ("Ingeniero", row("Pistolero", 5, ehp_geared(20, .20, .50) * 1.07, CLASSES[-2]["idx"] * 1.20 * 1.12 * 1.05, 6.5,
+                      "duelista de armas ligeras")),
+    # Artillero: Cañón Caliente (hasta +20 % de cadencia, +12 % de media), Bombardeo y Modo Asedio; +10 % de velocidad y
+    # aguante al empuje con armas pesadas.
+    ("Ingeniero", row("Artillero", 4.5, ehp_geared(20, .20, .50) * 1.08, CLASSES[-2]["idx"] * 1.12 * 1.08 * 1.05, 7,
+                      "fuego pesado")),
+    # Artificiero: torretas con tu arma y tu munición (~+40 %), minas (hasta 16) y alambre de espino (vida efectiva).
+    ("Ingeniero", row("Artificiero", 4, ehp_geared(20, .20, .50) * 1.20, CLASSES[-2]["idx"] * 1.40, 9,
+                      "torretas, minas y trinchera")),
 ]
 
 # ---------------------------------------------------------------- razas y subrazas (rango 3)
@@ -232,6 +292,7 @@ SPELL_KIT = {
     "Bárbaro": (0.5, 1.05, 0.5),
     "Monje": (0.5, 1.05, 0.5),
     "Maestro del Giro (exp.)": (0.5, 1.05, 0.5),
+    "Ingeniero": (0.5, 1.05, 0.5),  # muro de Magia −50 %
 }
 # Subclases con más maná o recarga que su clase.
 SUBCLASS_KIT = {"Hoja Arcana": (1.0, 1.15, 0.5)}
@@ -267,11 +328,11 @@ def apply_fix(r, group):
 # Paladín: velocidad del rasgo base −10 % → −5 % (+0,25 de movilidad).
 # Pícaro: sigilo con drenaje del 8 %/s (12,5 s en vez de 10 s): vida efectiva ×1,08.
 REV222_CLASS = {"Paladín": (0.25, 1.0, 1.10, 0), "Bárbaro": (0, 1.05, 1.04, 1.0), "Pícaro": (0, 1.08, 1.0, 0)}
-# Bastión: Tenacidad devuelve el 20 % de los golpes reducidos (DPS ×1,10).
+# (Bastión: Tenacidad, DPS ×1,10; se quitó con Tierra Consagrada el 29-11-2026.)
 # Francotirador: Camuflaje (vida ×1,2, +1 util) y Marca de Mira, +50 % al siguiente disparo (DPS ×1,08, +0,5 util).
 # Bardo: Cantor de Guerra, Golpe Resonante hasta el 100 % (DPS ×1,06); Encantador, Contagio a 5 y Hechizar 6 s
 # (vida ×1,05 y +0,25 util); Juglar, Recital con ICD de 12 s (DPS ×1,04 y +0,25 util).
-REV222_SUB = {"Bastión Inflexible": (0, 1.0, 1.10, 0), "Francotirador": (0, 1.2, 1.08, 1.5),
+REV222_SUB = {"Francotirador": (0, 1.2, 1.08, 1.5),
               "Cantor de Guerra": (0, 1.0, 1.06, 0), "Encantador": (0, 1.05, 1.0, 0.25), "Juglar": (0, 1.0, 1.04, 0.25),
               # Vínculo de Sangre: el enemigo vinculado sufre el 25 % de lo que recibe el Mártir; protege a un aliado.
               "Mártir": (0, 1.0, 1.15, 0.5),
@@ -286,8 +347,7 @@ REV223_CLASS = {"Mago": (0, 1.0, 0.95, 0)}  # rama Reserva +300 -> +250 de maná
 REVIA_CLASS = {"Paladín": (0.25, 1.0, (1 + 0.5 / 3) / (1 + 0.4 / 4), 1.5)}
 REV223_SUB = {"Elementalista": (0, 1.0, 0.96, 0),      # recarga −10 % -> −6 %
               "Cronomante": (0, 1.0, 0.97, 0.25),       # lanzamiento −15 % -> −10 %; Parada Temporal 2 s
-              "Berserker Suicida": (0, 0.85, 0.92, 0),  # +25 % -> +15 % de daño; Furia 5 s fijos
-              "Maestro de la Brisa (5 cargas)": (-0.5, 1.0, 1.0, 0)}  # velocidad sin armadura +40 % -> +30 %
+              "Berserker Suicida": (0, 0.85, 0.92, 0)}  # +25 % -> +15 % de daño; Furia 5 s fijos
 
 
 def apply_rev(r, key, table):

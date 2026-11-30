@@ -135,8 +135,12 @@ public final class ProgressionService {
                 return r;
             }
             case SPEND_BRANCH -> {
+                if (s.totalLevel() >= io.github.rpgclasses.stage.StageService.maxAllowedLevel(player)) return Result.STAGE_LOCKED;
                 Result r = ProgressionRules.checkSpendBranch(s, classDef, arg);
-                if (r.ok()) ProgressionRules.spendBranch(s, arg);
+                if (r.ok()) {
+                    ProgressionRules.spendBranch(s, arg);
+                    io.github.rpgclasses.stage.StageService.tryAdvance(player);
+                }
                 return r;
             }
             case CHOOSE_SUBCLASS -> {
@@ -147,8 +151,12 @@ public final class ProgressionService {
             }
             case SPEND_SUBCLASS -> {
                 if (s.subclassId != null && defs.subclassDef(s.subclassId) == null) return Result.UNKNOWN_SUBCLASS;
+                if (s.totalLevel() >= io.github.rpgclasses.stage.StageService.maxAllowedLevel(player)) return Result.STAGE_LOCKED;
                 Result r = ProgressionRules.checkSpendSubclass(s);
-                if (r.ok()) ProgressionRules.spendSubclass(s);
+                if (r.ok()) {
+                    ProgressionRules.spendSubclass(s);
+                    io.github.rpgclasses.stage.StageService.tryAdvance(player);
+                }
                 return r;
             }
             case CHOOSE_PERK -> {

@@ -32,6 +32,14 @@ public final class PlayerClassData {
     public net.minecraft.nbt.CompoundTag faces = new net.minecraft.nbt.CompoundTag();
     /** Solo en el cliente: descuento con signo del equilibrio de puntos que manda el servidor (&lt;0 = recargo; no se guarda). */
     public double catchUpDiscount;
+    /**
+     * Etapas del modpack ({@code claude/adenda_etapas_progresion.md}): etapa actual (0-7), jefes de etapa ya
+     * matados (por índice de etapa) y minijefes ya matados (por id de entidad). Es del jugador, no de la clase:
+     * no se borra al reiniciar la clase ni la subclase. Ver {@code stage.StageService}.
+     */
+    public int stage = 0;
+    public final java.util.Set<Integer> stageBossesKilled = new java.util.HashSet<>();
+    public final java.util.Set<String> minibossesKilled = new java.util.HashSet<>();
 
     public CompoundTag save() {
         CompoundTag tag = new CompoundTag();
@@ -91,6 +99,13 @@ public final class PlayerClassData {
         tag.put("texts", txt);
         if (!druid.isEmpty()) tag.put("druid", druid.copy());
         if (!faces.isEmpty()) tag.put("faces", faces.copy());
+        tag.putInt("stage", stage);
+        net.minecraft.nbt.ListTag stageBosses = new net.minecraft.nbt.ListTag();
+        for (int b : stageBossesKilled) stageBosses.add(net.minecraft.nbt.IntTag.valueOf(b));
+        tag.put("stageBosses", stageBosses);
+        net.minecraft.nbt.ListTag minibosses = new net.minecraft.nbt.ListTag();
+        for (String m : minibossesKilled) minibosses.add(net.minecraft.nbt.StringTag.valueOf(m));
+        tag.put("minibosses", minibosses);
         return tag;
     }
 
@@ -166,6 +181,13 @@ public final class PlayerClassData {
         for (String key : txt.getAllKeys()) texts.put(key, txt.getString(key));
         druid = tag.getCompound("druid").copy();
         faces = tag.getCompound("faces").copy();
+        stage = Math.max(0, Math.min(io.github.rpgclasses.stage.StageService.STAGE_COUNT - 1, tag.getInt("stage")));
+        stageBossesKilled.clear();
+        net.minecraft.nbt.ListTag stageBosses = tag.getList("stageBosses", Tag.TAG_INT);
+        for (int i = 0; i < stageBosses.size(); i++) stageBossesKilled.add(stageBosses.getInt(i));
+        minibossesKilled.clear();
+        net.minecraft.nbt.ListTag minibosses = tag.getList("minibosses", Tag.TAG_STRING);
+        for (int i = 0; i < minibosses.size(); i++) minibossesKilled.add(minibosses.getString(i));
         catchUpDiscount = tag.contains("catchUp") ? tag.getDouble("catchUp") : 0;
     }
 

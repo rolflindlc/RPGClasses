@@ -71,7 +71,8 @@ public final class ClassCommands {
                 .then(Commands.literal("reiniciar")
                         .then(Commands.literal("clase").executes(c -> act(c, Action.RESPEC_CLASS, "")))
                         .then(Commands.literal("subclase").executes(c -> act(c, Action.RESPEC_SUBCLASS, ""))))
-                .then(Commands.literal("info").executes(c -> info(c.getSource(), c.getSource().getPlayerOrException()))));
+                .then(Commands.literal("info").executes(c -> info(c.getSource(), c.getSource().getPlayerOrException())))
+                .then(Commands.literal("etapa").executes(c -> stageInfo(c.getSource(), c.getSource().getPlayerOrException()))));
 
         // /raza (cualquier jugador): la raza es permanente; aquí solo se consulta o se elige (también hay pantalla).
         dispatcher.register(Commands.literal("raza")
@@ -220,6 +221,22 @@ public final class ClassCommands {
         if (s.classId != null && DefinitionStore.SERVER.classDef(s.classId) == null) {
             source.sendSuccess(() -> Component.translatable("msg.rites_and_paths.suspended").withStyle(ChatFormatting.YELLOW), false);
         }
+        return 1;
+    }
+
+    /** Diagnóstico de la etapa de progresión del modpack (adenda_etapas_progresion.md). */
+    private static int stageInfo(CommandSourceStack source, ServerPlayer target) {
+        PlayerClassData data = PlayerClassDataProvider.get(target);
+        if (data == null) return 0;
+        int stage = io.github.rpgclasses.stage.StageService.stage(target);
+        int maxLevel = io.github.rpgclasses.stage.StageService.maxAllowedLevel(target);
+        boolean bossDead = data.stageBossesKilled.contains(stage);
+        boolean required = io.github.rpgclasses.stage.StageService.stageRequirementsMet(target);
+        source.sendSuccess(() -> Component.literal("Etapa " + (stage + 1) + "/" + io.github.rpgclasses.stage.StageService.STAGE_COUNT
+                + " · tope de nivel " + maxLevel + " (tienes " + data.state.totalLevel() + ")"
+                + " · jefe " + (bossDead ? "derrotado" : "vivo")
+                + " · minijefes " + data.minibossesKilled.size() + " matados en total"
+                + " · " + (required ? "puede avanzar al llegar al tope" : "aún no cumple los requisitos de la etapa")), false);
         return 1;
     }
 

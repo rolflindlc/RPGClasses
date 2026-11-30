@@ -28,8 +28,9 @@
     {
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:plague_host",
-      "kill_satiety": 0.2,
+      "kill_satiety_health_divisor": 5,
       "decay_per_second": 0.01,
+      "decay_interval_seconds": 30,
       "sated_threshold": 0.6,
       "hungry_threshold": 0.2,
       "sated_reach": 2,

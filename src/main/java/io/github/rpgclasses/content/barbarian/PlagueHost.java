@@ -78,6 +78,7 @@ public final class PlagueHost {
     private static final class Host {
         int entityId;
         int type;
+        long start;
         long until;
         double gained;
     }
@@ -139,7 +140,8 @@ public final class PlagueHost {
         String[] keys = {"symbiosis_seconds", "gnaw_seconds", "nest_seconds"};
         double[] defaults = {20, 15, 30};
         int ticks = AbilityService.ticks(params, keys[type], defaults[type]);
-        h.until = p.level().getGameTime() + ticks;
+        h.start = p.level().getGameTime();
+        h.until = h.start + ticks;
         OUT.put(p.getUUID(), h);
         reach(p, 0);
         if (type == SYMBIOSIS && target instanceof Player) target.addEffect(new MobEffectInstance(MobEffects.HUNGER, ticks, 0), p);
@@ -199,11 +201,12 @@ public final class PlagueHost {
         if (h != null) {
             hostTick(p, h, now);
         } else if (p.isAlive()) {
-            if (now % 20 == 0) {
+            if (now % 20 == 0 && hungry(p, m)) {
+                p.hurt(plagueSource(p, null), (float) m.number("hungry_damage", 0.5));
+            }
+            long decayTicks = Math.max(1, Math.round(m.number("decay_interval_seconds", 30) * 20));
+            if (now % decayTicks == 0) {
                 setSatiety(p, satiety(p) - m.number("decay_per_second", 0.01));
-                if (hungry(p, m)) {
-                    p.hurt(plagueSource(p, null), (float) m.number("hungry_damage", 0.5));
-                }
             }
             reach(p, sated(p) ? m.number("sated_reach", 2) : 0);
         }
@@ -221,10 +224,12 @@ public final class PlagueHost {
         if (now % 10 == 0) {
             level.sendParticles(ParticleTypes.SQUID_INK, host.getX(), host.getY(0.7), host.getZ(), 3, 0.2, 0.3, 0.2, 0.01);
         }
-        if (h.type == GNAW && now % 20 == 0) {
-            float damage = (float) (AbilityService.number(params, "gnaw_damage", 1) * (Races.isBoss(host) ? AbilityService.number(params, "boss_factor", 0.5) : 1));
+        if ((h.type == GNAW || h.type == NEST) && now % 20 == 0) {
+            double baseDamage = h.type == GNAW ? AbilityService.number(params, "gnaw_damage", 1) : AbilityService.number(params, "nest_damage", 0.5);
+            double satietyRate = h.type == GNAW ? AbilityService.number(params, "gnaw_satiety", 0.02) : AbilityService.number(params, "nest_bite_satiety", 0.01);
+            float damage = (float) (baseDamage * (Races.isBoss(host) ? AbilityService.number(params, "boss_factor", 0.5) : 1));
             host.invulnerableTime = 0;
-            if (host.hurt(plagueSource(host, p), damage)) h.gained += damage * AbilityService.number(params, "gnaw_satiety", 0.02);
+            if (host.hurt(plagueSource(host, p), damage)) h.gained += damage * satietyRate;
         }
     }
 
@@ -255,8 +260,8 @@ public final class PlagueHost {
             ActiveMechanic m = MechanicService.find(p, MECH);
             if (m == null) return;
             Host h = OUT.get(p.getUUID());
-            if (h != null && h.type == GNAW && h.entityId == target.getId()) {
-                end(p, h, target); // un golpe del Bárbaro arranca el parásito y vuelve
+            if (h != null && h.type == GNAW && h.entityId == target.getId() && target instanceof Player) {
+                end(p, h, target); // a un jugador roído, un golpe del Bárbaro le arranca el parásito y vuelve
                 return;
             }
             if (sated(p)) {
@@ -286,7 +291,11 @@ public final class PlagueHost {
         // Muerte a manos del Bárbaro: el parásito come.
         if (event.getSource().getEntity() instanceof ServerPlayer p && !OUT.containsKey(p.getUUID())) {
             ActiveMechanic m = MechanicService.find(p, MECH);
-            if (m != null && dead != p) setSatiety(p, satiety(p) + m.number("kill_satiety", 0.2));
+            if (m != null && dead != p) {
+                double divisor = m.number("kill_satiety_health_divisor", 5);
+                double gain = divisor > 0 ? dead.getMaxHealth() / divisor / 100.0 : 0;
+                setSatiety(p, satiety(p) + gain);
+            }
         }
         // El huésped muere: el parásito vuelve; si era un nido, salen las larvas.
         for (Map.Entry<UUID, Host> e : new HashMap<>(OUT).entrySet()) {
@@ -299,7 +308,12 @@ public final class PlagueHost {
             }
             if (h.type == NEST) {
                 JsonObject params = AbilityService.params(RELEASE);
-                int n = (int) AbilityService.number(params, "larvae", 3);
+                double nestSeconds = AbilityService.number(params, "nest_seconds", 30);
+                double elapsedSeconds = (dead.level().getGameTime() - h.start) / 20.0;
+                double progress = nestSeconds <= 0 ? 1 : Math.min(1.0, Math.max(0.0, elapsedSeconds / nestSeconds));
+                int minLarvae = (int) AbilityService.number(params, "larvae_min", 1);
+                int maxLarvae = (int) AbilityService.number(params, "larvae", 3);
+                int n = minLarvae + (int) Math.round((maxLarvae - minLarvae) * progress);
                 int life = AbilityService.ticks(params, "larva_seconds", 20);
                 for (int i = 0; i < n; i++) {
                     Larva larva = ReworkRegistry.LARVA.get().create(dead.level());

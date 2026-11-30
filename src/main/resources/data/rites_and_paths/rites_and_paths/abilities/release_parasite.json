@@ -10,6 +10,9 @@
   "gnaw_satiety": 0.02,
   "symbiosis_lifesteal": 0.1,
   "symbiosis_satiety": 0.02,
+  "nest_damage": 0.5,
+  "nest_bite_satiety": 0.01,
+  "larvae_min": 1,
   "larvae": 3,
   "larva_seconds": 20,
   "nest_satiety": 0.2

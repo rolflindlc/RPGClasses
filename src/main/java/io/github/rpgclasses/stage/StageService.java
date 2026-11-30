@@ -38,8 +38,6 @@ public final class StageService {
     /** Minijefes que hace falta matar (de los etiquetados en esa etapa) para poder avanzar a la siguiente. */
     public static final int[] MINIBOSS_REQUIRED = {2, 2, 3, 3, 3, 4, 4, 4};
 
-    private StageService() {}
-
     public static TagKey<EntityType<?>> bossTag(int stage) {
         return TagKey.create(Registries.ENTITY_TYPE, new ResourceLocation(RpgClasses.MODID, "stage_" + (stage + 1) + "_boss"));
     }

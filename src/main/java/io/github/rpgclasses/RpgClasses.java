@@ -92,6 +92,8 @@ public class RpgClasses {
         MinecraftForge.EVENT_BUS.register(new DamagePipeline());
         MinecraftForge.EVENT_BUS.register(new AttributeHandlers());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.server.ClassPoints());
+        // Etapas de progresión del modpack (adenda_etapas_progresion.md): jefes y minijefes de cada etapa, tope de nivel.
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.stage.StageService());
         MinecraftForge.EVENT_BUS.register(new CombatAbilities());
         MinecraftForge.EVENT_BUS.register(new RangerAbilities());
         MinecraftForge.EVENT_BUS.register(new MonkAbilities());

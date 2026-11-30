@@ -3,6 +3,7 @@ package io.github.rpgclasses.content;
 import com.google.gson.JsonObject;
 import io.github.rpgclasses.core.Ids;
 import io.github.rpgclasses.network.Net;
+import io.github.rpgclasses.network.Packets;
 import io.github.rpgclasses.server.AbilityService;
 import io.github.rpgclasses.server.DebugLog;
 import net.minecraft.core.particles.ParticleTypes;
@@ -118,6 +119,7 @@ public final class SniperTools {
             st.marked = target.getUUID();
             st.markUntil = now + ticks;
             Net.toPlayer(player, new io.github.rpgclasses.network.DruidPackets.Glow(new int[] {target.getId()}, ticks));
+            Net.toPlayer(player, new Packets.MarkIcon(new int[] {target.getId()}, ticks));
             player.playNotifySound(SoundEvents.EXPERIENCE_ORB_PICKUP, SoundSource.PLAYERS, 0.8f, 1.6f);
             player.displayClientMessage(Component.translatable("msg.rites_and_paths.sniper_mark.marked", target.getDisplayName()), true);
             DebugLog.event(player, "habilidad", "Marca de Mira sobre {}", DebugLog.describe(target));

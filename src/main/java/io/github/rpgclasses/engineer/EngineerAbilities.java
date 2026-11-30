@@ -2,6 +2,8 @@ package io.github.rpgclasses.engineer;
 
 import com.google.gson.JsonObject;
 import io.github.rpgclasses.compat.ntgl.NtglCompat;
+import io.github.rpgclasses.network.Net;
+import io.github.rpgclasses.network.Packets;
 import io.github.rpgclasses.server.AbilityService;
 import io.github.rpgclasses.server.Allies;
 import java.util.ArrayList;
@@ -196,13 +198,16 @@ final class EngineerAbilities {
                 if (s.marks.size() < max) {
                     LivingEntity looked = looked(p, AbilityService.number(params, "range", 64));
                     if (looked != null && s.marks.add(looked.getId())) {
-                        EngineerPackets.marks(p, s.marks, (int) (s.deadEyeUntil - now) + 10);
+                        int ticks = (int) (s.deadEyeUntil - now) + 10;
+                        EngineerPackets.marks(p, s.marks, ticks);
+                        Net.toPlayer(p, new Packets.MarkIcon(new int[] {looked.getId()}, ticks));
                         level.playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.NOTE_BLOCK_HAT.value(), SoundSource.PLAYERS, 0.8f, 1.8f);
                     }
                 }
             } else {
                 ItemStack gun = p.getMainHandItem();
                 float damage = bulletDamage(p, gun);
+                int[] markedIds = s.marks.stream().mapToInt(Integer::intValue).toArray();
                 for (int id : s.marks) {
                     int ammo = NtglCompat.ammo(gun, p);
                     if (ammo <= 0 && !p.getAbilities().instabuild) break;
@@ -216,6 +221,7 @@ final class EngineerAbilities {
                 s.marks.clear();
                 s.deadEyeUntil = 0;
                 EngineerPackets.marks(p, s.marks, 0);
+                Net.toPlayer(p, new Packets.MarkIcon(markedIds, 0));
             }
         }
         // Bombardeo: estela de los obuses y explosión al llegar.

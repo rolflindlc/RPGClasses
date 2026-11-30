@@ -124,6 +124,7 @@ public final class ClientHandlers {
         ALLIED_BY = java.util.List.of();
         CoinFlipFx.reset();
         MonkChargeFx.reset();
+        MarkIconClient.clear();
         LOCAL_DATA.load(new net.minecraft.nbt.CompoundTag());
     }
 

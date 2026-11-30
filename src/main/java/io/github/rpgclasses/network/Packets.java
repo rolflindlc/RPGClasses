@@ -757,4 +757,24 @@ public final class Packets {
             DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> io.github.rpgclasses.client.spin.SpinCinematic.onPacket(this));
         }
     }
+
+    /**
+     * Servidor -> cliente: estas entidades llevan la marca de objetivo (icono del retrato del Francotirador) durante
+     * {@code ticks}; {@code ticks} ≤ 0 la quita al momento. La usan la Marca de Mira (Francotirador) y el Ojo Muerto
+     * (Pistolero del Ingeniero).
+     */
+    public record MarkIcon(int[] ids, int ticks) {
+        public void encode(FriendlyByteBuf buf) {
+            buf.writeVarIntArray(ids);
+            buf.writeVarInt(ticks);
+        }
+
+        public static MarkIcon decode(FriendlyByteBuf buf) {
+            return new MarkIcon(buf.readVarIntArray(512), buf.readVarInt());
+        }
+
+        public void handle(Supplier<NetworkEvent.Context> ctx) {
+            DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> io.github.rpgclasses.client.MarkIconClient.onMark(this));
+        }
+    }
 }

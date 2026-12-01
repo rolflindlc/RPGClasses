@@ -70,7 +70,7 @@ public final class ElementalFusion {
             case MUD -> {
                 int root = (int) Math.round(m.number("mud_root_seconds", 1) * 20);
                 target.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, root, 6), attacker);
-                target.addEffect(new MobEffectInstance(MobEffects.JUMP, root, 128), attacker); // no puede saltar
+                io.github.rpgclasses.content.CombatAbilities.preventJump(target, root, true); // no puede saltar
                 double radius = m.number("mud_radius", 3);
                 for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, attacker.getBoundingBox().inflate(radius),
                         e -> e != target && Hostility.hostile(attacker, e))) {

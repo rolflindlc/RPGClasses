@@ -116,6 +116,12 @@ public final class SniperTools {
         }
         if (st.aimTicks == need) {
             int ticks = AbilityService.ticks(p, "mark_seconds", 30);
+            // Una sola marca: la anterior deja de brillar y pierde el icono al marcar otra.
+            if (st.marked != null && !st.marked.equals(target.getUUID())
+                    && player.serverLevel().getEntity(st.marked) instanceof LivingEntity old) {
+                Net.toPlayer(player, new io.github.rpgclasses.network.DruidPackets.Glow(new int[] {old.getId()}, 0));
+                Net.toPlayer(player, new Packets.MarkIcon(new int[] {old.getId()}, 0));
+            }
             st.marked = target.getUUID();
             st.markUntil = now + ticks;
             Net.toPlayer(player, new io.github.rpgclasses.network.DruidPackets.Glow(new int[] {target.getId()}, ticks));

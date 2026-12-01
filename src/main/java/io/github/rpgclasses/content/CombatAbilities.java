@@ -324,6 +324,16 @@ public final class CombatAbilities {
         target.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, ticks, 2));
     }
 
+    /**
+     * Impide saltar durante {@code ticks}. Solo a jugadores: Salto 128 llega a su cliente como un byte con signo (−128) y
+     * le quita el salto, pero en el servidor el nivel sigue siendo 128, y un mob (que salta en el servidor) saldría
+     * disparado por los aires. A los mobs basta con la Lentitud del enraizamiento.
+     */
+    public static void preventJump(LivingEntity target, int ticks, boolean visible) {
+        if (!(target instanceof net.minecraft.world.entity.player.Player) || ticks <= 0) return;
+        target.addEffect(new MobEffectInstance(MobEffects.JUMP, ticks, 128, false, visible, visible));
+    }
+
     /** 0 sin subclase, 1 con la subclase al nivel 10. */
     private static double subclassProgress(ServerPlayer player) {
         PlayerClassData data = PlayerClassDataProvider.get(player);

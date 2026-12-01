@@ -328,7 +328,7 @@ public final class RaceAbilities {
             int ticks = (int) Math.round(seconds * 20);
             if (t.damage() > 0) e.hurt(level.damageSources().playerAttack(owner), (float) t.damage());
             e.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, ticks, 9, false, true, true));
-            e.addEffect(new MobEffectInstance(MobEffects.JUMP, ticks, 128, false, false, false));
+            CombatAbilities.preventJump(e, ticks, false);
             e.getPersistentData().putUUID(SNARED_BY, t.owner());
             Rites.onSnared(t.owner(), e);
             level.playSound(null, BlockPos.containing(t.pos()), SoundEvents.TRIPWIRE_CLICK_ON, SoundSource.PLAYERS, 1f, 0.7f);

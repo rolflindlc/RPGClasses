@@ -311,6 +311,16 @@ public final class CombatAbilities {
      * criatura no tiene parche de Epic Fight o animación de aturdimiento: entonces se usa el simulado.
      */
     public static java.util.function.BiPredicate<LivingEntity, Integer> epicFightStun;
+    /** Guardia de Epic Fight (la pone EpicFightCompat si el mod está): en modo combate no se usa el escudo vanilla. */
+    public static java.util.function.Predicate<net.minecraft.world.entity.player.Player> epicFightGuard;
+
+    /**
+     * ¿Se está cubriendo? El escudo vanilla levantado o, con Epic Fight en modo combate, su habilidad de guardia
+     * (Guardia, Guardia de Impacto o Parada), que no pasa por {@code isBlocking()}.
+     */
+    public static boolean guarding(net.minecraft.world.entity.player.Player player) {
+        return player.isBlocking() || (epicFightGuard != null && epicFightGuard.test(player));
+    }
 
     /**
      * Aturdimiento de las habilidades (Embestida, Puño de Inhabilitación, Piedra del Monje): con Epic Fight, su

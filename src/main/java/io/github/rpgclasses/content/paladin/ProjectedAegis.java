@@ -40,7 +40,8 @@ import org.joml.Vector3f;
  * entidad ni bloques: es una zona que se comprueba cada tic (nada que se pueda romper o duplicar). El muro tiene vida
  * (armadura × 3); se recarga con el escudo bajado y, si se rompe, no vuelve hasta recargarse del todo. Cada proyectil
  * parado da una carga; con 5, el siguiente golpe aturde. Con Baluarte (nivel 5) el muro se cierra en una cúpula.
- * En vanilla el escudo levantado ya frena al 20 % y no deja atacar: esa es la contrapartida.
+ * En vanilla el escudo levantado ya frena al 20 % y no deja atacar: esa es la contrapartida. Con Epic Fight en modo
+ * combate cuenta su habilidad de guardia ({@link CombatAbilities#guarding}).
  */
 public final class ProjectedAegis {
     public static final String MECH = "projected_aegis";
@@ -81,7 +82,7 @@ public final class ProjectedAegis {
         w.hp = Math.min(w.hp, max);
         long now = p.level().getGameTime();
         if (!p.isAlive()) return;
-        boolean raised = p.isBlocking();
+        boolean raised = CombatAbilities.guarding(p); // escudo vanilla o guardia de Epic Fight
         if (raised && !w.broken && w.hp > 0) {
             front(p, m, w, now);
         } else if (!raised) {

@@ -94,7 +94,7 @@ public final class GrappleArrow {
         Vec3 to = p.position().subtract(target.position());
         double dist = to.length();
         // Jugadores: nada si se cubren con el escudo; si no, con menos fuerza.
-        if (target instanceof net.minecraft.world.entity.player.Player pl && pl.isBlocking()) return;
+        if (target instanceof net.minecraft.world.entity.player.Player pl && io.github.rpgclasses.content.CombatAbilities.guarding(pl)) return;
         if (dist < 1 || dist > m.number("range", 24) || !takePull(p, m)) return;
         double factor = target instanceof net.minecraft.world.entity.player.Player ? m.number("player_pull_factor", 0.5) : 1;
         Vec3 v = to.normalize().scale(Math.min(m.number("max_pull", 2.0), 0.4 + dist * 0.12) * factor).add(0, 0.35 * factor, 0);

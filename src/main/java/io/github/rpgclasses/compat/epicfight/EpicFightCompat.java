@@ -66,8 +66,17 @@ public final class EpicFightCompat {
     public static void init() {
         // Aturdimientos de las habilidades del mod: el estado de aturdimiento real de Epic Fight.
         io.github.rpgclasses.content.CombatAbilities.epicFightStun = EpicFightCompat::applyStun;
+        // Égida Proyectada y Flecha Garfio: la guardia de Epic Fight cuenta como escudo levantado.
+        io.github.rpgclasses.content.CombatAbilities.epicFightGuard = EpicFightCompat::guarding;
         MinecraftForge.EVENT_BUS.register(new EpicFightCompat());
         RpgClasses.LOGGER.info("[rites_and_paths] Epic Fight detectado: Acrobacia, Contraataque y Voltereta Larga activos");
+    }
+
+    /** ¿Mantiene una habilidad de guardia de Epic Fight (Guardia, Guardia de Impacto, Parada)? */
+    static boolean guarding(Player player) {
+        PlayerPatch<?> patch = EpicFightCapabilities.getEntityPatch(player, PlayerPatch.class);
+        return patch != null && patch.isEpicFightMode() && patch.isHoldingAny()
+                && patch.getHoldingSkill() instanceof yesman.epicfight.skill.guard.GuardSkill;
     }
 
     static ActiveMechanic mechanic(Player player, String id) {

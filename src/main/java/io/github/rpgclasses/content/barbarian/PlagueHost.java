@@ -201,8 +201,11 @@ public final class PlagueHost {
         if (h != null) {
             hostTick(p, h, now);
         } else if (p.isAlive()) {
-            if (now % 20 == 0 && hungry(p, m)) {
-                p.hurt(plagueSource(p, null), (float) m.number("hungry_damage", 0.5));
+            // Hambriento, el parásito muerde, pero nunca mata: si no, un Bárbaro quieto (AFK) moriría una y otra vez,
+            // porque la Saciedad se guarda al morir y solo sube matando.
+            float bite = (float) m.number("hungry_damage", 0.5);
+            if (now % 20 == 0 && hungry(p, m) && p.getHealth() - bite >= 1) {
+                p.hurt(plagueSource(p, null), bite);
             }
             long decayTicks = Math.max(1, Math.round(m.number("decay_interval_seconds", 30) * 20));
             if (now % decayTicks == 0) {
@@ -256,9 +259,8 @@ public final class PlagueHost {
         LivingEntity target = event.getEntity();
         Entity src = event.getSource().getEntity();
         // Golpes del Bárbaro.
-        if (src instanceof ServerPlayer p && event.getSource().getDirectEntity() == p) {
-            ActiveMechanic m = MechanicService.find(p, MECH);
-            if (m == null) return;
+        ActiveMechanic m = src instanceof ServerPlayer sp && event.getSource().getDirectEntity() == sp ? MechanicService.find(sp, MECH) : null;
+        if (m != null && src instanceof ServerPlayer p) {
             Host h = OUT.get(p.getUUID());
             if (h != null && h.type == GNAW && h.entityId == target.getId() && target instanceof Player) {
                 end(p, h, target); // a un jugador roído, un golpe del Bárbaro le arranca el parásito y vuelve
@@ -272,7 +274,8 @@ public final class PlagueHost {
             }
             return;
         }
-        // Simbiosis: los golpes del aliado parasitado roban vida.
+        // Simbiosis: los golpes del aliado parasitado roban vida (también si el aliado es otro jugador, que no tiene la
+        // mecánica: por eso esto no puede ir detrás de un return del bloque del Bárbaro).
         if (src instanceof LivingEntity ally && event.getSource().getDirectEntity() == ally) {
             for (Map.Entry<UUID, Host> e : OUT.entrySet()) {
                 Host h = e.getValue();

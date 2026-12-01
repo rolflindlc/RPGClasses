@@ -60,7 +60,25 @@
       "power_bonus": 0.2,
       "stealth_bonus": 0.35,
       "mana_drain": 0.02,
-      "backlash_fraction": 0.5
+      "backlash_fraction": 0.5,
+      "offensive_spells": [
+        "irons_spellbooks:slow",
+        "irons_spellbooks:root",
+        "irons_spellbooks:blight",
+        "irons_spellbooks:acid_orb",
+        "irons_spellbooks:black_hole",
+        "irons_spellbooks:frostwave",
+        "irons_spellbooks:blizzard",
+        "irons_spellbooks:heat_surge",
+        "irons_spellbooks:ice_tomb",
+        "irons_spellbooks:gust",
+        "irons_spellbooks:snowball",
+        "irons_spellbooks:firefly_swarm",
+        "irons_spellbooks:arcane_shackle",
+        "irons_spellbooks:gravity_well",
+        "irons_spellbooks:earthquake"
+      ],
+      "support_spells": []
     }
   ],
   "milestones": []

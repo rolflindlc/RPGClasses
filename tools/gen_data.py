@@ -245,7 +245,7 @@ subs = {
  "plague_corruptor": ("barbarian","minecraft:rotten_flesh",[
      mech("resistant_blood", effects=["minecraft:hunger","minecraft:poison","minecraft:wither"], duration_reduction={"to":1.0}),
      mech("afflicting_strike", damage_per_second=2, duration_seconds=6, boss_factor=.5, contagion_radius=5),
-     mech("plague_host", kill_satiety=.20, decay_per_second=.01, sated_threshold=.6, hungry_threshold=.2, sated_reach=2,
+     mech("plague_host", kill_satiety_health_divisor=5, decay_per_second=.01, decay_interval_seconds=30, sated_threshold=.6, hungry_threshold=.2, sated_reach=2,
           sated_lifesteal=.06, hungry_damage=.5, hungry_bonus=.15)], [ms(1,"release_parasite",True)]),  # balance 29-11: robo 10 → 6 %
  # Cambiarrostros (sustituye al Caminante de Sombras): Catalejo de Espía y Disfraz.
  "face_changer": ("rogue","minecraft:spyglass",[], [ms(1,"spy_glass",True), ms(1,"disguise",True)]),
@@ -261,8 +261,13 @@ subs = {
      mech("wall_mitigation", disciplines=[R("magic")], mitigation={"to":1.0}),
      # Hoja Arcana (adenda de subclases del 29-11-2026): Hechizo en la hoja (sustituye a la Emboscada Arcana).
      # Balance 29-11: +25/+50 % → +20/+35 %.
+     # Revisión 01-12: solo se guardan conjuros ofensivos (los que muestran daño, más offensive_spells) y nunca los
+     # continuos ni los de support_spells; el resto se lanza normal.
      mech("spell_blade", max_stored={"values":[1,1,1,1,2,2,2,2,2,2]}, power_bonus=.20, stealth_bonus=.35, mana_drain=.02,
-          backlash_fraction=.5)], []),
+          backlash_fraction=.5,
+          offensive_spells=[IR+s for s in ("slow","root","blight","acid_orb","black_hole","frostwave","blizzard","heat_surge",
+                                           "ice_tomb","gust","snowball","firefly_swarm","arcane_shackle","gravity_well","earthquake")],
+          support_spells=[])], []),
  "beast_master": ("ranger","minecraft:bone",[
      mech("wild_bond", health=.30, damage=.30, speed=.25, max_pets=8),
      mech("beast_safeguard", cooldown_seconds=300, idle_seconds=60, invulnerable_seconds=5)], []),
@@ -513,9 +518,21 @@ results = {"ok":"Hecho.","no_class":"Aún no has elegido clase.","already_has_cl
  "points_maxed":"Ya tienes los 40 puntos de clase.",
  "xp_purchase_disabled":"En este servidor los puntos de clase no se compran con XP.",
  "unknown_build":"Ese hueco de build está vacío.",
- "no_oblivion_book":"Necesitas un Libro de Olvido en la mano."}
+ "no_oblivion_book":"Necesitas un Libro de Olvido en la mano.",
+ # Etapas del modpack (adenda_etapas_progresion.md).
+ "stage_locked":"Ya llegaste al tope de nivel de tu etapa actual del modpack. Derrota a su jefe y a suficientes minijefes para avanzar."}
 for k, v in results.items(): lang[f"msg.{NS}.result.{k}"] = v
 lang.update({
+ # Etapas del modpack: aviso al avanzar y diagnóstico de /clase etapa.
+ f"msg.{NS}.stage_advance": "¡Avanzas a la etapa %s del modpack!",
+ f"msg.{NS}.stage_info": "Etapa %s/%s · tope de nivel %s (tienes %s)",
+ f"msg.{NS}.stage_info.no_cap": "ninguno",
+ f"msg.{NS}.stage_info.gated": "Jefe: %s · minijefes de esta etapa: %s de %s · %s",
+ f"msg.{NS}.stage_info.boss_dead": "derrotado",
+ f"msg.{NS}.stage_info.boss_alive": "vivo",
+ f"msg.{NS}.stage_info.ready": "puede avanzar al llegar al tope",
+ f"msg.{NS}.stage_info.not_ready": "aún no cumple los requisitos de la etapa",
+ f"msg.{NS}.stage_info.ungated": "Esta etapa no limita el nivel (etiqueta del jefe vacía o etapas desactivadas).",
  f"msg.{NS}.choose_prompt": "Elige tu clase (haz clic en una):",
  f"msg.{NS}.xp_charged": "Has gastado %s de XP. Siguiente nivel: %s de XP.",
  f"msg.{NS}.xp_refunded": "Reinicio hecho. Se te han devuelto %s de XP (se pierde una parte en cada reinicio).",

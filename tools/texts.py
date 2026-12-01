@@ -14,7 +14,8 @@ ABILITIES = {
     "bulwark": dict(damage_reduction_min=0.4, damage_reduction_max=0.5, duration_min_seconds=6, duration_max_seconds=8, cooldown_seconds=60),
     # Huésped de la Plaga (adenda de subclases del 29-11-2026): soltar el parásito sobre lo que miras.
     "release_parasite": dict(cooldown_seconds=45, range=8, symbiosis_seconds=20, gnaw_seconds=15, nest_seconds=30, gnaw_damage=1,
-                             boss_factor=.5, gnaw_satiety=.02, symbiosis_lifesteal=.10, symbiosis_satiety=.02, larvae=3,
+                             boss_factor=.5, gnaw_satiety=.02, symbiosis_lifesteal=.10, symbiosis_satiety=.02,
+                             nest_damage=.5, nest_bite_satiety=.01, larvae_min=1, larvae=3,
                              larva_seconds=20, nest_satiety=.2),
     # Adenda de subclases del 29-11-2026: Baluarte de Luz (Tierra Consagrada) y de Cúpula (Égida Proyectada).
     "light_wall_bulwark": dict(passive=True, wall_seconds=5, push_strength=.9),
@@ -247,7 +248,7 @@ SUBCLASS_DESC = {
     "plague_corruptor": "Lleva un parásito dentro, con su propia hambre: cada muerte lo sacia y se vacía con el tiempo. Saciado, sus golpes llegan más lejos, roban vida y contagian la Plaga; hambriento, el parásito le muerde pero pega más fuerte. Puede soltarlo sobre un aliado (simbiosis), un enemigo (lo roe) o un animal (cría larvas). Inmune a hambre, veneno y wither.",
     "face_changer": "Espía y suplantador. Con un catalejo estudias a jugadores y a mobs humanoides hasta aprender su rostro, y luego te disfrazas de ellos: con un rostro de mob su facción te ignora, y con el de un jugador los demás te confunden con él.",
     "shadow_illusionist": "Maestro del engaño: aún más difícil de detectar, y al volverte invisible deja un doble suyo que corre, ataca al aire y se lleva a los enemigos. Puede cambiarse de sitio con él, y su primer golpe a cada perseguidor es un crítico por la espalda. Si se lo rompen, pierde buena parte de su Sigilo.",
-    "arcane_blade": "Pícaro que también lanza hechizos: pierde el muro de Magia y gana maná y poder. Con un arma ligera en la mano, sus conjuros se guardan en la hoja y se descargan sobre el enemigo al apuñalarlo, con más poder (aún más desde invisibilidad). Mientras lleva un conjuro guardado pierde maná, y si le golpean le estalla encima.",
+    "arcane_blade": "Pícaro que también lanza hechizos: pierde el muro de Magia y gana maná y poder. Con un arma ligera en la mano, sus conjuros ofensivos se guardan en la hoja y se descargan sobre el enemigo al apuñalarlo (los de apoyo y los continuos se lanzan normal), con más poder (aún más desde invisibilidad). Mientras lleva un conjuro guardado pierde maná, y si le golpean le estalla encima.",
     "beast_master": "Tus mascotas vinculadas son más fuertes, rápidas y resistentes, y se salvan de la muerte volviendo a tu punto de aparición, donde pierden sus efectos de poción no permanentes, se apagan si ardían y son invulnerables 5 s. Los vínculos se hacen y se rompen solo con el Libro de Vínculos.",
     "agile_scout": "Arquero de cuerda: sus flechas de cuerda (un tirón cada pocos segundos) le llevan hasta donde se clavan o traen hacia él a los enemigos pequeños; a los jugadores, con menos fuerza, y nada si se cubren con el escudo. Tensar el arco en el aire le deja suspendido un momento y ese disparo pega más; en el suelo tensa algo más despacio. Conserva la velocidad y el triple salto.",
     "sniper": "Flechas rapidísimas y mucho más daño por disparo, a cambio de tensar el arco más despacio. Te camuflas agachado y quieto, y marcas a tu presa con el catalejo para un disparo devastador.",
@@ -296,12 +297,12 @@ PARAMS = {
     "pull_cooldown_seconds": "Tiempo entre tirones|s", "player_pull_factor": "Fuerza del tirón a jugadores|%",
     # Adenda de subclases del 29-11-2026 (Ranger y Bárbaro).
     "max_pull": "Fuerza máxima del tirón", "big_volume": "Tamaño desde el que el mob te arrastra a ti", "suspend_seconds": "Suspendido en el aire|s",
-    "air_shot_bonus": "Daño del disparo suspendido|%", "ground_draw_penalty": "Tensado en el suelo|%", "kill_satiety": "Saciedad por muerte|%",
+    "air_shot_bonus": "Daño del disparo suspendido|%", "ground_draw_penalty": "Tensado en el suelo|%", "kill_satiety_health_divisor": "Divisor de saciedad por muerte (vida máx. del mob)",
     "sated_threshold": "Saciado desde|%", "hungry_threshold": "Hambriento por debajo de|%", "sated_reach": "Alcance del latigazo (bloques)",
     "sated_lifesteal": "Robo de vida saciado|%", "hungry_damage": "Mordisco hambriento por segundo", "hungry_bonus": "Daño extra hambriento|%",
     "symbiosis_seconds": "Simbiosis|s", "gnaw_seconds": "Roer|s", "nest_seconds": "Nido|s", "gnaw_damage": "Daño al roer por segundo",
     "gnaw_satiety": "Saciedad por punto de daño roído|%", "symbiosis_lifesteal": "Robo de vida del aliado|%",
-    "symbiosis_satiety": "Saciedad por vida robada|%", "larvae": "Larvas", "larva_seconds": "Duración de las larvas|s", "nest_satiety": "Saciedad del nido|%",
+    "symbiosis_satiety": "Saciedad por vida robada|%", "larvae": "Larvas (al máximo tiempo)", "larvae_min": "Larvas mínimas", "nest_damage": "Daño al nido por segundo", "nest_bite_satiety": "Saciedad por punto de daño del nido|%", "decay_interval_seconds": "Cada cuántos segundos se aplica la pérdida|s", "larva_seconds": "Duración de las larvas|s", "nest_satiety": "Saciedad del nido|%",
     # Adenda de subclases del 29-11-2026 (Monje).
     "launch_velocity": "Fuerza al levantar", "float_seconds": "Flotas tras cada golpe|s", "air_per_hit": "Daño extra por golpe en el aire|%",
     "air_max_bonus": "Daño extra máximo en el aire|%", "slam_per_block": "Daño al estrellar por bloque de altura", "slam_max": "Daño máximo al estrellar",

@@ -1,5 +1,6 @@
 package io.github.rpgclasses.compat.irons;
 
+import com.google.gson.JsonElement;
 import io.github.rpgclasses.RpgClasses;
 import io.github.rpgclasses.content.RogueAbilities;
 import io.github.rpgclasses.core.Ids;
@@ -13,6 +14,7 @@ import io.redspace.ironsspellbooks.api.magic.MagicHelper;
 import io.redspace.ironsspellbooks.api.registry.SpellRegistry;
 import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
 import io.redspace.ironsspellbooks.api.spells.CastSource;
+import io.redspace.ironsspellbooks.api.spells.CastType;
 import io.redspace.ironsspellbooks.api.spells.ICastData;
 import java.util.ArrayDeque;
 import java.util.Deque;
@@ -21,6 +23,8 @@ import java.util.Map;
 import java.util.UUID;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.chat.MutableComponent;
+import net.minecraft.network.chat.contents.TranslatableContents;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -39,7 +43,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 /**
  * Hechizo en la hoja (Hoja Arcana, adenda de subclases del 29-11-2026, 2.2).
  *
- * <p>Con un arma ligera en la mano, lanzar un conjuro (libro o espada de Iron's) no lo lanza: se guarda en la hoja,
+ * <p>Con un arma ligera en la mano, lanzar un conjuro ofensivo (libro o espada de Iron's) no lo lanza: se guarda en la hoja,
  * gastando ya su maná y su recarga. El siguiente golpe cuerpo a cuerpo lo descarga sobre el objetivo, con más poder
  * (más aún desde invisibilidad): el Pícaro mira al objetivo un instante (los proyectiles y rayos salen hacia él) y se
  * marca al objetivo para los conjuros dirigidos. Mientras está guardado se pierde maná, y si te golpean estalla contra
@@ -82,7 +86,7 @@ public final class SpellBlade {
         if (m == null || (source != CastSource.SPELLBOOK && source != CastSource.SWORD) || IronsCompat.hasLoan(p)) return;
         if (!Ids.LIGHT.equals(WeaponClassifier.classify(p.getMainHandItem()).discipline())) return;
         AbstractSpell spell = SpellRegistry.getSpell(new ResourceLocation(event.getSpellId()));
-        if (spell == null || "irons_spellbooks:none".equals(spell.getSpellId())) return;
+        if (spell == null || "irons_spellbooks:none".equals(spell.getSpellId()) || !storable(spell, event.getSpellLevel(), p, m)) return;
         Deque<Stored> stored = STORED.computeIfAbsent(p.getUUID(), k -> new ArrayDeque<>());
         if (stored.size() >= (int) Math.round(m.number("max_stored", 1))) return; // llena: se lanza normal
         event.setCanceled(true);
@@ -95,6 +99,40 @@ public final class SpellBlade {
         stored.addLast(new Stored(event.getSpellId(), event.getSpellLevel()));
         p.level().playSound(null, p.getX(), p.getY(), p.getZ(), SoundEvents.ENCHANTMENT_TABLE_USE, SoundSource.PLAYERS, 0.8f, 1.6f);
         p.displayClientMessage(Component.translatable("message.rites_and_paths.spell_blade_stored", spell.getDisplayName(p)), true);
+    }
+
+    /**
+     * ¿Se puede guardar en la hoja? Solo los ofensivos (revisión del 01-12-2026): los que enseñan daño en su
+     * descripción, más los de {@code offensive_spells} (ralentizar, enraizar…), y nunca los de {@code support_spells}
+     * ni los continuos (rayo de escarcha, aliento…), que al soltarse desde la hoja solo durarían un tic. Los demás se
+     * lanzan normal aunque lleves un arma ligera.
+     */
+    private static boolean storable(AbstractSpell spell, int level, ServerPlayer p, ActiveMechanic m) {
+        String id = spell.getSpellId();
+        if (spell.getCastType() == CastType.CONTINUOUS || listed(m, "support_spells", id)) return false;
+        return listed(m, "offensive_spells", id) || showsDamage(spell, level, p);
+    }
+
+    private static boolean listed(ActiveMechanic m, String key, String spellId) {
+        JsonElement list = m.params().get(key);
+        if (list == null || !list.isJsonArray()) return false;
+        for (JsonElement e : list.getAsJsonArray()) {
+            if (e.isJsonPrimitive() && spellId.equals(e.getAsString())) return true;
+        }
+        return false;
+    }
+
+    /** Su descripción de Iron's tiene una línea de daño ("Daño", "Daño en área"…; no "reducción de daño"). */
+    private static boolean showsDamage(AbstractSpell spell, int level, ServerPlayer p) {
+        try {
+            for (MutableComponent line : spell.getUniqueInfo(level, p)) {
+                if (line.getContents() instanceof TranslatableContents t && t.getKey().contains("damage")
+                        && !t.getKey().contains("damage_reduction") && !t.getKey().contains("reduced_damage")) return true;
+            }
+        } catch (RuntimeException e) {
+            RpgClasses.LOGGER.debug("[rites_and_paths] Hechizo en la hoja: sin descripción de {}", spell.getSpellId(), e);
+        }
+        return false;
     }
 
     // ------------------------------------------------------------------ descargar y estallar

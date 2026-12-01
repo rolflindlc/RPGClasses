@@ -163,9 +163,9 @@ public final class ClassPoints {
     public void onBossHurt(LivingHurtEvent event) {
         LivingEntity target = event.getEntity();
         if (target.level().isClientSide || !target.getType().is(BOSSES)) return;
-        if (event.getSource().getEntity() instanceof ServerPlayer p && !(p instanceof FakePlayer)) {
-            PARTICIPANTS.computeIfAbsent(target.getUUID(), k -> new HashSet<>()).add(p.getUUID());
-        }
+        // El jugador o el dueño de lo que golpea (mascota, invocación, torreta, larva): todos cuentan para su dueño.
+        UUID player = Allies.creditedPlayer(event.getSource());
+        if (player != null) PARTICIPANTS.computeIfAbsent(target.getUUID(), k -> new HashSet<>()).add(player);
     }
 
     @SubscribeEvent(priority = EventPriority.LOWEST)

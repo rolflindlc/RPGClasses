@@ -5,6 +5,7 @@ import io.github.rpgclasses.config.ServerConfig;
 import io.github.rpgclasses.network.Net;
 import io.github.rpgclasses.player.PlayerClassData;
 import io.github.rpgclasses.player.PlayerClassDataProvider;
+import io.github.rpgclasses.server.Allies;
 import io.github.rpgclasses.server.SessionState;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -21,7 +22,6 @@ import net.minecraft.sounds.SoundSource;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
-import net.minecraftforge.common.util.FakePlayer;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.eventbus.api.EventPriority;
@@ -38,7 +38,8 @@ import net.minecraftforge.registries.tags.ITagManager;
  * Mientras una etapa no esté completa (su jefe muerto y al menos {@link #MINIBOSS_REQUIRED} de sus minijefes),
  * el nivel de clase del jugador no puede superar el tope de esa etapa ({@link #STAGE_MAX_LEVEL}), aunque le sobre
  * XP o puntos de clase: el sobrante se queda guardado y se gasta al completarla. Es por jugador, no por equipo: cada
- * jugador que le hizo daño al jefe se lo apunta (como los puntos por jefe de {@code ClassPoints}).
+ * jugador que le hizo daño al jefe (él o lo suyo: mascotas, invocaciones, torretas…) se lo apunta, como los puntos por
+ * jefe de {@code ClassPoints}.
  * <p>
  * Una etapa solo limita si la etiqueta de su jefe tiene alguna entidad y el sistema está activo en la config
  * ({@code progression.stages.enabled}): sin el datapack de etapas, el mod no pone ningún tope. No depende de que
@@ -116,6 +117,12 @@ public final class StageService {
         return data.stageBossesKilled.contains(stage) && countMinibosses(data, stage) >= minibossesRequired(stage);
     }
 
+    /** Minijefes de esta etapa que el jugador ya ha matado (para {@code /clase etapa}). */
+    public static int minibossesKilled(ServerPlayer player, int stage) {
+        PlayerClassData data = PlayerClassDataProvider.get(player);
+        return data == null ? 0 : countMinibosses(data, clampStage(stage));
+    }
+
     private static int countMinibosses(PlayerClassData data, int stage) {
         TagKey<EntityType<?>> tag = minibossTag(stage);
         int count = 0;
@@ -159,9 +166,9 @@ public final class StageService {
     public void onHurt(LivingHurtEvent event) {
         LivingEntity target = event.getEntity();
         if (target.level().isClientSide || event.isCanceled() || !isStageEntity(target.getType())) return;
-        if (event.getSource().getEntity() instanceof ServerPlayer p && !(p instanceof FakePlayer)) {
-            PARTICIPANTS.computeIfAbsent(target.getUUID(), k -> new HashSet<>()).add(p.getUUID());
-        }
+        // También el daño de sus mascotas, invocaciones, torretas y larvas.
+        UUID player = Allies.creditedPlayer(event.getSource());
+        if (player != null) PARTICIPANTS.computeIfAbsent(target.getUUID(), k -> new HashSet<>()).add(player);
     }
 
     /**
@@ -177,7 +184,8 @@ public final class StageService {
         ResourceLocation id = ForgeRegistries.ENTITY_TYPES.getKey(dead.getType());
         if (id == null) return;
         Set<UUID> credited = players == null ? new HashSet<>() : players;
-        if (event.getSource().getEntity() instanceof ServerPlayer killer && !(killer instanceof FakePlayer)) credited.add(killer.getUUID());
+        UUID killer = Allies.creditedPlayer(event.getSource());
+        if (killer != null) credited.add(killer);
         for (UUID uuid : credited) {
             ServerPlayer player = dead.getServer().getPlayerList().getPlayer(uuid);
             PlayerClassData data = player == null ? null : PlayerClassDataProvider.get(player);

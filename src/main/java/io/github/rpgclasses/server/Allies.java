@@ -96,6 +96,15 @@ public final class Allies {
         return summoner != null && summoner != e ? ownerOf(summoner, depth + 1) : null;
     }
 
+    /**
+     * Jugador al que se apunta un golpe para los jefes (puntos por jefe y etapas): quien lo da o el dueño de lo que lo
+     * da (mascota, invocación de Iron's, torreta o mina del Ingeniero, larva del Huésped, proyectil). Null si nadie.
+     */
+    public static UUID creditedPlayer(net.minecraft.world.damagesource.DamageSource source) {
+        UUID owner = ownerOf(source.getEntity());
+        return owner != null ? owner : ownerOf(source.getDirectEntity());
+    }
+
     /** Invocador de una invocación de Iron's (por reflexión: la interfaz no está en su API). */
     private static Entity summoner(Entity e) {
         if (!summonLookupDone) {

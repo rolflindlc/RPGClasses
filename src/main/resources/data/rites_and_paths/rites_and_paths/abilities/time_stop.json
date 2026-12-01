@@ -1,12 +1,32 @@
 {
   "schema_version": 1,
   "cooldown_seconds": {
-    "from": 45,
-    "to": 30
+    "values": [
+      45,
+      45,
+      45,
+      45,
+      45,
+      42,
+      39,
+      36,
+      33,
+      30
+    ]
   },
   "duration_seconds": {
-    "from": 1.0,
-    "to": 2.0
+    "values": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0
+    ]
   },
   "radius": 10,
   "mana_cost": 0.2,

@@ -1,0 +1,4 @@
+{
+  "ability.rites_and_paths.time_stop.desc": "You create a sphere of stopped time around you. Everything inside it, and anything that enters while it lasts (projectiles included), is frozen; you and your allies are not. Bosses are only frozen for part of the time. The sphere looks grey from inside and outside; frozen players see everything in grey, switch to third person and hear a ticking clock until it ends. Costs mana. Unlocks at subclass level 5.",
+  "subclass.rites_and_paths.chronomancer.desc": "Mage of time. You cast spells faster (up to 20% less cast time) and master two abilities: Time Rewind, which takes you back to where you were a few seconds ago recovering health and mana, and, from subclass level 5, Time Stop, a sphere that freezes enemies and projectiles for an instant."
+}

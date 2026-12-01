@@ -27,6 +27,10 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Chronomancer (01-12-2026).** The passive cast-time reduction doubles (−2% per level, −20% at level 10; it was −1% per
+  level). *Time Rewind* stays at subclass level 1 and *Time Stop* now unlocks at **subclass level 5**; its values scale
+  over levels 5 to 10 (duration 1 s to 2 s, cooldown 45 s to 30 s). Texts updated; the changed translations fall back to
+  English until translated (`tools/i18n/en_22.json`).
 - **Viscous Slime grip (01-12-2026).** Sticking to a wall no longer drains the grip bar while you only move (climb, slide or
   stay still). Attacking, using something in your hand or casting a spell (Iron's included) while stuck to a wall drains
   the bar, from the action until 1 s after the last one; when it runs out you let go and fall. Stuck to an entity the bar

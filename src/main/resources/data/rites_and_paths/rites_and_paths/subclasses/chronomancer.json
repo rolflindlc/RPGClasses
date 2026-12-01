@@ -10,7 +10,7 @@
       "modifiers": [
         {
           "attribute": "irons_spellbooks:cast_time_reduction",
-          "to": 0.1,
+          "to": 0.2,
           "operation": "multiply_base"
         }
       ]
@@ -22,7 +22,7 @@
       "grants": "rites_and_paths:time_rewind"
     },
     {
-      "subclass_level": 1,
+      "subclass_level": 5,
       "grants": "rites_and_paths:time_stop"
     }
   ]

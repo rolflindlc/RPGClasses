@@ -201,9 +201,10 @@ for cid, c in classes.items():
     for b, _ in c["branches"]: assert (cid, b) in PERKS, (cid, b)
 
 subs = {
- # Cronomante (sustituye al Evocador Caótico): conjuros más rápidos de lanzar, Retroceso y Parada Temporal.
- "chronomancer": ("mage","minecraft:clock",[attr([(IR+"cast_time_reduction", to(.10,"multiply_base"))])],
-     [ms(1,"time_rewind",True), ms(1,"time_stop",True)]),
+ # Cronomante (sustituye al Evocador Caótico): conjuros más rápidos de lanzar (−2 % por nivel, −20 % al 10), Retroceso
+ # Temporal desde el nivel 1 y Parada Temporal desde el nivel 5 (revisión del 01-12-2026).
+ "chronomancer": ("mage","minecraft:clock",[attr([(IR+"cast_time_reduction", to(.20,"multiply_base"))])],
+     [ms(1,"time_rewind",True), ms(5,"time_stop",True)]),
  "elementalist": ("mage","minecraft:blue_ice",[attr([(IR+"cooldown_reduction", to(.06,"multiply_base"))]),
      mech("elemental_debuffs", chance={"from":.4,"to":.75}, max_stacks={"values":[3,3,3,4,4,4,4,5,5,5]},
           duration_seconds={"values":[4,4,4,6,6,6,6,8,8,8]},

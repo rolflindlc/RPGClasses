@@ -230,13 +230,17 @@ public final class ClassCommands {
         if (data == null) return 0;
         int stage = io.github.rpgclasses.stage.StageService.stage(target);
         int maxLevel = io.github.rpgclasses.stage.StageService.maxAllowedLevel(target);
+        boolean gated = io.github.rpgclasses.stage.StageService.gated(stage);
         boolean bossDead = data.stageBossesKilled.contains(stage);
         boolean required = io.github.rpgclasses.stage.StageService.stageRequirementsMet(target);
         source.sendSuccess(() -> Component.literal("Etapa " + (stage + 1) + "/" + io.github.rpgclasses.stage.StageService.STAGE_COUNT
-                + " · tope de nivel " + maxLevel + " (tienes " + data.state.totalLevel() + ")"
-                + " · jefe " + (bossDead ? "derrotado" : "vivo")
-                + " · minijefes " + data.minibossesKilled.size() + " matados en total"
-                + " · " + (required ? "puede avanzar al llegar al tope" : "aún no cumple los requisitos de la etapa")), false);
+                + " · tope de nivel " + (maxLevel == Integer.MAX_VALUE ? "ninguno" : String.valueOf(maxLevel))
+                + " (tienes " + data.state.totalLevel() + ")"
+                + (gated ? " · jefe " + (bossDead ? "derrotado" : "vivo")
+                        + " · minijefes " + data.minibossesKilled.size() + " matados en total (hacen falta "
+                        + io.github.rpgclasses.stage.StageService.minibossesRequired(stage) + " de esta etapa)"
+                        + " · " + (required ? "puede avanzar al llegar al tope" : "aún no cumple los requisitos de la etapa")
+                        : " · esta etapa no limita (etiqueta del jefe vacía o etapas desactivadas)")), false);
         return 1;
     }
 

@@ -339,6 +339,14 @@ public class CoreLogicTest {
         assertEquals(6, u.pointsIn("c"));
         assertNull(u.perkIn("c"));
         assertNull(u.subclassId);
+
+        // Con tope de nivel (etapa del modpack), se para en el tope y el resto se queda en el saldo.
+        ProgressState v = new ProgressState();
+        ProgressionRules.chooseClass(v, def);
+        v.pointBalance = 25;
+        assertEquals(5, io.github.rpgclasses.core.progression.BuildRules.apply(v, def, testSub("t:s1"), build, 5));
+        assertEquals(5, v.totalLevel());
+        assertEquals(20, v.pointBalance);
     }
 
     @Test

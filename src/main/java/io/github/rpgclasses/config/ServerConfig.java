@@ -23,6 +23,7 @@ public final class ServerConfig {
     public static final ForgeConfigSpec.IntValue CATCH_UP_ACTIVE_HOURS;
     public static final ForgeConfigSpec.IntValue CATCH_UP_MIN_MINUTES;
     public static final ForgeConfigSpec.BooleanValue BOSS_POINTS_ENABLED;
+    public static final ForgeConfigSpec.BooleanValue STAGES_ENABLED;
     public static final ForgeConfigSpec.IntValue BOSS_POINTS;
     public static final ForgeConfigSpec.BooleanValue KNOWLEDGE_BOOK_LOOT;
     public static final ForgeConfigSpec.DoubleValue KNOWLEDGE_BOOK_WEIGHT;
@@ -163,6 +164,13 @@ public final class ServerConfig {
         BOSS_POINTS = b
                 .comment("Puntos de clase por especie de jefe.")
                 .defineInRange("points", 1, 0, 40);
+        b.pop();
+        b.push("stages");
+        STAGES_ENABLED = b
+                .comment("Etapas de progresión del modpack: el nivel de clase no pasa del tope de la etapa hasta matar a su jefe",
+                        "(etiqueta rites_and_paths:stage_<n>_boss) y a sus minijefes (stage_<n>_miniboss). Una etapa con la etiqueta",
+                        "del jefe vacía no limita nada, así que sin datapack de etapas el mod funciona igual que sin este sistema.")
+                .define("enabled", true);
         b.pop();
         b.push("classBooks");
         KNOWLEDGE_BOOK_LOOT = b

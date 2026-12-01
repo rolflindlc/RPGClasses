@@ -17,6 +17,14 @@ public final class BuildRules {
      * @return puntos gastados
      */
     public static int apply(ProgressState s, ClassDef def, SubclassDef sub, SavedBuild b) {
+        return apply(s, def, sub, b, Integer.MAX_VALUE);
+    }
+
+    /**
+     * Como {@link #apply(ProgressState, ClassDef, SubclassDef, SavedBuild)}, pero sin pasar de {@code maxLevel} de nivel
+     * total (tope de la etapa del modpack): lo que sobre se queda en el saldo, como al gastar punto a punto.
+     */
+    public static int apply(ProgressState s, ClassDef def, SubclassDef sub, SavedBuild b, int maxLevel) {
         if (def == null || b == null || !def.id().equals(s.classId) || !def.id().equals(b.classId())) return 0;
         int spent = 0;
         boolean progressed = true;
@@ -28,13 +36,14 @@ public final class BuildRules {
                 ProgressionRules.chooseSubclass(s, sub);
             }
             for (BranchDef br : def.branches()) {
+                if (s.totalLevel() >= maxLevel) break;
                 int target = Math.min(b.branchPoints().getOrDefault(br.id(), 0), br.maxPoints());
                 if (s.pointsIn(br.id()) < target && ProgressionRules.checkSpendBranch(s, def, br.id()).ok()) {
                     spent += ProgressionRules.spendBranch(s, br.id());
                     progressed = true;
                 }
             }
-            if (b.subclassId() != null && b.subclassId().equals(s.subclassId) && s.subclassLevel < b.subclassLevel()
+            if (s.totalLevel() < maxLevel && b.subclassId() != null && b.subclassId().equals(s.subclassId) && s.subclassLevel < b.subclassLevel()
                     && ProgressionRules.checkSpendSubclass(s).ok()) {
                 spent += ProgressionRules.spendSubclass(s);
                 progressed = true;

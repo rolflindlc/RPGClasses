@@ -257,7 +257,9 @@ public final class ProgressionService {
         KitService.grant(player, def);
         s.kitGranted = true;
         SubclassDef sub = build.subclassId() == null ? null : defs.subclassDef(build.subclassId());
-        io.github.rpgclasses.core.progression.BuildRules.apply(s, def, sub, build);
+        io.github.rpgclasses.core.progression.BuildRules.apply(s, def, sub, build,
+                io.github.rpgclasses.stage.StageService.maxAllowedLevel(player));
+        io.github.rpgclasses.stage.StageService.tryAdvance(player);
         return Result.OK;
     }
 

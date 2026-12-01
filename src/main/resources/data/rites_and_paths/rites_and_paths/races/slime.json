@@ -395,12 +395,14 @@
           "kind": "feat",
           "objectives": [
             {
-              "type": "kill",
-              "count": 20,
-              "filter": {
-                "target": "enemy",
-                "by": "sticky"
-              }
+              "type": "counter",
+              "key": "sticky_climb",
+              "count": 200
+            },
+            {
+              "type": "counter",
+              "key": "sticky_entities",
+              "count": 10
             }
           ]
         },
@@ -438,8 +440,7 @@
             {
               "type": "boss",
               "counts": {
-                "sticky_boss_seconds": 10,
-                "slow_hits": 20
+                "sticky_boss_seconds": 10
               }
             }
           ]

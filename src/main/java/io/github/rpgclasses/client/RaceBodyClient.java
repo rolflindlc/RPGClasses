@@ -47,6 +47,14 @@ public final class RaceBodyClient {
     private static int stuckEntity = -1;
     private static Vec3 stuckOffset = Vec3.ZERO;
     private static float lastHealth;
+    /** Ticks que siguen gastando la barra pegado a una pared tras la última acción (atacar, usar la mano, lanzar un conjuro). */
+    private static final int GRIP_ACTION_WINDOW = 20;
+    /** Fracción mínima de barra para poder volver a pegarse a algo. */
+    private static final double GRIP_MIN_FRACTION = 0.25;
+    private static int gripActionTicks;
+    private static boolean castProbed;
+    private static java.lang.reflect.Method ironsIsCasting;
+    private static final java.util.List<net.minecraft.client.KeyMapping> CAST_KEYS = new java.util.ArrayList<>();
     // Centauro Pegaso
     private static long flapReadyAt;
     private static boolean jumpWasDown;
@@ -212,14 +220,19 @@ public final class RaceBodyClient {
         boolean sneaking = p.isShiftKeyDown();
         float lost = lastHealth - p.getHealth();
         if (stuck) {
+            // Pegado a una pared moverse es gratis; actuar (atacar, usar la mano, lanzar un conjuro) gasta la barra.
+            if (acting(Minecraft.getInstance(), p)) gripActionTicks = GRIP_ACTION_WINDOW;
+            else if (gripActionTicks > 0) gripActionTicks--;
             Entity target = stuckEntity >= 0 ? p.level().getEntity(stuckEntity) : null;
             boolean release = !sneaking || grip <= 0 || lost >= Races.number(p, "race_sticky", "release_damage", 6)
                     || (stuckEntity >= 0 && (target == null || !target.isAlive()));
             if (release) {
+                gripActionTicks = 0;
                 setStuck(false, -1);
                 return;
             }
-            grip--;
+            // En una entidad la barra se gasta siempre; en una pared, solo mientras se actúa.
+            if (stuckEntity >= 0 || gripActionTicks > 0) grip--;
             if (target != null) {
                 Vec3 at = target.position().add(stuckOffset);
                 p.setDeltaMovement(at.subtract(p.position()));
@@ -229,7 +242,8 @@ public final class RaceBodyClient {
             p.resetFallDistance();
             return;
         }
-        if (!sneaking || grip <= 0 || p.onGround()) return;
+        gripActionTicks = 0;
+        if (!sneaking || grip < max * GRIP_MIN_FRACTION || p.onGround()) return;
         if (p.horizontalCollision) {
             stuckOffset = Vec3.ZERO;
             setStuck(true, -1);
@@ -240,6 +254,46 @@ public final class RaceBodyClient {
             setStuck(true, e.getId());
             return;
         }
+    }
+
+    /** true si el jugador ataca, usa algo de la mano o lanza un conjuro de Iron's en este tick. */
+    private static boolean acting(Minecraft mc, LocalPlayer p) {
+        if (p.swinging || p.isUsingItem()) return true;
+        if (mc.screen == null) {
+            if (mc.options.keyAttack.isDown()) return true;
+            if (mc.options.keyUse.isDown() && (!p.getMainHandItem().isEmpty() || !p.getOffhandItem().isEmpty())) return true;
+        }
+        return casting(mc);
+    }
+
+    /** Conjuro en curso o tecla de lanzar de Iron's pulsada (por reflexión: Iron's es opcional). */
+    private static boolean casting(Minecraft mc) {
+        if (!castProbed) {
+            castProbed = true;
+            try {
+                ironsIsCasting = Class.forName("io.redspace.ironsspellbooks.player.ClientMagicData").getMethod("isCasting");
+            } catch (Throwable ignored) {
+                ironsIsCasting = null;
+            }
+            try {
+                Class<?> keys = Class.forName("io.redspace.ironsspellbooks.player.KeyMappings");
+                for (java.lang.reflect.Field f : keys.getFields()) {
+                    if (java.lang.reflect.Modifier.isStatic(f.getModifiers()) && net.minecraft.client.KeyMapping.class.isAssignableFrom(f.getType())
+                            && f.getName().toUpperCase(java.util.Locale.ROOT).contains("CAST")) {
+                        CAST_KEYS.add((net.minecraft.client.KeyMapping) f.get(null));
+                    }
+                }
+            } catch (Throwable ignored) {
+                // sin Iron's o con otra versión: solo cuentan las acciones de vanilla
+            }
+        }
+        try {
+            if (ironsIsCasting != null && Boolean.TRUE.equals(ironsIsCasting.invoke(null))) return true;
+        } catch (Throwable ignored) {
+            ironsIsCasting = null;
+        }
+        if (mc.screen == null) for (net.minecraft.client.KeyMapping k : CAST_KEYS) if (k.isDown()) return true;
+        return false;
     }
 
     // ------------------------------------------------------------------ Centauro Pegaso
@@ -440,7 +494,7 @@ public final class RaceBodyClient {
         double maxSpring = Races.number(mc.player, "race_spring", "charge_seconds", 0) * 20;
         if (springHeld > 0 && maxSpring > 0) bar(g, x, y, (float) Math.min(1, springHeld / maxSpring), 0xFF7CDB5A);
         double maxGrip = Races.number(mc.player, "race_sticky", "grip_seconds", 0) * 20;
-        if (maxGrip > 0 && grip >= 0 && (stuck || grip < maxGrip)) bar(g, x, y - 6, (float) (grip / maxGrip), 0xFFD8A030);
+        if (maxGrip > 0 && grip >= 0 && (grip < maxGrip || (stuck && stuckEntity >= 0))) bar(g, x, y - 6, (float) (grip / maxGrip), 0xFFD8A030);
     }
 
     private static void bar(GuiGraphics g, int x, int y, float fraction, int color) {

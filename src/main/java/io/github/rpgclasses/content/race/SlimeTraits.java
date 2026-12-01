@@ -48,6 +48,12 @@ public final class SlimeTraits {
         Rites.STATE_SOURCES.put("sticky", p -> STUCK.containsKey(p.getUUID()));
     }
 
+    /** Entidades a las que se ha pegado cada Viscoso en esta sesión (rito Pegajoso). */
+    private static final Map<UUID, Set<UUID>> STUCK_SEEN = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Última altura y metros subidos sin contar, para el rito Pegajoso (bloques escalados pegado a una pared). */
+    private static final Map<UUID, Double> CLIMB_Y = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    private static final Map<UUID, Double> CLIMB_ACC = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+
     public static boolean stuck(ServerPlayer p) {
         return STUCK.containsKey(p.getUUID());
     }
@@ -64,6 +70,13 @@ public final class SlimeTraits {
                     if (e == null || e.distanceToSqr(p) > 16) return;
                 }
                 STUCK.put(p.getUUID(), entity);
+                // Rito Pegajoso: entidades distintas a las que te has pegado.
+                if (entity >= 0) {
+                    Entity target = p.level().getEntity(entity);
+                    if (target != null && STUCK_SEEN.computeIfAbsent(p.getUUID(), k -> new HashSet<>()).add(target.getUUID())) {
+                        Rites.count(p, "sticky_entities", 1);
+                    }
+                }
             }
             case 2 -> STUCK.remove(p.getUUID());
             default -> {}
@@ -109,7 +122,6 @@ public final class SlimeTraits {
             int ticks = (int) Math.round(slow.number("slow_seconds", 2) * 20 * (boss ? 0.5 : 1));
             int amp = boss ? 0 : (int) slow.number("amplifier", 0);
             victim.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, ticks, amp), p);
-            if (Rites.isOwnBoss(p, victim)) Rites.count(p, "slow_hits", 1);
         }
     }
 
@@ -126,13 +138,35 @@ public final class SlimeTraits {
 
     @SubscribeEvent
     public void onTick(TickEvent.PlayerTickEvent event) {
-        if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer p) || p.tickCount % 20 != 0) return;
+        if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer p)) return;
         Integer stuckTo = STUCK.get(p.getUUID());
-        if (stuckTo == null) return;
-        if (!p.isAlive() || !Races.has(p, "race_sticky")) {
-            STUCK.remove(p.getUUID());
+        if (stuckTo == null) {
+            CLIMB_Y.remove(p.getUUID());
             return;
         }
+        if (!p.isAlive() || !Races.has(p, "race_sticky")) {
+            STUCK.remove(p.getUUID());
+            CLIMB_Y.remove(p.getUUID());
+            return;
+        }
+        // Rito Pegajoso: bloques subidos pegado a una pared.
+        if (stuckTo < 0) {
+            Double last = CLIMB_Y.put(p.getUUID(), p.getY());
+            if (last != null) {
+                double dy = p.getY() - last;
+                if (dy > 0 && dy < 1.5) {
+                    double acc = CLIMB_ACC.merge(p.getUUID(), dy, Double::sum);
+                    if (acc >= 1) {
+                        int whole = (int) acc;
+                        CLIMB_ACC.put(p.getUUID(), acc - whole);
+                        Rites.count(p, "sticky_climb", whole);
+                    }
+                }
+            }
+        } else {
+            CLIMB_Y.remove(p.getUUID());
+        }
+        if (p.tickCount % 20 != 0) return;
         // Rito Garrapata: segundos pegado al jefe de rito.
         if (stuckTo >= 0) {
             Entity e = p.level().getEntity(stuckTo);
@@ -144,6 +178,9 @@ public final class SlimeTraits {
     public void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
         UUID id = event.getEntity().getUUID();
         STUCK.remove(id);
+        STUCK_SEEN.remove(id);
+        CLIMB_Y.remove(id);
+        CLIMB_ACC.remove(id);
         CROUCH_SINCE.remove(id);
         LAUNCH_UNTIL.remove(id);
         LAUNCH_HITS.remove(id);

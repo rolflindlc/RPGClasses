@@ -245,12 +245,12 @@ RITES = {
   rite("twins", "ritual", "Gemelos", "Derrota a un jefe de rito habiéndote dividido durante el combate y fusiónate con tu copia viva al final.",
        boss("Jefe derrotado tras dividirte y fusionarte", counts={"mitosis_split": 1, "mitosis_merge": 1}))],
  ("slime", "viscous"): [
-  rite("sticky", "feat", "Pegajoso", "Derrota 20 enemigos mientras estás pegado a una pared o a una entidad.",
-       kill(20, "Enemigos derrotados estando pegado", target="enemy", by="sticky")),
+  rite("sticky", "feat", "Pegajoso", "Escala 200 bloques pegado a paredes y pégate a 10 entidades distintas.",
+       counter("sticky_climb", 200, "Bloques escalados pegado a paredes"), counter("sticky_entities", 10, "Entidades distintas a las que te has pegado")),
   rite("sap_and_honey", "craft", "Savia y Miel", "Ofrece 8 bloques de miel, 16 botellas de miel, 16 bolas de slime y 8 telarañas.",
        offer("Miel, slime y telarañas", it("minecraft:honey_block", 8), it("minecraft:honey_bottle", 16), it("minecraft:slime_ball", 16), it("minecraft:cobweb", 8))),
-  rite("tick", "ritual", "Garrapata", "Derrota a un jefe de rito habiendo estado pegado a él al menos 10 s en total y con al menos 20 golpes que apliquen Lentitud.",
-       boss("Jefe derrotado pegado a él", counts={"sticky_boss_seconds": 10, "slow_hits": 20}))],
+  rite("tick", "ritual", "Garrapata", "Derrota a un jefe de rito habiendo estado pegado a él al menos 10 s en total.",
+       boss("Jefe derrotado tras pegarte a él", counts={"sticky_boss_seconds": 10}))],
  # ------------------------------------------------------------------ Coloso
  ("colossus", "porter"): [
   rite("burden", "feat", "Carga a Cuestas", "Derrota 30 enemigos con al menos 3 huecos del cinturón ocupados.",

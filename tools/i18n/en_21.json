@@ -1,0 +1,9 @@
+{
+  "rite.rites_and_paths.slime.viscous.1.desc": "Climb 200 blocks stuck to walls and stick to 10 different entities.",
+  "rite.rites_and_paths.slime.viscous.1.o0": "Blocks climbed stuck to walls",
+  "rite.rites_and_paths.slime.viscous.3.desc": "Defeat a rite boss having been stuck to it for at least 10 s in total.",
+  "rite.rites_and_paths.slime.viscous.3.o0": "Boss defeated after sticking to it",
+  "subrace.rites_and_paths.slime.viscous.desc": "Sneak against a wall or an entity to stick to it. On a wall, moving is free and only attacking, using your hand or casting a spell drains the bar. You slide slowly down walls as if on honey and your hits apply Slowness.",
+  "mechanic.rites_and_paths.race_sticky.desc": "While sneaking, you stick to walls and entities. On a wall the bar only drains when you attack, use your hand or cast a spell (when it runs out you let go and fall); on an entity it always drains. You need 25% of the bar to stick again.",
+  "rite.rites_and_paths.slime.viscous.1.o1": "Different entities you have stuck to"
+}

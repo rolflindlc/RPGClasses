@@ -27,6 +27,14 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Viscous Slime grip (01-12-2026).** Sticking to a wall no longer drains the grip bar while you only move (climb, slide or
+  stay still). Attacking, using something in your hand or casting a spell (Iron's included) while stuck to a wall drains
+  the bar, from the action until 1 s after the last one; when it runs out you let go and fall. Stuck to an entity the bar
+  still drains all the time. You need 25% of the bar to stick again, and it only recharges on the ground. The HUD bar
+  shows only while it is draining or recharging.
+- **Viscous rites:** *Sticky* is now "climb 200 blocks stuck to walls and stick to 10 different entities" (two counters,
+  `sticky_climb` and `sticky_entities`), and *Tick* only asks for 10 s stuck to the rite boss (the 20 slowing hits are
+  gone). Translations of the changed texts fall back to English until translated (`tools/i18n/en_21.json`).
 - **Subclass rework after the playtest (29-11-2026).** Boring stat-stick subclasses get real mechanics:
   - **Paladin — Consecrated Ground** (replaces Unyielding Bastion; same id): standing still grows a circle (up to 6
     blocks in 6 s) where allies take −20% damage and heal, enemies are slowed and the undead burn; you are immune to

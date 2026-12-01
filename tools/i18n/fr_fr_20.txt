@@ -1,0 +1,15 @@
+0 Tu as atteint le niveau maximum de ton étape actuelle du modpack. Vaincs son boss et assez de mini-boss pour avancer.
+1 Tu passes à l'étape %s du modpack !
+2 Étape %s/%s · niveau maximum %s (tu as %s)
+3 aucun
+4 Boss : %s · mini-boss de cette étape : %s sur %s · %s
+5 vaincu
+6 vivant
+7 peut avancer en atteignant le maximum
+8 ne remplit pas encore les conditions de l'étape
+9 Cette étape ne limite pas ton niveau (tag du boss vide ou étapes désactivées).
+10 Fréquence de la perte
+11 Diviseur de satiété par élimination (vie max. de la cible)
+12 Larves minimum
+13 Satiété par point de dégâts du nid
+14 Dégâts du nid par seconde

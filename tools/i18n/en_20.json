@@ -1,0 +1,17 @@
+{
+  "msg.rites_and_paths.result.stage_locked": "You've reached the level cap for your current modpack stage. Defeat its boss and enough mini-bosses to move on.",
+  "msg.rites_and_paths.stage_advance": "You've moved on to stage %s of the modpack!",
+  "msg.rites_and_paths.stage_info": "Stage %s/%s · level cap %s (you have %s)",
+  "msg.rites_and_paths.stage_info.no_cap": "none",
+  "msg.rites_and_paths.stage_info.gated": "Boss: %s · mini-bosses of this stage: %s of %s · %s",
+  "msg.rites_and_paths.stage_info.boss_dead": "defeated",
+  "msg.rites_and_paths.stage_info.boss_alive": "alive",
+  "msg.rites_and_paths.stage_info.ready": "can advance on reaching the cap",
+  "msg.rites_and_paths.stage_info.not_ready": "doesn't meet the stage requirements yet",
+  "msg.rites_and_paths.stage_info.ungated": "This stage doesn't cap your level (empty boss tag or stages disabled).",
+  "param.rites_and_paths.decay_interval_seconds": "How often the loss applies",
+  "param.rites_and_paths.kill_satiety_health_divisor": "Kill satiety divisor (target's max health)",
+  "param.rites_and_paths.larvae_min": "Minimum larvae",
+  "param.rites_and_paths.nest_bite_satiety": "Satiety per point of nest damage",
+  "param.rites_and_paths.nest_damage": "Nest damage per second"
+}

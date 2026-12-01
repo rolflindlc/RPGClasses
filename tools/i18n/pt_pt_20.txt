@@ -1,0 +1,15 @@
+0 Atingiste o nível máximo da tua etapa atual do modpack. Derrota o seu chefe e minichefes suficientes para avançar.
+1 Avanças para a etapa %s do modpack!
+2 Etapa %s/%s · nível máximo %s (tens %s)
+3 nenhum
+4 Chefe: %s · minichefes desta etapa: %s de %s · %s
+5 derrotado
+6 vivo
+7 pode avançar ao atingir o máximo
+8 ainda não cumpre os requisitos da etapa
+9 Esta etapa não limita o teu nível (etiqueta do chefe vazia ou etapas desativadas).
+10 Com que frequência se aplica a perda
+11 Divisor de saciedade por abate (vida máx. do alvo)
+12 Larvas mínimas
+13 Saciedade por ponto de dano do ninho
+14 Dano do ninho por segundo

@@ -1,0 +1,15 @@
+0 Du hast die Stufenobergrenze deiner aktuellen Modpack-Etappe erreicht. Besiege ihren Boss und genug Minibosse, um weiterzukommen.
+1 Du erreichst Etappe %s des Modpacks!
+2 Etappe %s/%s · Stufenobergrenze %s (du hast %s)
+3 keine
+4 Boss: %s · Minibosse dieser Etappe: %s von %s · %s
+5 besiegt
+6 lebt
+7 kann beim Erreichen der Obergrenze aufsteigen
+8 erfüllt die Anforderungen der Etappe noch nicht
+9 Diese Etappe begrenzt deine Stufe nicht (Boss-Tag leer oder Etappen deaktiviert).
+10 Wie oft der Verlust angewendet wird
+11 Sättigungsteiler pro Tötung (max. Leben des Ziels)
+12 Mindestanzahl Larven
+13 Sättigung pro Punkt Nestschaden
+14 Nestschaden pro Sekunde

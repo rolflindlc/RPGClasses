@@ -1,0 +1,15 @@
+0 Hai raggiunto il livello massimo della tua fase attuale del modpack. Sconfiggi il suo boss e abbastanza mini-boss per avanzare.
+1 Passi alla fase %s del modpack!
+2 Fase %s/%s · livello massimo %s (hai %s)
+3 nessuno
+4 Boss: %s · mini-boss di questa fase: %s su %s · %s
+5 sconfitto
+6 vivo
+7 può avanzare raggiunto il massimo
+8 non soddisfa ancora i requisiti della fase
+9 Questa fase non limita il tuo livello (tag del boss vuoto o fasi disattivate).
+10 Ogni quanto si applica la perdita
+11 Divisore di sazietà per uccisione (vita max. del bersaglio)
+12 Larve minime
+13 Sazietà per punto di danno del nido
+14 Danno del nido al secondo

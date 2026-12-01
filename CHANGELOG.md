@@ -27,6 +27,9 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **School name (01-12-2026).** The Iron's *evocation* school is called **Evocación** in Spanish (it was "Invocación"),
+  to avoid mixing it up with the Convocación branch and summoning spells. Affects the Elementalist and Battle Mage texts,
+  the element name and the "fangs" parameter. The effect always depends only on the school of the cast spell.
 - **Chronomancer (01-12-2026).** The passive cast-time reduction doubles (−2% per level, −20% at level 10; it was −1% per
   level). *Time Rewind* stays at subclass level 1 and *Time Stop* now unlocks at **subclass level 5**; its values scale
   over levels 5 to 10 (duration 1 s to 2 s, cooldown 45 s to 30 s). Texts updated; the changed translations fall back to

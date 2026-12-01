@@ -96,189 +96,188 @@
 95 Cargas máximas extras
 96 Inimigos perfurados
 97 Fator x
-98 Invocação: presas
-99 Longe: a partir de (blocos)
-100 Dano à distância
-101 Bônus da postura favorita
-102 Cargas na favorita
-103 Limite do efeito de postura
-104 Imune a queimar
-105 Fogo: armadura e resistência x
-106 Raio de Fogo (nível)
-107 Dano de fogo extra recebido
-108 Fogo: dano desarmado x
-109 Fogo: redução de dano de fogo
-110 Fogo: dano da explosão
-111 Fogo: raio da explosão (blocos)
-112 Fogo: tempo de queima
-113 Dano ao primeiro
-114 Dano subtraído por golpe (PV)
-115 Fome (pontos)
-116 Velocidade base de disparo removida
-117 Gelo: Tumba de Gelo
-118 Velocidade da fornalha
-119 Fusão Arcana
-120 Custo da fusão (níveis)
-121 Raio do golem (blocos)
-122 Redução de dano de queda, fogo e explosão
-123 Cura x
-124 Vida máxima recuperada
-125 Dano mitigado convertido em cura (máximo)
-126 Dano mitigado convertido em cura (mínimo)
+98 Longe: a partir de (blocos)
+99 Dano à distância
+100 Bônus da postura favorita
+101 Cargas na favorita
+102 Limite do efeito de postura
+103 Imune a queimar
+104 Fogo: armadura e resistência x
+105 Raio de Fogo (nível)
+106 Dano de fogo extra recebido
+107 Fogo: dano desarmado x
+108 Fogo: redução de dano de fogo
+109 Fogo: dano da explosão
+110 Fogo: raio da explosão (blocos)
+111 Fogo: tempo de queima
+112 Dano ao primeiro
+113 Dano subtraído por golpe (PV)
+114 Fome (pontos)
+115 Velocidade base de disparo removida
+116 Gelo: Tumba de Gelo
+117 Velocidade da fornalha
+118 Fusão Arcana
+119 Custo da fusão (níveis)
+120 Raio do golem (blocos)
+121 Redução de dano de queda, fogo e explosão
+122 Cura x
+123 Vida máxima recuperada
+124 Dano mitigado convertido em cura (máximo)
+125 Dano mitigado convertido em cura (mínimo)
+126 Cura por segundo
 127 Cura por segundo
-128 Cura por segundo
-129 Cura recebida por 1% de vida perdida
-130 Vida do animal
-131 Até a vida
-132 Abaixo da vida
-133 Dano ao acertar
-134 Tempo mínimo entre golpes no mesmo inimigo (ticks)
-135 Dano mínimo para ganhar uma carga
-136 Tempo sem perdê-las
-137 Redução do consumo de fome
-138 Tempo mínimo entre usos
-139 Tempo mínimo entre ativações (ticks)
-140 Tempo sem ordens
-141 Dano extra por carga de Golpe Flamejante
-142 Fogo: tempo de queima
-143 Imunidade depois
-144 Intervalo
-145 Invulnerável depois
-146 Força do salto x
-147 Cargas mantidas
-148 Cura por abate (PV)
-149 Empurrão (blocos)
-150 Empurrão extra
-151 Raio do empurrão (blocos)
-152 Força do empurrão
-153 Salto (blocos)
-154 Sangue: dano extra que cura você
-155 Nível
-156 Roubo de vida
-157 Efeito da postura anterior
-158 A postura anterior persiste
-159 Bloqueio ao esgotar, até
-160 Sorte do Mar racial
-161 Mordidas mais rápidas
-162 Redução de dano mágico e elemental
-163 Bomba de Magma (nível)
-164 Mana gasta convertida em escudo
-165 Mana por ponto de vida
-166 Duração da marca (s)
-167 Máximo de aliados curados
-168 Blocos conectados
-169 Cargas máximas
-170 Itens por uso
-171 Custo máximo de mana
-172 Máximo de animais afetados
-173 Duração máxima
-174 Cargas máximas
-175 Saturação da carne
-176 Pedra: redução de dano corpo a corpo
-177 Chance mínima
-178 Mínimo de invocações
-179 Vida mínima
-180 Com pontos no ramo
-181 Duração mínima
-182 Velocidade de mineração extra
-183 Redução da muralha
-184 Chance contra monstros
-185 Monstros que não são chefes x
-186 Dano em movimento
-187 Dano em movimento ou no ar
-188 Perto: até (blocos)
-189 Dano de perto
-190 Dano sem escudo
-191 Duração de outros efeitos negativos
-192 Saturação de outras comidas
-193 Bônus das outras posturas
-194 Cargas nas outras
-195 Interrupção ao receber dano
-196 Dano por 1% de vida perdida
-197 Inimigos perfurados
-198 Chance contra jogadores
-199 Recarga por jogador
-200 Natureza: nível do veneno
-201 Natureza: veneno
-202 Potência extra
-203 Duração e potência do efeito
-204 Preços dos aldeões
-205 Água: redução de dano de projéteis
-206 Remove um efeito a cada
-207 Água: empurrão
-208 Contra jogadores x
-209 PvP: sem te atacar por
-210 Raio (blocos)
-211 Inferno Desencadeado (nível)
-212 Alcance (blocos)
-213 Alcance de ataque (blocos)
-214 Recarga por carga
-215 Redução de dano
-216 Duração da redução
-217 Pedra: dano físico refletido
-218 Renova o contador a partir do nível
-219 Interrupção da regeneração
-220 Barra recuperada por segundo
-221 Enraizamento
-222 Saturação
-223 Dano de água
-224 Dano ao segundo
-225 Lado da área de quebra (blocos)
-226 Duração da lentidão
-227 Lentidão nos inimigos (nível)
-228 Nível de lentidão
-229 Duração da lentidão
-230 Sobrenatural: dano da onda (do extra)
-231 Sobrenatural: alcance da onda (blocos)
-232 Velocidade do animal
-233 Velocidade extra
-234 Velocidade do lobo x
-235 Nível de velocidade
-236 Correndo por
-237 Custo de estamina ao esquivar
-238 Bônus de cada postura
-239 Efeito de cada postura
-240 Roubos por monstro
-241 Custo da barra de furtividade
-242 Duração da furtividade
-243 Altura extra de degrau (blocos)
+128 Cura recebida por 1% de vida perdida
+129 Vida do animal
+130 Até a vida
+131 Abaixo da vida
+132 Dano ao acertar
+133 Tempo mínimo entre golpes no mesmo inimigo (ticks)
+134 Dano mínimo para ganhar uma carga
+135 Tempo sem perdê-las
+136 Redução do consumo de fome
+137 Tempo mínimo entre usos
+138 Tempo mínimo entre ativações (ticks)
+139 Tempo sem ordens
+140 Dano extra por carga de Golpe Flamejante
+141 Fogo: tempo de queima
+142 Imunidade depois
+143 Intervalo
+144 Invulnerável depois
+145 Força do salto x
+146 Cargas mantidas
+147 Cura por abate (PV)
+148 Empurrão (blocos)
+149 Empurrão extra
+150 Raio do empurrão (blocos)
+151 Força do empurrão
+152 Salto (blocos)
+153 Sangue: dano extra que cura você
+154 Nível
+155 Roubo de vida
+156 Efeito da postura anterior
+157 A postura anterior persiste
+158 Bloqueio ao esgotar, até
+159 Sorte do Mar racial
+160 Mordidas mais rápidas
+161 Redução de dano mágico e elemental
+162 Bomba de Magma (nível)
+163 Mana gasta convertida em escudo
+164 Mana por ponto de vida
+165 Duração da marca (s)
+166 Máximo de aliados curados
+167 Blocos conectados
+168 Cargas máximas
+169 Itens por uso
+170 Custo máximo de mana
+171 Máximo de animais afetados
+172 Duração máxima
+173 Cargas máximas
+174 Saturação da carne
+175 Pedra: redução de dano corpo a corpo
+176 Chance mínima
+177 Mínimo de invocações
+178 Vida mínima
+179 Com pontos no ramo
+180 Duração mínima
+181 Velocidade de mineração extra
+182 Redução da muralha
+183 Chance contra monstros
+184 Monstros que não são chefes x
+185 Dano em movimento
+186 Dano em movimento ou no ar
+187 Perto: até (blocos)
+188 Dano de perto
+189 Dano sem escudo
+190 Duração de outros efeitos negativos
+191 Saturação de outras comidas
+192 Bônus das outras posturas
+193 Cargas nas outras
+194 Interrupção ao receber dano
+195 Dano por 1% de vida perdida
+196 Inimigos perfurados
+197 Chance contra jogadores
+198 Recarga por jogador
+199 Natureza: nível do veneno
+200 Natureza: veneno
+201 Potência extra
+202 Duração e potência do efeito
+203 Preços dos aldeões
+204 Água: redução de dano de projéteis
+205 Remove um efeito a cada
+206 Água: empurrão
+207 Contra jogadores x
+208 PvP: sem te atacar por
+209 Raio (blocos)
+210 Inferno Desencadeado (nível)
+211 Alcance (blocos)
+212 Alcance de ataque (blocos)
+213 Recarga por carga
+214 Redução de dano
+215 Duração da redução
+216 Pedra: dano físico refletido
+217 Renova o contador a partir do nível
+218 Interrupção da regeneração
+219 Barra recuperada por segundo
+220 Enraizamento
+221 Saturação
+222 Dano de água
+223 Dano ao segundo
+224 Lado da área de quebra (blocos)
+225 Duração da lentidão
+226 Lentidão nos inimigos (nível)
+227 Nível de lentidão
+228 Duração da lentidão
+229 Sobrenatural: dano da onda (do extra)
+230 Sobrenatural: alcance da onda (blocos)
+231 Velocidade do animal
+232 Velocidade extra
+233 Velocidade do lobo x
+234 Nível de velocidade
+235 Correndo por
+236 Custo de estamina ao esquivar
+237 Bônus de cada postura
+238 Efeito de cada postura
+239 Roubos por monstro
+240 Custo da barra de furtividade
+241 Duração da furtividade
+242 Altura extra de degrau (blocos)
+243 Dano parado
 244 Dano parado
-245 Dano parado
-246 Parado por
-247 Pedra: armadura x
-248 Pedra: velocidade e salto x
-249 Força do empurrão
-250 Atordoamento x
-251 Dano da invocação
-252 Vida da invocação
-253 Custo de mana da invocação
-254 Vida e dano da invocação
-255 Água: velocidade de nado
-256 Recarga extra de troca
-257 Recarga ao trocar de postura
-258 Limite de cargas
-259 Degraus de disparo
-260 Raio do seu TNT
-261 Resistência das peças
-262 Resistência por peça
-263 Dano de toxina por tick
-264 Dano da armadilha
-265 Armadilhas simultâneas
-266 Tesouro extra
-267 Dano desarmado
-268 Inquebrável extra
-269 Dano contra mortos-vivos e Nether
-270 Dano máximo do feitiço
-271 Dano mínimo do feitiço
-272 Sobrenatural: implosão nos outros
-273 Sobrenatural: implosão contra chefes
-274 Sobrenatural: dano inicial armazenado
-275 Sobrenatural: atração
-276 Sobrenatural: raio da implosão (blocos)
-277 Sobrenatural: duração da Marca
-278 Sobrenatural: dano recebido armazenado pela Marca
-279 Redução de muralha e traço base
-280 Dano de água extra recebido
-281 Água: dano desarmado x
-282 Água: velocidade e salto x
-283 Água: dano da onda
+245 Parado por
+246 Pedra: armadura x
+247 Pedra: velocidade e salto x
+248 Força do empurrão
+249 Atordoamento x
+250 Dano da invocação
+251 Vida da invocação
+252 Custo de mana da invocação
+253 Vida e dano da invocação
+254 Água: velocidade de nado
+255 Recarga extra de troca
+256 Recarga ao trocar de postura
+257 Limite de cargas
+258 Degraus de disparo
+259 Raio do seu TNT
+260 Resistência das peças
+261 Resistência por peça
+262 Dano de toxina por tick
+263 Dano da armadilha
+264 Armadilhas simultâneas
+265 Tesouro extra
+266 Dano desarmado
+267 Inquebrável extra
+268 Dano contra mortos-vivos e Nether
+269 Dano máximo do feitiço
+270 Dano mínimo do feitiço
+271 Sobrenatural: implosão nos outros
+272 Sobrenatural: implosão contra chefes
+273 Sobrenatural: dano inicial armazenado
+274 Sobrenatural: atração
+275 Sobrenatural: raio da implosão (blocos)
+276 Sobrenatural: duração da Marca
+277 Sobrenatural: dano recebido armazenado pela Marca
+278 Redução de muralha e traço base
+279 Dano de água extra recebido
+280 Água: dano desarmado x
+281 Água: velocidade e salto x
+282 Água: dano da onda

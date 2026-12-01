@@ -96,189 +96,188 @@
 95 Charges maximales supplémentaires
 96 Ennemis transpercés
 97 Facteur ×
-98 Invocation : crocs
-99 Loin : à partir de (blocs)
-100 Dégâts à distance
-101 Bonus de la posture favorite
-102 Charges dans la favorite
-103 Seuil de l'effet de posture
-104 Immunisé contre la brûlure
-105 Feu : armure et robustesse ×
-106 Trait de feu (niveau)
-107 Dégâts de feu supplémentaires subis
-108 Feu : dégâts à mains nues ×
-109 Feu : réduction des dégâts de feu
-110 Feu : dégâts de l'explosion
-111 Feu : rayon de l'explosion (blocs)
-112 Feu : durée de brûlure
-113 Dégâts au premier
-114 Dégâts soustraits par coup (PV)
-115 Faim (points)
-116 Vitesse de tension de base retirée
-117 Glace : Tombeau de glace
-118 Vitesse du fourneau
-119 Fusion arcanique
-120 Coût de la fusion (niveaux)
-121 Rayon du golem (blocs)
-122 Réduction des dégâts de chute, de feu et d'explosion
-123 Soins ×
-124 Santé maximale récupérée
-125 Dégâts atténués convertis en soins (maximum)
-126 Dégâts atténués convertis en soins (minimum)
+98 Loin : à partir de (blocs)
+99 Dégâts à distance
+100 Bonus de la posture favorite
+101 Charges dans la favorite
+102 Seuil de l'effet de posture
+103 Immunisé contre la brûlure
+104 Feu : armure et robustesse ×
+105 Trait de feu (niveau)
+106 Dégâts de feu supplémentaires subis
+107 Feu : dégâts à mains nues ×
+108 Feu : réduction des dégâts de feu
+109 Feu : dégâts de l'explosion
+110 Feu : rayon de l'explosion (blocs)
+111 Feu : durée de brûlure
+112 Dégâts au premier
+113 Dégâts soustraits par coup (PV)
+114 Faim (points)
+115 Vitesse de tension de base retirée
+116 Glace : Tombeau de glace
+117 Vitesse du fourneau
+118 Fusion arcanique
+119 Coût de la fusion (niveaux)
+120 Rayon du golem (blocs)
+121 Réduction des dégâts de chute, de feu et d'explosion
+122 Soins ×
+123 Santé maximale récupérée
+124 Dégâts atténués convertis en soins (maximum)
+125 Dégâts atténués convertis en soins (minimum)
+126 Soins par seconde
 127 Soins par seconde
-128 Soins par seconde
-129 Soins reçus par 1 % de santé perdue
-130 Santé de l'animal
-131 Jusqu'à la santé
-132 Sous la santé
-133 Dégâts au coup
-134 Temps minimal entre deux coups sur le même ennemi (ticks)
-135 Dégâts minimaux pour gagner une charge
-136 Temps sans les perdre
-137 Réduction de la consommation de faim
-138 Temps minimal entre deux utilisations
-139 Temps minimal entre deux activations (ticks)
-140 Temps sans ordres
-141 Dégâts supplémentaires par charge de Frappe enflammée
-142 Feu : durée de brûlure
-143 Immunité ensuite
-144 Intervalle
-145 Invulnérable ensuite
-146 Force de saut ×
-147 Charges conservées
-148 Soins par mise à mort (PV)
-149 Recul (blocs)
-150 Recul supplémentaire
-151 Rayon du recul (blocs)
-152 Force du recul
-153 Bond (blocs)
-154 Sang : dégâts supplémentaires qui vous soignent
-155 Niveau
-156 Vol de vie
-157 Effet de la posture précédente
-158 La posture précédente persiste
-159 Verrouillage à l'épuisement, jusqu'à
-160 Chance de la mer raciale
-161 Touches plus rapides
-162 Réduction des dégâts magiques et élémentaires
-163 Bombe de magma (niveau)
-164 Mana dépensé converti en bouclier
-165 Mana par point de santé
-166 Durée de la marque (s)
-167 Maximum d'alliés soignés
-168 Blocs connectés
-169 Charges maximales
-170 Objets par utilisation
-171 Coût maximal en mana
-172 Maximum d'animaux affectés
-173 Durée maximale
-174 Charges maximales
-175 Saturation de la viande
-176 Pierre : réduction des dégâts de mêlée
-177 Chance minimale
-178 Invocations minimales
-179 Santé minimale
-180 Avec des points dans la branche
-181 Durée minimale
-182 Vitesse de minage supplémentaire
-183 Réduction du mur
-184 Chance contre les monstres
-185 Monstres non-boss ×
-186 Dégâts en mouvement
-187 Dégâts en mouvement ou en l'air
-188 Près : jusqu'à (blocs)
-189 Dégâts de près
-190 Dégâts sans bouclier
-191 Durée des autres effets négatifs
-192 Saturation des autres aliments
-193 Bonus des autres postures
-194 Charges dans les autres
-195 Interruption en cas de dégâts
-196 Dégâts par 1 % de santé perdue
-197 Ennemis transpercés
-198 Chance contre les joueurs
-199 Délai de recharge par joueur
-200 Nature : niveau de poison
-201 Nature : poison
-202 Puissance supplémentaire
-203 Durée et puissance de l'effet
-204 Prix des villageois
-205 Eau : réduction des dégâts de projectiles
-206 Retire un effet toutes les
-207 Eau : recul
-208 Contre les joueurs ×
-209 PvP : ne vous attaque pas depuis
-210 Rayon (blocs)
-211 Déchaîner l'enfer (niveau)
-212 Portée (blocs)
-213 Allonge (blocs)
-214 Recharge par charge
-215 Réduction des dégâts
-216 Durée de la réduction
-217 Pierre : dégâts physiques renvoyés
-218 Rafraîchit le minuteur à partir du niveau
-219 Interruption de la régénération
-220 Barre récupérée par seconde
-221 Enracinement
-222 Saturation
-223 Dégâts d'eau
-224 Dégâts au second
-225 Côté de la zone de casse (blocs)
-226 Durée de la lenteur
-227 Lenteur des ennemis (niveau)
-228 Niveau de lenteur
-229 Durée de la lenteur
-230 Surnaturel : dégâts de l'onde (du bonus)
-231 Surnaturel : portée de l'onde (blocs)
-232 Vitesse de l'animal
-233 Vitesse supplémentaire
-234 Vitesse du loup ×
-235 Niveau de vitesse
-236 Sprint pendant
-237 Coût d'endurance à l'esquive
-238 Bonus de chaque posture
-239 Effet de chaque posture
-240 Vols par monstre
-241 Coût de la barre de discrétion
-242 Durée de la discrétion
-243 Hauteur de pas supplémentaire (blocs)
+128 Soins reçus par 1 % de santé perdue
+129 Santé de l'animal
+130 Jusqu'à la santé
+131 Sous la santé
+132 Dégâts au coup
+133 Temps minimal entre deux coups sur le même ennemi (ticks)
+134 Dégâts minimaux pour gagner une charge
+135 Temps sans les perdre
+136 Réduction de la consommation de faim
+137 Temps minimal entre deux utilisations
+138 Temps minimal entre deux activations (ticks)
+139 Temps sans ordres
+140 Dégâts supplémentaires par charge de Frappe enflammée
+141 Feu : durée de brûlure
+142 Immunité ensuite
+143 Intervalle
+144 Invulnérable ensuite
+145 Force de saut ×
+146 Charges conservées
+147 Soins par mise à mort (PV)
+148 Recul (blocs)
+149 Recul supplémentaire
+150 Rayon du recul (blocs)
+151 Force du recul
+152 Bond (blocs)
+153 Sang : dégâts supplémentaires qui vous soignent
+154 Niveau
+155 Vol de vie
+156 Effet de la posture précédente
+157 La posture précédente persiste
+158 Verrouillage à l'épuisement, jusqu'à
+159 Chance de la mer raciale
+160 Touches plus rapides
+161 Réduction des dégâts magiques et élémentaires
+162 Bombe de magma (niveau)
+163 Mana dépensé converti en bouclier
+164 Mana par point de santé
+165 Durée de la marque (s)
+166 Maximum d'alliés soignés
+167 Blocs connectés
+168 Charges maximales
+169 Objets par utilisation
+170 Coût maximal en mana
+171 Maximum d'animaux affectés
+172 Durée maximale
+173 Charges maximales
+174 Saturation de la viande
+175 Pierre : réduction des dégâts de mêlée
+176 Chance minimale
+177 Invocations minimales
+178 Santé minimale
+179 Avec des points dans la branche
+180 Durée minimale
+181 Vitesse de minage supplémentaire
+182 Réduction du mur
+183 Chance contre les monstres
+184 Monstres non-boss ×
+185 Dégâts en mouvement
+186 Dégâts en mouvement ou en l'air
+187 Près : jusqu'à (blocs)
+188 Dégâts de près
+189 Dégâts sans bouclier
+190 Durée des autres effets négatifs
+191 Saturation des autres aliments
+192 Bonus des autres postures
+193 Charges dans les autres
+194 Interruption en cas de dégâts
+195 Dégâts par 1 % de santé perdue
+196 Ennemis transpercés
+197 Chance contre les joueurs
+198 Délai de recharge par joueur
+199 Nature : niveau de poison
+200 Nature : poison
+201 Puissance supplémentaire
+202 Durée et puissance de l'effet
+203 Prix des villageois
+204 Eau : réduction des dégâts de projectiles
+205 Retire un effet toutes les
+206 Eau : recul
+207 Contre les joueurs ×
+208 PvP : ne vous attaque pas depuis
+209 Rayon (blocs)
+210 Déchaîner l'enfer (niveau)
+211 Portée (blocs)
+212 Allonge (blocs)
+213 Recharge par charge
+214 Réduction des dégâts
+215 Durée de la réduction
+216 Pierre : dégâts physiques renvoyés
+217 Rafraîchit le minuteur à partir du niveau
+218 Interruption de la régénération
+219 Barre récupérée par seconde
+220 Enracinement
+221 Saturation
+222 Dégâts d'eau
+223 Dégâts au second
+224 Côté de la zone de casse (blocs)
+225 Durée de la lenteur
+226 Lenteur des ennemis (niveau)
+227 Niveau de lenteur
+228 Durée de la lenteur
+229 Surnaturel : dégâts de l'onde (du bonus)
+230 Surnaturel : portée de l'onde (blocs)
+231 Vitesse de l'animal
+232 Vitesse supplémentaire
+233 Vitesse du loup ×
+234 Niveau de vitesse
+235 Sprint pendant
+236 Coût d'endurance à l'esquive
+237 Bonus de chaque posture
+238 Effet de chaque posture
+239 Vols par monstre
+240 Coût de la barre de discrétion
+241 Durée de la discrétion
+242 Hauteur de pas supplémentaire (blocs)
+243 Dégâts à l'arrêt
 244 Dégâts à l'arrêt
-245 Dégâts à l'arrêt
-246 Immobile pendant
-247 Pierre : armure ×
-248 Pierre : vitesse et saut ×
-249 Force du recul
-250 Étourdissement ×
-251 Dégâts de l'invocation
-252 Santé de l'invocation
-253 Coût en mana de l'invocation
-254 Santé et dégâts de l'invocation
-255 Eau : vitesse de nage
-256 Délai de recharge de changement supplémentaire
-257 Délai de recharge au changement de posture
-258 Seuil de charges
-259 Paliers de tension
-260 Rayon de votre TNT
-261 Robustesse des pièces
-262 Robustesse par pièce
-263 Dégâts de toxine par tick
-264 Dégâts du collet
-265 Pièges simultanés
-266 Trésor supplémentaire
-267 Dégâts à mains nues
-268 Solidité supplémentaire
-269 Dégâts contre les morts-vivants et le Nether
-270 Dégâts maximaux du sort
-271 Dégâts minimaux du sort
-272 Surnaturel : implosion sur les autres
-273 Surnaturel : implosion contre les boss
-274 Surnaturel : dégâts initiaux stockés
-275 Surnaturel : attraction
-276 Surnaturel : rayon de l'implosion (blocs)
-277 Surnaturel : durée de la Marque
-278 Surnaturel : dégâts subis stockés par la Marque
-279 Réduction du mur et du trait de base
-280 Dégâts d'eau supplémentaires subis
-281 Eau : dégâts à mains nues ×
-282 Eau : vitesse et saut ×
-283 Eau : dégâts de l'onde
+245 Immobile pendant
+246 Pierre : armure ×
+247 Pierre : vitesse et saut ×
+248 Force du recul
+249 Étourdissement ×
+250 Dégâts de l'invocation
+251 Santé de l'invocation
+252 Coût en mana de l'invocation
+253 Santé et dégâts de l'invocation
+254 Eau : vitesse de nage
+255 Délai de recharge de changement supplémentaire
+256 Délai de recharge au changement de posture
+257 Seuil de charges
+258 Paliers de tension
+259 Rayon de votre TNT
+260 Robustesse des pièces
+261 Robustesse par pièce
+262 Dégâts de toxine par tick
+263 Dégâts du collet
+264 Pièges simultanés
+265 Trésor supplémentaire
+266 Dégâts à mains nues
+267 Solidité supplémentaire
+268 Dégâts contre les morts-vivants et le Nether
+269 Dégâts maximaux du sort
+270 Dégâts minimaux du sort
+271 Surnaturel : implosion sur les autres
+272 Surnaturel : implosion contre les boss
+273 Surnaturel : dégâts initiaux stockés
+274 Surnaturel : attraction
+275 Surnaturel : rayon de l'implosion (blocs)
+276 Surnaturel : durée de la Marque
+277 Surnaturel : dégâts subis stockés par la Marque
+278 Réduction du mur et du trait de base
+279 Dégâts d'eau supplémentaires subis
+280 Eau : dégâts à mains nues ×
+281 Eau : vitesse et saut ×
+282 Eau : dégâts de l'onde

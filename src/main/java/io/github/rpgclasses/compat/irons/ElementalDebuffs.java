@@ -37,7 +37,7 @@ import java.util.UUID;
  *   <li>Rayo: arcos a enemigos cercanos.</li>
  *   <li>Sangre: daño extra que cura al lanzador.</li>
  *   <li>Ender: daño y teletransporte aleatorio del objetivo (no a jefes).</li>
- *   <li>Invocación: anillo de colmillos de evocador.</li>
+ *   <li>Evocación: anillo de colmillos de evocador.</li>
  *   <li>Naturaleza: raíces (lentitud extrema) y veneno fuerte.</li>
  *   <li>Eldritch: Marca del Vacío; guarda parte del daño que recibe el objetivo y al terminar implosiona.</li>
  *   <li>Agua (solo con T.O Magic 'n Extras): ola que empuja, ralentiza y aplica Mojado.</li>

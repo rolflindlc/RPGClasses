@@ -239,8 +239,8 @@ PERK_TEXT = {
 
 SUBCLASS_DESC = {
     "chronomancer": "Mago del tiempo. Lanzas los conjuros más rápido (hasta un 20 % menos de tiempo de lanzamiento) y dominas dos habilidades: Retroceso Temporal, que te devuelve a donde estabas hace unos segundos recuperando vida y maná, y, desde el nivel 5 de subclase, Parada Temporal, una esfera que paraliza a enemigos y proyectiles durante un instante.",
-    "elementalist": "Tus conjuros acumulan cargas en los enemigos; al llenarse detonan según la escuela: fuego explota, hielo congela, rayo salta en arcos, sangre roba vida, ender teletransporta, invocación alza colmillos, naturaleza enraíza y envenena, eldritch deja la Marca del Vacío (guarda el daño que recibe y luego implosiona), y agua (con T.O Magic 'n Extras) lanza una ola que empuja y moja.",
-    "battle_mage": "Mago de primera línea que alterna espada y hechizo. Cada conjuro imbuye tu arma con su escuela (fuego quema, hielo ralentiza, rayo salta, sangre cura, naturaleza envenena, ender te lleva a su espalda, invocación alza colmillos, eldritch suelta una onda sónica en línea y agua empuja); cada 3 golpes seguidos tu siguiente conjuro cuesta menos maná. No te interrumpen al lanzar, pierdes los muros de armas cuerpo a cuerpo y el maná que gastas te da un escudo.",
+    "elementalist": "Tus conjuros acumulan cargas en los enemigos; al llenarse detonan según la escuela: fuego explota, hielo congela, rayo salta en arcos, sangre roba vida, ender teletransporta, evocación alza colmillos, naturaleza enraíza y envenena, eldritch deja la Marca del Vacío (guarda el daño que recibe y luego implosiona), y agua (con T.O Magic 'n Extras) lanza una ola que empuja y moja.",
+    "battle_mage": "Mago de primera línea que alterna espada y hechizo. Cada conjuro imbuye tu arma con su escuela (fuego quema, hielo ralentiza, rayo salta, sangre cura, naturaleza envenena, ender te lleva a su espalda, evocación alza colmillos, eldritch suelta una onda sónica en línea y agua empuja); cada 3 golpes seguidos tu siguiente conjuro cuesta menos maná. No te interrumpen al lanzar, pierdes los muros de armas cuerpo a cuerpo y el maná que gastas te da un escudo.",
     "blessed_guardian": "El escudo del grupo. Con el escudo levantado proyectas delante un muro de luz que para los proyectiles y a los enemigos, también para los aliados que van detrás; si se rompe, tienes que bajar el escudo hasta que se recargue. Cada proyectil parado carga tu siguiente golpe, que aturde. Desde el nivel 5, tu Baluarte cierra el muro en una cúpula.",
     "unyielding_bastion": "Tierra Consagrada. Quieto consagras el suelo a tu alrededor: tus aliados reciben menos daño y se curan, los enemigos van más despacio, los no-muertos arden y a ti no te mueven los empujones. Si te alejas, el círculo se apaga; te mueves algo más despacio. Desde el nivel 5, tu Baluarte levanta una muralla de luz en el borde.",
     "charging_juggernaut": "Una montaña de vida que gana Impulso andando en línea recta: aparta a los mobs que se cruzan y su siguiente golpe pega más fuerte. Su Baluarte es una carga imparable que arrastra a los enemigos y los estampa contra las paredes. Salta menos y nada peor.",
@@ -401,7 +401,7 @@ PARAMS = {
     "switch_cooldown_change": "Cooldown de cambio extra|s", "heal_per_second_fixed": "Curación por segundo",
     "purge_interval_seconds": "Purga un efecto cada|s", "heal_factor": "Curación x",
     "wave_radius": "Radio de la onda (bloques)",
-    "blood_heal": "Sangre: el extra te cura|%", "ender_fraction": "Ender: daño|%", "ender_range": "Ender: distancia del teletransporte (bloques)", "fangs": "Invocación: colmillos",
+    "blood_heal": "Sangre: el extra te cura|%", "ender_fraction": "Ender: daño|%", "ender_range": "Ender: distancia del teletransporte (bloques)", "fangs": "Evocación: colmillos",
     "poison_seconds": "Naturaleza: veneno|s",
     "poison_level": "Naturaleza: nivel del veneno", "void_seconds": "Eldritch: duración de la Marca|s", "void_store": "Eldritch: daño recibido que guarda la Marca|%",
     "void_radius": "Eldritch: radio de la implosión (bloques)", "void_pull": "Eldritch: atracción",
@@ -573,7 +573,7 @@ UI = {
     "message.rites_and_paths.element_detonate": "¡Detonación de %s!",
     "element.rites_and_paths.fire": "Fuego", "element.rites_and_paths.ice": "Hielo",
     "element.rites_and_paths.lightning": "Rayo", "element.rites_and_paths.blood": "Sangre",
-    "element.rites_and_paths.ender": "Ender", "element.rites_and_paths.evocation": "Invocación",
+    "element.rites_and_paths.ender": "Ender", "element.rites_and_paths.evocation": "Evocación",
     "element.rites_and_paths.nature": "Naturaleza", "element.rites_and_paths.eldritch": "Eldritch", "element.rites_and_paths.aqua": "Agua",
     "message.rites_and_paths.free_cast_used": "Conjuro gratuito (ranura %s): quedan %s/%s cargas",
     "message.rites_and_paths.free_cast_locked": "Aún no tienes la ranura de Conjuro Gratuito %s",

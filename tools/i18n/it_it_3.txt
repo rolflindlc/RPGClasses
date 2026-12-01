@@ -96,189 +96,188 @@
 95 Cariche massime extra
 96 Nemici trapassati
 97 Fattore ×
-98 Evocazione: zanne
-99 Lontano: da (blocchi)
-100 Danno a distanza
-101 Bonus della postura preferita
-102 Cariche nella preferita
-103 Soglia dell'effetto di postura
-104 Immune alle bruciature
-105 Fuoco: armatura e tenacia ×
-106 Dardo di fuoco (livello)
-107 Danno da fuoco extra subito
-108 Fuoco: danno a mani nude ×
-109 Fuoco: riduzione del danno da fuoco
-110 Fuoco: danno dell'esplosione
-111 Fuoco: raggio dell'esplosione (blocchi)
-112 Fuoco: durata della bruciatura
-113 Danno al primo
-114 Danno sottratto per colpo (PV)
-115 Fame (punti)
-116 Velocità di tensione base rimossa
-117 Ghiaccio: Tomba di ghiaccio
-118 Velocità della fornace
-119 Fusione arcana
-120 Costo della fusione (livelli)
-121 Raggio del golem (blocchi)
-122 Riduzione del danno da caduta, fuoco ed esplosioni
-123 Cure ×
-124 Salute massima recuperata
-125 Danno mitigato convertito in cura (massimo)
-126 Danno mitigato convertito in cura (minimo)
+98 Lontano: da (blocchi)
+99 Danno a distanza
+100 Bonus della postura preferita
+101 Cariche nella preferita
+102 Soglia dell'effetto di postura
+103 Immune alle bruciature
+104 Fuoco: armatura e tenacia ×
+105 Dardo di fuoco (livello)
+106 Danno da fuoco extra subito
+107 Fuoco: danno a mani nude ×
+108 Fuoco: riduzione del danno da fuoco
+109 Fuoco: danno dell'esplosione
+110 Fuoco: raggio dell'esplosione (blocchi)
+111 Fuoco: durata della bruciatura
+112 Danno al primo
+113 Danno sottratto per colpo (PV)
+114 Fame (punti)
+115 Velocità di tensione base rimossa
+116 Ghiaccio: Tomba di ghiaccio
+117 Velocità della fornace
+118 Fusione arcana
+119 Costo della fusione (livelli)
+120 Raggio del golem (blocchi)
+121 Riduzione del danno da caduta, fuoco ed esplosioni
+122 Cure ×
+123 Salute massima recuperata
+124 Danno mitigato convertito in cura (massimo)
+125 Danno mitigato convertito in cura (minimo)
+126 Cura al secondo
 127 Cura al secondo
-128 Cura al secondo
-129 Cure ricevute per 1% di salute persa
-130 Salute dell'animale
-131 Fino a salute
-132 Sotto la salute
-133 Danno al colpo
-134 Tempo minimo tra i colpi sullo stesso nemico (tick)
-135 Danno minimo per ottenere una carica
-136 Tempo senza perderle
-137 Riduzione del consumo di fame
-138 Tempo minimo tra gli usi
-139 Tempo minimo tra le attivazioni (tick)
-140 Tempo senza ordini
-141 Danno extra per carica del Colpo infuocato
-142 Fuoco: durata della bruciatura
-143 Immunità successiva
-144 Intervallo
-145 Invulnerabilità successiva
-146 Forza del salto ×
-147 Cariche mantenute
-148 Cura per uccisione (PV)
-149 Contraccolpo (blocchi)
-150 Contraccolpo extra
-151 Raggio del contraccolpo (blocchi)
-152 Forza del contraccolpo
-153 Balzo (blocchi)
-154 Sangue: danno extra che ti cura
-155 Livello
-156 Furto di vita
-157 Effetto della postura precedente
-158 Persistenza della postura precedente
-159 Blocco all'esaurimento, fino a
-160 Fortuna del mare razziale
-161 Abboccate più rapide
-162 Riduzione del danno magico ed elementale
-163 Bomba di magma (livello)
-164 Mana speso convertito in scudo
-165 Mana per punto di salute
-166 Durata del marchio (s)
-167 Massimo di alleati curati
-168 Blocchi collegati
-169 Cariche massime
-170 Oggetti per uso
-171 Costo massimo in mana
-172 Massimo di animali interessati
-173 Durata massima
-174 Cariche massime
-175 Saturazione della carne
-176 Pietra: riduzione del danno in mischia
-177 Probabilità minima
-178 Evocazioni minime
-179 Salute minima
-180 Con punti nel ramo
-181 Durata minima
-182 Velocità di scavo extra
-183 Riduzione del muro
-184 Probabilità contro i mob
-185 Mob non boss ×
-186 Danno in movimento
-187 Danno in movimento o in aria
-188 Vicino: fino a (blocchi)
-189 Danno da vicino
-190 Danno senza scudo
-191 Durata degli altri effetti negativi
-192 Saturazione degli altri cibi
-193 Bonus delle altre posture
-194 Cariche nelle altre
-195 Interruzione al subire danno
-196 Danno per 1% di salute persa
-197 Nemici trapassati
-198 Probabilità contro i giocatori
-199 Ricarica per giocatore
-200 Natura: livello del veleno
-201 Natura: veleno
-202 Potenza extra
-203 Durata e potenza dell'effetto
-204 Prezzi dei villici
-205 Acqua: riduzione del danno dai proiettili
-206 Elimina un effetto ogni
-207 Acqua: contraccolpo
-208 Contro i giocatori ×
-209 PvP: senza attaccarti da
-210 Raggio (blocchi)
-211 Scatena l'inferno (livello)
-212 Portata (blocchi)
-213 Raggio d'azione (blocchi)
-214 Ricarica per carica
-215 Riduzione del danno
-216 Durata della riduzione
-217 Pietra: danno fisico riflesso
-218 Rinnova il timer dal livello
-219 Interruzione della rigenerazione
-220 Barra recuperata al secondo
-221 Immobilizzazione
-222 Saturazione
-223 Danno da acqua
-224 Danno al secondo
-225 Lato dell'area di rottura (blocchi)
-226 Durata della lentezza
-227 Lentezza ai nemici (livello)
-228 Livello di lentezza
-229 Durata della lentezza
-230 Sovrannaturale: danno dell'onda (dell'extra)
-231 Sovrannaturale: portata dell'onda (blocchi)
-232 Velocità dell'animale
-233 Velocità extra
-234 Velocità del lupo ×
-235 Livello di velocità
-236 Sprint per
-237 Costo di stamina nella schivata
-238 Bonus di ogni postura
-239 Effetto di ogni postura
-240 Furti per mob
-241 Costo della barra di Furtività
-242 Durata della Furtività
-243 Altezza del passo extra (blocchi)
+128 Cure ricevute per 1% di salute persa
+129 Salute dell'animale
+130 Fino a salute
+131 Sotto la salute
+132 Danno al colpo
+133 Tempo minimo tra i colpi sullo stesso nemico (tick)
+134 Danno minimo per ottenere una carica
+135 Tempo senza perderle
+136 Riduzione del consumo di fame
+137 Tempo minimo tra gli usi
+138 Tempo minimo tra le attivazioni (tick)
+139 Tempo senza ordini
+140 Danno extra per carica del Colpo infuocato
+141 Fuoco: durata della bruciatura
+142 Immunità successiva
+143 Intervallo
+144 Invulnerabilità successiva
+145 Forza del salto ×
+146 Cariche mantenute
+147 Cura per uccisione (PV)
+148 Contraccolpo (blocchi)
+149 Contraccolpo extra
+150 Raggio del contraccolpo (blocchi)
+151 Forza del contraccolpo
+152 Balzo (blocchi)
+153 Sangue: danno extra che ti cura
+154 Livello
+155 Furto di vita
+156 Effetto della postura precedente
+157 Persistenza della postura precedente
+158 Blocco all'esaurimento, fino a
+159 Fortuna del mare razziale
+160 Abboccate più rapide
+161 Riduzione del danno magico ed elementale
+162 Bomba di magma (livello)
+163 Mana speso convertito in scudo
+164 Mana per punto di salute
+165 Durata del marchio (s)
+166 Massimo di alleati curati
+167 Blocchi collegati
+168 Cariche massime
+169 Oggetti per uso
+170 Costo massimo in mana
+171 Massimo di animali interessati
+172 Durata massima
+173 Cariche massime
+174 Saturazione della carne
+175 Pietra: riduzione del danno in mischia
+176 Probabilità minima
+177 Evocazioni minime
+178 Salute minima
+179 Con punti nel ramo
+180 Durata minima
+181 Velocità di scavo extra
+182 Riduzione del muro
+183 Probabilità contro i mob
+184 Mob non boss ×
+185 Danno in movimento
+186 Danno in movimento o in aria
+187 Vicino: fino a (blocchi)
+188 Danno da vicino
+189 Danno senza scudo
+190 Durata degli altri effetti negativi
+191 Saturazione degli altri cibi
+192 Bonus delle altre posture
+193 Cariche nelle altre
+194 Interruzione al subire danno
+195 Danno per 1% di salute persa
+196 Nemici trapassati
+197 Probabilità contro i giocatori
+198 Ricarica per giocatore
+199 Natura: livello del veleno
+200 Natura: veleno
+201 Potenza extra
+202 Durata e potenza dell'effetto
+203 Prezzi dei villici
+204 Acqua: riduzione del danno dai proiettili
+205 Elimina un effetto ogni
+206 Acqua: contraccolpo
+207 Contro i giocatori ×
+208 PvP: senza attaccarti da
+209 Raggio (blocchi)
+210 Scatena l'inferno (livello)
+211 Portata (blocchi)
+212 Raggio d'azione (blocchi)
+213 Ricarica per carica
+214 Riduzione del danno
+215 Durata della riduzione
+216 Pietra: danno fisico riflesso
+217 Rinnova il timer dal livello
+218 Interruzione della rigenerazione
+219 Barra recuperata al secondo
+220 Immobilizzazione
+221 Saturazione
+222 Danno da acqua
+223 Danno al secondo
+224 Lato dell'area di rottura (blocchi)
+225 Durata della lentezza
+226 Lentezza ai nemici (livello)
+227 Livello di lentezza
+228 Durata della lentezza
+229 Sovrannaturale: danno dell'onda (dell'extra)
+230 Sovrannaturale: portata dell'onda (blocchi)
+231 Velocità dell'animale
+232 Velocità extra
+233 Velocità del lupo ×
+234 Livello di velocità
+235 Sprint per
+236 Costo di stamina nella schivata
+237 Bonus di ogni postura
+238 Effetto di ogni postura
+239 Furti per mob
+240 Costo della barra di Furtività
+241 Durata della Furtività
+242 Altezza del passo extra (blocchi)
+243 Danno da fermo
 244 Danno da fermo
-245 Danno da fermo
-246 Fermo per
-247 Pietra: armatura ×
-248 Pietra: velocità e salto ×
-249 Forza del contraccolpo
-250 Stordimento ×
-251 Danno delle evocazioni
-252 Salute delle evocazioni
-253 Costo in mana dell'evocazione
-254 Salute e danno delle evocazioni
-255 Acqua: velocità di nuoto
-256 Ricarica di cambio extra
-257 Ricarica al cambio di postura
-258 Soglia di cariche
-259 Scatti di tensione
-260 Raggio del tuo TNT
-261 Tenacia dei pezzi
-262 Tenacia per pezzo
-263 Danno della tossina per tick
-264 Danno della tagliola
-265 Trappole simultanee
-266 Tesoro extra
-267 Danno a mani nude
-268 Integrità extra
-269 Danno contro non morti e Nether
-270 Danno massimo dell'incantesimo
-271 Danno minimo dell'incantesimo
-272 Sovrannaturale: implosione sugli altri
-273 Sovrannaturale: implosione contro i boss
-274 Sovrannaturale: danno iniziale accumulato
-275 Sovrannaturale: attrazione
-276 Sovrannaturale: raggio dell'implosione (blocchi)
-277 Sovrannaturale: durata del Marchio
-278 Sovrannaturale: danno subito accumulato dal Marchio
-279 Riduzione di muro e tratto base
-280 Danno da acqua extra subito
-281 Acqua: danno a mani nude ×
-282 Acqua: velocità e salto ×
-283 Acqua: danno dell'onda
+245 Fermo per
+246 Pietra: armatura ×
+247 Pietra: velocità e salto ×
+248 Forza del contraccolpo
+249 Stordimento ×
+250 Danno delle evocazioni
+251 Salute delle evocazioni
+252 Costo in mana dell'evocazione
+253 Salute e danno delle evocazioni
+254 Acqua: velocità di nuoto
+255 Ricarica di cambio extra
+256 Ricarica al cambio di postura
+257 Soglia di cariche
+258 Scatti di tensione
+259 Raggio del tuo TNT
+260 Tenacia dei pezzi
+261 Tenacia per pezzo
+262 Danno della tossina per tick
+263 Danno della tagliola
+264 Trappole simultanee
+265 Tesoro extra
+266 Danno a mani nude
+267 Integrità extra
+268 Danno contro non morti e Nether
+269 Danno massimo dell'incantesimo
+270 Danno minimo dell'incantesimo
+271 Sovrannaturale: implosione sugli altri
+272 Sovrannaturale: implosione contro i boss
+273 Sovrannaturale: danno iniziale accumulato
+274 Sovrannaturale: attrazione
+275 Sovrannaturale: raggio dell'implosione (blocchi)
+276 Sovrannaturale: durata del Marchio
+277 Sovrannaturale: danno subito accumulato dal Marchio
+278 Riduzione di muro e tratto base
+279 Danno da acqua extra subito
+280 Acqua: danno a mani nude ×
+281 Acqua: velocità e salto ×
+282 Acqua: danno dell'onda

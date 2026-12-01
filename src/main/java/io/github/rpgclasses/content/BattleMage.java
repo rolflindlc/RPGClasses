@@ -31,7 +31,7 @@ import java.util.UUID;
  * <ul>
  *   <li><b>Filo Imbuido:</b> cada conjuro carga el arma con su escuela; el siguiente golpe cuerpo a cuerpo (en unos
  *       segundos) hace más daño y aplica un efecto de esa escuela (las 10, ver {@link Schools}): fuego quema,
- *       hielo ralentiza, rayo salta, sangre cura, naturaleza envenena, ender te pone a su espalda, invocación alza
+ *       hielo ralentiza, rayo salta, sangre cura, naturaleza envenena, ender te pone a su espalda, evocación alza
  *       colmillos, eldritch suelta una onda sónica en línea, agua empuja y moja.</li>
  *   <li><b>Eco Marcial:</b> cada 3 golpes cuerpo a cuerpo seguidos, el siguiente conjuro cuesta menos maná.</li>
  * </ul>

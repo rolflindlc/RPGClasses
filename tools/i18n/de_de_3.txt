@@ -96,189 +96,188 @@
 95 Zusätzliche maximale Ladungen
 96 Durchbohrte Feinde
 97 Faktor ×
-98 Beschwörung: Fangzähne
-99 Fern: ab (Blöcke)
-100 Schaden aus der Ferne
-101 Bonus der Lieblingshaltung
-102 Ladungen in der Lieblingshaltung
-103 Schwelle des Haltungseffekts
-104 Immun gegen Brennen
-105 Feuer: Rüstung und Zähigkeit ×
-106 Feuerblitz (Stufe)
-107 Zusätzlich erlittener Feuerschaden
-108 Feuer: unbewaffneter Schaden ×
-109 Feuer: Feuerschadensverringerung
-110 Feuer: Explosionsschaden
-111 Feuer: Explosionsradius (Blöcke)
-112 Feuer: Brenndauer
-113 Schaden am Ersten
-114 Pro Treffer abgezogener Schaden (HP)
-115 Hunger (Punkte)
-116 Entfernte Grund-Spanngeschwindigkeit
-117 Eis: Eisgrab
-118 Ofengeschwindigkeit
-119 Arkane Fusion
-120 Fusionskosten (Stufen)
-121 Golemradius (Blöcke)
-122 Verringerung von Sturz-, Feuer- und Explosionsschaden
-123 Heilung ×
-124 Wiederhergestellte maximale Gesundheit
-125 Abgemilderter Schaden als Heilung (Maximum)
-126 Abgemilderter Schaden als Heilung (Minimum)
+98 Fern: ab (Blöcke)
+99 Schaden aus der Ferne
+100 Bonus der Lieblingshaltung
+101 Ladungen in der Lieblingshaltung
+102 Schwelle des Haltungseffekts
+103 Immun gegen Brennen
+104 Feuer: Rüstung und Zähigkeit ×
+105 Feuerblitz (Stufe)
+106 Zusätzlich erlittener Feuerschaden
+107 Feuer: unbewaffneter Schaden ×
+108 Feuer: Feuerschadensverringerung
+109 Feuer: Explosionsschaden
+110 Feuer: Explosionsradius (Blöcke)
+111 Feuer: Brenndauer
+112 Schaden am Ersten
+113 Pro Treffer abgezogener Schaden (HP)
+114 Hunger (Punkte)
+115 Entfernte Grund-Spanngeschwindigkeit
+116 Eis: Eisgrab
+117 Ofengeschwindigkeit
+118 Arkane Fusion
+119 Fusionskosten (Stufen)
+120 Golemradius (Blöcke)
+121 Verringerung von Sturz-, Feuer- und Explosionsschaden
+122 Heilung ×
+123 Wiederhergestellte maximale Gesundheit
+124 Abgemilderter Schaden als Heilung (Maximum)
+125 Abgemilderter Schaden als Heilung (Minimum)
+126 Heilung pro Sekunde
 127 Heilung pro Sekunde
-128 Heilung pro Sekunde
-129 Erhaltene Heilung pro 1 % verlorener Gesundheit
-130 Tiergesundheit
-131 Bis zu Gesundheit
-132 Unter Gesundheit
-133 Schaden beim Treffer
-134 Mindestzeit zwischen Treffern auf denselben Feind (Ticks)
-135 Mindestschaden, um eine Ladung zu erhalten
-136 Zeit ohne Verlust
-137 Verringerung des Hungerverbrauchs
-138 Mindestzeit zwischen Nutzungen
-139 Mindestzeit zwischen Aktivierungen (Ticks)
-140 Zeit ohne Befehle
-141 Zusätzlicher Schaden pro Ladung des Feurigen Schlags
-142 Feuer: Brenndauer
-143 Immunität danach
-144 Intervall
-145 Unverwundbar danach
-146 Sprungkraft ×
-147 Behaltene Ladungen
-148 Heilung pro Tötung (HP)
-149 Rückstoß (Blöcke)
-150 Zusätzlicher Rückstoß
-151 Rückstoßradius (Blöcke)
-152 Rückstoßstärke
-153 Sprung (Blöcke)
-154 Blut: zusätzlicher Schaden, der dich heilt
-155 Stufe
-156 Lebensraub
-157 Effekt der vorherigen Haltung
-158 Vorherige Haltung wirkt nach
-159 Sperre bei Erschöpfung, bis
-160 Rassisches Glück des Meeres
-161 Schnellere Bisse
-162 Verringerung von magischem und elementarem Schaden
-163 Magmabombe (Stufe)
-164 Ausgegebenes Mana als Schild
-165 Mana pro Gesundheitspunkt
-166 Markierungsdauer (s)
-167 Maximal geheilte Verbündete
-168 Verbundene Blöcke
-169 Maximale Ladungen
-170 Gegenstände pro Nutzung
-171 Maximale Manakosten
-172 Maximal betroffene Tiere
-173 Maximale Dauer
-174 Maximale Ladungen
-175 Sättigung von Fleisch
-176 Stein: Verringerung von Nahkampfschaden
-177 Mindestchance
-178 Mindestanzahl Beschwörungen
-179 Mindestgesundheit
-180 Mit Punkten im Zweig
-181 Mindestdauer
-182 Zusätzliche Abbaugeschwindigkeit
-183 Mauerverringerung
-184 Chance gegen Mobs
-185 Nicht-Boss-Mobs ×
-186 Schaden in Bewegung
-187 Schaden in Bewegung oder in der Luft
-188 Nah: bis (Blöcke)
-189 Schaden aus der Nähe
-190 Schaden ohne Schild
-191 Dauer anderer negativer Effekte
-192 Sättigung anderer Speisen
-193 Bonus der anderen Haltungen
-194 Ladungen in den anderen
-195 Unterbrechung bei Schaden
-196 Schaden pro 1 % verlorener Gesundheit
-197 Durchbohrte Feinde
-198 Chance gegen Spieler
-199 Abklingzeit pro Spieler
-200 Natur: Giftstufe
-201 Natur: Gift
-202 Zusätzliche Stärke
-203 Effektdauer und -stärke
-204 Dorfbewohnerpreise
-205 Wasser: Verringerung von Projektilschaden
-206 Entfernt einen Effekt alle
-207 Wasser: Rückstoß
-208 Gegen Spieler ×
-209 PvP: greift dich nicht an seit
-210 Radius (Blöcke)
-211 Höllenfeuer entfesseln (Stufe)
+128 Erhaltene Heilung pro 1 % verlorener Gesundheit
+129 Tiergesundheit
+130 Bis zu Gesundheit
+131 Unter Gesundheit
+132 Schaden beim Treffer
+133 Mindestzeit zwischen Treffern auf denselben Feind (Ticks)
+134 Mindestschaden, um eine Ladung zu erhalten
+135 Zeit ohne Verlust
+136 Verringerung des Hungerverbrauchs
+137 Mindestzeit zwischen Nutzungen
+138 Mindestzeit zwischen Aktivierungen (Ticks)
+139 Zeit ohne Befehle
+140 Zusätzlicher Schaden pro Ladung des Feurigen Schlags
+141 Feuer: Brenndauer
+142 Immunität danach
+143 Intervall
+144 Unverwundbar danach
+145 Sprungkraft ×
+146 Behaltene Ladungen
+147 Heilung pro Tötung (HP)
+148 Rückstoß (Blöcke)
+149 Zusätzlicher Rückstoß
+150 Rückstoßradius (Blöcke)
+151 Rückstoßstärke
+152 Sprung (Blöcke)
+153 Blut: zusätzlicher Schaden, der dich heilt
+154 Stufe
+155 Lebensraub
+156 Effekt der vorherigen Haltung
+157 Vorherige Haltung wirkt nach
+158 Sperre bei Erschöpfung, bis
+159 Rassisches Glück des Meeres
+160 Schnellere Bisse
+161 Verringerung von magischem und elementarem Schaden
+162 Magmabombe (Stufe)
+163 Ausgegebenes Mana als Schild
+164 Mana pro Gesundheitspunkt
+165 Markierungsdauer (s)
+166 Maximal geheilte Verbündete
+167 Verbundene Blöcke
+168 Maximale Ladungen
+169 Gegenstände pro Nutzung
+170 Maximale Manakosten
+171 Maximal betroffene Tiere
+172 Maximale Dauer
+173 Maximale Ladungen
+174 Sättigung von Fleisch
+175 Stein: Verringerung von Nahkampfschaden
+176 Mindestchance
+177 Mindestanzahl Beschwörungen
+178 Mindestgesundheit
+179 Mit Punkten im Zweig
+180 Mindestdauer
+181 Zusätzliche Abbaugeschwindigkeit
+182 Mauerverringerung
+183 Chance gegen Mobs
+184 Nicht-Boss-Mobs ×
+185 Schaden in Bewegung
+186 Schaden in Bewegung oder in der Luft
+187 Nah: bis (Blöcke)
+188 Schaden aus der Nähe
+189 Schaden ohne Schild
+190 Dauer anderer negativer Effekte
+191 Sättigung anderer Speisen
+192 Bonus der anderen Haltungen
+193 Ladungen in den anderen
+194 Unterbrechung bei Schaden
+195 Schaden pro 1 % verlorener Gesundheit
+196 Durchbohrte Feinde
+197 Chance gegen Spieler
+198 Abklingzeit pro Spieler
+199 Natur: Giftstufe
+200 Natur: Gift
+201 Zusätzliche Stärke
+202 Effektdauer und -stärke
+203 Dorfbewohnerpreise
+204 Wasser: Verringerung von Projektilschaden
+205 Entfernt einen Effekt alle
+206 Wasser: Rückstoß
+207 Gegen Spieler ×
+208 PvP: greift dich nicht an seit
+209 Radius (Blöcke)
+210 Höllenfeuer entfesseln (Stufe)
+211 Reichweite (Blöcke)
 212 Reichweite (Blöcke)
-213 Reichweite (Blöcke)
-214 Aufladung pro Ladung
-215 Schadensverringerung
-216 Dauer der Verringerung
-217 Stein: reflektierter physischer Schaden
-218 Erneuert den Timer ab Stufe
-219 Regenerationsunterbrechung
-220 Wiederhergestellte Leiste pro Sekunde
-221 Verwurzelung
-222 Sättigung
-223 Wasserschaden
-224 Schaden am Zweiten
-225 Seitenlänge des Abbaubereichs (Blöcke)
-226 Dauer der Verlangsamung
-227 Verlangsamung der Feinde (Stufe)
-228 Verlangsamungsstufe
-229 Dauer der Verlangsamung
-230 Unheimlich: Wellenschaden (vom Extra)
-231 Unheimlich: Wellenreichweite (Blöcke)
-232 Tiergeschwindigkeit
-233 Zusätzliche Geschwindigkeit
-234 Wolfsgeschwindigkeit ×
-235 Geschwindigkeitsstufe
-236 Sprinten für
-237 Ausdauerkosten beim Ausweichen
-238 Bonus jeder Haltung
-239 Effekt jeder Haltung
-240 Diebstähle pro Mob
-241 Kosten der Tarnleiste
-242 Tarndauer
-243 Zusätzliche Stufenhöhe (Blöcke)
+213 Aufladung pro Ladung
+214 Schadensverringerung
+215 Dauer der Verringerung
+216 Stein: reflektierter physischer Schaden
+217 Erneuert den Timer ab Stufe
+218 Regenerationsunterbrechung
+219 Wiederhergestellte Leiste pro Sekunde
+220 Verwurzelung
+221 Sättigung
+222 Wasserschaden
+223 Schaden am Zweiten
+224 Seitenlänge des Abbaubereichs (Blöcke)
+225 Dauer der Verlangsamung
+226 Verlangsamung der Feinde (Stufe)
+227 Verlangsamungsstufe
+228 Dauer der Verlangsamung
+229 Unheimlich: Wellenschaden (vom Extra)
+230 Unheimlich: Wellenreichweite (Blöcke)
+231 Tiergeschwindigkeit
+232 Zusätzliche Geschwindigkeit
+233 Wolfsgeschwindigkeit ×
+234 Geschwindigkeitsstufe
+235 Sprinten für
+236 Ausdauerkosten beim Ausweichen
+237 Bonus jeder Haltung
+238 Effekt jeder Haltung
+239 Diebstähle pro Mob
+240 Kosten der Tarnleiste
+241 Tarndauer
+242 Zusätzliche Stufenhöhe (Blöcke)
+243 Schaden im Stillstand
 244 Schaden im Stillstand
-245 Schaden im Stillstand
-246 Stillstand für
-247 Stein: Rüstung ×
-248 Stein: Geschwindigkeit und Sprung ×
-249 Rückstoßstärke
-250 Betäubung ×
-251 Schaden der Beschwörung
-252 Gesundheit der Beschwörung
-253 Manakosten der Beschwörung
-254 Gesundheit und Schaden der Beschwörung
-255 Wasser: Schwimmgeschwindigkeit
-256 Zusätzliche Wechsel-Abklingzeit
-257 Abklingzeit beim Haltungswechsel
-258 Ladungsschwelle
-259 Spannstufen
-260 Radius deines TNT
-261 Zähigkeit der Teile
-262 Zähigkeit pro Teil
-263 Toxinschaden pro Tick
-264 Schlingenschaden
-265 Gleichzeitige Fallen
-266 Zusätzlicher Schatz
-267 Unbewaffneter Schaden
-268 Zusätzliche Haltbarkeit
-269 Schaden gegen Untote und Nether
-270 Maximaler Zauberschaden
-271 Minimaler Zauberschaden
-272 Unheimlich: Implosion auf die anderen
-273 Unheimlich: Implosion gegen Bosse
-274 Unheimlich: gespeicherter Anfangsschaden
-275 Unheimlich: Sog
-276 Unheimlich: Implosionsradius (Blöcke)
-277 Unheimlich: Dauer der Markierung
-278 Unheimlich: von der Markierung gespeicherter erlittener Schaden
-279 Verringerung von Mauer und Grundmerkmal
-280 Zusätzlich erlittener Wasserschaden
-281 Wasser: unbewaffneter Schaden ×
-282 Wasser: Geschwindigkeit und Sprung ×
-283 Wasser: Wellenschaden
+245 Stillstand für
+246 Stein: Rüstung ×
+247 Stein: Geschwindigkeit und Sprung ×
+248 Rückstoßstärke
+249 Betäubung ×
+250 Schaden der Beschwörung
+251 Gesundheit der Beschwörung
+252 Manakosten der Beschwörung
+253 Gesundheit und Schaden der Beschwörung
+254 Wasser: Schwimmgeschwindigkeit
+255 Zusätzliche Wechsel-Abklingzeit
+256 Abklingzeit beim Haltungswechsel
+257 Ladungsschwelle
+258 Spannstufen
+259 Radius deines TNT
+260 Zähigkeit der Teile
+261 Zähigkeit pro Teil
+262 Toxinschaden pro Tick
+263 Schlingenschaden
+264 Gleichzeitige Fallen
+265 Zusätzlicher Schatz
+266 Unbewaffneter Schaden
+267 Zusätzliche Haltbarkeit
+268 Schaden gegen Untote und Nether
+269 Maximaler Zauberschaden
+270 Minimaler Zauberschaden
+271 Unheimlich: Implosion auf die anderen
+272 Unheimlich: Implosion gegen Bosse
+273 Unheimlich: gespeicherter Anfangsschaden
+274 Unheimlich: Sog
+275 Unheimlich: Implosionsradius (Blöcke)
+276 Unheimlich: Dauer der Markierung
+277 Unheimlich: von der Markierung gespeicherter erlittener Schaden
+278 Verringerung von Mauer und Grundmerkmal
+279 Zusätzlich erlittener Wasserschaden
+280 Wasser: unbewaffneter Schaden ×
+281 Wasser: Geschwindigkeit und Sprung ×
+282 Wasser: Wellenschaden

@@ -15,7 +15,7 @@ import java.util.Map;
 
 /**
  * Las 10 escuelas de magia que reconoce el mod (rev. 2.15): las 9 de Iron's Spells (fuego, hielo, rayo, sagrada,
- * ender, sangre, invocación —"evocation", la de las esmeraldas—, naturaleza y eldritch) y Agua ("aqua"), que añade
+ * ender, sangre, evocación (la de las esmeraldas), naturaleza y eldritch) y Agua ("aqua"), que añade
  * T.O Magic 'n Extras. T.O es opcional: Agua se reconoce por el nombre de la escuela o del tipo de daño en
  * cualquier espacio de nombres, sin depender de sus clases, y si no está instalado simplemente nunca aparece.
  */
@@ -86,7 +86,7 @@ public final class Schools {
         if (w != null) target.addEffect(new MobEffectInstance(w, ticks, amplifier), source);
     }
 
-    /** Invocación: anillo de colmillos de evocador del jugador alrededor del objetivo (vanilla, no dañan al dueño). */
+    /** Evocación: anillo de colmillos de evocador del jugador alrededor del objetivo (vanilla, no dañan al dueño). */
     public static void fangs(ServerPlayer owner, LivingEntity target, int count, double radius) {
         for (int i = 0; i < count; i++) {
             double a = (Math.PI * 2 * i) / count;

@@ -355,7 +355,7 @@ public final class SlimeForms {
             DebugLog.event(p, "raza", "Mitosis: no se divide (el golpe letal no es de un enemigo: {})", source.getMsgId());
             return false;
         }
-        int cd = AbilityService.remainingTicks(p, MITOSIS_KEY);
+        long cd = AbilityService.remainingTicks(p, MITOSIS_KEY);
         if (cd > 0) {
             DebugLog.event(p, "raza", "Mitosis: no se divide (enfriamiento, {} s)", cd / 20);
             return false;

@@ -1,0 +1,14 @@
+0 Immune a fuoco e lava, ma freddo e acqua lo feriscono di più ed entrare in acqua lo fa bruciare lentamente. Con Iron's Spells ha sempre a disposizione incantesimi di fuoco razziali, che ignorano il muro di Magia della tua classe. I golem di ferro lo attaccano sempre e i villici gli fanno pagare di più.
+1 Gli incantesimi d'acqua razziali sono sempre nella ruota di Iron's: Idrogetto; Straripamento (livello 3) al Rango 1; Getto al Rango 2 e Presa della marea al Rango 3. Costano mana e ignorano il muro di Magia della tua classe. Richiede T.O Magic 'n Extras.
+2 Cono canalizzato del tuo elemento (tasto razziale 1). Costa mana e ignora il muro di Magia.
+3 Discendente dei draghi: resiste al danno del suo elemento ed espira un soffio di quell'elemento (tasto razziale 1), che costa mana e ignora il muro di Magia della tua classe. I draghi selvaggi del suo elemento (Ice and Fire) non lo attaccano se non vengono provocati. Consuma più fame.
+4 Sconfiggi un boss del rito con un alleato in sella a te, o i tuoi animali e le tue evocazioni, che infliggano almeno il 25% del danno.
+5 Boss sconfitto con l'aiuto di un passeggero o di un animale
+6 Sconfiggi un boss del rito con almeno 2 alleati (giocatori o animali) dentro la tua aura, infliggendo almeno il 40% del danno con la carica.
+7 Sconfiggi 30 nemici con attacchi (in mischia, frecce o incantesimi) a non meno del 40% della tua velocità massima.
+8 Sconfiggi un boss del rito concatenando almeno 10 colpi (in mischia, frecce o incantesimi) senza scendere sotto il 40% della tua velocità.
+9 Accovacciato e immobile per qualche secondo, diventi invisibile a mob e giocatori finché non ti muovi, ti alzi o spari. Si sblocca al livello 7 della sottoclasse.
+10 Guarda un nemico con un cannocchiale per qualche secondo di fila per marcarlo (uno alla volta). Brilla per te e il tuo prossimo tiro che lo colpisce infligge molto più danno. Si sblocca al livello 4 della sottoclasse.
+11 Mentre preghi per un alleato, il primo colpo che lo ucciderebbe viene annullato. Ogni alleato ha la sua ricarica. Si sblocca al livello 5 della sottoclasse.
+12 Tasto mina: lanci una mina che dopo un secondo diventa invisibile ai tuoi nemici ed esplode quando uno la calpesta. Puoi averne tre per carica; la più vecchia scompare. Si sblocca al livello 4 della sottoclasse.
+13 Tasto trincea: innalzi davanti a te un semicerchio di filo spinato. Rallenta come una ragnatela e ferisce i nemici che ci si muovono dentro; tu e i tuoi alleati venite solo un po' rallentati. Può esisterne solo una. Si sblocca al livello 8 della sottoclasse.

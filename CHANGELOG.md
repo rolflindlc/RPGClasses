@@ -27,6 +27,9 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Translations (02-12-2026).** The texts changed on 01–02-12 (Viscous Slime, Chronomancer, Evocation, racial spells
+  without class walls, Centaur and group rites, staggered abilities) are translated into the nine other languages
+  (`tools/i18n/*_21` to `*_24`); none of them falls back to English any more.
 - **Racial spells ignore class walls (02-12-2026).** Infernal and Shaper racial spells and the Draconid breath no longer
   suffer the class Magic wall (replaces rev. 2.12), so rites that need racial damage are doable for every class.
 - **Viscous-style rite fixes for other races:** the Centaur Warrior rites (*War Charge*, *Unbroken Gallop*) now count

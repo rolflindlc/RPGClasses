@@ -1,0 +1,7 @@
+0 Scala 200 blocchi attaccato ai muri e attaccati a 10 entità diverse.
+1 Blocchi scalati attaccato ai muri
+2 Sconfiggi un boss del rito dopo essere rimasto attaccato a lui per almeno 10 s in totale.
+3 Boss sconfitto dopo esserti attaccato a lui
+4 Accovacciati contro un muro o un'entità per attaccarti. Sul muro muoversi è gratis e solo attaccare, usare la mano o lanciare un incantesimo consuma la barra. Scivoli lentamente lungo i muri come sul miele e i tuoi colpi applicano Lentezza.
+5 Accovacciato, ti attacchi a muri ed entità. Sul muro la barra si consuma solo quando attacchi, usi la mano o lanci un incantesimo (quando finisce ti stacchi e cadi); su un'entità si consuma sempre. Serve il 25% della barra per attaccarti di nuovo.
+6 Entità diverse a cui ti sei attaccato

@@ -1,0 +1,7 @@
+0 Grimpez 200 blocs collé aux murs et collez-vous à 10 entités différentes.
+1 Blocs grimpés collé aux murs
+2 Vainquez un boss de rite après être resté collé à lui au moins 10 s au total.
+3 Boss vaincu après s'être collé à lui
+4 Accroupissez-vous contre un mur ou une entité pour vous y coller. Sur un mur, se déplacer est gratuit ; seuls attaquer, utiliser votre main ou lancer un sort vident la barre. Vous glissez lentement le long des murs comme sur du miel et vos coups appliquent Lenteur.
+5 Accroupi, vous vous collez aux murs et aux entités. Sur un mur, la barre ne se vide que lorsque vous attaquez, utilisez votre main ou lancez un sort (quand elle est vide, vous lâchez prise et tombez) ; sur une entité, elle se vide toujours. Il faut 25 % de la barre pour vous coller à nouveau.
+6 Entités différentes auxquelles vous vous êtes collé

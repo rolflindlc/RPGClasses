@@ -1,0 +1,14 @@
+0 Imune a fogo e lava, mas frio e água machucam mais e entrar na água o queima devagar. Com Iron's Spells, tem feitiços de fogo raciais sempre disponíveis, que ignoram a muralha de Magia da sua classe. Golens de ferro sempre os atacam e os aldeões cobram mais deles.
+1 Feitiços de água raciais sempre na roda do Iron's: Hidrojato; Transbordamento (nível 3) no Rank 1; Jato de Vapor no Rank 2 e Agarre da Maré no Rank 3. Custam mana e ignoram a muralha de Magia da sua classe. Requer T.O Magic 'n Extras.
+2 Cone canalizado do seu elemento (tecla racial 1). Custa mana e ignora a muralha de Magia.
+3 Descendente de dragões: resiste ao dano do seu elemento e sopra um sopro desse elemento (tecla racial 1), que custa mana e ignora a muralha de Magia da sua classe. Dragões selvagens do seu elemento (Ice and Fire) não o atacam a menos que sejam provocados. Usa mais fome.
+4 Derrote um chefe de rito com um aliado montado em você, ou seus mascotes e invocações, causando pelo menos 25% do dano.
+5 Chefe derrotado com ajuda de um passageiro ou mascote
+6 Derrote um chefe de rito com pelo menos 2 aliados (jogadores ou mascotes) dentro da sua aura, causando pelo menos 40% do dano com sua investida.
+7 Derrote 30 inimigos com ataques (corpo a corpo, flechas ou feitiços) a não menos de 40% da sua velocidade máxima.
+8 Derrote um chefe de rito encadeando pelo menos 10 golpes (corpo a corpo, flechas ou feitiços) sem cair abaixo de 40% da sua velocidade.
+9 Agachado e parado por alguns segundos, você fica invisível para mobs e jogadores até se mover, se levantar ou atirar. Desbloqueia no nível 7 da subclasse.
+10 Olhe para um inimigo com uma luneta por alguns segundos seguidos para marcá-lo (um de cada vez). Ele brilha para você e seu próximo disparo que o acertar causa muito mais dano. Desbloqueia no nível 4 da subclasse.
+11 Enquanto você reza por um aliado, o primeiro golpe que o mataria é anulado. Cada aliado tem sua própria recarga. Desbloqueia no nível 5 da subclasse.
+12 Tecla de mina: você lança uma mina que, após um segundo, fica invisível para seus inimigos e explode quando um deles pisa nela. Você pode ter três por carga; a mais antiga desaparece. Desbloqueia no nível 4 da subclasse.
+13 Tecla de trincheira: você ergue um semicírculo de arame farpado à sua frente. Ele freia como teia e fere os inimigos que se movem dentro dele; você e seus aliados só ficam um pouco mais lentos. Só pode existir uma. Desbloqueia no nível 8 da subclasse.

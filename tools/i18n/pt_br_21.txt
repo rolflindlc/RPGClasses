@@ -1,0 +1,7 @@
+0 Escale 200 blocos grudado em paredes e grude em 10 entidades diferentes.
+1 Blocos escalados grudado em paredes
+2 Derrote um chefe de rito tendo ficado grudado nele por pelo menos 10 s no total.
+3 Chefe derrotado depois de grudar nele
+4 Agache contra uma parede ou entidade para grudar nela. Na parede, mover-se é grátis e só atacar, usar a mão ou lançar um feitiço gasta a barra. Você desliza devagar pelas paredes como se fosse mel e seus golpes aplicam Lentidão.
+5 Agachado, você gruda em paredes e entidades. Na parede a barra só gasta quando você ataca, usa a mão ou lança um feitiço (quando acaba, você solta e cai); numa entidade ela gasta sempre. Você precisa de 25% da barra para grudar de novo.
+6 Entidades diferentes em que você grudou

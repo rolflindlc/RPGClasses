@@ -1,0 +1,14 @@
+0 Immunisé contre le feu et la lave, mais le froid et l'eau blessent davantage et entrer dans l'eau le brûle lentement. Avec Iron's Spells, il a des sorts de feu raciaux toujours disponibles, qui ignorent le mur de Magie de votre classe. Les golems de fer l'attaquent toujours et les villageois lui font payer plus.
+1 Sorts d'eau raciaux toujours dans la roue d'Iron's : Tir hydraulique ; Débordement (niveau 3) au Rang 1 ; Jet de vapeur au Rang 2 et Étreinte des marées au Rang 3. Ils coûtent du mana et ignorent le mur de Magie de votre classe. Nécessite T.O Magic 'n Extras.
+2 Cône canalisé de votre élément (touche raciale 1). Coûte du mana et ignore le mur de Magie.
+3 Descendant des dragons : résiste aux dégâts de son élément et exhale un souffle de cet élément (touche raciale 1), qui coûte du mana et ignore le mur de Magie de votre classe. Les dragons sauvages de son élément (Ice and Fire) ne l'attaquent pas tant qu'ils ne sont pas provoqués. Consomme plus de faim.
+4 Vainquez un boss de rite avec un allié monté sur vous, ou vos familiers et invocations, infligeant au moins 25 % des dégâts.
+5 Boss vaincu avec l'aide d'un passager ou d'un familier
+6 Vainquez un boss de rite avec au moins 2 alliés (joueurs ou familiers) dans votre aura, en infligeant au moins 40 % des dégâts avec votre charge.
+7 Vainquez 30 ennemis avec des attaques (mêlée, flèches ou sorts) à au moins 40 % de votre vitesse maximale.
+8 Vainquez un boss de rite en enchaînant au moins 10 coups (mêlée, flèches ou sorts) sans descendre sous 40 % de votre vitesse.
+9 Accroupi et immobile quelques secondes, tu deviens invisible pour les mobs et les joueurs jusqu'à ce que tu bouges, te relèves ou tires. Se débloque au niveau 7 de la sous-classe.
+10 Regarde un ennemi à la longue-vue quelques secondes d'affilée pour le marquer (un seul à la fois). Il brille pour toi et ton prochain tir qui le touche inflige beaucoup plus de dégâts. Se débloque au niveau 4 de la sous-classe.
+11 Tant que tu pries pour un allié, le premier coup qui le tuerait est annulé. Chaque allié a sa propre recharge. Se débloque au niveau 5 de la sous-classe.
+12 Touche de mine : vous lancez une mine qui devient invisible pour vos ennemis au bout d'une seconde et explose quand l'un d'eux marche dessus. Vous pouvez en avoir trois par charge ; la plus ancienne disparaît. Se débloque au niveau 4 de la sous-classe.
+13 Touche de tranchée : vous dressez devant vous un demi-cercle de barbelés. Il ralentit comme une toile d'araignée et blesse les ennemis qui s'y déplacent ; vous et vos alliés n'êtes que légèrement ralentis. Une seule peut exister. Se débloque au niveau 8 de la sous-classe.

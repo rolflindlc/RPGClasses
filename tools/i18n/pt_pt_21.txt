@@ -1,0 +1,7 @@
+0 Escale 200 blocos colado a paredes e cole-se a 10 entidades diferentes.
+1 Blocos escalados colado a paredes
+2 Derrote um chefe de rito tendo estado colado a ele pelo menos 10 s no total.
+3 Chefe derrotado depois de se colar a ele
+4 Agache-se contra uma parede ou entidade para se colar a ela. Na parede, mover-se é grátis e só atacar, usar a mão ou lançar um feitiço gasta a barra. Desliza devagar pelas paredes como se fosse mel e os seus golpes aplicam Lentidão.
+5 Agachado, cola-se a paredes e entidades. Na parede a barra só gasta quando ataca, usa a mão ou lança um feitiço (quando acaba, solta-se e cai); numa entidade gasta sempre. Precisa de 25% da barra para se voltar a colar.
+6 Entidades diferentes a que se colou

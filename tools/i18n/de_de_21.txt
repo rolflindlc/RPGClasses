@@ -1,0 +1,7 @@
+0 Klettere 200 Blöcke an Wänden haftend und hafte an 10 verschiedenen Entitäten.
+1 An Wänden haftend erkletterte Blöcke
+2 Besiege einen Ritual-Boss, nachdem du insgesamt mindestens 10 s an ihm geklebt hast.
+3 Boss besiegt, nachdem du an ihm gehaftet hast
+4 Ducke dich an einer Wand oder Entität, um daran zu haften. An einer Wand ist Bewegen kostenlos; nur Angreifen, die Hand benutzen oder Zaubern leert die Leiste. Du rutschst langsam an Wänden herab wie auf Honig, und deine Treffer wenden Verlangsamung an.
+5 Beim Ducken haftest du an Wänden und Entitäten. An einer Wand leert sich die Leiste nur, wenn du angreifst, die Hand benutzt oder zauberst (ist sie leer, lässt du los und fällst); an einer Entität leert sie sich immer. Du brauchst 25 % der Leiste, um wieder zu haften.
+6 Verschiedene Entitäten, an denen du gehaftet hast

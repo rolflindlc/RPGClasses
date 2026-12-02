@@ -1,0 +1,14 @@
+0 Immun gegen Feuer und Lava, aber Kälte und Wasser verletzen stärker, und das Betreten von Wasser verbrennt ihn langsam. Mit Iron's Spells hat er stets verfügbare rassische Feuerzauber, die die Magie-Mauer deiner Klasse ignorieren. Eisengolems greifen ihn immer an, und Dorfbewohner verlangen mehr von ihm.
+1 Rassische Wasserzauber immer im Iron's-Rad: Wasserschuss; Überlauf (Stufe 3) auf Rang 1; Dampfstrahl auf Rang 2 und Gezeitengriff auf Rang 3. Sie kosten Mana und ignorieren die Magie-Mauer deiner Klasse. Benötigt T.O Magic 'n Extras.
+2 Gebündelter Kegel deines Elements (Rassentaste 1). Kostet Mana und ignoriert die Magie-Mauer.
+3 Nachfahre von Drachen: widersteht dem Schaden seines Elements und haucht einen Atem dieses Elements (Rassentaste 1), der Mana kostet und die Magie-Mauer deiner Klasse ignoriert. Wilde Drachen seines Elements (Ice and Fire) greifen ihn nicht an, solange sie nicht provoziert werden. Verbraucht mehr Hunger.
+4 Besiege einen Ritual-Boss, während ein Verbündeter auf dir reitet oder deine Haustiere und Beschwörungen mindestens 25 % des Schadens verursachen.
+5 Boss mit Hilfe eines Passagiers oder Haustiers besiegt
+6 Besiege einen Ritual-Boss mit mindestens 2 Verbündeten (Spieler oder Haustiere) in deiner Aura und verursache mindestens 40 % des Schadens mit deinem Rammen.
+7 Besiege 30 Feinde mit Angriffen (Nahkampf, Pfeile oder Zauber) bei mindestens 40 % deiner Höchstgeschwindigkeit.
+8 Besiege einen Ritual-Boss mit mindestens 10 aufeinanderfolgenden Treffern (Nahkampf, Pfeile oder Zauber), ohne unter 40 % deines Tempos zu fallen.
+9 Schleich und bleib einige Sekunden still, um für Mobs und Spieler unsichtbar zu werden, bis du dich bewegst, aufstehst oder schießt. Wird auf Unterklassenstufe 7 freigeschaltet.
+10 Sieh einen Gegner einige Sekunden am Stück durch ein Fernrohr an, um ihn zu markieren (immer nur einen). Er leuchtet für dich, und dein nächster Schuss, der ihn trifft, richtet viel mehr Schaden an. Wird auf Unterklassenstufe 4 freigeschaltet.
+11 Während du für einen Verbündeten betest, wird der erste Treffer, der ihn töten würde, aufgehoben. Jeder Verbündete hat eine eigene Abklingzeit. Wird auf Unterklassenstufe 5 freigeschaltet.
+12 Minentaste: Du wirfst eine Mine, die nach einer Sekunde für deine Feinde unsichtbar wird und explodiert, wenn einer auf sie tritt. Du kannst drei pro Ladung haben; die älteste verschwindet. Wird auf Unterklassenstufe 4 freigeschaltet.
+13 Grabentaste: Du errichtest vor dir einen Halbkreis aus Stacheldraht. Er bremst wie Spinnweben und verletzt Feinde, die sich darin bewegen; dich und deine Verbündeten verlangsamt er nur leicht. Es kann nur einen geben. Wird auf Unterklassenstufe 8 freigeschaltet.

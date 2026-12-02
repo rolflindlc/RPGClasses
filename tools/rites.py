@@ -258,8 +258,8 @@ RITES = {
   rite("leather_belt", "craft", "Cinturón de Cuero", "Ofrece 4 cofres, 2 hornos, 1 mesa de crafteo, 16 cueros y 16 lingotes de hierro.",
        offer("Cofres, hornos, mesa, cuero y hierro", it("minecraft:chest", 4), it("minecraft:furnace", 2), it("minecraft:crafting_table"),
              it("minecraft:leather", 16), it("minecraft:iron_ingot", 16))),
-  rite("caravan", "ritual", "Caravana", "Derrota a un jefe de rito con un aliado montado sobre ti que cause al menos el 25 % del daño.",
-       boss("Jefe derrotado con un pasajero", source="passenger", source_share=.25))],
+  rite("caravan", "ritual", "Caravana", "Derrota a un jefe de rito con un aliado montado sobre ti o tus mascotas e invocaciones causando al menos el 25 % del daño.",
+       boss("Jefe derrotado con ayuda de un pasajero o mascota", source="passenger", source_share=.25))],
  ("colossus", "titan"): [
   rite("heavy_steps", "feat", "Pisadas Pesadas", "Derrota 20 enemigos y rompe 200 bloques con la rotura de área (de pie).",
        kill(20, "Enemigos derrotados", target="enemy"), counter("area_blocks", 200, "Bloques rotos en área")),
@@ -326,15 +326,15 @@ RITES = {
   rite("lunar_offering", "craft", "Ofrenda Lunar", "Ofrece 4 manzanas doradas, 8 fragmentos de amatista, 16 lingotes de oro y 8 flores de al menos 4 tipos.",
        offer("Manzanas doradas, amatista, oro y flores", it("minecraft:golden_apple", 4), it("minecraft:amethyst_shard", 8), it("minecraft:gold_ingot", 16),
              it("#minecraft:small_flowers", 8, distinct=4))),
-  rite("radiant_aura", "ritual", "Aura Radiante", "Derrota a un jefe de rito con al menos 2 aliados dentro de tu aura y causando al menos el 40 % del daño con la embestida.",
+  rite("radiant_aura", "ritual", "Aura Radiante", "Derrota a un jefe de rito con al menos 2 aliados (jugadores o mascotas) dentro de tu aura y causando al menos el 40 % del daño con la embestida.",
        boss("Jefe derrotado con aliados en el aura", allies=2, ally_radius=8, source="ram", source_share=.4))],
  ("centaur", "warrior"): [
-  rite("war_charge", "feat", "Carga de Guerra", "Derrota 30 enemigos con ataques cuerpo a cuerpo a al menos el 40 % de tu velocidad máxima.",
+  rite("war_charge", "feat", "Carga de Guerra", "Derrota 30 enemigos con ataques (cuerpo a cuerpo, flechas o conjuros) a al menos el 40 % de tu velocidad máxima.",
        kill(30, "Enemigos derrotados al galope", target="enemy", by="gallop")),
   rite("panoply", "craft", "Panoplia", "Ofrece una armadura de hierro completa, 1 arma de hierro, 8 cueros y 16 lingotes de hierro.",
        offer("Armadura y arma de hierro, cuero y hierro", it("minecraft:iron_helmet"), it("minecraft:iron_chestplate"), it("minecraft:iron_leggings"),
              it("minecraft:iron_boots"), it(T + "iron_weapons"), it("minecraft:leather", 8), it("minecraft:iron_ingot", 16))),
-  rite("unbroken_gallop", "ritual", "Galope Ininterrumpido", "Derrota a un jefe de rito encadenando al menos 10 golpes cuerpo a cuerpo sin bajar del 40 % de tu velocidad.",
+  rite("unbroken_gallop", "ritual", "Galope Ininterrumpido", "Derrota a un jefe de rito encadenando al menos 10 golpes (cuerpo a cuerpo, flechas o conjuros) sin bajar del 40 % de tu velocidad.",
        boss("Jefe derrotado con 10 golpes al galope", counts={"gallop_chain": 10}))],
 }
 

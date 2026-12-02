@@ -119,20 +119,28 @@ public final class CentaurTraits {
         if (bonus > 0 && HealSources.potionOrSpell(p)) event.setAmount((float) (event.getAmount() * (1 + bonus)));
     }
 
-    /** Guerrero: más daño cuerpo a cuerpo cuanto más cerca de la velocidad máxima racial (desde el 40 %). */
+    /**
+     * Guerrero: más daño cuerpo a cuerpo cuanto más cerca de la velocidad máxima racial (desde el 40 %). Para sus ritos
+     * (revisión 01-12-2026) cuentan también los ataques a distancia (flechas, proyectiles y conjuros) hechos al galope;
+     * el bono de daño sigue siendo solo cuerpo a cuerpo.
+     */
     @SubscribeEvent(priority = EventPriority.HIGH)
     public void onHurt(LivingHurtEvent event) {
-        if (!(event.getSource().getEntity() instanceof ServerPlayer p) || event.getSource().getDirectEntity() != p) return;
+        if (!(event.getSource().getEntity() instanceof ServerPlayer p) || event.getEntity() == p) return;
         ActiveMechanic war = Races.find(p, "race_war_gallop");
-        if (war == null || !event.getSource().is(net.minecraft.world.damagesource.DamageTypes.PLAYER_ATTACK)) return;
+        if (war == null) return;
         double f = BodyTraits.gallop(p);
         if (f < GALLOP_MIN) return;
-        double bonus = war.number("damage_bonus", 0.2) * (f - GALLOP_MIN) / (1 - GALLOP_MIN);
-        event.setAmount((float) (event.getAmount() * (1 + bonus)));
+        boolean melee = event.getSource().getDirectEntity() == p
+                && event.getSource().is(net.minecraft.world.damagesource.DamageTypes.PLAYER_ATTACK);
+        if (melee) {
+            double bonus = war.number("damage_bonus", 0.2) * (f - GALLOP_MIN) / (1 - GALLOP_MIN);
+            event.setAmount((float) (event.getAmount() * (1 + bonus)));
+        }
         Rites.credit(p, event.getEntity(), "gallop");
         int chain = CHAIN.merge(p.getUUID(), 1, Integer::sum);
         if (chain == 10) Rites.count(p, "gallop_chain", 10); // en el combate contra el jefe de rito cuenta para su rito
-        if (p.level() instanceof ServerLevel sl) sl.sendParticles(ParticleTypes.SWEEP_ATTACK, event.getEntity().getX(),
+        if (melee && p.level() instanceof ServerLevel sl) sl.sendParticles(ParticleTypes.SWEEP_ATTACK, event.getEntity().getX(),
                 event.getEntity().getY() + event.getEntity().getBbHeight() * 0.6, event.getEntity().getZ(), 1, 0, 0, 0, 0);
     }
 

@@ -22,287 +22,280 @@
 21 Abençoado
 22 Sem dano de queda; ressalta ao pousar em qualquer bloco (agachar impede).
 23 Corpo Elástico
-24 Cone canalizado do seu elemento (tecla racial 1). Custa mana e sofre a muralha de Magia.
-25 Sopro
-26 Seu sopro aplica Corrosão: menos armadura e resistência.
-27 Sopro Ácido
-28 Seu sopro incendeia o alvo.
-29 Sopro de Fogo
-30 Seu sopro deixa lento.
-31 Sopro de Gelo
-32 O raio do seu sopro salta para inimigos próximos.
-33 Sopro de Tempestade
-34 Seu sopro envenena (Lentidão contra mortos-vivos).
-35 Sopro Tóxico
-36 Seu sopro empurra e apaga o fogo.
-37 Sopro de Água
-38 Aceleração, investida, salto carregado e passageiros aliados.
-39 Corpo de Cavalo
-40 Seu ar dura mais.
-41 Guelras
-42 Criaturas selvagens do seu elemento (dragões de Ice and Fire, serpentes marinhas, górgonas ou hidras) não o atacam a menos que sejam provocadas.
-43 Sangue de Dragão
-44 Menos dano do seu elemento.
-45 Escamas
-46 Sobrevive a quedas mais altas sem dano.
-47 Passada Longa
-48 Ao cair de grande altura plana sem dano.
-49 Asas
-50 Dobra de tamanho e ganha uma segunda barra de vida.
-51 Crescer
-52 Não sabe nadar: afunda e anda pelo fundo.
-53 Peso de Pedra
-54 No ar, desliza lentamente pelas paredes.
-55 Parede de Mel
-56 Sua investida causa mais dano.
-57 Chifre
-58 Aliados próximos regeneram mana mais rápido (não o afeta).
-59 Aura de Mana
-60 Quando um inimigo desfere um golpe fatal, se divide em duas cópias em vez de morrer.
-61 Mitose
-62 Não pode montar animais nem barcos.
-63 Sem Montaria
-64 Imune ao efeito de Veneno.
-65 Sangue Tóxico
-66 Seus golpes corpo a corpo aplicam Lentidão (menos em chefes).
-67 Golpe Viscoso
-68 Sofre mais empurrão dos golpes.
-69 Corpo Mole
-70 Salto carregado agachado que o lança para onde olha.
-71 Salto de Mola
-72 Aderência
-73 Divide-se em pequenos slimes que o seguem; se todos morrerem, morre.
-74 Enxame
-75 Quebra plantações ao pisar nelas (não agachado).
-76 Pisão
-77 Dano corpo a corpo baseado na sua velocidade; a investida o desacelera menos.
-78 Galope de Guerra
-79 Seu cinto não tem espaço para mais blocos
-80 Mana insuficiente para o seu sopro
-81 Segunda barra de vida
-82 Tempo até a velocidade máxima
-83 Controle no ar
-84 Ar x
-85 Ressalto x
-86 Queda mín. para ressaltar (blocos)
-87 Empurrão do sopro
-88 Dano dos saltos
-89 Saltos de raio
-90 Canalização máx.
-91 Carga máx.
+24 Sopro
+25 Seu sopro aplica Corrosão: menos armadura e resistência.
+26 Sopro Ácido
+27 Seu sopro incendeia o alvo.
+28 Sopro de Fogo
+29 Seu sopro deixa lento.
+30 Sopro de Gelo
+31 O raio do seu sopro salta para inimigos próximos.
+32 Sopro de Tempestade
+33 Seu sopro envenena (Lentidão contra mortos-vivos).
+34 Sopro Tóxico
+35 Seu sopro empurra e apaga o fogo.
+36 Sopro de Água
+37 Aceleração, investida, salto carregado e passageiros aliados.
+38 Corpo de Cavalo
+39 Seu ar dura mais.
+40 Guelras
+41 Criaturas selvagens do seu elemento (dragões de Ice and Fire, serpentes marinhas, górgonas ou hidras) não o atacam a menos que sejam provocadas.
+42 Sangue de Dragão
+43 Menos dano do seu elemento.
+44 Escamas
+45 Sobrevive a quedas mais altas sem dano.
+46 Passada Longa
+47 Ao cair de grande altura plana sem dano.
+48 Asas
+49 Dobra de tamanho e ganha uma segunda barra de vida.
+50 Crescer
+51 Não sabe nadar: afunda e anda pelo fundo.
+52 Peso de Pedra
+53 No ar, desliza lentamente pelas paredes.
+54 Parede de Mel
+55 Sua investida causa mais dano.
+56 Chifre
+57 Aliados próximos regeneram mana mais rápido (não o afeta).
+58 Aura de Mana
+59 Quando um inimigo desfere um golpe fatal, se divide em duas cópias em vez de morrer.
+60 Mitose
+61 Não pode montar animais nem barcos.
+62 Sem Montaria
+63 Imune ao efeito de Veneno.
+64 Sangue Tóxico
+65 Seus golpes corpo a corpo aplicam Lentidão (menos em chefes).
+66 Golpe Viscoso
+67 Sofre mais empurrão dos golpes.
+68 Corpo Mole
+69 Salto carregado agachado que o lança para onde olha.
+70 Salto de Mola
+71 Aderência
+72 Divide-se em pequenos slimes que o seguem; se todos morrerem, morre.
+73 Enxame
+74 Quebra plantações ao pisar nelas (não agachado).
+75 Pisão
+76 Dano corpo a corpo baseado na sua velocidade; a investida o desacelera menos.
+77 Galope de Guerra
+78 Seu cinto não tem espaço para mais blocos
+79 Mana insuficiente para o seu sopro
+80 Segunda barra de vida
+81 Tempo até a velocidade máxima
+82 Controle no ar
+83 Ar x
+84 Ressalto x
+85 Queda mín. para ressaltar (blocos)
+86 Empurrão do sopro
+87 Dano dos saltos
+88 Saltos de raio
+89 Canalização máx.
+90 Carga máx.
+91 Corrosão
 92 Corrosão
-93 Corrosão
-94 Elemento
-95 Queda segura (blocos)
-96 Bater de asas: recarga
-97 Aderência
-98 Cura recebida
-99 Carga do salto
-100 Empurrão sofrido
-101 Distância máx. (blocos)
-102 Mana por segundo
-103 Regeneração de mana dos aliados
-104 Máx. de slimes
-105 Velocidade máx. racial
-106 Vida após fundir
-107 Tempo de fusão
-108 Carga mín.
-109 Planar a partir de (blocos)
-110 Velocidade por passageiro
-111 Passageiros
-112 Poder (Correnteza)
-113 Dano da investida
-114 Investida máx.
-115 Empurrão da investida (blocos)
-116 Velocidade perdida ao investir
-117 Investida a partir de
-118 Liberado por um golpe de (PV)
-119 Raio do tremor (blocos)
-120 Deslize (blocos/tick)
-121 Velocidade dos slimes
-122 Slimes por coração
-123 Espaços do cinto
-124 Limite técnico de velocidade x
-125 Velocidade
-126 Dano de contacto
-127 Veneno
-128 Ressalto em parede e chão x
-129 Corpo de cavalo: acelera gradualmente ao correr em linha reta e, acima de 40% da velocidade máxima, investe contra tudo o que acerta (perdendo velocidade ao fazê-lo). Salto carregado como um cavalo (segure saltar) e um aliado pode montar nas suas costas. Não passa por vãos de 1 bloco e não pode montar animais nem barcos.
-130 Centauro
-131 O dobro do tamanho e o dobro da vida (sem limite). Quebra blocos em um cubo 2×2×2 (um de cada vez se estiver agachado), e seu alcance, passo, salto e queda segura crescem com o tamanho. Em troca: mais fome, não sabe nadar (afunda), os monstros o detetam de mais longe, pisoteia plantações e não pode montar animais nem barcos.
-132 Colosso
-133 Descendente de dragões: resiste ao dano do seu elemento e sopra um sopro desse elemento (tecla racial 1), que custa mana e sofre a muralha de Magia da sua classe. Dragões selvagens do seu elemento (Ice and Fire) não o atacam a menos que sejam provocados. Usa mais fome.
-134 Draconato
-135 Não sofre dano de queda, ressalta ao pousar em qualquer bloco (agachar impede) e salta o dobro da altura. Em troca, menos vida e é empurrado mais longe.
-136 Slime
-137 Montaria Alada
-138 Derrote 20 inimigos com sua investida e faça 20 quedas lentas de pelo menos 8 blocos.
-139 Inimigos derrotados com a investida
-140 Planadas de 8 blocos
-141 Plumagem
-142 Ofereça 64 penas, 16 membranas de phantom e 8 foguetes de fogos de artifício.
-143 Penas, membranas e foguetes
-144 Topo do Mundo
-145 Com o altar na altura 150 ou mais, derrote um chefe de rito planando pelo menos 3 vezes durante a luta.
-146 Chefe derrotado no alto com 3 planadas
-147 Chifre de Prata
-148 Derrote 30 inimigos com sua investida.
-149 Inimigos derrotados com a investida
-150 Oferenda Lunar
-151 Ofereça 4 maçãs douradas, 8 fragmentos de ametista, 16 lingotes de ouro e 8 flores de pelo menos 4 tipos.
-152 Maçãs douradas, ametista, ouro e flores
-153 Aura Radiante
-154 Derrote um chefe de rito com pelo menos 2 aliados dentro da sua aura, causando pelo menos 40% do dano com sua investida.
-155 Chefe derrotado com aliados na aura
-156 Investida de Guerra
-157 Derrote 30 inimigos com ataques corpo a corpo a não menos de 40% da sua velocidade máxima.
-158 Inimigos derrotados a galope
-159 Panóplia
-160 Ofereça um conjunto completo de armadura de ferro, 1 arma de ferro, 8 couros e 16 lingotes de ferro.
-161 Armadura e arma de ferro, couro e ferro
-162 Galope Ininterrupto
-163 Derrote um chefe de rito encadeando pelo menos 10 golpes corpo a corpo sem cair abaixo de 40% da sua velocidade.
-164 Chefe derrotado com 10 golpes a galope
-165 Carga Pesada
-166 Derrote 30 inimigos com pelo menos 3 espaços do cinto preenchidos.
-167 Inimigos derrotados com o cinto carregado
-168 Cinto de Couro
-169 Ofereça 4 baús, 2 fornalhas, 1 bancada de trabalho, 16 couros e 16 lingotes de ferro.
-170 Baús, fornalhas, bancada, couro e ferro
-171 Caravana
-172 Derrote um chefe de rito com um aliado montado em si que cause pelo menos 25% do dano.
-173 Chefe derrotado com um passageiro
-174 Passos Pesados
-175 Derrote 20 inimigos e quebre 200 blocos com a quebra em área (em pé).
-176 Inimigos derrotados
-177 Blocos quebrados em área
-178 Pedra sobre Pedra
-179 Ofereça 4 blocos de ferro, 8 obsidianas, 64 pedregulhos e 1 bigorna.
-180 Ferro, obsidiana, pedregulho e bigorna
-181 Rugido do Titã
-182 Derrote um chefe de rito com a forma de Titã ativa e cause pelo menos 50% do dano nessa forma.
-183 Chefe derrotado na forma de Titã
-184 Corrosão
-185 Derrote 30 inimigos blindados corroídos pelo seu sopro.
-186 Inimigos blindados corroídos derrotados
-187 Alquimia Corrosiva
-188 Ofereça 4 poções de Dano, 16 olhos de aranha e 16 bolas de slime.
-189 Poções de dano, olhos de aranha e slime
-190 Derreter Ferro
-191 Derrote um chefe de rito aplicando Corrosão nele pelo menos 5 vezes.
-192 Chefe derrotado com 5 corrosões
-193 Sopro Ardente
-194 Derrote 30 inimigos com seu sopro.
-195 Inimigos derrotados com o sopro
-196 Brasas
-197 Ofereça 8 bastões de blaze, 16 carvões e 4 baldes de lava.
-198 Blaze, carvão e lava
-199 Pira do Dragão
-200 Com o altar no Nether, derrote um chefe de rito causando pelo menos 50% do dano com seu sopro.
-201 Chefe derrotado com o sopro (Nether)
-202 Sopro Gélido
-203 Derrote 30 inimigos com seu sopro.
-204 Inimigos derrotados com o sopro
-205 Geada
-206 Ofereça 64 blocos de neve, 16 gelos compactos e 4 gelos azuis.
-207 Neve e gelo
-208 Inverno Eterno
-209 Com o altar em um bioma nevado ou congelado, derrote um chefe de rito causando pelo menos 50% do dano com seu sopro.
-210 Chefe derrotado com o sopro (neve)
-211 Sopro de Tempestade
-212 Derrote 30 inimigos com seu sopro (os saltos de raio contam).
-213 Inimigos derrotados com o sopro
-214 Para-raios
-215 Ofereça 4 para-raios, 32 lingotes de cobre e 16 redstones.
-216 Para-raios, cobre e redstone
-217 Tempestade Ritual
-218 Invoque um chefe de rito durante uma tempestade com trovões, com o altar a céu aberto, e derrote-o causando pelo menos 50% do dano com seu sopro.
-219 Chefe derrotado com o sopro (tempestade)
-220 Sopro Tóxico
-221 Derrote 30 inimigos envenenados pelo seu sopro (mortos-vivos não contam).
-222 Inimigos envenenados derrotados
-223 Antídoto
-224 Ofereça 16 olhos de aranha, 4 poções de Veneno, 8 batatas venenosas e 4 baiacus.
-225 Olhos de aranha, veneno, batatas e baiacus
-226 Veneno Mortal
-227 Derrote um chefe de rito envenenando-o com seu sopro pelo menos 5 vezes.
-228 Chefe derrotado com 5 envenenamentos
-229 Sopro do Mar
-230 Derrote 30 inimigos com seu sopro, 10 deles enquanto estiver submerso.
-231 Inimigos derrotados com o sopro
-232 Derrotados com o sopro submerso
-233 Oferenda da Maré
-234 Ofereça 16 peixes de pelo menos 3 tipos, 32 algas e 8 poções de Respiração Aquática.
-235 Peixes, algas e poções
-236 Corte do Oceano
-237 Com o altar debaixo d'água (pelo menos 3 blocos de profundidade), derrote um chefe de rito causando pelo menos 50% do dano com seu sopro.
-238 Chefe derrotado com o sopro (debaixo d'água)
-239 não completou as ações do rito durante a luta
-240 sobraram slimes de menos
-241 pouco dano com seu traço racial
-242 sob pelo menos 3 blocos de água
-243 na altura 150 ou mais
-244 em um bioma nevado ou congelado
-245 a céu aberto durante uma tempestade
-246 Dois em Um
-247 Divida-se (por um golpe de inimigo) e funda-se de novo com sua cópia 2 vezes.
-248 Divisões com fusão
-249 Forma de Gelatina
-250 Ofereça 2 itens idênticos de cada um de 6 tipos diferentes de qualidade ferro ou melhor.
-251 6 pares de itens de ferro ou melhor
-252 Gémeos
-253 Derrote um chefe de rito depois de se dividir durante a luta e funda-se com sua cópia viva no final.
-254 Chefe derrotado após dividir e fundir
-255 Lançado
-256 Faça 40 lançamentos com pelo menos 2 s de carga e derrote 15 inimigos com o impacto de um lançamento.
-257 Lançamentos carregados
-258 Inimigos derrotados com o impacto
-259 Molas
-260 Ofereça 8 pistões, 4 pistões aderentes, 16 bolas de slime e 4 blocos de slime.
-261 Pistões e slime
-262 Salto Gigante
-263 Derrote um chefe de rito acertando-o com pelo menos 3 impactos de lançamento durante a luta.
-264 Chefe derrotado com 3 impactos
-265 Primeira Divisão
-266 Derrote 30 inimigos com o contacto dos seus pequenos slimes.
-267 Inimigos derrotados pelos seus slimes
-268 Ninhada de Gelatina
-269 Ofereça 32 bolas de slime, 4 blocos de slime e 3 poções de Cura.
-270 Slime e poções de cura
-271 Maré de Gelatina
-272 Derrote um chefe de rito dividido, com pelo menos 6 slimes vivos no final e pelo menos 50% do dano por contacto.
-273 Chefe derrotado pelo Enxame
-274 Pegajoso
-275 Seiva e Mel
-276 Ofereça 8 blocos de mel, 16 garrafas de mel, 16 bolas de slime e 8 teias de aranha.
-277 Mel, slime e teias de aranha
-278 Carrapato
-279 Ao cair de grande altura plana devagar e sem dano; com os ranks, de alturas menores, com controle no ar e batida de asas.
-280 Pégaso
-281 Aliados próximos regeneram mana mais rápido, recebe mais cura de poções e feitiços, e seu chifre investe com mais força.
-282 Unicórnio
-283 Com 40% da velocidade máxima ou mais ataca sem desacelerar (Epic Fight) e causa mais dano corpo a corpo quanto mais rápido for. A investida o desacelera menos.
-284 Guerreiro
-285 Carrega um cinto de baús, fornalhas e bancadas que pode usar enquanto anda (tecla racial 1; aliados o abrem agachando e clicando com o botão direito em si), e seus aliados podem montar em si. Um pouco mais lento, e mais ainda com passageiros.
-286 Carregador
-287 Crescer (tecla racial 1): dobra de tamanho de novo com uma segunda barra de vida, quebra em 3×3×3 e o chão treme a cada passo.
-288 Titã
-289 Resiste a ácido, a comida nunca o faz mal e seu sopro corrói a armadura do alvo. Hidras selvagens não o atacam a menos que sejam provocadas.
-290 Ácido
-291 Resiste a fogo e seu sopro incendeia inimigos. Dragões de fogo selvagens não o atacam a menos que sejam provocados.
-292 Fogo
-293 Resiste a gelo e congelamento, e seu sopro deixa lento. Dragões de gelo selvagens não o atacam a menos que sejam provocados.
-294 Gelo
-295 Resiste a raios e o raio do seu sopro salta para inimigos próximos. Dragões de raio selvagens não o atacam a menos que sejam provocados.
-296 Raio
-297 Resiste a dano tóxico (imune a Veneno a partir do Rank 2) e seu sopro envenena. Górgonas selvagens não o atacam a menos que sejam provocadas.
-298 Venenoso
-299 Resiste a água e afogamento, seu ar dura o triplo (respira debaixo d'água a partir do Rank 2) e seu sopro empurra e apaga o fogo. Serpentes marinhas selvagens não o atacam a menos que sejam provocadas.
-300 Água
-301 Ainda menos vida, mas quando um inimigo desfere um golpe fatal se divide em duas cópias de meio tamanho. Agache-se ao lado da sua cópia para fundir.
-302 Mitótico
-303 Agache-se para carregar um salto; ao saltar é lançado para onde olha (como Correnteza), sem dano de impacto e ressaltando em chão e paredes.
-304 Mola
-305 Tecla racial 1: divide-se em um pequeno slime por coração (máx. 25) que só causam dano de contacto. Cada golpe mata um slime e o dano excedente não passa adiante. Curar-se dividido gera novos slimes. Pressione de novo para fundir.
-306 Enxame
-307 Viscoso
+93 Elemento
+94 Queda segura (blocos)
+95 Bater de asas: recarga
+96 Aderência
+97 Cura recebida
+98 Carga do salto
+99 Empurrão sofrido
+100 Distância máx. (blocos)
+101 Mana por segundo
+102 Regeneração de mana dos aliados
+103 Máx. de slimes
+104 Velocidade máx. racial
+105 Vida após fundir
+106 Tempo de fusão
+107 Carga mín.
+108 Planar a partir de (blocos)
+109 Velocidade por passageiro
+110 Passageiros
+111 Poder (Correnteza)
+112 Dano da investida
+113 Investida máx.
+114 Empurrão da investida (blocos)
+115 Velocidade perdida ao investir
+116 Investida a partir de
+117 Liberado por um golpe de (PV)
+118 Raio do tremor (blocos)
+119 Deslize (blocos/tick)
+120 Velocidade dos slimes
+121 Slimes por coração
+122 Espaços do cinto
+123 Limite técnico de velocidade x
+124 Velocidade
+125 Dano de contacto
+126 Veneno
+127 Ressalto em parede e chão x
+128 Corpo de cavalo: acelera gradualmente ao correr em linha reta e, acima de 40% da velocidade máxima, investe contra tudo o que acerta (perdendo velocidade ao fazê-lo). Salto carregado como um cavalo (segure saltar) e um aliado pode montar nas suas costas. Não passa por vãos de 1 bloco e não pode montar animais nem barcos.
+129 Centauro
+130 O dobro do tamanho e o dobro da vida (sem limite). Quebra blocos em um cubo 2×2×2 (um de cada vez se estiver agachado), e seu alcance, passo, salto e queda segura crescem com o tamanho. Em troca: mais fome, não sabe nadar (afunda), os monstros o detetam de mais longe, pisoteia plantações e não pode montar animais nem barcos.
+131 Colosso
+132 Draconato
+133 Não sofre dano de queda, ressalta ao pousar em qualquer bloco (agachar impede) e salta o dobro da altura. Em troca, menos vida e é empurrado mais longe.
+134 Slime
+135 Montaria Alada
+136 Derrote 20 inimigos com sua investida e faça 20 quedas lentas de pelo menos 8 blocos.
+137 Inimigos derrotados com a investida
+138 Planadas de 8 blocos
+139 Plumagem
+140 Ofereça 64 penas, 16 membranas de phantom e 8 foguetes de fogos de artifício.
+141 Penas, membranas e foguetes
+142 Topo do Mundo
+143 Com o altar na altura 150 ou mais, derrote um chefe de rito planando pelo menos 3 vezes durante a luta.
+144 Chefe derrotado no alto com 3 planadas
+145 Chifre de Prata
+146 Derrote 30 inimigos com sua investida.
+147 Inimigos derrotados com a investida
+148 Oferenda Lunar
+149 Ofereça 4 maçãs douradas, 8 fragmentos de ametista, 16 lingotes de ouro e 8 flores de pelo menos 4 tipos.
+150 Maçãs douradas, ametista, ouro e flores
+151 Aura Radiante
+152 Chefe derrotado com aliados na aura
+153 Investida de Guerra
+154 Inimigos derrotados a galope
+155 Panóplia
+156 Ofereça um conjunto completo de armadura de ferro, 1 arma de ferro, 8 couros e 16 lingotes de ferro.
+157 Armadura e arma de ferro, couro e ferro
+158 Galope Ininterrupto
+159 Chefe derrotado com 10 golpes a galope
+160 Carga Pesada
+161 Derrote 30 inimigos com pelo menos 3 espaços do cinto preenchidos.
+162 Inimigos derrotados com o cinto carregado
+163 Cinto de Couro
+164 Ofereça 4 baús, 2 fornalhas, 1 bancada de trabalho, 16 couros e 16 lingotes de ferro.
+165 Baús, fornalhas, bancada, couro e ferro
+166 Caravana
+167 Passos Pesados
+168 Derrote 20 inimigos e quebre 200 blocos com a quebra em área (em pé).
+169 Inimigos derrotados
+170 Blocos quebrados em área
+171 Pedra sobre Pedra
+172 Ofereça 4 blocos de ferro, 8 obsidianas, 64 pedregulhos e 1 bigorna.
+173 Ferro, obsidiana, pedregulho e bigorna
+174 Rugido do Titã
+175 Derrote um chefe de rito com a forma de Titã ativa e cause pelo menos 50% do dano nessa forma.
+176 Chefe derrotado na forma de Titã
+177 Corrosão
+178 Derrote 30 inimigos blindados corroídos pelo seu sopro.
+179 Inimigos blindados corroídos derrotados
+180 Alquimia Corrosiva
+181 Ofereça 4 poções de Dano, 16 olhos de aranha e 16 bolas de slime.
+182 Poções de dano, olhos de aranha e slime
+183 Derreter Ferro
+184 Derrote um chefe de rito aplicando Corrosão nele pelo menos 5 vezes.
+185 Chefe derrotado com 5 corrosões
+186 Sopro Ardente
+187 Derrote 30 inimigos com seu sopro.
+188 Inimigos derrotados com o sopro
+189 Brasas
+190 Ofereça 8 bastões de blaze, 16 carvões e 4 baldes de lava.
+191 Blaze, carvão e lava
+192 Pira do Dragão
+193 Com o altar no Nether, derrote um chefe de rito causando pelo menos 50% do dano com seu sopro.
+194 Chefe derrotado com o sopro (Nether)
+195 Sopro Gélido
+196 Derrote 30 inimigos com seu sopro.
+197 Inimigos derrotados com o sopro
+198 Geada
+199 Ofereça 64 blocos de neve, 16 gelos compactos e 4 gelos azuis.
+200 Neve e gelo
+201 Inverno Eterno
+202 Com o altar em um bioma nevado ou congelado, derrote um chefe de rito causando pelo menos 50% do dano com seu sopro.
+203 Chefe derrotado com o sopro (neve)
+204 Sopro de Tempestade
+205 Derrote 30 inimigos com seu sopro (os saltos de raio contam).
+206 Inimigos derrotados com o sopro
+207 Para-raios
+208 Ofereça 4 para-raios, 32 lingotes de cobre e 16 redstones.
+209 Para-raios, cobre e redstone
+210 Tempestade Ritual
+211 Invoque um chefe de rito durante uma tempestade com trovões, com o altar a céu aberto, e derrote-o causando pelo menos 50% do dano com seu sopro.
+212 Chefe derrotado com o sopro (tempestade)
+213 Sopro Tóxico
+214 Derrote 30 inimigos envenenados pelo seu sopro (mortos-vivos não contam).
+215 Inimigos envenenados derrotados
+216 Antídoto
+217 Ofereça 16 olhos de aranha, 4 poções de Veneno, 8 batatas venenosas e 4 baiacus.
+218 Olhos de aranha, veneno, batatas e baiacus
+219 Veneno Mortal
+220 Derrote um chefe de rito envenenando-o com seu sopro pelo menos 5 vezes.
+221 Chefe derrotado com 5 envenenamentos
+222 Sopro do Mar
+223 Derrote 30 inimigos com seu sopro, 10 deles enquanto estiver submerso.
+224 Inimigos derrotados com o sopro
+225 Derrotados com o sopro submerso
+226 Oferenda da Maré
+227 Ofereça 16 peixes de pelo menos 3 tipos, 32 algas e 8 poções de Respiração Aquática.
+228 Peixes, algas e poções
+229 Corte do Oceano
+230 Com o altar debaixo d'água (pelo menos 3 blocos de profundidade), derrote um chefe de rito causando pelo menos 50% do dano com seu sopro.
+231 Chefe derrotado com o sopro (debaixo d'água)
+232 não completou as ações do rito durante a luta
+233 sobraram slimes de menos
+234 pouco dano com seu traço racial
+235 sob pelo menos 3 blocos de água
+236 na altura 150 ou mais
+237 em um bioma nevado ou congelado
+238 a céu aberto durante uma tempestade
+239 Dois em Um
+240 Divida-se (por um golpe de inimigo) e funda-se de novo com sua cópia 2 vezes.
+241 Divisões com fusão
+242 Forma de Gelatina
+243 Ofereça 2 itens idênticos de cada um de 6 tipos diferentes de qualidade ferro ou melhor.
+244 6 pares de itens de ferro ou melhor
+245 Gémeos
+246 Derrote um chefe de rito depois de se dividir durante a luta e funda-se com sua cópia viva no final.
+247 Chefe derrotado após dividir e fundir
+248 Lançado
+249 Faça 40 lançamentos com pelo menos 2 s de carga e derrote 15 inimigos com o impacto de um lançamento.
+250 Lançamentos carregados
+251 Inimigos derrotados com o impacto
+252 Molas
+253 Ofereça 8 pistões, 4 pistões aderentes, 16 bolas de slime e 4 blocos de slime.
+254 Pistões e slime
+255 Salto Gigante
+256 Derrote um chefe de rito acertando-o com pelo menos 3 impactos de lançamento durante a luta.
+257 Chefe derrotado com 3 impactos
+258 Primeira Divisão
+259 Derrote 30 inimigos com o contacto dos seus pequenos slimes.
+260 Inimigos derrotados pelos seus slimes
+261 Ninhada de Gelatina
+262 Ofereça 32 bolas de slime, 4 blocos de slime e 3 poções de Cura.
+263 Slime e poções de cura
+264 Maré de Gelatina
+265 Derrote um chefe de rito dividido, com pelo menos 6 slimes vivos no final e pelo menos 50% do dano por contacto.
+266 Chefe derrotado pelo Enxame
+267 Pegajoso
+268 Seiva e Mel
+269 Ofereça 8 blocos de mel, 16 garrafas de mel, 16 bolas de slime e 8 teias de aranha.
+270 Mel, slime e teias de aranha
+271 Carrapato
+272 Ao cair de grande altura plana devagar e sem dano; com os ranks, de alturas menores, com controle no ar e batida de asas.
+273 Pégaso
+274 Aliados próximos regeneram mana mais rápido, recebe mais cura de poções e feitiços, e seu chifre investe com mais força.
+275 Unicórnio
+276 Com 40% da velocidade máxima ou mais ataca sem desacelerar (Epic Fight) e causa mais dano corpo a corpo quanto mais rápido for. A investida o desacelera menos.
+277 Guerreiro
+278 Carrega um cinto de baús, fornalhas e bancadas que pode usar enquanto anda (tecla racial 1; aliados o abrem agachando e clicando com o botão direito em si), e seus aliados podem montar em si. Um pouco mais lento, e mais ainda com passageiros.
+279 Carregador
+280 Crescer (tecla racial 1): dobra de tamanho de novo com uma segunda barra de vida, quebra em 3×3×3 e o chão treme a cada passo.
+281 Titã
+282 Resiste a ácido, a comida nunca o faz mal e seu sopro corrói a armadura do alvo. Hidras selvagens não o atacam a menos que sejam provocadas.
+283 Ácido
+284 Resiste a fogo e seu sopro incendeia inimigos. Dragões de fogo selvagens não o atacam a menos que sejam provocados.
+285 Fogo
+286 Resiste a gelo e congelamento, e seu sopro deixa lento. Dragões de gelo selvagens não o atacam a menos que sejam provocados.
+287 Gelo
+288 Resiste a raios e o raio do seu sopro salta para inimigos próximos. Dragões de raio selvagens não o atacam a menos que sejam provocados.
+289 Raio
+290 Resiste a dano tóxico (imune a Veneno a partir do Rank 2) e seu sopro envenena. Górgonas selvagens não o atacam a menos que sejam provocadas.
+291 Venenoso
+292 Resiste a água e afogamento, seu ar dura o triplo (respira debaixo d'água a partir do Rank 2) e seu sopro empurra e apaga o fogo. Serpentes marinhas selvagens não o atacam a menos que sejam provocadas.
+293 Água
+294 Ainda menos vida, mas quando um inimigo desfere um golpe fatal se divide em duas cópias de meio tamanho. Agache-se ao lado da sua cópia para fundir.
+295 Mitótico
+296 Agache-se para carregar um salto; ao saltar é lançado para onde olha (como Correnteza), sem dano de impacto e ressaltando em chão e paredes.
+297 Mola
+298 Tecla racial 1: divide-se em um pequeno slime por coração (máx. 25) que só causam dano de contacto. Cada golpe mata um slime e o dano excedente não passa adiante. Curar-se dividido gera novos slimes. Pressione de novo para fundir.
+299 Enxame
+300 Viscoso

@@ -159,109 +159,108 @@
 158 Abissale
 159 I pesci abboccano prima e quando peschi hai la Fortuna del mare razziale; con i ranghi, pescate extra, più tesori e più esperienza.
 160 Pescatore
-161 Gli incantesimi d'acqua razziali sono sempre nella ruota di Iron's: Idrogetto; Straripamento (livello 3) al Rango 1; Getto al Rango 2 e Presa della marea al Rango 3. Costano mana e subiscono il muro di Magia della tua classe. Richiede T.O Magic 'n Extras.
-162 Plasmatore
-163 Gli scheletri sono neutrali nei tuoi confronti finché non li attacchi e subisci meno danno dai proiettili. Al Rango 3 la tua rigenerazione viene interrotta per meno tempo.
-164 Scheletro
-165 Non subisci danno da caduta e cadi lentamente (accovacciarsi lo impedisce). Forma eterea (tasto razziale 1, Rango 1): per alcuni secondi non puoi né subire danno né attaccare; non protegge dal sole.
-166 Spettro
-167 Sete: uccidere ti cura e, con i ranghi, rubi vita dal danno che infliggi (con un limite al secondo).
-168 Vampiro
-169 Forgia nanica: +%s%% di integrità
-170 Abilità
-171 Discipline affini (senza penalità): %s
-172 Segna alleato
-173  · ti considera suo alleato
-174 Alleati
-175 Alleati: %s · pagina %s/%s
-176 Non ci sono altri giocatori online.
-177 Il tuo supporto raggiunge solo i tuoi alleati e i tuoi attacchi non li colpiscono. Tutti gli altri contano come nemici.
-178  · offline
-179 Rimuovi alleato
-180 Alleato
-181 Nemico
-182 Alleati
-183 Indossare qualsiasi pezzo di armatura disattiva le tue passive «senza armatura», tranne l'equipaggiamento della tua classe (finimenti da Barbaro o vesti da Monaco).
-184 Legato (%s/%s)
-185 Spezza
-186 Destinazione alla morte
-187 Punto di rinascita
-188 Legame
-189 Vicini, non legati
-190 Non hai animali non legati entro %s blocchi.
-191 Non hai ancora animali legati.
-192 Punto %s: vuoto
-193 Punto %s: %s, %s, %s (%s)
-194 Salva qui
-195 Salute %s/%s · Danno %s · Vel. %s
-196 Libro dei legami
-197 Non caricato: avvicinati per vederlo o liberarlo
-198 Usa
-199 Bloccato: usi già 3 rami. Si sblocca quando reimposti la classe.
-200 Rami (10 punti ciascuno; ogni punto potenzia tutte le sue passive). Puoi usarne 3 su 5: quando investi punti in tre, gli altri due restano bloccati finché non reimposti la classe.
-201 Scegli %s
-202 Chiudi
-203 Scegliere il perk %s?
-204 È gratuito, ma non potrai cambiarlo finché non reimposti la classe.
-205 Scegliere %s?
-206 Puoi avere una sola sottoclasse alla volta. Puoi reimpostarla, ma ogni reimpostazione fa perdere parte dell'XP speso.
-207 Puoi avere una sola classe. Potrai reimpostarla in seguito, ma ogni reimpostazione fa perdere parte dell'XP speso.
-208 Scegliere %s?
-209 (solo senza armatura)
-210 Critico: %s di probabilità, ×%s di danno più i bonus dei rami
-211 %s: %s
-212 Nessun valore numerico.
-213 %s: %s per punto, %s a 10
-214 (perk, valore fisso)
-215 %s: da %s (livello 1) a %s (livello 10)
-216 Passive (livelli di sottoclasse da 1 a 10)
-217 %s per livello: %s
-218 Costo in XP
-219 Livello n: %s XP. Totale: %s fino al livello 30 e %s per i 10 livelli di sottoclasse.
-220 La tua sottoclasse
-221 Equipaggiamento iniziale con durabilità infinita.
-222 Devi scegliere una classe per iniziare a giocare.
-223 Nessun equipaggiamento iniziale.
-224 nessun tasto
-225 Scegli un perk:
-226 %s: %s
-227 Perk a ramo completo (ne scegli uno, gratis, finché non reimposti la classe):
-228 Livello totale %s/40  |  XP: %s  |  %s
-229 Razza
-230 Tratti della sottorazza. R0–R3 = valore a ogni Rango (i Ranghi 1–3 si ottengono con i riti).
-231 Razza e sottorazza sono PERMANENTI. Non possono essere cambiate né reimpostate, nemmeno reimpostando la classe.
-232  (dal Rango %s)
-233 La tua razza · Rango %s
-234 Sottorazza
-235 La tua razza. Sottorazza: %s. Rango %s.
-236 Razza e sottorazza sono permanenti: non possono essere cambiate.
-237 Scegli la tua razza e sottorazza
-238 Razze
-239 Umano: scegli il tuo muro
-240 Tratti della razza (Rango 0)
-241 Non ancora disponibile: i suoi tratti sono in sviluppo.
-242 %s: −%s%% → −%s (a 30 punti)
-243 Adattabile riduce la penalità del muro che scegli. Si sceglie quando scegli la classe e cambia solo se la reimposti.
-244 Tuttofare: scegli un secondo muro, che riceve metà della riduzione.
-245 Reimposta classe
-246 Reimposta sottoclasse
-247 Perderai il %s dell'XP speso per ciò che reimposti; il resto viene rimborsato. Non è possibile in combattimento.
-248 Ruolo: %s
-249 livello %s (limite attuale %s, massimo 10)
-250 La sottoclasse si sblocca a %s punti di classe base (ne hai %s).
-251 La sottoclasse si sblocca a 15 punti di classe base. Ha 10 livelli.
-252 Scegli la tua sottoclasse:
-253 Rami e abilità
-254 Dati esatti
-255 Albero
-256 Sottoclassi
-257 Riepilogo
-258 Classi
-259 Scegli la tua classe
-260 Tratto della classe base (completo dalla scelta della classe)
-261 Livello di sottoclasse %s
-262 Livello totale %s
-263 Potenzia %s: resta inattivo finché non lo possiedi.
-264 %s: -%s al massimo
-265 Muri delle discipline
-266 Il muro cresce con i tuoi punti di classe base e raggiunge il massimo a 30. Con %s punti avresti %s.
+161 Plasmatore
+162 Gli scheletri sono neutrali nei tuoi confronti finché non li attacchi e subisci meno danno dai proiettili. Al Rango 3 la tua rigenerazione viene interrotta per meno tempo.
+163 Scheletro
+164 Non subisci danno da caduta e cadi lentamente (accovacciarsi lo impedisce). Forma eterea (tasto razziale 1, Rango 1): per alcuni secondi non puoi né subire danno né attaccare; non protegge dal sole.
+165 Spettro
+166 Sete: uccidere ti cura e, con i ranghi, rubi vita dal danno che infliggi (con un limite al secondo).
+167 Vampiro
+168 Forgia nanica: +%s%% di integrità
+169 Abilità
+170 Discipline affini (senza penalità): %s
+171 Segna alleato
+172  · ti considera suo alleato
+173 Alleati
+174 Alleati: %s · pagina %s/%s
+175 Non ci sono altri giocatori online.
+176 Il tuo supporto raggiunge solo i tuoi alleati e i tuoi attacchi non li colpiscono. Tutti gli altri contano come nemici.
+177  · offline
+178 Rimuovi alleato
+179 Alleato
+180 Nemico
+181 Alleati
+182 Indossare qualsiasi pezzo di armatura disattiva le tue passive «senza armatura», tranne l'equipaggiamento della tua classe (finimenti da Barbaro o vesti da Monaco).
+183 Legato (%s/%s)
+184 Spezza
+185 Destinazione alla morte
+186 Punto di rinascita
+187 Legame
+188 Vicini, non legati
+189 Non hai animali non legati entro %s blocchi.
+190 Non hai ancora animali legati.
+191 Punto %s: vuoto
+192 Punto %s: %s, %s, %s (%s)
+193 Salva qui
+194 Salute %s/%s · Danno %s · Vel. %s
+195 Libro dei legami
+196 Non caricato: avvicinati per vederlo o liberarlo
+197 Usa
+198 Bloccato: usi già 3 rami. Si sblocca quando reimposti la classe.
+199 Rami (10 punti ciascuno; ogni punto potenzia tutte le sue passive). Puoi usarne 3 su 5: quando investi punti in tre, gli altri due restano bloccati finché non reimposti la classe.
+200 Scegli %s
+201 Chiudi
+202 Scegliere il perk %s?
+203 È gratuito, ma non potrai cambiarlo finché non reimposti la classe.
+204 Scegliere %s?
+205 Puoi avere una sola sottoclasse alla volta. Puoi reimpostarla, ma ogni reimpostazione fa perdere parte dell'XP speso.
+206 Puoi avere una sola classe. Potrai reimpostarla in seguito, ma ogni reimpostazione fa perdere parte dell'XP speso.
+207 Scegliere %s?
+208 (solo senza armatura)
+209 Critico: %s di probabilità, ×%s di danno più i bonus dei rami
+210 %s: %s
+211 Nessun valore numerico.
+212 %s: %s per punto, %s a 10
+213 (perk, valore fisso)
+214 %s: da %s (livello 1) a %s (livello 10)
+215 Passive (livelli di sottoclasse da 1 a 10)
+216 %s per livello: %s
+217 Costo in XP
+218 Livello n: %s XP. Totale: %s fino al livello 30 e %s per i 10 livelli di sottoclasse.
+219 La tua sottoclasse
+220 Equipaggiamento iniziale con durabilità infinita.
+221 Devi scegliere una classe per iniziare a giocare.
+222 Nessun equipaggiamento iniziale.
+223 nessun tasto
+224 Scegli un perk:
+225 %s: %s
+226 Perk a ramo completo (ne scegli uno, gratis, finché non reimposti la classe):
+227 Livello totale %s/40  |  XP: %s  |  %s
+228 Razza
+229 Tratti della sottorazza. R0–R3 = valore a ogni Rango (i Ranghi 1–3 si ottengono con i riti).
+230 Razza e sottorazza sono PERMANENTI. Non possono essere cambiate né reimpostate, nemmeno reimpostando la classe.
+231  (dal Rango %s)
+232 La tua razza · Rango %s
+233 Sottorazza
+234 La tua razza. Sottorazza: %s. Rango %s.
+235 Razza e sottorazza sono permanenti: non possono essere cambiate.
+236 Scegli la tua razza e sottorazza
+237 Razze
+238 Umano: scegli il tuo muro
+239 Tratti della razza (Rango 0)
+240 Non ancora disponibile: i suoi tratti sono in sviluppo.
+241 %s: −%s%% → −%s (a 30 punti)
+242 Adattabile riduce la penalità del muro che scegli. Si sceglie quando scegli la classe e cambia solo se la reimposti.
+243 Tuttofare: scegli un secondo muro, che riceve metà della riduzione.
+244 Reimposta classe
+245 Reimposta sottoclasse
+246 Perderai il %s dell'XP speso per ciò che reimposti; il resto viene rimborsato. Non è possibile in combattimento.
+247 Ruolo: %s
+248 livello %s (limite attuale %s, massimo 10)
+249 La sottoclasse si sblocca a %s punti di classe base (ne hai %s).
+250 La sottoclasse si sblocca a 15 punti di classe base. Ha 10 livelli.
+251 Scegli la tua sottoclasse:
+252 Rami e abilità
+253 Dati esatti
+254 Albero
+255 Sottoclassi
+256 Riepilogo
+257 Classi
+258 Scegli la tua classe
+259 Tratto della classe base (completo dalla scelta della classe)
+260 Livello di sottoclasse %s
+261 Livello totale %s
+262 Potenzia %s: resta inattivo finché non lo possiedi.
+263 %s: -%s al massimo
+264 Muri delle discipline
+265 Il muro cresce con i tuoi punti di classe base e raggiunge il massimo a 30. Con %s punti avresti %s.

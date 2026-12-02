@@ -27,6 +27,20 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Racial spells ignore class walls (02-12-2026).** Infernal and Shaper racial spells and the Draconid breath no longer
+  suffer the class Magic wall (replaces rev. 2.12), so rites that need racial damage are doable for every class.
+- **Viscous-style rite fixes for other races:** the Centaur Warrior rites (*War Charge*, *Unbroken Gallop*) now count
+  ranged attacks (arrows, projectiles and spells) made at ≥40% speed; the melee damage bonus is unchanged. *Caravan*
+  (Porter) counts damage from your pets and summons as well as a mounted ally; *Radiant Aura* (Unicorn) already counted
+  pets as allies and its text now says so.
+- **Staggered subclass abilities:** Sniper gets *Lethal Shot* at level 1, *Sniper Mark* at 4 and *Camouflage* at 7;
+  Artificer gets the turret at 1, the mine at 4 and the trench at 8 (matching its 1/2/3 charges); Intercessor gets
+  *Guardian Angel* at level 5. Face Changer is unchanged (Disguise depends on Spyglass).
+
+### Fixed
+- **Mitotic Slime did not split on death.** The split logic is shared by the damage hook and a new death hook (safety
+  net for damage applied outside `LivingDamageEvent`). Lethal damage without an attacker (fire, poison, a fall after a
+  hit) now counts the last enemy that hit you in the previous 5 s. The debug log says why a split did not happen.
 - **School name (01-12-2026).** The Iron's *evocation* school is called **Evocación** in Spanish (it was "Invocación"),
   to avoid mixing it up with the Convocación branch and summoning spells. Affects the Elementalist and Battle Mage texts,
   the element name and the "fangs" parameter. The effect always depends only on the school of the cast spell.

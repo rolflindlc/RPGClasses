@@ -978,9 +978,14 @@ public final class Rites {
         float amount = Math.min(event.getAmount(), boss.getHealth());
         f.totalDamage += amount;
         DamageSource s = event.getSource();
-        // Pasajero aliado montado sobre el dueño (Porteador): su daño cuenta como "passenger".
-        if (s.getEntity() instanceof ServerPlayer rider && !rider.getUUID().equals(f.owner) && rider.getVehicle() instanceof ServerPlayer mount
-                && mount.getUUID().equals(f.owner)) f.sourceDamage.merge("passenger", amount, Float::sum);
+        // Porteador: cuenta como "passenger" el daño de un aliado montado sobre el dueño y, desde la revisión
+        // 01-12-2026, también el de sus mascotas e invocaciones (para poder hacer el rito sin otro jugador).
+        Entity helper = s.getEntity();
+        if (helper != null && !helper.getUUID().equals(f.owner)) {
+            boolean riding = helper instanceof ServerPlayer && helper.getVehicle() instanceof ServerPlayer mount && mount.getUUID().equals(f.owner);
+            boolean pet = !(helper instanceof Player) && f.owner.equals(Allies.ownerOf(helper));
+            if (riding || pet) f.sourceDamage.merge("passenger", amount, Float::sum);
+        }
         if (!(s.getEntity() instanceof ServerPlayer p) || !p.getUUID().equals(f.owner)) return;
         f.ownerDamage += amount;
         String src = SOURCE.get();

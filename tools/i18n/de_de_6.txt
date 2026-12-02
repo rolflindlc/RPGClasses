@@ -22,287 +22,280 @@
 21 Gesegnet
 22 Kein Fallschaden; du federst beim Landen auf jedem Block zurück (Ducken verhindert das).
 23 Elastischer Körper
-24 Gebündelter Kegel deines Elements (Rassentaste 1). Kostet Mana und leidet unter der Magie-Mauer.
-25 Atem
-26 Dein Atem wendet Korrosion an: weniger Rüstung und Zähigkeit.
-27 Säureatem
-28 Dein Atem setzt das Ziel in Brand.
-29 Feueratem
-30 Dein Atem verlangsamt.
-31 Eisatem
-32 Der Blitz deines Atems springt auf Feinde in der Nähe über.
-33 Sturmatem
-34 Dein Atem vergiftet (Verlangsamung gegen Untote).
-35 Giftatem
-36 Dein Atem stößt zurück und löscht Feuer.
-37 Wasseratem
-38 Beschleunigung, Rammen, aufgeladener Sprung und verbündete Passagiere.
-39 Pferdekörper
-40 Deine Luft hält länger.
-41 Kiemen
-42 Wilde Kreaturen deines Elements (Ice-and-Fire-Drachen, Seeschlangen, Gorgonen oder Hydras) greifen dich nicht an, solange sie nicht provoziert werden.
-43 Drachenblut
-44 Weniger Schaden durch dein Element.
-45 Schuppen
-46 Du überlebst höhere Stürze ohne Schaden.
-47 Langer Schritt
-48 Beim Fallen aus großer Höhe gleitest du ohne Schaden.
-49 Flügel
-50 Du verdoppelst deine Größe und erhältst eine zweite Lebensleiste.
-51 Wachsen
-52 Du kannst nicht schwimmen: Du sinkst und gehst über den Grund.
-53 Steingewicht
-54 In der Luft rutschst du langsam an Wänden herab.
-55 Honigwand
-56 Dein Rammen verursacht mehr Schaden.
-57 Horn
-58 Verbündete in der Nähe regenerieren Mana schneller (betrifft dich nicht).
-59 Manaaura
-60 Wenn ein Feind einen tödlichen Treffer landet, teilst du dich in zwei Kopien, statt zu sterben.
-61 Mitose
-62 Du kannst keine Tiere oder Boote reiten.
-63 Kein Reittier
-64 Immun gegen den Effekt Gift.
-65 Giftiges Blut
-66 Deine Nahkampftreffer wenden Verlangsamung an (weniger bei Bossen).
-67 Zäher Schlag
-68 Du erleidest mehr Rückstoß durch Treffer.
-69 Weicher Körper
-70 Aufgeladener Sprung im Ducken, der dich dorthin schleudert, wohin du schaust.
-71 Federsprung
-72 Griff
-73 Du teilst dich in kleine Schleime, die dir folgen; sterben alle, stirbst du.
-74 Schwarm
-75 Du zertrampelst Feldfrüchte, wenn du auf sie trittst (nicht beim Ducken).
-76 Stampfen
-77 Nahkampfschaden abhängig von deiner Geschwindigkeit; Rammen bremst dich weniger.
-78 Kriegsgalopp
-79 In deinem Gürtel ist kein Platz für weitere Blöcke
-80 Nicht genug Mana für deinen Atem
-81 Zweite Lebensleiste
-82 Zeit bis zur Höchstgeschwindigkeit
-83 Luftkontrolle
-84 Luft ×
-85 Abprall ×
-86 Min. Fall zum Abprallen (Blöcke)
-87 Atemstoß
-88 Sprungschaden
-89 Blitzsprünge
-90 Max. Kanalisierung
-91 Max. Ladung
+24 Atem
+25 Dein Atem wendet Korrosion an: weniger Rüstung und Zähigkeit.
+26 Säureatem
+27 Dein Atem setzt das Ziel in Brand.
+28 Feueratem
+29 Dein Atem verlangsamt.
+30 Eisatem
+31 Der Blitz deines Atems springt auf Feinde in der Nähe über.
+32 Sturmatem
+33 Dein Atem vergiftet (Verlangsamung gegen Untote).
+34 Giftatem
+35 Dein Atem stößt zurück und löscht Feuer.
+36 Wasseratem
+37 Beschleunigung, Rammen, aufgeladener Sprung und verbündete Passagiere.
+38 Pferdekörper
+39 Deine Luft hält länger.
+40 Kiemen
+41 Wilde Kreaturen deines Elements (Ice-and-Fire-Drachen, Seeschlangen, Gorgonen oder Hydras) greifen dich nicht an, solange sie nicht provoziert werden.
+42 Drachenblut
+43 Weniger Schaden durch dein Element.
+44 Schuppen
+45 Du überlebst höhere Stürze ohne Schaden.
+46 Langer Schritt
+47 Beim Fallen aus großer Höhe gleitest du ohne Schaden.
+48 Flügel
+49 Du verdoppelst deine Größe und erhältst eine zweite Lebensleiste.
+50 Wachsen
+51 Du kannst nicht schwimmen: Du sinkst und gehst über den Grund.
+52 Steingewicht
+53 In der Luft rutschst du langsam an Wänden herab.
+54 Honigwand
+55 Dein Rammen verursacht mehr Schaden.
+56 Horn
+57 Verbündete in der Nähe regenerieren Mana schneller (betrifft dich nicht).
+58 Manaaura
+59 Wenn ein Feind einen tödlichen Treffer landet, teilst du dich in zwei Kopien, statt zu sterben.
+60 Mitose
+61 Du kannst keine Tiere oder Boote reiten.
+62 Kein Reittier
+63 Immun gegen den Effekt Gift.
+64 Giftiges Blut
+65 Deine Nahkampftreffer wenden Verlangsamung an (weniger bei Bossen).
+66 Zäher Schlag
+67 Du erleidest mehr Rückstoß durch Treffer.
+68 Weicher Körper
+69 Aufgeladener Sprung im Ducken, der dich dorthin schleudert, wohin du schaust.
+70 Federsprung
+71 Griff
+72 Du teilst dich in kleine Schleime, die dir folgen; sterben alle, stirbst du.
+73 Schwarm
+74 Du zertrampelst Feldfrüchte, wenn du auf sie trittst (nicht beim Ducken).
+75 Stampfen
+76 Nahkampfschaden abhängig von deiner Geschwindigkeit; Rammen bremst dich weniger.
+77 Kriegsgalopp
+78 In deinem Gürtel ist kein Platz für weitere Blöcke
+79 Nicht genug Mana für deinen Atem
+80 Zweite Lebensleiste
+81 Zeit bis zur Höchstgeschwindigkeit
+82 Luftkontrolle
+83 Luft ×
+84 Abprall ×
+85 Min. Fall zum Abprallen (Blöcke)
+86 Atemstoß
+87 Sprungschaden
+88 Blitzsprünge
+89 Max. Kanalisierung
+90 Max. Ladung
+91 Korrosion
 92 Korrosion
-93 Korrosion
-94 Element
-95 Sicherer Fall (Blöcke)
-96 Flügelschlag: Abklingzeit
-97 Griff
-98 Erhaltene Heilung
-99 Sprungladung
-100 Erlittener Rückstoß
-101 Max. Entfernung (Blöcke)
-102 Mana pro Sekunde
-103 Manaregeneration der Verbündeten
-104 Max. Schleime
-105 Rassische Höchstgeschwindigkeit
-106 Gesundheit nach Verschmelzung
-107 Verschmelzungszeit
-108 Min. Ladung
-109 Gleiten ab (Blöcke)
-110 Tempo pro Passagier
-111 Passagiere
-112 Kraft (Sog)
-113 Rammschaden
-114 Max. Rammen
-115 Ramm-Stoß (Blöcke)
-116 Beim Rammen verlorenes Tempo
-117 Rammen ab
-118 Gelöst durch einen Treffer von (HP)
-119 Beben-Radius (Blöcke)
-120 Rutschen (Blöcke/Tick)
-121 Schleimtempo
-122 Schleime pro Herz
-123 Gürtelplätze
-124 Technisches Tempolimit ×
-125 Tempo
-126 Kontaktschaden
-127 Gift
-128 Wand- und Bodenabprall ×
-129 Pferdekörper: beschleunigt beim Laufen in gerader Linie allmählich und rammt oberhalb von 40 % seiner Höchstgeschwindigkeit alles, was er trifft (und verliert dabei Tempo). Aufgeladener Sprung wie bei einem Pferd (Sprung gedrückt halten), und ein Verbündeter kann auf seinem Rücken reiten. Passt nicht durch 1-Block-Lücken und kann keine Tiere oder Boote reiten.
-130 Zentaur
-131 Doppelte Größe und doppelte Gesundheit (ohne Obergrenze). Baut Blöcke in einem 2×2×2-Würfel ab (einzeln beim Ducken), und Reichweite, Schritt, Sprung und sicherer Fall wachsen mit der Größe. Im Gegenzug: mehr Hunger, kann nicht schwimmen (sinkt), Mobs entdecken ihn aus größerer Entfernung, zertrampelt Feldfrüchte und kann keine Tiere oder Boote reiten.
-132 Koloss
-133 Nachfahre von Drachen: widersteht dem Schaden seines Elements und haucht einen Atem dieses Elements (Rassentaste 1), der Mana kostet und unter der Magie-Mauer deiner Klasse leidet. Wilde Drachen seines Elements (Ice and Fire) greifen ihn nicht an, solange sie nicht provoziert werden. Verbraucht mehr Hunger.
-134 Drakonide
-135 Erleidet keinen Fallschaden, federt beim Landen auf jedem Block zurück (Ducken verhindert das) und springt doppelt so hoch. Im Gegenzug weniger Gesundheit und wird weiter zurückgestoßen.
-136 Schleim
-137 Geflügelter Ritt
-138 Besiege 20 Feinde mit deinem Rammen und mache 20 langsame Stürze aus mindestens 8 Blöcken.
-139 Mit dem Rammen besiegte Feinde
-140 Gleitflüge aus 8 Blöcken
-141 Gefieder
-142 Opfere 64 Federn, 16 Phantommembranen und 8 Feuerwerksraketen.
-143 Federn, Membranen und Raketen
-144 Dach der Welt
-145 Besiege bei einem Altar auf Höhe 150 oder höher einen Ritual-Boss und gleite dabei im Kampf mindestens 3-mal.
-146 Boss in der Höhe mit 3 Gleitflügen besiegt
-147 Silberhorn
-148 Besiege 30 Feinde mit deinem Rammen.
-149 Mit dem Rammen besiegte Feinde
-150 Mondopfer
-151 Opfere 4 goldene Äpfel, 8 Amethystscherben, 16 Goldbarren und 8 Blumen von mindestens 4 Arten.
-152 Goldene Äpfel, Amethyst, Gold und Blumen
-153 Strahlende Aura
-154 Besiege einen Ritual-Boss mit mindestens 2 Verbündeten in deiner Aura und verursache mindestens 40 % des Schadens mit deinem Rammen.
-155 Boss mit Verbündeten in der Aura besiegt
-156 Kriegssturm
-157 Besiege 30 Feinde mit Nahkampfangriffen bei mindestens 40 % deiner Höchstgeschwindigkeit.
-158 Im Galopp besiegte Feinde
-159 Rüstzeug
-160 Opfere ein komplettes Eisenrüstungsset, 1 Eisenwaffe, 8 Leder und 16 Eisenbarren.
-161 Eisenrüstung und -waffe, Leder und Eisen
-162 Ungebrochener Galopp
-163 Besiege einen Ritual-Boss mit mindestens 10 aufeinanderfolgenden Nahkampftreffern, ohne unter 40 % deines Tempos zu fallen.
-164 Boss mit 10 Treffern im Galopp besiegt
-165 Schwere Last
-166 Besiege 30 Feinde mit mindestens 3 belegten Gürtelplätzen.
-167 Mit beladenem Gürtel besiegte Feinde
-168 Ledergürtel
-169 Opfere 4 Truhen, 2 Öfen, 1 Werkbank, 16 Leder und 16 Eisenbarren.
-170 Truhen, Öfen, Werkbank, Leder und Eisen
-171 Karawane
-172 Besiege einen Ritual-Boss mit einem Verbündeten auf dir, der mindestens 25 % des Schadens verursacht.
-173 Boss mit einem Passagier besiegt
-174 Schwere Schritte
-175 Besiege 20 Feinde und baue 200 Blöcke mit dem Flächenabbau ab (stehend).
-176 Besiegte Feinde
-177 In einer Fläche abgebaute Blöcke
-178 Stein auf Stein
-179 Opfere 4 Eisenblöcke, 8 Obsidian, 64 Bruchstein und 1 Amboss.
-180 Eisen, Obsidian, Bruchstein und Amboss
-181 Brüllen des Titanen
-182 Besiege einen Ritual-Boss bei aktiver Titanform und verursache in dieser Form mindestens 50 % des Schadens.
-183 Boss in Titanform besiegt
-184 Korrosion
-185 Besiege 30 gepanzerte Feinde, die von deinem Atem korrodiert wurden.
-186 Besiegte korrodierte gepanzerte Feinde
-187 Ätzende Alchemie
-188 Opfere 4 Tränke des Schadens, 16 Spinnenaugen und 16 Schleimbälle.
-189 Schadenstränke, Spinnenaugen und Schleim
-190 Eisen schmelzen
-191 Besiege einen Ritual-Boss und wende mindestens 5-mal Korrosion auf ihn an.
-192 Boss mit 5 Korrosionen besiegt
-193 Brennender Atem
-194 Besiege 30 Feinde mit deinem Atem.
-195 Mit dem Atem besiegte Feinde
-196 Glut
-197 Opfere 8 Lohenruten, 16 Holzkohle und 4 Lavaeimer.
-198 Lohe, Holzkohle und Lava
-199 Scheiterhaufen des Drachen
-200 Besiege bei einem Altar im Nether einen Ritual-Boss und verursache mindestens 50 % des Schadens mit deinem Atem.
-201 Boss mit dem Atem besiegt (Nether)
-202 Frostatem
-203 Besiege 30 Feinde mit deinem Atem.
-204 Mit dem Atem besiegte Feinde
-205 Frost
-206 Opfere 64 Schneeblöcke, 16 Packeis und 4 Blaueis.
-207 Schnee und Eis
-208 Ewiger Winter
-209 Besiege bei einem Altar in einem verschneiten oder gefrorenen Biom einen Ritual-Boss und verursache mindestens 50 % des Schadens mit deinem Atem.
-210 Boss mit dem Atem besiegt (Schnee)
-211 Sturmatem
-212 Besiege 30 Feinde mit deinem Atem (Blitzsprünge zählen).
-213 Mit dem Atem besiegte Feinde
-214 Blitzableiter
-215 Opfere 4 Blitzableiter, 32 Kupferbarren und 16 Redstone.
-216 Blitzableiter, Kupfer und Redstone
-217 Rituelles Gewitter
-218 Beschwöre bei einem Gewitter mit dem Altar unter freiem Himmel einen Ritual-Boss und besiege ihn, wobei du mindestens 50 % des Schadens mit deinem Atem verursachst.
-219 Boss mit dem Atem besiegt (Gewitter)
-220 Giftatem
-221 Besiege 30 Feinde, die von deinem Atem vergiftet wurden (Untote zählen nicht).
-222 Besiegte vergiftete Feinde
-223 Gegengift
-224 Opfere 16 Spinnenaugen, 4 Tränke der Vergiftung, 8 giftige Kartoffeln und 4 Kugelfische.
-225 Spinnenaugen, Gift, Kartoffeln und Kugelfische
-226 Tödliches Gift
-227 Besiege einen Ritual-Boss und vergifte ihn mindestens 5-mal mit deinem Atem.
-228 Boss mit 5 Vergiftungen besiegt
-229 Atem des Meeres
-230 Besiege 30 Feinde mit deinem Atem, 10 davon, während du untergetaucht bist.
-231 Mit dem Atem besiegte Feinde
-232 Untergetaucht mit dem Atem besiegt
-233 Gezeitenopfer
-234 Opfere 16 Fische von mindestens 3 Arten, 32 Seetang und 8 Tränke der Wasseratmung.
-235 Fische, Seetang und Tränke
-236 Hof des Ozeans
-237 Besiege bei einem Altar unter Wasser (mindestens 3 Blöcke tief) einen Ritual-Boss und verursache mindestens 50 % des Schadens mit deinem Atem.
-238 Boss mit dem Atem besiegt (unter Wasser)
-239 du hast die Aktionen des Rituals im Kampf nicht abgeschlossen
-240 es blieben zu wenige Schleime übrig
-241 zu wenig Schaden mit deinem Rassenmerkmal
-242 unter mindestens 3 Blöcken Wasser
-243 auf Höhe 150 oder höher
-244 in einem verschneiten oder gefrorenen Biom
-245 unter freiem Himmel bei einem Gewitter
-246 Zwei in Einem
-247 Teile dich (durch einen Feindtreffer) und verschmelze 2-mal wieder mit deiner Kopie.
-248 Teilungen mit Verschmelzung
-249 Gelee-Form
-250 Opfere je 2 identische Gegenstände von 6 verschiedenen Arten in Eisenqualität oder besser.
-251 6 Paare von Gegenständen in Eisenqualität oder besser
-252 Zwillinge
-253 Besiege einen Ritual-Boss, nachdem du dich im Kampf geteilt hast, und verschmelze am Ende mit deiner lebenden Kopie.
-254 Boss nach Teilen und Verschmelzen besiegt
-255 Abgeschossen
-256 Führe 40 Katapultsprünge mit mindestens 2 s Ladung aus und besiege 15 Feinde mit dem Aufprall eines Katapultsprungs.
-257 Aufgeladene Katapultsprünge
-258 Mit dem Aufprall besiegte Feinde
-259 Federn
-260 Opfere 8 Kolben, 4 Klebrige Kolben, 16 Schleimbälle und 4 Schleimblöcke.
-261 Kolben und Schleim
-262 Riesensprung
-263 Besiege einen Ritual-Boss und triff ihn im Kampf mit mindestens 3 Katapultaufprällen.
-264 Boss mit 3 Aufprällen besiegt
-265 Erste Teilung
-266 Besiege 30 Feinde durch den Kontakt deiner kleinen Schleime.
-267 Von deinen Schleimen besiegte Feinde
-268 Geleebrut
-269 Opfere 32 Schleimbälle, 4 Schleimblöcke und 3 Tränke der Heilung.
-270 Schleim und Heiltränke
-271 Geleeflut
-272 Besiege einen Ritual-Boss im geteilten Zustand, mit am Ende mindestens 6 lebenden Schleimen und mindestens 50 % des Schadens durch Kontakt.
-273 Boss durch den Schwarm besiegt
-274 Klebrig
-275 Harz und Honig
-276 Opfere 8 Honigblöcke, 16 Honigflaschen, 16 Schleimbälle und 8 Spinnweben.
-277 Honig, Schleim und Spinnweben
-278 Zecke
-279 Beim Fallen aus großer Höhe gleitest du langsam und ohne Schaden; mit Rängen aus geringerer Höhe, mit Luftkontrolle und Flügelschlag.
-280 Pegasus
-281 Verbündete in der Nähe regenerieren Mana schneller, du erhältst mehr Heilung durch Tränke und Zauber, und dein Horn rammt härter.
-282 Einhorn
-283 Ab 40 % deiner Höchstgeschwindigkeit greifst du an, ohne langsamer zu werden (Epic Fight), und verursachst im Nahkampf umso mehr Schaden, je schneller du bist. Rammen bremst dich weniger.
-284 Krieger
-285 Du trägst einen Gürtel aus Truhen, Öfen und Werkbänken, den du im Gehen benutzen kannst (Rassentaste 1; Verbündete öffnen ihn, indem sie sich ducken und dich rechtsklicken), und deine Verbündeten können auf dir reiten. Etwas langsamer, mit Passagieren noch mehr.
-286 Träger
-287 Wachsen (Rassentaste 1): Du verdoppelst deine Größe erneut mit einer zweiten Lebensleiste, baust in 3×3×3 ab und der Boden bebt bei jedem Schritt.
-288 Titan
-289 Du widerstehst Säure, Nahrung bekommt dir immer, und dein Atem korrodiert die Rüstung des Ziels. Wilde Hydras greifen dich nicht an, solange sie nicht provoziert werden.
-290 Säure
-291 Du widerstehst Feuer, und dein Atem setzt Feinde in Brand. Wilde Feuerdrachen greifen dich nicht an, solange sie nicht provoziert werden.
-292 Feuer
-293 Du widerstehst Eis und Frost, und dein Atem verlangsamt. Wilde Eisdrachen greifen dich nicht an, solange sie nicht provoziert werden.
-294 Eis
-295 Du widerstehst Blitzen, und der Blitz deines Atems springt auf Feinde in der Nähe über. Wilde Blitzdrachen greifen dich nicht an, solange sie nicht provoziert werden.
-296 Blitz
-297 Du widerstehst Giftschaden (ab Rang 2 immun gegen Gift), und dein Atem vergiftet. Wilde Gorgonen greifen dich nicht an, solange sie nicht provoziert werden.
-298 Giftig
-299 Du widerstehst Wasser und Ertrinken, deine Luft hält dreimal so lang (ab Rang 2 atmest du unter Wasser), und dein Atem stößt zurück und löscht Feuer. Wilde Seeschlangen greifen dich nicht an, solange sie nicht provoziert werden.
-300 Wasser
-301 Noch weniger Gesundheit, aber wenn ein Feind einen tödlichen Treffer landet, teilst du dich in zwei Kopien halber Größe. Dücke dich neben deiner Kopie, um zu verschmelzen.
-302 Mitotisch
-303 Dücke dich, um einen Sprung aufzuladen; beim Springen wirst du dorthin geschleudert, wohin du schaust (wie Sog), ohne Aufprallschaden und mit Abprallen von Boden und Wänden.
-304 Feder
-305 Rassentaste 1: Du teilst dich in einen kleinen Schleim pro Herz (max. 25), die nur Kontaktschaden verursachen. Jeder Treffer tötet einen Schleim, und überschüssiger Schaden wird nicht übertragen. Heilung im geteilten Zustand erzeugt neue Schleime. Erneut drücken zum Verschmelzen.
-306 Schwarm
-307 Zäh
+93 Element
+94 Sicherer Fall (Blöcke)
+95 Flügelschlag: Abklingzeit
+96 Griff
+97 Erhaltene Heilung
+98 Sprungladung
+99 Erlittener Rückstoß
+100 Max. Entfernung (Blöcke)
+101 Mana pro Sekunde
+102 Manaregeneration der Verbündeten
+103 Max. Schleime
+104 Rassische Höchstgeschwindigkeit
+105 Gesundheit nach Verschmelzung
+106 Verschmelzungszeit
+107 Min. Ladung
+108 Gleiten ab (Blöcke)
+109 Tempo pro Passagier
+110 Passagiere
+111 Kraft (Sog)
+112 Rammschaden
+113 Max. Rammen
+114 Ramm-Stoß (Blöcke)
+115 Beim Rammen verlorenes Tempo
+116 Rammen ab
+117 Gelöst durch einen Treffer von (HP)
+118 Beben-Radius (Blöcke)
+119 Rutschen (Blöcke/Tick)
+120 Schleimtempo
+121 Schleime pro Herz
+122 Gürtelplätze
+123 Technisches Tempolimit ×
+124 Tempo
+125 Kontaktschaden
+126 Gift
+127 Wand- und Bodenabprall ×
+128 Pferdekörper: beschleunigt beim Laufen in gerader Linie allmählich und rammt oberhalb von 40 % seiner Höchstgeschwindigkeit alles, was er trifft (und verliert dabei Tempo). Aufgeladener Sprung wie bei einem Pferd (Sprung gedrückt halten), und ein Verbündeter kann auf seinem Rücken reiten. Passt nicht durch 1-Block-Lücken und kann keine Tiere oder Boote reiten.
+129 Zentaur
+130 Doppelte Größe und doppelte Gesundheit (ohne Obergrenze). Baut Blöcke in einem 2×2×2-Würfel ab (einzeln beim Ducken), und Reichweite, Schritt, Sprung und sicherer Fall wachsen mit der Größe. Im Gegenzug: mehr Hunger, kann nicht schwimmen (sinkt), Mobs entdecken ihn aus größerer Entfernung, zertrampelt Feldfrüchte und kann keine Tiere oder Boote reiten.
+131 Koloss
+132 Drakonide
+133 Erleidet keinen Fallschaden, federt beim Landen auf jedem Block zurück (Ducken verhindert das) und springt doppelt so hoch. Im Gegenzug weniger Gesundheit und wird weiter zurückgestoßen.
+134 Schleim
+135 Geflügelter Ritt
+136 Besiege 20 Feinde mit deinem Rammen und mache 20 langsame Stürze aus mindestens 8 Blöcken.
+137 Mit dem Rammen besiegte Feinde
+138 Gleitflüge aus 8 Blöcken
+139 Gefieder
+140 Opfere 64 Federn, 16 Phantommembranen und 8 Feuerwerksraketen.
+141 Federn, Membranen und Raketen
+142 Dach der Welt
+143 Besiege bei einem Altar auf Höhe 150 oder höher einen Ritual-Boss und gleite dabei im Kampf mindestens 3-mal.
+144 Boss in der Höhe mit 3 Gleitflügen besiegt
+145 Silberhorn
+146 Besiege 30 Feinde mit deinem Rammen.
+147 Mit dem Rammen besiegte Feinde
+148 Mondopfer
+149 Opfere 4 goldene Äpfel, 8 Amethystscherben, 16 Goldbarren und 8 Blumen von mindestens 4 Arten.
+150 Goldene Äpfel, Amethyst, Gold und Blumen
+151 Strahlende Aura
+152 Boss mit Verbündeten in der Aura besiegt
+153 Kriegssturm
+154 Im Galopp besiegte Feinde
+155 Rüstzeug
+156 Opfere ein komplettes Eisenrüstungsset, 1 Eisenwaffe, 8 Leder und 16 Eisenbarren.
+157 Eisenrüstung und -waffe, Leder und Eisen
+158 Ungebrochener Galopp
+159 Boss mit 10 Treffern im Galopp besiegt
+160 Schwere Last
+161 Besiege 30 Feinde mit mindestens 3 belegten Gürtelplätzen.
+162 Mit beladenem Gürtel besiegte Feinde
+163 Ledergürtel
+164 Opfere 4 Truhen, 2 Öfen, 1 Werkbank, 16 Leder und 16 Eisenbarren.
+165 Truhen, Öfen, Werkbank, Leder und Eisen
+166 Karawane
+167 Schwere Schritte
+168 Besiege 20 Feinde und baue 200 Blöcke mit dem Flächenabbau ab (stehend).
+169 Besiegte Feinde
+170 In einer Fläche abgebaute Blöcke
+171 Stein auf Stein
+172 Opfere 4 Eisenblöcke, 8 Obsidian, 64 Bruchstein und 1 Amboss.
+173 Eisen, Obsidian, Bruchstein und Amboss
+174 Brüllen des Titanen
+175 Besiege einen Ritual-Boss bei aktiver Titanform und verursache in dieser Form mindestens 50 % des Schadens.
+176 Boss in Titanform besiegt
+177 Korrosion
+178 Besiege 30 gepanzerte Feinde, die von deinem Atem korrodiert wurden.
+179 Besiegte korrodierte gepanzerte Feinde
+180 Ätzende Alchemie
+181 Opfere 4 Tränke des Schadens, 16 Spinnenaugen und 16 Schleimbälle.
+182 Schadenstränke, Spinnenaugen und Schleim
+183 Eisen schmelzen
+184 Besiege einen Ritual-Boss und wende mindestens 5-mal Korrosion auf ihn an.
+185 Boss mit 5 Korrosionen besiegt
+186 Brennender Atem
+187 Besiege 30 Feinde mit deinem Atem.
+188 Mit dem Atem besiegte Feinde
+189 Glut
+190 Opfere 8 Lohenruten, 16 Holzkohle und 4 Lavaeimer.
+191 Lohe, Holzkohle und Lava
+192 Scheiterhaufen des Drachen
+193 Besiege bei einem Altar im Nether einen Ritual-Boss und verursache mindestens 50 % des Schadens mit deinem Atem.
+194 Boss mit dem Atem besiegt (Nether)
+195 Frostatem
+196 Besiege 30 Feinde mit deinem Atem.
+197 Mit dem Atem besiegte Feinde
+198 Frost
+199 Opfere 64 Schneeblöcke, 16 Packeis und 4 Blaueis.
+200 Schnee und Eis
+201 Ewiger Winter
+202 Besiege bei einem Altar in einem verschneiten oder gefrorenen Biom einen Ritual-Boss und verursache mindestens 50 % des Schadens mit deinem Atem.
+203 Boss mit dem Atem besiegt (Schnee)
+204 Sturmatem
+205 Besiege 30 Feinde mit deinem Atem (Blitzsprünge zählen).
+206 Mit dem Atem besiegte Feinde
+207 Blitzableiter
+208 Opfere 4 Blitzableiter, 32 Kupferbarren und 16 Redstone.
+209 Blitzableiter, Kupfer und Redstone
+210 Rituelles Gewitter
+211 Beschwöre bei einem Gewitter mit dem Altar unter freiem Himmel einen Ritual-Boss und besiege ihn, wobei du mindestens 50 % des Schadens mit deinem Atem verursachst.
+212 Boss mit dem Atem besiegt (Gewitter)
+213 Giftatem
+214 Besiege 30 Feinde, die von deinem Atem vergiftet wurden (Untote zählen nicht).
+215 Besiegte vergiftete Feinde
+216 Gegengift
+217 Opfere 16 Spinnenaugen, 4 Tränke der Vergiftung, 8 giftige Kartoffeln und 4 Kugelfische.
+218 Spinnenaugen, Gift, Kartoffeln und Kugelfische
+219 Tödliches Gift
+220 Besiege einen Ritual-Boss und vergifte ihn mindestens 5-mal mit deinem Atem.
+221 Boss mit 5 Vergiftungen besiegt
+222 Atem des Meeres
+223 Besiege 30 Feinde mit deinem Atem, 10 davon, während du untergetaucht bist.
+224 Mit dem Atem besiegte Feinde
+225 Untergetaucht mit dem Atem besiegt
+226 Gezeitenopfer
+227 Opfere 16 Fische von mindestens 3 Arten, 32 Seetang und 8 Tränke der Wasseratmung.
+228 Fische, Seetang und Tränke
+229 Hof des Ozeans
+230 Besiege bei einem Altar unter Wasser (mindestens 3 Blöcke tief) einen Ritual-Boss und verursache mindestens 50 % des Schadens mit deinem Atem.
+231 Boss mit dem Atem besiegt (unter Wasser)
+232 du hast die Aktionen des Rituals im Kampf nicht abgeschlossen
+233 es blieben zu wenige Schleime übrig
+234 zu wenig Schaden mit deinem Rassenmerkmal
+235 unter mindestens 3 Blöcken Wasser
+236 auf Höhe 150 oder höher
+237 in einem verschneiten oder gefrorenen Biom
+238 unter freiem Himmel bei einem Gewitter
+239 Zwei in Einem
+240 Teile dich (durch einen Feindtreffer) und verschmelze 2-mal wieder mit deiner Kopie.
+241 Teilungen mit Verschmelzung
+242 Gelee-Form
+243 Opfere je 2 identische Gegenstände von 6 verschiedenen Arten in Eisenqualität oder besser.
+244 6 Paare von Gegenständen in Eisenqualität oder besser
+245 Zwillinge
+246 Besiege einen Ritual-Boss, nachdem du dich im Kampf geteilt hast, und verschmelze am Ende mit deiner lebenden Kopie.
+247 Boss nach Teilen und Verschmelzen besiegt
+248 Abgeschossen
+249 Führe 40 Katapultsprünge mit mindestens 2 s Ladung aus und besiege 15 Feinde mit dem Aufprall eines Katapultsprungs.
+250 Aufgeladene Katapultsprünge
+251 Mit dem Aufprall besiegte Feinde
+252 Federn
+253 Opfere 8 Kolben, 4 Klebrige Kolben, 16 Schleimbälle und 4 Schleimblöcke.
+254 Kolben und Schleim
+255 Riesensprung
+256 Besiege einen Ritual-Boss und triff ihn im Kampf mit mindestens 3 Katapultaufprällen.
+257 Boss mit 3 Aufprällen besiegt
+258 Erste Teilung
+259 Besiege 30 Feinde durch den Kontakt deiner kleinen Schleime.
+260 Von deinen Schleimen besiegte Feinde
+261 Geleebrut
+262 Opfere 32 Schleimbälle, 4 Schleimblöcke und 3 Tränke der Heilung.
+263 Schleim und Heiltränke
+264 Geleeflut
+265 Besiege einen Ritual-Boss im geteilten Zustand, mit am Ende mindestens 6 lebenden Schleimen und mindestens 50 % des Schadens durch Kontakt.
+266 Boss durch den Schwarm besiegt
+267 Klebrig
+268 Harz und Honig
+269 Opfere 8 Honigblöcke, 16 Honigflaschen, 16 Schleimbälle und 8 Spinnweben.
+270 Honig, Schleim und Spinnweben
+271 Zecke
+272 Beim Fallen aus großer Höhe gleitest du langsam und ohne Schaden; mit Rängen aus geringerer Höhe, mit Luftkontrolle und Flügelschlag.
+273 Pegasus
+274 Verbündete in der Nähe regenerieren Mana schneller, du erhältst mehr Heilung durch Tränke und Zauber, und dein Horn rammt härter.
+275 Einhorn
+276 Ab 40 % deiner Höchstgeschwindigkeit greifst du an, ohne langsamer zu werden (Epic Fight), und verursachst im Nahkampf umso mehr Schaden, je schneller du bist. Rammen bremst dich weniger.
+277 Krieger
+278 Du trägst einen Gürtel aus Truhen, Öfen und Werkbänken, den du im Gehen benutzen kannst (Rassentaste 1; Verbündete öffnen ihn, indem sie sich ducken und dich rechtsklicken), und deine Verbündeten können auf dir reiten. Etwas langsamer, mit Passagieren noch mehr.
+279 Träger
+280 Wachsen (Rassentaste 1): Du verdoppelst deine Größe erneut mit einer zweiten Lebensleiste, baust in 3×3×3 ab und der Boden bebt bei jedem Schritt.
+281 Titan
+282 Du widerstehst Säure, Nahrung bekommt dir immer, und dein Atem korrodiert die Rüstung des Ziels. Wilde Hydras greifen dich nicht an, solange sie nicht provoziert werden.
+283 Säure
+284 Du widerstehst Feuer, und dein Atem setzt Feinde in Brand. Wilde Feuerdrachen greifen dich nicht an, solange sie nicht provoziert werden.
+285 Feuer
+286 Du widerstehst Eis und Frost, und dein Atem verlangsamt. Wilde Eisdrachen greifen dich nicht an, solange sie nicht provoziert werden.
+287 Eis
+288 Du widerstehst Blitzen, und der Blitz deines Atems springt auf Feinde in der Nähe über. Wilde Blitzdrachen greifen dich nicht an, solange sie nicht provoziert werden.
+289 Blitz
+290 Du widerstehst Giftschaden (ab Rang 2 immun gegen Gift), und dein Atem vergiftet. Wilde Gorgonen greifen dich nicht an, solange sie nicht provoziert werden.
+291 Giftig
+292 Du widerstehst Wasser und Ertrinken, deine Luft hält dreimal so lang (ab Rang 2 atmest du unter Wasser), und dein Atem stößt zurück und löscht Feuer. Wilde Seeschlangen greifen dich nicht an, solange sie nicht provoziert werden.
+293 Wasser
+294 Noch weniger Gesundheit, aber wenn ein Feind einen tödlichen Treffer landet, teilst du dich in zwei Kopien halber Größe. Dücke dich neben deiner Kopie, um zu verschmelzen.
+295 Mitotisch
+296 Dücke dich, um einen Sprung aufzuladen; beim Springen wirst du dorthin geschleudert, wohin du schaust (wie Sog), ohne Aufprallschaden und mit Abprallen von Boden und Wänden.
+297 Feder
+298 Rassentaste 1: Du teilst dich in einen kleinen Schleim pro Herz (max. 25), die nur Kontaktschaden verursachen. Jeder Treffer tötet einen Schleim, und überschüssiger Schaden wird nicht übertragen. Heilung im geteilten Zustand erzeugt neue Schleime. Erneut drücken zum Verschmelzen.
+299 Schwarm
+300 Zäh

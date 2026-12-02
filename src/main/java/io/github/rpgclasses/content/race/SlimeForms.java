@@ -308,14 +308,60 @@ public final class SlimeForms {
 
     // ------------------------------------------------------------------ Mitótico
 
-    /** ¿El golpe letal lo causa un enemigo? (mob hostil, jefe, jugador enemigo o quien le tenía como objetivo). */
+    /**
+     * ¿El golpe letal lo causa un enemigo? (mob hostil, jefe, jugador enemigo o quien le tenía como objetivo). Si el
+     * daño no tiene atacante (fuego, veneno, caída tras un empujón...), cuenta el último enemigo que le golpeó en los
+     * 5 s anteriores.
+     */
     private static boolean enemyBlow(ServerPlayer p, DamageSource source) {
         if (source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return false; // vacío, /kill
         Entity attacker = source.getEntity();
+        if (attacker == null && source.getDirectEntity() instanceof net.minecraft.world.entity.projectile.Projectile proj) attacker = proj.getOwner();
+        if (attacker == null && p.getLastHurtByMob() != null && p.tickCount - p.getLastHurtByMobTimestamp() <= 100) attacker = p.getLastHurtByMob();
+        return isEnemy(p, attacker);
+    }
+
+    private static boolean isEnemy(ServerPlayer p, Entity attacker) {
         if (!(attacker instanceof LivingEntity living) || attacker == p) return false;
         if (attacker instanceof Player) return Allies.isEnemy(p, living);
         return attacker instanceof Enemy || Races.isBoss(living) || Rites.isOwnBoss(p, attacker)
                 || attacker instanceof Mob mob && mob.getTarget() == p;
+    }
+
+    /**
+     * Intenta salvar al Mitótico de un golpe letal: si está dividido y su copia vive, pasa a ella; si no, se divide.
+     * Devuelve true si el golpe queda anulado.
+     */
+    private static boolean tryMitosis(ServerPlayer p, DamageSource source) {
+        ActiveMechanic m = Races.find(p, "race_mitosis");
+        if (m == null || SWARMS.containsKey(p.getUUID())) return false;
+        Mitosis st = SPLITS.get(p.getUUID());
+        if (st != null) {
+            if (st.copy == null || !st.copy.isAlive() || st.copy.level() != p.level()
+                    || source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return false; // la última copia: muere
+            MitosisCopy copy = st.copy;
+            p.serverLevel().sendParticles(ParticleTypes.ITEM_SLIME, p.getX(), p.getY() + 0.5, p.getZ(), 20, 0.3, 0.4, 0.3, 0.05);
+            p.connection.teleport(copy.getX(), copy.getY(), copy.getZ(), p.getYRot(), p.getXRot());
+            p.setHealth(Math.min(p.getMaxHealth(), copy.getHealth()));
+            p.fallDistance = 0;
+            st.copy = null;
+            st.regrowAt = p.level().getGameTime() + AbilityService.remainingTicks(p, MITOSIS_KEY);
+            copy.vanish();
+            p.displayClientMessage(Component.translatable("message.rites_and_paths.mitosis_copy_lost"), true);
+            DebugLog.event(p, "raza", "Mitosis: muere una copia; sigue con la otra");
+            return true;
+        }
+        if (!enemyBlow(p, source)) {
+            DebugLog.event(p, "raza", "Mitosis: no se divide (el golpe letal no es de un enemigo: {})", source.getMsgId());
+            return false;
+        }
+        int cd = AbilityService.remainingTicks(p, MITOSIS_KEY);
+        if (cd > 0) {
+            DebugLog.event(p, "raza", "Mitosis: no se divide (enfriamiento, {} s)", cd / 20);
+            return false;
+        }
+        divide(p, m);
+        return true;
     }
 
     private static void divide(ServerPlayer p, ActiveMechanic m) {
@@ -424,28 +470,20 @@ public final class SlimeForms {
     @SubscribeEvent(priority = EventPriority.LOWEST)
     public void onMitosisDamage(LivingDamageEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer p) || p instanceof FakePlayer || event.getAmount() < p.getHealth()) return;
-        ActiveMechanic m = Races.find(p, "race_mitosis");
-        if (m == null || SWARMS.containsKey(p.getUUID())) return;
-        Mitosis st = SPLITS.get(p.getUUID());
-        if (st != null) {
-            if (st.copy == null || !st.copy.isAlive() || st.copy.level() != p.level()
-                    || event.getSource().is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return; // la última copia: muere
-            event.setCanceled(true);
-            MitosisCopy copy = st.copy;
-            p.serverLevel().sendParticles(ParticleTypes.ITEM_SLIME, p.getX(), p.getY() + 0.5, p.getZ(), 20, 0.3, 0.4, 0.3, 0.05);
-            p.connection.teleport(copy.getX(), copy.getY(), copy.getZ(), p.getYRot(), p.getXRot());
-            p.setHealth(Math.min(p.getMaxHealth(), copy.getHealth()));
-            p.fallDistance = 0;
-            st.copy = null;
-            st.regrowAt = p.level().getGameTime() + AbilityService.remainingTicks(p, MITOSIS_KEY);
-            copy.vanish();
-            p.displayClientMessage(Component.translatable("message.rites_and_paths.mitosis_copy_lost"), true);
-            DebugLog.event(p, "raza", "Mitosis: muere una copia; sigue con la otra");
-            return;
-        }
-        if (!enemyBlow(p, event.getSource()) || AbilityService.remainingTicks(p, MITOSIS_KEY) > 0) return;
+        if (tryMitosis(p, event.getSource())) event.setCanceled(true);
+    }
+
+    /**
+     * Red de seguridad: si el jugador llega a morir sin pasar por {@link #onMitosisDamage} (daño que otro mod aplica
+     * fuera de LivingDamageEvent, o que se recalcula después), se intenta la división al morir.
+     */
+    @SubscribeEvent(priority = EventPriority.HIGH)
+    public void onMitosisDeath(LivingDeathEvent event) {
+        if (!(event.getEntity() instanceof ServerPlayer p) || p instanceof FakePlayer) return;
+        if (!tryMitosis(p, event.getSource())) return;
         event.setCanceled(true);
-        divide(p, m);
+        if (p.getHealth() <= 0) p.setHealth(Math.max(1, p.getMaxHealth()));
+        p.deathTime = 0;
     }
 
     /** Enjambre: la curación de pociones y conjuros crea slimes; la natural cura a los slimes dañados. */

@@ -1,0 +1,16 @@
+{
+  "race.rites_and_paths.infernal.desc": "Immune to fire and lava, but cold and water hurt more and entering water slowly burns them. With Iron's Spells they have racial fire spells always available, which ignore your class's Magic wall. Iron golems always attack them and villagers charge them more.",
+  "subrace.rites_and_paths.triton.shaper.desc": "Racial water spells always in the Iron's wheel: Hydroshot; Overflow (level 3) at Rank 1; Jetstream at Rank 2 and Tidal Grasp at Rank 3. They cost mana and ignore your class's Magic wall. Requires T.O Magic 'n Extras.",
+  "mechanic.rites_and_paths.race_breath.desc": "Channelled cone of your element (racial key 1). Costs mana and ignores the Magic wall.",
+  "race.rites_and_paths.draconid.desc": "Descendant of dragons: resists damage from its element and breathes a breath of that element (racial key 1), which costs mana and ignores your class's Magic wall. Wild dragons of its element (Ice and Fire) do not attack it unless provoked. Uses more hunger.",
+  "rite.rites_and_paths.colossus.porter.3.desc": "Defeat a rite boss with an ally riding on you, or your pets and summons, dealing at least 25% of the damage.",
+  "rite.rites_and_paths.colossus.porter.3.o0": "Boss defeated with help from a passenger or pet",
+  "rite.rites_and_paths.centaur.unicorn.3.desc": "Defeat a rite boss with at least 2 allies (players or pets) inside your aura, dealing at least 40% of the damage with your ram.",
+  "rite.rites_and_paths.centaur.warrior.1.desc": "Defeat 30 enemies with attacks (melee, arrows or spells) at no less than 40% of your top speed.",
+  "rite.rites_and_paths.centaur.warrior.3.desc": "Defeat a rite boss chaining at least 10 hits (melee, arrows or spells) without dropping below 40% of your speed.",
+  "ability.rites_and_paths.camouflage.desc": "Crouch and stay still for a few seconds to become invisible to mobs and players until you move, stand up or shoot. Unlocks at subclass level 7.",
+  "ability.rites_and_paths.sniper_mark.desc": "Look at an enemy through a spyglass for a few seconds in a row to mark it (one at a time). It glows for you and your next shot that hits it deals much more damage. Unlocks at subclass level 4.",
+  "ability.rites_and_paths.guardian_angel.desc": "While you pray for an ally, the first hit that would kill them is negated. Each ally has its own cooldown. Unlocks at subclass level 5.",
+  "ability.rites_and_paths.throw_mine.desc": "Mine key: you throw a mine that turns invisible to your enemies after a second and explodes when one steps on it. You can have three per charge; the oldest one disappears. Unlocks at subclass level 4.",
+  "ability.rites_and_paths.dig_trench.desc": "Trench key: you raise a half-circle of barbed wire in front of you. It slows like cobweb and hurts enemies that move inside it; you and your allies are only slowed a little. Only one can exist. Unlocks at subclass level 8."
+}

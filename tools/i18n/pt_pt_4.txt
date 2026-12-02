@@ -134,153 +134,152 @@
 133 Goblin
 134 Versátil: suaviza as desvantagens da sua classe. Depois de escolher uma classe, escolhe uma muralha, cuja penalidade é reduzida conforme o Rank; os traços base negativos da classe são reduzidos da mesma forma. Sem vantagens ambientais.
 135 Humano
-136 Imune a fogo e lava, mas frio e água magoam mais e entrar na água o queima devagar. Com Iron's Spells, tem feitiços de fogo raciais sempre disponíveis, que sofrem a muralha de Magia da sua classe como qualquer feitiço. Golens de ferro sempre os atacam e os aldeões cobram mais deles.
-137 Infernal
-138 Maior e mais resistente. Uma vez por vida sobrevive a um golpe letal com meio coração. Em troca, gasta mais fome e é mais fácil de acertar.
-139 Orc
-140 Respira debaixo d'água, nada mais rápido, minera debaixo d'água em velocidade normal e enxerga no escuro debaixo d'água. O fogo magoa mais e no Nether tem Fraqueza.
-141 Tritão
-142 Respira debaixo d'água, sua fome é fixa e regenera vida constantemente (interrompida por alguns segundos ao receber dano). A luz solar direta o magoa mesmo com capacete, e nem poções nem feitiços de cura o curam.
-143 Morto-vivo
-144 Sob a Rocha
-145 Derrote 30 inimigos no subsolo (sem céu acima).
-146 Inimigos derrotados no subsolo
-147 Tributo dos Veios
-148 Ofereça 64 minérios de pelo menos 3 tipos.
-149 64 minérios (3 tipos)
-150 Rito do Abismo
-151 Derrote um chefe de rito invocado com o altar no subsolo.
-152 Chefe derrotado (altar no subsolo)
-153 Demolição
-154 Derrote 20 inimigos com suas próprias explosões.
-155 Inimigos derrotados com explosões
-156 Barril de Pólvora
-157 Fabrique e ofereça 16 TNT (fabricados durante este rito).
-158 16 TNT fabricados por si
-159 Cataclismo
-160 Derrote um chefe de rito que sofra pelo menos 4 das suas explosões.
-161 Chefe derrotado após 4 explosões
-162 Fio Próprio
-163 Derrote 30 inimigos com uma arma que fabricou.
-164 Inimigos derrotados com sua arma
-165 Obra do Mestre
-166 Ofereça um conjunto de armadura de ferro e uma arma de ferro fabricados por si.
-167 Armadura e arma de ferro feitas por si
-168 Prova da Forja
-169 Derrote um chefe de rito vestindo as 4 peças de armadura de diamante (ou netherita) fabricadas por si.
-170 Chefe derrotado com sua armadura de diamante
-171 Fio Encantado
-172 Derrote 30 inimigos com uma arma que encantou na mesa.
-173 Inimigos derrotados com sua arma encantada
-174 Três Encantamentos
-175 Encante 3 itens na mesa e ofereça-os.
-176 3 itens encantados por si
-177 Livros Gémeos
-178 Ofereça 2 livros com o mesmo encantamento no nível máximo.
-179 2 livros gémeos
-180 Caça Noturna
-181 Derrote 30 inimigos com nível de luz 7 ou menos.
-182 Inimigos derrotados no escuro
-183 Oferenda de Fumaça
-184 Ofereça 8 fogueiras e 16 carvões.
-185 Fogueiras e carvão
-186 Véu da Sombra
-187 Derrote um chefe de rito à noite, usando a Nuvem de Fumaça pelo menos 3 vezes durante a luta.
-188 Chefe derrotado à noite com 3 Nuvens
-189 Patrulheiro da Floresta
-190 Derrote 30 inimigos em biomas de floresta.
-191 Inimigos derrotados na floresta
-192 Colheita Ritual
-193 Ofereça 16 de cada uma de 4 plantações diferentes (64 no total).
-194 4 plantações × 16
-195 Coração da Floresta
-196 Derrote um chefe de rito invocado com o altar em um bioma de floresta.
-197 Chefe derrotado (altar na floresta)
-198 poucos usos da habilidade
-199 poucos aliados por perto
-200 poucos golpes recebidos do chefe
-201 não estava com sua armadura de diamante
-202 quase não causou dano a ele
-203 poucas explosões
-204 desmontou do lobo ou ele morreu
-205 não era noite
-206 poucos projéteis recebidos
-207 pouco dano com feitiços raciais
-208 poucas Armadilhas
-209 pouca cura da Sede
-210 pouco dano com a disciplina da sua muralha
-211 Dedos Ágeis
-212 Roube com sucesso de 30 monstros.
-213 Roubos de monstros
-214 Espólios Variados
-215 Ofereça 64 itens de espólio de monstros de pelo menos 8 tipos.
-216 64 drops de monstros (8 tipos)
-217 Grande Roubo
-218 Ofereça 3 peças de equipamento de monstros (roubadas ou largadas por monstros que matou) e derrote um chefe de rito.
-219 3 peças de equipamento de monstros
-220 Chefe de rito derrotado
-221 Caçador de Armadilhas
-222 Derrote 20 inimigos presos pela sua Armadilha.
-223 Inimigos presos derrotados
-224 Engenhocas
-225 Ofereça 4 dispensadores, 4 pistões e 16 fios.
-226 Dispensadores, pistões e fios
-227 Presa Encurralada
-228 Derrote um chefe de rito imobilizado pela sua Armadilha pelo menos 3 vezes.
-229 Chefe derrotado após 3 Armadilhas
-230 Cavalgada
-231 Derrote 30 inimigos montado.
-232 Inimigos derrotados montado
-233 Matilha
-234 Ofereça 32 ossos e 16 carnes cozidas.
-235 Ossos e carne
-236 Cavaleiro Inseparável
-237 Derrote um chefe de rito montado no seu lobo durante toda a luta sem que ele morra.
-238 Chefe derrotado sem desmontar
-239 Curiosidade
-240 Derrote 6 inimigos de cada um de 5 tipos diferentes de monstro.
-241 Tipos de inimigo com 6 derrotas
-242 Biblioteca
-243 Cerque o altar com 15 estantes (como uma mesa de encantamento: a 2 blocos, na altura dela ou um acima) e ofereça 10 livros.
-244 Estantes ao redor do altar
-245 10 livros
-246 Os Três Saberes
-247 Ofereça um livro com um encantamento no nível máximo, uma poção de nível II e um mapa explorado quase por completo (90%).
-248 Livro, poção e mapa
-249 Os Três Estilos
-250 Derrote 10 inimigos com cada um de 3 estilos de combate diferentes (magia, arco, armas pesadas, armas leves ou desarmado).
-251 Estilos com 10 derrotas
-252 Oferenda das Guildas
-253 Ofereça no altar um item de cada categoria: arma pesada, arma leve, arco ou besta, escudo, peça de armadura e um pergaminho ou livro de feitiço.
-254 Oferenda das 6 guildas
-255 Prova das Duas Muralhas
-256 Invoque um chefe de rito no altar e derrote-o usando as disciplinas das suas duas muralhas escolhidas, com pelo menos 25% do dano em cada uma (Armadura: vista 3+ peças; Escudos: bloqueie 10 golpes).
-257 Chefe derrotado com suas duas muralhas
-258 Dominando o Alheio
-259 Derrote 40 inimigos com a disciplina da muralha que escolheu.
-260 Inimigos derrotados com sua muralha
-261 Obra-Prima
-262 Ofereça no altar um item de alta qualidade (diamante ou melhor, ou encantado se não tiver nível) da disciplina da sua muralha.
-263 Obra-prima da sua muralha
-264 Duelo de Maestria
-265 Invoque um chefe de rito e derrote-o causando pelo menos 90% do dano com a disciplina da sua muralha.
-266 Chefe derrotado com sua muralha (90%)
-267 Caça Infernal
-268 Derrote 30 monstros hostis do Nether (piglins e hoglins não contam).
-269 Monstros do Nether derrotados
-270 Acordo Infernal
-271 Troque 20 vezes com piglins e ofereça 16 quartzos do Nether.
-272 Trocas com piglins
-273 16 quartzos
-274 Rito do Nether
-275 Derrote um chefe de rito invocado com o altar no Nether.
-276 Chefe derrotado (altar no Nether)
-277 Fogo Cruzado
-278 Derrote 40 inimigos com seus feitiços raciais.
-279 Inimigos derrotados com feitiços raciais
-280 Combustível
-281 Ofereça 8 cargas de fogo, 4 blocos de magma e 8 varas de blaze.
-282 Cargas de fogo, magma e blaze
-283 Chama Ritual
-284 Derrote um chefe de rito causando pelo menos 50% do dano com feitiços raciais.
-285 Chefe derrotado com 50% de feitiços raciais
+136 Infernal
+137 Maior e mais resistente. Uma vez por vida sobrevive a um golpe letal com meio coração. Em troca, gasta mais fome e é mais fácil de acertar.
+138 Orc
+139 Respira debaixo d'água, nada mais rápido, minera debaixo d'água em velocidade normal e enxerga no escuro debaixo d'água. O fogo magoa mais e no Nether tem Fraqueza.
+140 Tritão
+141 Respira debaixo d'água, sua fome é fixa e regenera vida constantemente (interrompida por alguns segundos ao receber dano). A luz solar direta o magoa mesmo com capacete, e nem poções nem feitiços de cura o curam.
+142 Morto-vivo
+143 Sob a Rocha
+144 Derrote 30 inimigos no subsolo (sem céu acima).
+145 Inimigos derrotados no subsolo
+146 Tributo dos Veios
+147 Ofereça 64 minérios de pelo menos 3 tipos.
+148 64 minérios (3 tipos)
+149 Rito do Abismo
+150 Derrote um chefe de rito invocado com o altar no subsolo.
+151 Chefe derrotado (altar no subsolo)
+152 Demolição
+153 Derrote 20 inimigos com suas próprias explosões.
+154 Inimigos derrotados com explosões
+155 Barril de Pólvora
+156 Fabrique e ofereça 16 TNT (fabricados durante este rito).
+157 16 TNT fabricados por si
+158 Cataclismo
+159 Derrote um chefe de rito que sofra pelo menos 4 das suas explosões.
+160 Chefe derrotado após 4 explosões
+161 Fio Próprio
+162 Derrote 30 inimigos com uma arma que fabricou.
+163 Inimigos derrotados com sua arma
+164 Obra do Mestre
+165 Ofereça um conjunto de armadura de ferro e uma arma de ferro fabricados por si.
+166 Armadura e arma de ferro feitas por si
+167 Prova da Forja
+168 Derrote um chefe de rito vestindo as 4 peças de armadura de diamante (ou netherita) fabricadas por si.
+169 Chefe derrotado com sua armadura de diamante
+170 Fio Encantado
+171 Derrote 30 inimigos com uma arma que encantou na mesa.
+172 Inimigos derrotados com sua arma encantada
+173 Três Encantamentos
+174 Encante 3 itens na mesa e ofereça-os.
+175 3 itens encantados por si
+176 Livros Gémeos
+177 Ofereça 2 livros com o mesmo encantamento no nível máximo.
+178 2 livros gémeos
+179 Caça Noturna
+180 Derrote 30 inimigos com nível de luz 7 ou menos.
+181 Inimigos derrotados no escuro
+182 Oferenda de Fumaça
+183 Ofereça 8 fogueiras e 16 carvões.
+184 Fogueiras e carvão
+185 Véu da Sombra
+186 Derrote um chefe de rito à noite, usando a Nuvem de Fumaça pelo menos 3 vezes durante a luta.
+187 Chefe derrotado à noite com 3 Nuvens
+188 Patrulheiro da Floresta
+189 Derrote 30 inimigos em biomas de floresta.
+190 Inimigos derrotados na floresta
+191 Colheita Ritual
+192 Ofereça 16 de cada uma de 4 plantações diferentes (64 no total).
+193 4 plantações × 16
+194 Coração da Floresta
+195 Derrote um chefe de rito invocado com o altar em um bioma de floresta.
+196 Chefe derrotado (altar na floresta)
+197 poucos usos da habilidade
+198 poucos aliados por perto
+199 poucos golpes recebidos do chefe
+200 não estava com sua armadura de diamante
+201 quase não causou dano a ele
+202 poucas explosões
+203 desmontou do lobo ou ele morreu
+204 não era noite
+205 poucos projéteis recebidos
+206 pouco dano com feitiços raciais
+207 poucas Armadilhas
+208 pouca cura da Sede
+209 pouco dano com a disciplina da sua muralha
+210 Dedos Ágeis
+211 Roube com sucesso de 30 monstros.
+212 Roubos de monstros
+213 Espólios Variados
+214 Ofereça 64 itens de espólio de monstros de pelo menos 8 tipos.
+215 64 drops de monstros (8 tipos)
+216 Grande Roubo
+217 Ofereça 3 peças de equipamento de monstros (roubadas ou largadas por monstros que matou) e derrote um chefe de rito.
+218 3 peças de equipamento de monstros
+219 Chefe de rito derrotado
+220 Caçador de Armadilhas
+221 Derrote 20 inimigos presos pela sua Armadilha.
+222 Inimigos presos derrotados
+223 Engenhocas
+224 Ofereça 4 dispensadores, 4 pistões e 16 fios.
+225 Dispensadores, pistões e fios
+226 Presa Encurralada
+227 Derrote um chefe de rito imobilizado pela sua Armadilha pelo menos 3 vezes.
+228 Chefe derrotado após 3 Armadilhas
+229 Cavalgada
+230 Derrote 30 inimigos montado.
+231 Inimigos derrotados montado
+232 Matilha
+233 Ofereça 32 ossos e 16 carnes cozidas.
+234 Ossos e carne
+235 Cavaleiro Inseparável
+236 Derrote um chefe de rito montado no seu lobo durante toda a luta sem que ele morra.
+237 Chefe derrotado sem desmontar
+238 Curiosidade
+239 Derrote 6 inimigos de cada um de 5 tipos diferentes de monstro.
+240 Tipos de inimigo com 6 derrotas
+241 Biblioteca
+242 Cerque o altar com 15 estantes (como uma mesa de encantamento: a 2 blocos, na altura dela ou um acima) e ofereça 10 livros.
+243 Estantes ao redor do altar
+244 10 livros
+245 Os Três Saberes
+246 Ofereça um livro com um encantamento no nível máximo, uma poção de nível II e um mapa explorado quase por completo (90%).
+247 Livro, poção e mapa
+248 Os Três Estilos
+249 Derrote 10 inimigos com cada um de 3 estilos de combate diferentes (magia, arco, armas pesadas, armas leves ou desarmado).
+250 Estilos com 10 derrotas
+251 Oferenda das Guildas
+252 Ofereça no altar um item de cada categoria: arma pesada, arma leve, arco ou besta, escudo, peça de armadura e um pergaminho ou livro de feitiço.
+253 Oferenda das 6 guildas
+254 Prova das Duas Muralhas
+255 Invoque um chefe de rito no altar e derrote-o usando as disciplinas das suas duas muralhas escolhidas, com pelo menos 25% do dano em cada uma (Armadura: vista 3+ peças; Escudos: bloqueie 10 golpes).
+256 Chefe derrotado com suas duas muralhas
+257 Dominando o Alheio
+258 Derrote 40 inimigos com a disciplina da muralha que escolheu.
+259 Inimigos derrotados com sua muralha
+260 Obra-Prima
+261 Ofereça no altar um item de alta qualidade (diamante ou melhor, ou encantado se não tiver nível) da disciplina da sua muralha.
+262 Obra-prima da sua muralha
+263 Duelo de Maestria
+264 Invoque um chefe de rito e derrote-o causando pelo menos 90% do dano com a disciplina da sua muralha.
+265 Chefe derrotado com sua muralha (90%)
+266 Caça Infernal
+267 Derrote 30 monstros hostis do Nether (piglins e hoglins não contam).
+268 Monstros do Nether derrotados
+269 Acordo Infernal
+270 Troque 20 vezes com piglins e ofereça 16 quartzos do Nether.
+271 Trocas com piglins
+272 16 quartzos
+273 Rito do Nether
+274 Derrote um chefe de rito invocado com o altar no Nether.
+275 Chefe derrotado (altar no Nether)
+276 Fogo Cruzado
+277 Derrote 40 inimigos com seus feitiços raciais.
+278 Inimigos derrotados com feitiços raciais
+279 Combustível
+280 Ofereça 8 cargas de fogo, 4 blocos de magma e 8 varas de blaze.
+281 Cargas de fogo, magma e blaze
+282 Chama Ritual
+283 Derrote um chefe de rito causando pelo menos 50% do dano com feitiços raciais.
+284 Chefe derrotado com 50% de feitiços raciais

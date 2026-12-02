@@ -99,11 +99,12 @@ SUBS = {
         mech("artillerist_hot_barrel", rate_per_second=.02, cap={"to": .30}, cool_seconds=2),  # balance 29-11: +20 → +30 %
         mech("artillerist_iron_arm", speed={"to": .15}, knockback_resistance={"to": .75}),
     ], [ms(5, "bombardment", True), ms(10, "siege_mode", True)]),
-    # Artificiero: cargas compartidas (1/2/3 a los niveles 1/4/8) para torretas, minas y trinchera.
+    # Artificiero: cargas compartidas (1/2/3 a los niveles 1/4/8) para torretas, minas y trinchera. Torreta desde el nivel 1,
+    # mina desde el 4 y trinchera desde el 8 (revisión 01-12-2026).
     "artificer": ("minecraft:lightning_rod", [
         mech("artificer_gadgets", charges={"values": [1, 1, 1, 2, 2, 2, 2, 3, 3, 3]},
              mine_damage={"values": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]}),
-    ], [ms(1, "deploy_turret", True), ms(1, "throw_mine", True), ms(1, "dig_trench", True)]),
+    ], [ms(1, "deploy_turret", True), ms(4, "throw_mine", True), ms(8, "dig_trench", True)]),  # revisión 01-12: con las cargas
 }
 
 # Adenda, 3 (propuesta): trabuco y 24 cartuchos de papel (de Create: Gunsmithing; sin el mod no se dan) y cuero.
@@ -186,8 +187,8 @@ ABILITY_TEXT = {
     "bombardment": ("Bombardeo", "Marcas un punto lejano y, poco después, caen varios obuses a su alrededor (sin romper bloques ni dañar a tus aliados). Gasta un cohete pequeño o, si no tienes, algo de pólvora."),
     "siege_mode": ("Modo Asedio", "Te anclas al suelo unos segundos: no puedes moverte, pero disparas mucho más rápido, sin gastar munición, haces más daño en área, recibes menos daño y nada te empuja."),
     "deploy_turret": ("Torreta", "Tecla de torreta: el arma de fuego de tu mano se coloca como torreta y dispara sola a tus enemigos con munición de tu inventario. Se rompe de un golpe y vuelve a tu inventario. Con la mano vacía recoges todas tus torretas y recuperas sus cargas."),
-    "throw_mine": ("Mina", "Tecla de mina: lanzas una mina que al segundo se vuelve invisible para tus enemigos y explota cuando la pisa uno. Puedes tener tres por carga; la más antigua desaparece."),
-    "dig_trench": ("Trinchera", "Tecla de trinchera: levantas un semicírculo de alambre de espino delante de ti. Frena como una telaraña y hiere a los enemigos que se mueven dentro; tú y tus aliados solo os frenáis un poco. Solo puede haber una."),
+    "throw_mine": ("Mina", "Tecla de mina: lanzas una mina que al segundo se vuelve invisible para tus enemigos y explota cuando la pisa uno. Puedes tener tres por carga; la más antigua desaparece. Se desbloquea en el nivel 4 de subclase."),
+    "dig_trench": ("Trinchera", "Tecla de trinchera: levantas un semicírculo de alambre de espino delante de ti. Frena como una telaraña y hiere a los enemigos que se mueven dentro; tú y tus aliados solo os frenáis un poco. Solo puede haber una. Se desbloquea en el nivel 8 de subclase."),
 }
 MECHANIC_NAMES = {
     "engineer_improvised": "Munición Improvisada", "engineer_moving_reload": "Recarga en Marcha",

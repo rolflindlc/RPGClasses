@@ -135,7 +135,6 @@
   "race.rites_and_paths.goblin.name": "Goblin",
   "race.rites_and_paths.human.desc": "Versatile: eases the drawbacks of their class. After choosing a class they pick a wall, whose penalty is reduced according to Rank; the class's negative base traits are reduced the same way. No environmental perks.",
   "race.rites_and_paths.human.name": "Human",
-  "race.rites_and_paths.infernal.desc": "Immune to fire and lava, but cold and water hurt more and entering water slowly burns them. With Iron's Spells they have racial fire spells always available, which suffer your class's Magic wall like any spell. Iron golems always attack them and villagers charge them more.",
   "race.rites_and_paths.infernal.name": "Infernal",
   "race.rites_and_paths.orc.desc": "Bigger and tougher. Once per life they survive a lethal hit with half a heart. In return they use more hunger and are easier to hit.",
   "race.rites_and_paths.orc.name": "Orc",

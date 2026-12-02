@@ -36,45 +36,42 @@
 35 Castigo Divino
 36 A cada poucos golpes corpo a corpo, sua arma libera um castigo sagrado que adiciona dano ao golpe; o dobro contra mortos-vivos e criaturas do Nether.
 37 Camuflagem
-38 Agachado e parado por alguns segundos, você fica invisível para mobs e jogadores até se mover, se levantar ou atirar.
-39 Marca de Mira
-40 Olhe para um inimigo com uma luneta por alguns segundos seguidos para marcá-lo (um de cada vez). Ele brilha para você e seu próximo disparo que o acertar causa muito mais dano.
-41 Mirando: %s%%
-42 %s está marcado
-43 Fuga dos mobs
-44 Multiplicador contra mortos-vivos e Nether
-45 Dano devolvido
-46 Vínculo de Sangue
-47 Olhe para um aliado ou inimigo próximo e pressione para se unir a ele com um laço de sangue (no máximo um de cada). Metade do dano que seu aliado recebe chega a você como dano verdadeiro; seu inimigo também sofre parte de todo o dano que você recebe, incluindo a vida paga com o Sacrifício. Rompe-se se vocês se afastarem demais; pressione olhando para um alvo vinculado (ou para o nada) para rompê-lo.
-48 Anjo da Guarda
-49 Enquanto você reza por um aliado, o primeiro golpe que o mataria é anulado. Cada aliado tem sua própria recarga.
-50 Não há ninguém a quem se vincular.
-51 Vinculado a %s: você compartilha a dor dele.
-52 Vinculado a %s: ele sofrerá com você.
-53 O Vínculo de Sangue se rompeu.
-54 Um anjo da guarda salvou você!
-55 Sua prece salvou %s.
-56 %1$s sangrou até a morte por um vínculo
-57 %1$s sangrou até a morte por um vínculo com %2$s
-58 Alcance do vínculo (blocos)
-59 Distância máx. do aliado (blocos)
-60 Distância máx. do inimigo (blocos)
-61 Dano do aliado que você recebe
-62 Dano que o inimigo sofre
-63 Vida da forma por Nível Total
-64 Editar HUD
-65 Editor do HUD
-66 Arraste para mover · Clique direito: ocultar ou mostrar · Setas: ajustar (Shift ×10) · R: redefinir
-67 Redefinir tudo
-68 %s (oculto)
-69 Habilidades
-70 Barra de furtividade
-71 Cargas do Monge
-72 Barra de Giro
-73 Fusão do Slime
-74 Salto do lobo
-75 Salto do Centauro
-76 Conjuração do Druida
-77 Forma do Druida
-78 Ritmo do Bardo
-79 Tempo de estudo (mobs)
+38 Marca de Mira
+39 Mirando: %s%%
+40 %s está marcado
+41 Fuga dos mobs
+42 Multiplicador contra mortos-vivos e Nether
+43 Dano devolvido
+44 Vínculo de Sangue
+45 Olhe para um aliado ou inimigo próximo e pressione para se unir a ele com um laço de sangue (no máximo um de cada). Metade do dano que seu aliado recebe chega a você como dano verdadeiro; seu inimigo também sofre parte de todo o dano que você recebe, incluindo a vida paga com o Sacrifício. Rompe-se se vocês se afastarem demais; pressione olhando para um alvo vinculado (ou para o nada) para rompê-lo.
+46 Anjo da Guarda
+47 Não há ninguém a quem se vincular.
+48 Vinculado a %s: você compartilha a dor dele.
+49 Vinculado a %s: ele sofrerá com você.
+50 O Vínculo de Sangue se rompeu.
+51 Um anjo da guarda salvou você!
+52 Sua prece salvou %s.
+53 %1$s sangrou até a morte por um vínculo
+54 %1$s sangrou até a morte por um vínculo com %2$s
+55 Alcance do vínculo (blocos)
+56 Distância máx. do aliado (blocos)
+57 Distância máx. do inimigo (blocos)
+58 Dano do aliado que você recebe
+59 Dano que o inimigo sofre
+60 Vida da forma por Nível Total
+61 Editar HUD
+62 Editor do HUD
+63 Arraste para mover · Clique direito: ocultar ou mostrar · Setas: ajustar (Shift ×10) · R: redefinir
+64 Redefinir tudo
+65 %s (oculto)
+66 Habilidades
+67 Barra de furtividade
+68 Cargas do Monge
+69 Barra de Giro
+70 Fusão do Slime
+71 Salto do lobo
+72 Salto do Centauro
+73 Conjuração do Druida
+74 Forma do Druida
+75 Ritmo do Bardo
+76 Tempo de estudo (mobs)

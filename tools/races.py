@@ -106,7 +106,7 @@ RACE_TEXT = {  # id: (nombre, descripción)
  "elf": ("Elfo", "Atraviesa las hojas y trepa por ellas como si fueran andamios (saltar sube, agacharse baja). No puede comer carne ni pescado."),
  "goblin": ("Goblin", "La mitad de alto: muy difícil de golpear y cabe por huecos pequeños. Tiene Suerte y Saqueo racial (cuenta el mayor con el encantamiento). A cambio, mucha menos vida."),
  "triton": ("Tritón", "Respira bajo el agua, nada más rápido, pica sumergido a velocidad normal y ve en la oscuridad bajo el agua. El fuego le hace más daño y en el Nether tiene Debilidad."),
- "infernal": ("Infernal", "Inmune al fuego y la lava, pero el frío y el agua le hacen más daño y meterse en el agua le quema poco a poco. Con Iron's Spells tiene conjuros de fuego raciales siempre disponibles, que sufren el muro de Magia de tu clase como cualquier conjuro. Los golems de hierro lo atacan siempre y los aldeanos le cobran más."),
+ "infernal": ("Infernal", "Inmune al fuego y la lava, pero el frío y el agua le hacen más daño y meterse en el agua le quema poco a poco. Con Iron's Spells tiene conjuros de fuego raciales siempre disponibles, que no sufren el muro de Magia de tu clase. Los golems de hierro lo atacan siempre y los aldeanos le cobran más."),
  "undead": ("No-muerto", "Respira bajo el agua, su hambre está fija y regenera vida constantemente (se corta unos segundos al recibir daño). El sol directo le daña aunque lleve casco, y ni las pociones de curación ni los conjuros le curan."),
 }
 
@@ -127,7 +127,7 @@ SUBRACE_TEXT = {  # (raza, subraza): (nombre, descripción)
  ("goblin", "thief"): ("Ladrón", "Mano Larga: al golpear cuerpo a cuerpo puedes robar un objeto del botín de un mob (sin matarlo) o del inventario de un jugador (nunca de la barra rápida ni del kit)."),
  ("goblin", "trapper"): ("Chatarrero", "Cepo (tecla racial 1): colocas una trampa que no caduca, solo tú la ves y, al primer enemigo que la pise, le hace daño y lo inmoviliza."),
  ("triton", "fisher"): ("Pescador", "Los peces pican antes y tienes Suerte del Mar racial al pescar; con los rangos, capturas extra, más tesoros y más experiencia."),
- ("triton", "shaper"): ("Moldeador", "Conjuros de agua raciales siempre en la rueda de Iron's: Hydroshot; Overflow (nivel 3) en Rango 1; Jetstream en Rango 2 y Tidal Grasp en Rango 3. Gastan maná y sufren el muro de Magia de tu clase. Requiere T.O Magic 'n Extras."),
+ ("triton", "shaper"): ("Moldeador", "Conjuros de agua raciales siempre en la rueda de Iron's: Hydroshot; Overflow (nivel 3) en Rango 1; Jetstream en Rango 2 y Tidal Grasp en Rango 3. Gastan maná y no sufren el muro de Magia de tu clase. Requiere T.O Magic 'n Extras."),
  ("triton", "abyssal"): ("Abisal", "Ahogados y guardianes son neutrales contigo salvo que los ataques. Con los rangos: inmunidades bajo el agua, camuflaje y escolta de guardianes."),
  ("infernal", "native"): ("Nativo", "Piglins, brutos y hoglins son neutrales contigo salvo que los ataques. Con los rangos: inmune a Wither, trueques con piglins mejores y Brújula Infernal (tecla racial 1, Rango 3)."),
  ("infernal", "smelter"): ("Fundidor", "Caminas sobre la lava. Con los rangos, los hornos cercanos van más rápido, los minerales que picas salen fundidos y fundes al instante lo que llevas en la mano (tecla racial 1, Rango 3)."),
@@ -393,7 +393,7 @@ RACES.update({
 RACE_TEXT.update({
  "slime": ("Slime", "No recibe daño de caída, rebota al caer sobre cualquier bloque (agacharse lo evita) y salta casi el triple de alto. A cambio, menos vida y sale despedido más lejos con los golpes."),
  "colossus": ("Coloso", "El doble de grande y el doble de vida (sin tope). Rompe bloques en un cubo de 2×2×2 (agachado, de uno en uno) y su alcance, paso, salto y caída segura crecen con su tamaño. A cambio: más hambre, no nada (se hunde), los mobs lo detectan desde más lejos, pisa los cultivos y no puede montar animales ni barcas."),
- "draconid": ("Dracónido", "Descendiente de dragones: resiste el daño de su elemento y escupe un aliento de ese elemento (tecla racial 1), que gasta maná y sufre el muro de Magia de tu clase. Los dragones salvajes de su elemento (Ice and Fire) no lo atacan si no los provoca. Consume más hambre."),
+ "draconid": ("Dracónido", "Descendiente de dragones: resiste el daño de su elemento y escupe un aliento de ese elemento (tecla racial 1), que gasta maná y no sufre el muro de Magia de tu clase. Los dragones salvajes de su elemento (Ice and Fire) no lo atacan si no los provoca. Consume más hambre."),
  "centaur": ("Centauro", "Cuerpo de caballo: acelera poco a poco al correr en línea recta y, por encima del 40 % de su velocidad máxima, embiste a lo que choca (pierde velocidad al hacerlo). Salto cargado como el del caballo (mantén saltar) y un aliado puede montarse encima. No cabe por huecos de 1 bloque y no monta animales ni barcas."),
 })
 
@@ -431,7 +431,7 @@ MECHANIC_TEXT.update({
  "giant_fall": ("Zancada", "Aguantas caídas más altas sin daño."),
  "belt": ("Cinturón", "Bloques funcionales que llevas encima y pasajeros aliados."),
  "grow": ("Crecer", "Duplicas tu tamaño con una segunda barra de vida."),
- "breath": ("Aliento", "Cono canalizado de tu elemento (tecla racial 1). Gasta maná y sufre el muro de Magia."),
+ "breath": ("Aliento", "Cono canalizado de tu elemento (tecla racial 1). Gasta maná y no sufre el muro de Magia."),
  "element_resist": ("Escamas", "Menos daño de tu elemento."),
  "dragon_kin": ("Sangre de Dragón", "Las criaturas salvajes de tu elemento (dragones, serpientes marinas, gorgonas o hidras de Ice and Fire) no te atacan si no las provocas."),
  "breath_fire": ("Aliento de Fuego", "Tu aliento prende al objetivo."),

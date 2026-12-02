@@ -282,7 +282,7 @@ subs = {
  "sniper": ("ranger","minecraft:spyglass",[
      attr([(R("projectile_velocity"), to(2.0)), (R("bow_damage"), to(.45))]),
      attr([(R("draw_speed"), to(-1.0,"multiply_total"))])],
-     [ms(1,"lethal_shot",True,"heavy_shot"), ms(1,"camouflage",True), ms(1,"sniper_mark",True)]),
+     [ms(1,"lethal_shot",True,"heavy_shot"), ms(4,"sniper_mark",True), ms(7,"camouflage",True)]),  # revisión 01-12: repartidas por niveles
  # Adenda de subclases del 29-11-2026: el id breeze_master es ahora la Danza Aérea y triworld_guardian la Fusión Elemental.
  "breeze_master": ("monk","minecraft:phantom_membrane",[
      mech("aerial_dance", launch_velocity=.55, float_seconds=.5, air_per_hit=.08, air_max_bonus=.40, slam_per_block=1, slam_max=8,

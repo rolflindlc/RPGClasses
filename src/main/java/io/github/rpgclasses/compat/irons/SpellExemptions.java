@@ -37,6 +37,8 @@ public final class SpellExemptions {
 
     /** ¿Es uno de los conjuros exentos de su clase? */
     static boolean exempt(ServerPlayer player, String spellId) {
+        // Los conjuros raciales (Infernal, Moldeador) se lanzan sin el muro de Magia de la clase.
+        if (RacialSpells.isRacialFor(player, spellId)) return true;
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null || data.state.classId == null) return false;
         ClassDef classDef = DefinitionStore.SERVER.classDef(data.state.classId);

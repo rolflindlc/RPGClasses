@@ -22,287 +22,280 @@
 21 Benedetto
 22 Nessun danno da caduta; rimbalzi atterrando su qualsiasi blocco (accovacciarsi lo impedisce).
 23 Corpo elastico
-24 Cono canalizzato del tuo elemento (tasto razziale 1). Costa mana e subisce il muro di Magia.
-25 Soffio
-26 Il tuo soffio applica Corrosione: meno armatura e tenacia.
-27 Soffio acido
-28 Il tuo soffio dà fuoco al bersaglio.
-29 Soffio di fuoco
-30 Il tuo soffio rallenta.
-31 Soffio di ghiaccio
-32 Il fulmine del tuo soffio salta sui nemici vicini.
-33 Soffio di tempesta
-34 Il tuo soffio avvelena (Lentezza contro i non morti).
-35 Soffio tossico
-36 Il tuo soffio respinge e spegne il fuoco.
-37 Soffio d'acqua
-38 Accelerazione, carica, salto caricato e passeggeri alleati.
-39 Corpo da cavallo
-40 La tua aria dura di più.
-41 Branchie
-42 Le creature selvagge del tuo elemento (draghi di Ice and Fire, serpenti marini, gorgoni o idre) non ti attaccano se non vengono provocate.
-43 Sangue di drago
-44 Meno danno dal tuo elemento.
-45 Scaglie
-46 Sopravvivi a cadute più alte senza danno.
-47 Lungo passo
-48 Cadendo da molto in alto plani senza subire danno.
-49 Ali
-50 Raddoppi le tue dimensioni con una seconda barra della salute.
-51 Crescita
-52 Non sai nuotare: affondi e cammini sul fondo.
-53 Peso di pietra
-54 In aria, scivoli lentamente lungo i muri.
-55 Muro di miele
-56 La tua carica infligge più danno.
-57 Corno
-58 Gli alleati vicini rigenerano il mana più in fretta (non ti riguarda).
-59 Aura di mana
-60 Quando un nemico mette a segno un colpo mortale, ti dividi in due copie invece di morire.
-61 Mitosi
-62 Non puoi cavalcare animali né barche.
-63 Senza cavalcatura
-64 Immune all'effetto Veleno.
-65 Sangue tossico
-66 I tuoi colpi in mischia applicano Lentezza (meno sui boss).
-67 Colpo vischioso
-68 Subisci più contraccolpo dai colpi.
-69 Corpo molle
-70 Salto caricato da accovacciato che ti lancia dove guardi.
-71 Salto a molla
-72 Presa
-73 Ti dividi in piccoli slime che ti seguono; se muoiono tutti, muori.
-74 Sciame
-75 Calpesti le colture quando ci cammini sopra (non da accovacciato).
-76 Pestata
-77 Danno in mischia in base alla tua velocità; la carica ti rallenta meno.
-78 Galoppo di guerra
-79 La tua cintura non ha spazio per altri blocchi
-80 Mana insufficiente per il tuo soffio
-81 Seconda barra della salute
-82 Tempo alla velocità massima
-83 Controllo aereo
-84 Aria ×
-85 Rimbalzo ×
-86 Caduta min. per rimbalzare (blocchi)
-87 Spinta del soffio
-88 Danno dei salti
-89 Salti del fulmine
-90 Canalizzazione max.
-91 Carica max.
+24 Soffio
+25 Il tuo soffio applica Corrosione: meno armatura e tenacia.
+26 Soffio acido
+27 Il tuo soffio dà fuoco al bersaglio.
+28 Soffio di fuoco
+29 Il tuo soffio rallenta.
+30 Soffio di ghiaccio
+31 Il fulmine del tuo soffio salta sui nemici vicini.
+32 Soffio di tempesta
+33 Il tuo soffio avvelena (Lentezza contro i non morti).
+34 Soffio tossico
+35 Il tuo soffio respinge e spegne il fuoco.
+36 Soffio d'acqua
+37 Accelerazione, carica, salto caricato e passeggeri alleati.
+38 Corpo da cavallo
+39 La tua aria dura di più.
+40 Branchie
+41 Le creature selvagge del tuo elemento (draghi di Ice and Fire, serpenti marini, gorgoni o idre) non ti attaccano se non vengono provocate.
+42 Sangue di drago
+43 Meno danno dal tuo elemento.
+44 Scaglie
+45 Sopravvivi a cadute più alte senza danno.
+46 Lungo passo
+47 Cadendo da molto in alto plani senza subire danno.
+48 Ali
+49 Raddoppi le tue dimensioni con una seconda barra della salute.
+50 Crescita
+51 Non sai nuotare: affondi e cammini sul fondo.
+52 Peso di pietra
+53 In aria, scivoli lentamente lungo i muri.
+54 Muro di miele
+55 La tua carica infligge più danno.
+56 Corno
+57 Gli alleati vicini rigenerano il mana più in fretta (non ti riguarda).
+58 Aura di mana
+59 Quando un nemico mette a segno un colpo mortale, ti dividi in due copie invece di morire.
+60 Mitosi
+61 Non puoi cavalcare animali né barche.
+62 Senza cavalcatura
+63 Immune all'effetto Veleno.
+64 Sangue tossico
+65 I tuoi colpi in mischia applicano Lentezza (meno sui boss).
+66 Colpo vischioso
+67 Subisci più contraccolpo dai colpi.
+68 Corpo molle
+69 Salto caricato da accovacciato che ti lancia dove guardi.
+70 Salto a molla
+71 Presa
+72 Ti dividi in piccoli slime che ti seguono; se muoiono tutti, muori.
+73 Sciame
+74 Calpesti le colture quando ci cammini sopra (non da accovacciato).
+75 Pestata
+76 Danno in mischia in base alla tua velocità; la carica ti rallenta meno.
+77 Galoppo di guerra
+78 La tua cintura non ha spazio per altri blocchi
+79 Mana insufficiente per il tuo soffio
+80 Seconda barra della salute
+81 Tempo alla velocità massima
+82 Controllo aereo
+83 Aria ×
+84 Rimbalzo ×
+85 Caduta min. per rimbalzare (blocchi)
+86 Spinta del soffio
+87 Danno dei salti
+88 Salti del fulmine
+89 Canalizzazione max.
+90 Carica max.
+91 Corrosione
 92 Corrosione
-93 Corrosione
-94 Elemento
-95 Caduta sicura (blocchi)
-96 Battito d'ali: ricarica
-97 Presa
-98 Cure ricevute
-99 Carica del salto
-100 Contraccolpo subito
-101 Distanza max. (blocchi)
-102 Mana al secondo
-103 Rigenerazione di mana degli alleati
-104 Slime max.
-105 Velocità max. razziale
-106 Salute dopo la fusione
-107 Tempo di fusione
-108 Carica min.
-109 Planata da (blocchi)
-110 Velocità per passeggero
-111 Passeggeri
-112 Potenza (Risacca)
-113 Danno della carica
-114 Carica max.
-115 Spinta della carica (blocchi)
-116 Velocità persa caricando
-117 Carica da
-118 Rilasciato da un colpo di (PV)
-119 Raggio del tremore (blocchi)
-120 Scivolata (blocchi/tick)
-121 Velocità degli slime
-122 Slime per cuore
-123 Slot della cintura
-124 Limite tecnico di velocità ×
-125 Velocità
-126 Danno da contatto
-127 Veleno
-128 Rimbalzo su muro e suolo ×
-129 Corpo da cavallo: accelera gradualmente correndo in linea retta e, oltre il 40% della sua velocità massima, carica tutto ciò che colpisce (perdendo velocità). Salto caricato come un cavallo (tieni premuto salta) e un alleato può montargli in groppa. Non passa negli spazi da 1 blocco e non può cavalcare animali né barche.
-130 Centauro
-131 Dimensioni e salute doppie (senza limite). Rompe blocchi in un cubo 2×2×2 (uno alla volta se accovacciato), e portata, passo, salto e caduta sicura crescono con le dimensioni. In cambio: più fame, non sa nuotare (affonda), i mob lo individuano da più lontano, calpesta le colture e non può cavalcare animali né barche.
-132 Colosso
-133 Discendente dei draghi: resiste al danno del suo elemento ed espira un soffio di quell'elemento (tasto razziale 1), che costa mana e subisce il muro di Magia della tua classe. I draghi selvaggi del suo elemento (Ice and Fire) non lo attaccano se non vengono provocati. Consuma più fame.
-134 Draconide
-135 Non subisce danno da caduta, rimbalza atterrando su qualsiasi blocco (accovacciarsi lo impedisce) e salta il doppio. In cambio ha meno salute e viene respinto più lontano.
-136 Slime
-137 Cavalcata alata
-138 Sconfiggi 20 nemici con la carica e fai 20 cadute lente da almeno 8 blocchi.
-139 Nemici sconfitti con la carica
-140 Planate da 8 blocchi
-141 Piumaggio
-142 Offri 64 piume, 16 membrane di phantom e 8 razzi pirotecnici.
-143 Piume, membrane e razzi
-144 Tetto del mondo
-145 Con l'altare a un'altezza di 150 o più, sconfiggi un boss del rito planando almeno 3 volte durante lo scontro.
-146 Boss sconfitto in quota con 3 planate
-147 Corno d'argento
-148 Sconfiggi 30 nemici con la carica.
-149 Nemici sconfitti con la carica
-150 Offerta lunare
-151 Offri 4 mele dorate, 8 frammenti di ametista, 16 lingotti d'oro e 8 fiori di almeno 4 tipi.
-152 Mele dorate, ametista, oro e fiori
-153 Aura radiosa
-154 Sconfiggi un boss del rito con almeno 2 alleati dentro la tua aura, infliggendo almeno il 40% del danno con la carica.
-155 Boss sconfitto con alleati nell'aura
-156 Carica di guerra
-157 Sconfiggi 30 nemici con attacchi in mischia a non meno del 40% della tua velocità massima.
-158 Nemici sconfitti al galoppo
-159 Panoplia
-160 Offri un set completo di armatura di ferro, 1 arma di ferro, 8 pelli e 16 lingotti di ferro.
-161 Armatura e arma di ferro, pelle e ferro
-162 Galoppo ininterrotto
-163 Sconfiggi un boss del rito concatenando almeno 10 colpi in mischia senza scendere sotto il 40% della tua velocità.
-164 Boss sconfitto con 10 colpi al galoppo
-165 Carico pesante
-166 Sconfiggi 30 nemici con almeno 3 slot della cintura occupati.
-167 Nemici sconfitti con la cintura carica
-168 Cintura di cuoio
-169 Offri 4 forzieri, 2 fornaci, 1 banco da lavoro, 16 pelli e 16 lingotti di ferro.
-170 Forzieri, fornaci, banco, pelle e ferro
-171 Carovana
-172 Sconfiggi un boss del rito con un alleato in sella a te che infligga almeno il 25% del danno.
-173 Boss sconfitto con un passeggero
-174 Passi pesanti
-175 Sconfiggi 20 nemici e rompi 200 blocchi con la rottura ad area (in piedi).
-176 Nemici sconfitti
-177 Blocchi rotti in area
-178 Pietra su pietra
-179 Offri 4 blocchi di ferro, 8 ossidiane, 64 ciottoli e 1 incudine.
-180 Ferro, ossidiana, ciottoli e incudine
-181 Ruggito del Titano
-182 Sconfiggi un boss del rito con la forma di Titano attiva e infliggi in quella forma almeno il 50% del danno.
-183 Boss sconfitto in forma di Titano
-184 Corrosione
-185 Sconfiggi 30 nemici corazzati corrosi dal tuo soffio.
-186 Nemici corazzati corrosi sconfitti
-187 Alchimia corrosiva
-188 Offri 4 pozioni del Danno, 16 occhi di ragno e 16 palline di slime.
-189 Pozioni del danno, occhi di ragno e slime
-190 Sciogli il ferro
-191 Sconfiggi un boss del rito applicandogli Corrosione almeno 5 volte.
-192 Boss sconfitto con 5 corrosioni
-193 Soffio rovente
-194 Sconfiggi 30 nemici con il tuo soffio.
-195 Nemici sconfitti con il soffio
-196 Braci
-197 Offri 8 verghe di blaze, 16 carboni di legna e 4 secchi di lava.
-198 Blaze, carbone e lava
-199 Pira del drago
-200 Con l'altare nel Nether, sconfiggi un boss del rito infliggendo almeno il 50% del danno con il tuo soffio.
-201 Boss sconfitto con il soffio (Nether)
-202 Soffio di gelo
-203 Sconfiggi 30 nemici con il tuo soffio.
-204 Nemici sconfitti con il soffio
-205 Gelo
-206 Offri 64 blocchi di neve, 16 ghiacci compatti e 4 ghiacci blu.
-207 Neve e ghiaccio
-208 Inverno eterno
-209 Con l'altare in un bioma innevato o ghiacciato, sconfiggi un boss del rito infliggendo almeno il 50% del danno con il tuo soffio.
-210 Boss sconfitto con il soffio (neve)
-211 Soffio di tempesta
-212 Sconfiggi 30 nemici con il tuo soffio (contano i salti del fulmine).
-213 Nemici sconfitti con il soffio
-214 Parafulmini
-215 Offri 4 parafulmini, 32 lingotti di rame e 16 redstone.
-216 Parafulmini, rame e redstone
-217 Tempesta rituale
-218 Evoca un boss del rito durante un temporale, con l'altare a cielo aperto, e sconfiggilo infliggendo almeno il 50% del danno con il tuo soffio.
-219 Boss sconfitto con il soffio (tempesta)
-220 Soffio tossico
-221 Sconfiggi 30 nemici avvelenati dal tuo soffio (i non morti non contano).
-222 Nemici avvelenati sconfitti
-223 Antidoto
-224 Offri 16 occhi di ragno, 4 pozioni del Veleno, 8 patate velenose e 4 pesci palla.
-225 Occhi di ragno, veleno, patate e pesci palla
-226 Veleno mortale
-227 Sconfiggi un boss del rito avvelenandolo con il tuo soffio almeno 5 volte.
-228 Boss sconfitto con 5 avvelenamenti
-229 Soffio del mare
-230 Sconfiggi 30 nemici con il tuo soffio, 10 dei quali mentre sei immerso.
-231 Nemici sconfitti con il soffio
-232 Sconfitti con il soffio in immersione
-233 Offerta della marea
-234 Offri 16 pesci di almeno 3 tipi, 32 alghe e 8 pozioni di Respirazione acquatica.
-235 Pesci, alghe e pozioni
-236 Corte dell'oceano
-237 Con l'altare sott'acqua (profondo almeno 3 blocchi), sconfiggi un boss del rito infliggendo almeno il 50% del danno con il tuo soffio.
-238 Boss sconfitto con il soffio (sott'acqua)
-239 non hai completato le azioni del rito durante lo scontro
-240 erano rimasti troppo pochi slime
-241 troppo poco danno con il tuo tratto razziale
-242 sotto almeno 3 blocchi d'acqua
-243 a un'altezza di 150 o più
-244 in un bioma innevato o ghiacciato
-245 a cielo aperto durante un temporale
-246 Due in uno
-247 Dividiti (da un colpo nemico) e riunisciti con la tua copia 2 volte.
-248 Divisioni con fusione
-249 Stampo di gelatina
-250 Offri 2 oggetti identici di ciascuno di 6 tipi diversi di qualità ferro o superiore.
-251 6 coppie di oggetti di ferro o superiori
-252 Gemelli
-253 Sconfiggi un boss del rito dopo esserti diviso durante lo scontro e riunisciti con la tua copia viva alla fine.
-254 Boss sconfitto dopo divisione e fusione
-255 Lanciato
-256 Fai 40 lanci con almeno 2 s di carica e sconfiggi 15 nemici con l'impatto di un lancio.
-257 Lanci caricati
-258 Nemici sconfitti con l'impatto
-259 Molle
-260 Offri 8 pistoni, 4 pistoni appiccicosi, 16 palline di slime e 4 blocchi di slime.
-261 Pistoni e slime
-262 Salto gigante
-263 Sconfiggi un boss del rito colpendolo con almeno 3 impatti di lancio durante lo scontro.
-264 Boss sconfitto con 3 impatti
-265 Prima divisione
-266 Sconfiggi 30 nemici con il contatto dei tuoi piccoli slime.
-267 Nemici sconfitti dai tuoi slime
-268 Nidiata di gelatina
-269 Offri 32 palline di slime, 4 blocchi di slime e 3 pozioni di Guarigione.
-270 Slime e pozioni di guarigione
-271 Marea di gelatina
-272 Sconfiggi un boss del rito da diviso, con almeno 6 slime vivi alla fine e almeno il 50% del danno per contatto.
-273 Boss sconfitto dallo Sciame
-274 Appiccicoso
-275 Linfa e miele
-276 Offri 8 blocchi di miele, 16 bottiglie di miele, 16 palline di slime e 8 ragnatele.
-277 Miele, slime e ragnatele
-278 Zecca
-279 Cadendo da molto in alto plani lentamente e senza danno; con i ranghi, da altezze minori, con controllo aereo e battito d'ali.
-280 Pegaso
-281 Gli alleati vicini rigenerano il mana più in fretta, ricevi più cure da pozioni e incantesimi e il tuo corno carica più forte.
-282 Unicorno
-283 Al 40% della tua velocità massima o più attacchi senza rallentare (Epic Fight) e infliggi più danno in mischia quanto più vai veloce. La carica ti rallenta meno.
-284 Guerriero
-285 Porti una cintura di forzieri, fornaci e banchi da lavoro che puoi usare camminando (tasto razziale 1; gli alleati la aprono accovacciandosi e facendo clic destro su di te), e i tuoi alleati possono montare su di te. Un po' più lento, e più ancora con i passeggeri.
-286 Portatore
-287 Crescita (tasto razziale 1): raddoppi di nuovo le tue dimensioni con una seconda barra della salute, rompi in 3×3×3 e il suolo trema a ogni passo.
-288 Titano
-289 Resisti all'acido, il cibo non ti fa mai male e il tuo soffio corrode l'armatura del bersaglio. Le idre selvagge non ti attaccano se non vengono provocate.
-290 Acido
-291 Resisti al fuoco e il tuo soffio dà fuoco ai nemici. I draghi di fuoco selvaggi non ti attaccano se non vengono provocati.
-292 Fuoco
-293 Resisti al ghiaccio e al congelamento e il tuo soffio rallenta. I draghi di ghiaccio selvaggi non ti attaccano se non vengono provocati.
-294 Ghiaccio
-295 Resisti ai fulmini e il fulmine del tuo soffio salta sui nemici vicini. I draghi del fulmine selvaggi non ti attaccano se non vengono provocati.
-296 Fulmine
-297 Resisti al danno tossico (immune al Veleno dal Rango 2) e il tuo soffio avvelena. Le gorgoni selvagge non ti attaccano se non vengono provocate.
-298 Velenoso
-299 Resisti all'acqua e all'annegamento, la tua aria dura tre volte di più (respiri sott'acqua dal Rango 2) e il tuo soffio respinge e spegne il fuoco. I serpenti marini selvaggi non ti attaccano se non vengono provocati.
-300 Acqua
-301 Ancora meno salute, ma quando un nemico mette a segno un colpo mortale ti dividi in due copie di metà dimensione. Accovacciati accanto alla tua copia per fonderti.
-302 Mitotico
-303 Accovacciati per caricare un salto; quando salti vieni lanciato dove guardi (come Risacca), senza danno da impatto e rimbalzando su suolo e muri.
-304 Molla
-305 Tasto razziale 1: ti dividi in uno slime piccolo per ogni cuore (max. 25) che infliggono solo danno da contatto. Ogni colpo uccide uno slime e il danno in eccesso non si trasferisce. Curarsi da diviso genera nuovi slime. Premi di nuovo per fonderti.
-306 Sciame
-307 Viscoso
+93 Elemento
+94 Caduta sicura (blocchi)
+95 Battito d'ali: ricarica
+96 Presa
+97 Cure ricevute
+98 Carica del salto
+99 Contraccolpo subito
+100 Distanza max. (blocchi)
+101 Mana al secondo
+102 Rigenerazione di mana degli alleati
+103 Slime max.
+104 Velocità max. razziale
+105 Salute dopo la fusione
+106 Tempo di fusione
+107 Carica min.
+108 Planata da (blocchi)
+109 Velocità per passeggero
+110 Passeggeri
+111 Potenza (Risacca)
+112 Danno della carica
+113 Carica max.
+114 Spinta della carica (blocchi)
+115 Velocità persa caricando
+116 Carica da
+117 Rilasciato da un colpo di (PV)
+118 Raggio del tremore (blocchi)
+119 Scivolata (blocchi/tick)
+120 Velocità degli slime
+121 Slime per cuore
+122 Slot della cintura
+123 Limite tecnico di velocità ×
+124 Velocità
+125 Danno da contatto
+126 Veleno
+127 Rimbalzo su muro e suolo ×
+128 Corpo da cavallo: accelera gradualmente correndo in linea retta e, oltre il 40% della sua velocità massima, carica tutto ciò che colpisce (perdendo velocità). Salto caricato come un cavallo (tieni premuto salta) e un alleato può montargli in groppa. Non passa negli spazi da 1 blocco e non può cavalcare animali né barche.
+129 Centauro
+130 Dimensioni e salute doppie (senza limite). Rompe blocchi in un cubo 2×2×2 (uno alla volta se accovacciato), e portata, passo, salto e caduta sicura crescono con le dimensioni. In cambio: più fame, non sa nuotare (affonda), i mob lo individuano da più lontano, calpesta le colture e non può cavalcare animali né barche.
+131 Colosso
+132 Draconide
+133 Non subisce danno da caduta, rimbalza atterrando su qualsiasi blocco (accovacciarsi lo impedisce) e salta il doppio. In cambio ha meno salute e viene respinto più lontano.
+134 Slime
+135 Cavalcata alata
+136 Sconfiggi 20 nemici con la carica e fai 20 cadute lente da almeno 8 blocchi.
+137 Nemici sconfitti con la carica
+138 Planate da 8 blocchi
+139 Piumaggio
+140 Offri 64 piume, 16 membrane di phantom e 8 razzi pirotecnici.
+141 Piume, membrane e razzi
+142 Tetto del mondo
+143 Con l'altare a un'altezza di 150 o più, sconfiggi un boss del rito planando almeno 3 volte durante lo scontro.
+144 Boss sconfitto in quota con 3 planate
+145 Corno d'argento
+146 Sconfiggi 30 nemici con la carica.
+147 Nemici sconfitti con la carica
+148 Offerta lunare
+149 Offri 4 mele dorate, 8 frammenti di ametista, 16 lingotti d'oro e 8 fiori di almeno 4 tipi.
+150 Mele dorate, ametista, oro e fiori
+151 Aura radiosa
+152 Boss sconfitto con alleati nell'aura
+153 Carica di guerra
+154 Nemici sconfitti al galoppo
+155 Panoplia
+156 Offri un set completo di armatura di ferro, 1 arma di ferro, 8 pelli e 16 lingotti di ferro.
+157 Armatura e arma di ferro, pelle e ferro
+158 Galoppo ininterrotto
+159 Boss sconfitto con 10 colpi al galoppo
+160 Carico pesante
+161 Sconfiggi 30 nemici con almeno 3 slot della cintura occupati.
+162 Nemici sconfitti con la cintura carica
+163 Cintura di cuoio
+164 Offri 4 forzieri, 2 fornaci, 1 banco da lavoro, 16 pelli e 16 lingotti di ferro.
+165 Forzieri, fornaci, banco, pelle e ferro
+166 Carovana
+167 Passi pesanti
+168 Sconfiggi 20 nemici e rompi 200 blocchi con la rottura ad area (in piedi).
+169 Nemici sconfitti
+170 Blocchi rotti in area
+171 Pietra su pietra
+172 Offri 4 blocchi di ferro, 8 ossidiane, 64 ciottoli e 1 incudine.
+173 Ferro, ossidiana, ciottoli e incudine
+174 Ruggito del Titano
+175 Sconfiggi un boss del rito con la forma di Titano attiva e infliggi in quella forma almeno il 50% del danno.
+176 Boss sconfitto in forma di Titano
+177 Corrosione
+178 Sconfiggi 30 nemici corazzati corrosi dal tuo soffio.
+179 Nemici corazzati corrosi sconfitti
+180 Alchimia corrosiva
+181 Offri 4 pozioni del Danno, 16 occhi di ragno e 16 palline di slime.
+182 Pozioni del danno, occhi di ragno e slime
+183 Sciogli il ferro
+184 Sconfiggi un boss del rito applicandogli Corrosione almeno 5 volte.
+185 Boss sconfitto con 5 corrosioni
+186 Soffio rovente
+187 Sconfiggi 30 nemici con il tuo soffio.
+188 Nemici sconfitti con il soffio
+189 Braci
+190 Offri 8 verghe di blaze, 16 carboni di legna e 4 secchi di lava.
+191 Blaze, carbone e lava
+192 Pira del drago
+193 Con l'altare nel Nether, sconfiggi un boss del rito infliggendo almeno il 50% del danno con il tuo soffio.
+194 Boss sconfitto con il soffio (Nether)
+195 Soffio di gelo
+196 Sconfiggi 30 nemici con il tuo soffio.
+197 Nemici sconfitti con il soffio
+198 Gelo
+199 Offri 64 blocchi di neve, 16 ghiacci compatti e 4 ghiacci blu.
+200 Neve e ghiaccio
+201 Inverno eterno
+202 Con l'altare in un bioma innevato o ghiacciato, sconfiggi un boss del rito infliggendo almeno il 50% del danno con il tuo soffio.
+203 Boss sconfitto con il soffio (neve)
+204 Soffio di tempesta
+205 Sconfiggi 30 nemici con il tuo soffio (contano i salti del fulmine).
+206 Nemici sconfitti con il soffio
+207 Parafulmini
+208 Offri 4 parafulmini, 32 lingotti di rame e 16 redstone.
+209 Parafulmini, rame e redstone
+210 Tempesta rituale
+211 Evoca un boss del rito durante un temporale, con l'altare a cielo aperto, e sconfiggilo infliggendo almeno il 50% del danno con il tuo soffio.
+212 Boss sconfitto con il soffio (tempesta)
+213 Soffio tossico
+214 Sconfiggi 30 nemici avvelenati dal tuo soffio (i non morti non contano).
+215 Nemici avvelenati sconfitti
+216 Antidoto
+217 Offri 16 occhi di ragno, 4 pozioni del Veleno, 8 patate velenose e 4 pesci palla.
+218 Occhi di ragno, veleno, patate e pesci palla
+219 Veleno mortale
+220 Sconfiggi un boss del rito avvelenandolo con il tuo soffio almeno 5 volte.
+221 Boss sconfitto con 5 avvelenamenti
+222 Soffio del mare
+223 Sconfiggi 30 nemici con il tuo soffio, 10 dei quali mentre sei immerso.
+224 Nemici sconfitti con il soffio
+225 Sconfitti con il soffio in immersione
+226 Offerta della marea
+227 Offri 16 pesci di almeno 3 tipi, 32 alghe e 8 pozioni di Respirazione acquatica.
+228 Pesci, alghe e pozioni
+229 Corte dell'oceano
+230 Con l'altare sott'acqua (profondo almeno 3 blocchi), sconfiggi un boss del rito infliggendo almeno il 50% del danno con il tuo soffio.
+231 Boss sconfitto con il soffio (sott'acqua)
+232 non hai completato le azioni del rito durante lo scontro
+233 erano rimasti troppo pochi slime
+234 troppo poco danno con il tuo tratto razziale
+235 sotto almeno 3 blocchi d'acqua
+236 a un'altezza di 150 o più
+237 in un bioma innevato o ghiacciato
+238 a cielo aperto durante un temporale
+239 Due in uno
+240 Dividiti (da un colpo nemico) e riunisciti con la tua copia 2 volte.
+241 Divisioni con fusione
+242 Stampo di gelatina
+243 Offri 2 oggetti identici di ciascuno di 6 tipi diversi di qualità ferro o superiore.
+244 6 coppie di oggetti di ferro o superiori
+245 Gemelli
+246 Sconfiggi un boss del rito dopo esserti diviso durante lo scontro e riunisciti con la tua copia viva alla fine.
+247 Boss sconfitto dopo divisione e fusione
+248 Lanciato
+249 Fai 40 lanci con almeno 2 s di carica e sconfiggi 15 nemici con l'impatto di un lancio.
+250 Lanci caricati
+251 Nemici sconfitti con l'impatto
+252 Molle
+253 Offri 8 pistoni, 4 pistoni appiccicosi, 16 palline di slime e 4 blocchi di slime.
+254 Pistoni e slime
+255 Salto gigante
+256 Sconfiggi un boss del rito colpendolo con almeno 3 impatti di lancio durante lo scontro.
+257 Boss sconfitto con 3 impatti
+258 Prima divisione
+259 Sconfiggi 30 nemici con il contatto dei tuoi piccoli slime.
+260 Nemici sconfitti dai tuoi slime
+261 Nidiata di gelatina
+262 Offri 32 palline di slime, 4 blocchi di slime e 3 pozioni di Guarigione.
+263 Slime e pozioni di guarigione
+264 Marea di gelatina
+265 Sconfiggi un boss del rito da diviso, con almeno 6 slime vivi alla fine e almeno il 50% del danno per contatto.
+266 Boss sconfitto dallo Sciame
+267 Appiccicoso
+268 Linfa e miele
+269 Offri 8 blocchi di miele, 16 bottiglie di miele, 16 palline di slime e 8 ragnatele.
+270 Miele, slime e ragnatele
+271 Zecca
+272 Cadendo da molto in alto plani lentamente e senza danno; con i ranghi, da altezze minori, con controllo aereo e battito d'ali.
+273 Pegaso
+274 Gli alleati vicini rigenerano il mana più in fretta, ricevi più cure da pozioni e incantesimi e il tuo corno carica più forte.
+275 Unicorno
+276 Al 40% della tua velocità massima o più attacchi senza rallentare (Epic Fight) e infliggi più danno in mischia quanto più vai veloce. La carica ti rallenta meno.
+277 Guerriero
+278 Porti una cintura di forzieri, fornaci e banchi da lavoro che puoi usare camminando (tasto razziale 1; gli alleati la aprono accovacciandosi e facendo clic destro su di te), e i tuoi alleati possono montare su di te. Un po' più lento, e più ancora con i passeggeri.
+279 Portatore
+280 Crescita (tasto razziale 1): raddoppi di nuovo le tue dimensioni con una seconda barra della salute, rompi in 3×3×3 e il suolo trema a ogni passo.
+281 Titano
+282 Resisti all'acido, il cibo non ti fa mai male e il tuo soffio corrode l'armatura del bersaglio. Le idre selvagge non ti attaccano se non vengono provocate.
+283 Acido
+284 Resisti al fuoco e il tuo soffio dà fuoco ai nemici. I draghi di fuoco selvaggi non ti attaccano se non vengono provocati.
+285 Fuoco
+286 Resisti al ghiaccio e al congelamento e il tuo soffio rallenta. I draghi di ghiaccio selvaggi non ti attaccano se non vengono provocati.
+287 Ghiaccio
+288 Resisti ai fulmini e il fulmine del tuo soffio salta sui nemici vicini. I draghi del fulmine selvaggi non ti attaccano se non vengono provocati.
+289 Fulmine
+290 Resisti al danno tossico (immune al Veleno dal Rango 2) e il tuo soffio avvelena. Le gorgoni selvagge non ti attaccano se non vengono provocate.
+291 Velenoso
+292 Resisti all'acqua e all'annegamento, la tua aria dura tre volte di più (respiri sott'acqua dal Rango 2) e il tuo soffio respinge e spegne il fuoco. I serpenti marini selvaggi non ti attaccano se non vengono provocati.
+293 Acqua
+294 Ancora meno salute, ma quando un nemico mette a segno un colpo mortale ti dividi in due copie di metà dimensione. Accovacciati accanto alla tua copia per fonderti.
+295 Mitotico
+296 Accovacciati per caricare un salto; quando salti vieni lanciato dove guardi (come Risacca), senza danno da impatto e rimbalzando su suolo e muri.
+297 Molla
+298 Tasto razziale 1: ti dividi in uno slime piccolo per ogni cuore (max. 25) che infliggono solo danno da contatto. Ogni colpo uccide uno slime e il danno in eccesso non si trasferisce. Curarsi da diviso genera nuovi slime. Premi di nuovo per fonderti.
+299 Sciame
+300 Viscoso

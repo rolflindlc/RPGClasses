@@ -72,11 +72,11 @@ SUBS = {
         attr([(MC + "max_health", to(.10, "multiply_base"))]),
         mech("martyr_resolve", damage_reduction={"to": .20}, health_threshold=.50)],
         [ms(1, "blood_bond", True), ms(5, "sacrifice", True)]),
-    # Intercesor: Plegaria desde el nivel 1, Voz Lejana y Cuerpo en Oración.
+    # Intercesor: Plegaria desde el nivel 1, Ángel Guardián desde el 5 (revisión 01-12-2026), Voz Lejana y Cuerpo en Oración.
     "intercessor": ("minecraft:end_rod", [
         mech("far_voice", full_power_extra_blocks={"to": 10}, min_power={"from": .347, "to": .50}),
         mech("prayer_body", damage_reduction={"to": .40})],
-        [ms(1, "prayer", True), ms(1, "guardian_angel", True)]),
+        [ms(1, "prayer", True), ms(5, "guardian_angel", True)]),
 }
 
 KIT = [{"item": IR + "copper_spell_book", "slot": "inventory", "spells": [{"id": IR + "heal", "level": 1}]}] + \
@@ -145,7 +145,7 @@ ABILITY_TEXT = {
     "sacrifice": ("Sacrificio", "Pagas parte de tu vida máxima y el aliado al que miras recupera parte de la suya (al menos lo que has pagado). Sin recarga. Si pagar te mataría, el icono se pone rojo: pulsa dos veces para dar tu vida: tu aliado recupera toda la vida que le falta, gana tantos corazones dorados como vida tenía y es invulnerable un instante. Su curación es verdadera: nada puede aumentarla ni reducirla."),
     "prayer": ("Plegaria", "Eliges a un aliado de la lista: tu cuerpo se queda agachado donde estás y tú apareces junto a tu aliado como una cabeza flotante que puede moverse a su alrededor (hasta 15 bloques). Tu aliado recibe Regeneración. Desde la cabeza lanzas tus conjuros, la Imposición de Manos y el Santuario, con menos poder cuanto más lejos esté tu cuerpo. Si golpean a tu cuerpo, el daño lo recibes tú; la cabeza no recibe daño. Vuelve a pulsar para cambiar de aliado o dejar de rezar."),
     "blood_bond": ("Vínculo de Sangre", "Mira a un aliado o a un enemigo cercano y pulsa para unirte a él con un lazo de sangre (puedes tener uno de cada). Del daño que recibe tu aliado, la mitad te llega a ti como daño verdadero; tu enemigo sufre también una parte de todo el daño que recibes, incluida la vida que pagas con el Sacrificio. Se rompe si se alejan demasiado; pulsa mirando a un vinculado (o a nada) para romperlo."),
-    "guardian_angel": ("Ángel Guardián", "Mientras rezas por un aliado, el primer golpe que iba a matarlo se anula. Cada aliado tiene su propia recarga."),
+    "guardian_angel": ("Ángel Guardián", "Mientras rezas por un aliado, el primer golpe que iba a matarlo se anula. Cada aliado tiene su propia recarga. Se desbloquea en el nivel 5 de subclase."),
 }
 MECHANIC_NAMES = {
     "healing_power": "Sanación", "blessing_duration": "Bendición", "purification": "Purificación", "aegis": "Égida",

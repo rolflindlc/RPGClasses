@@ -24,7 +24,7 @@ import java.util.UUID;
  * Razas × Iron's Spells.
  * <ul>
  *   <li>Infernal (fuego, Iron's) y Tritón Moldeador (agua, T.O Magic 'n Extras): conjuros raciales siempre disponibles
- *       en la rueda (no ocupan ranura de libro). Sufren el muro de Magia de la clase (rev. 2.12) y usan el maná y el
+ *       en la rueda (no ocupan ranura de libro). No sufren el muro de Magia de la clase (revisión 01-12-2026) y usan el maná y el
  *       enfriamiento normales de Iron's. Los que no existan en el pack (p. ej. sin T.O) simplemente no aparecen.</li>
  *   <li>No-muerto: los conjuros de curación no le curan.</li>
  * </ul>
@@ -84,7 +84,21 @@ public final class RacialSpells {
         }
     }
 
-    // Rev. 2.12: los conjuros raciales sufren el muro de Magia de la clase como cualquier otro conjuro (sin compensación).
+    /**
+     * Revisión 01-12-2026: los conjuros raciales no sufren el muro de Magia de la clase (sustituye a la rev. 2.12).
+     * ¿Es {@code spellId} un conjuro racial que este jugador tiene por su raza y rango?
+     */
+    static boolean isRacialFor(ServerPlayer player, String spellId) {
+        for (Map.Entry<String, String[][]> group : SPELLS.entrySet()) {
+            ActiveMechanic m = Races.find(player, group.getKey());
+            if (m == null) continue;
+            for (String[] entry : group.getValue()) {
+                if ((int) m.number(entry[0], 0) <= 0) continue;
+                for (int i = 1; i < entry.length; i++) if (entry[i].equals(spellId)) return true;
+            }
+        }
+        return false;
+    }
 
     @SubscribeEvent
     public void onSpellHeal(SpellHealEvent event) {

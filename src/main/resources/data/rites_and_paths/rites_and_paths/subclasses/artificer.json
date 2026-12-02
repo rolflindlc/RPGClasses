@@ -44,11 +44,11 @@
       "grants": "rites_and_paths:deploy_turret"
     },
     {
-      "subclass_level": 1,
+      "subclass_level": 4,
       "grants": "rites_and_paths:throw_mine"
     },
     {
-      "subclass_level": 1,
+      "subclass_level": 8,
       "grants": "rites_and_paths:dig_trench"
     }
   ]

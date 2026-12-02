@@ -134,153 +134,152 @@
 133 Gobelin
 134 Polyvalent : atténue les inconvénients de sa classe. Après avoir choisi une classe, il choisit un mur, dont la pénalité est réduite selon le Rang ; les traits de base négatifs de la classe sont réduits de la même façon. Aucun avantage environnemental.
 135 Humain
-136 Immunisé contre le feu et la lave, mais le froid et l'eau blessent davantage et entrer dans l'eau le brûle lentement. Avec Iron's Spells, il a des sorts de feu raciaux toujours disponibles, qui subissent le mur de Magie de votre classe comme n'importe quel sort. Les golems de fer l'attaquent toujours et les villageois lui font payer plus.
-137 Infernal
-138 Plus grand et plus robuste. Une fois par vie, il survit à un coup mortel avec un demi-cœur. En contrepartie, il consomme plus de faim et est plus facile à toucher.
-139 Orc
-140 Respire sous l'eau, nage plus vite, mine sous l'eau à vitesse normale et voit dans le noir sous l'eau. Le feu blesse davantage et dans le Nether il a Faiblesse.
-141 Triton
-142 Respire sous l'eau, sa faim est fixe et il régénère constamment de la santé (interrompue quelques secondes en cas de dégâts). La lumière directe du soleil le blesse même avec un casque, et ni les potions de soin ni les sorts ne le soignent.
-143 Mort-vivant
-144 Sous la roche
-145 Vainquez 30 ennemis sous terre (sans ciel au-dessus).
-146 Ennemis vaincus sous terre
-147 Tribut des filons
-148 Offrez 64 minerais d'au moins 3 types.
-149 64 minerais (3 types)
-150 Rite de l'abîme
-151 Vainquez un boss de rite invoqué avec l'autel sous terre.
-152 Boss vaincu (autel sous terre)
-153 Démolition
-154 Vainquez 20 ennemis avec vos propres explosions.
-155 Ennemis vaincus par des explosions
-156 Baril de poudre
-157 Fabriquez et offrez 16 TNT (fabriqués pendant ce rite).
-158 16 TNT fabriqués par vous
-159 Cataclysme
-160 Vainquez un boss de rite qui subit au moins 4 de vos explosions.
-161 Boss vaincu après 4 explosions
-162 Lame personnelle
-163 Vainquez 30 ennemis avec une arme que vous avez fabriquée.
-164 Ennemis vaincus avec votre arme
-165 Chef-d'œuvre du maître
-166 Offrez une armure en fer complète et une arme en fer fabriquées par vous.
-167 Armure et arme en fer fabriquées par vous
-168 Épreuve de la forge
-169 Vainquez un boss de rite en portant les 4 pièces d'armure en diamant (ou en netherite) fabriquées par vous.
-170 Boss vaincu dans votre armure en diamant
-171 Lame enchantée
-172 Vainquez 30 ennemis avec une arme que vous avez enchantée à la table.
-173 Ennemis vaincus avec votre arme enchantée
-174 Trois enchantements
-175 Enchantez 3 objets à la table et offrez-les.
-176 3 objets enchantés par vous
-177 Livres jumeaux
-178 Offrez 2 livres avec le même enchantement à son niveau maximal.
-179 2 livres jumeaux
-180 Chasse nocturne
-181 Vainquez 30 ennemis à un niveau de lumière de 7 ou moins.
-182 Ennemis vaincus dans le noir
-183 Offrande de fumée
-184 Offrez 8 feux de camp et 16 charbons de bois.
-185 Feux de camp et charbon
-186 Voile d'ombre
-187 Vainquez un boss de rite la nuit, en utilisant le Nuage de fumée au moins 3 fois pendant le combat.
-188 Boss vaincu la nuit avec 3 Nuages
-189 Rôdeur sylvestre
-190 Vainquez 30 ennemis dans les biomes forestiers.
-191 Ennemis vaincus en forêt
-192 Récolte rituelle
-193 Offrez 16 de chacune de 4 cultures différentes (64 au total).
-194 4 cultures × 16
-195 Cœur de la forêt
-196 Vainquez un boss de rite invoqué avec l'autel dans un biome forestier.
-197 Boss vaincu (autel en forêt)
-198 trop peu d'utilisations de la capacité
-199 trop peu d'alliés à proximité
-200 trop peu de coups subis du boss
-201 vous ne portiez pas votre armure en diamant
-202 vous lui avez à peine infligé de dégâts
-203 trop peu d'explosions
-204 vous êtes descendu du loup ou il est mort
-205 ce n'était pas la nuit
-206 trop peu de projectiles subis
-207 trop peu de dégâts avec les sorts raciaux
-208 trop peu de Collets
-209 trop peu de soins de la Soif
-210 trop peu de dégâts avec la discipline de votre mur
-211 Doigts agiles
-212 Volez avec succès 30 monstres.
-213 Vols sur des monstres
-214 Butin varié
-215 Offrez 64 objets de butin de monstres d'au moins 8 types.
-216 64 butins de monstres (8 types)
-217 Grand casse
-218 Offrez 3 pièces d'équipement de monstres (volées ou lâchées par des monstres que vous avez tués) et vainquez un boss de rite.
-219 3 pièces d'équipement de monstres
-220 Boss de rite vaincu
-221 Chasseur de pièges
-222 Vainquez 20 ennemis pris dans votre Collet.
-223 Ennemis piégés vaincus
-224 Mécanismes
-225 Offrez 4 distributeurs, 4 pistons et 16 ficelles.
-226 Distributeurs, pistons et ficelle
-227 Proie piégée
-228 Vainquez un boss de rite immobilisé par votre Collet au moins 3 fois.
-229 Boss vaincu après 3 Collets
-230 Cavalcade
-231 Vainquez 30 ennemis en selle.
-232 Ennemis vaincus en selle
-233 Meute
-234 Offrez 32 os et 16 viandes cuites.
-235 Os et viande
-236 Cavalier inséparable
-237 Vainquez un boss de rite monté sur votre loup durant tout le combat sans qu'il meure.
-238 Boss vaincu sans descendre de selle
-239 Curiosité
-240 Vainquez 6 ennemis de chacun de 5 types de monstres différents.
-241 Types d'ennemis avec 6 victoires
-242 Bibliothèque
-243 Entourez l'autel de 15 bibliothèques (comme une table d'enchantement : à 2 blocs, à sa hauteur ou un bloc au-dessus) et offrez 10 livres.
-244 Bibliothèques autour de l'autel
-245 10 livres
-246 Les trois savoirs
-247 Offrez un livre avec un enchantement à son niveau maximal, une potion de niveau II et une carte explorée presque entièrement (90 %).
-248 Livre, potion et carte
-249 Les trois styles
-250 Vainquez 10 ennemis avec chacun de 3 styles de combat différents (magie, arc, armes lourdes, armes légères ou à mains nues).
-251 Styles avec 10 victoires
-252 Offrande des guildes
-253 Offrez sur l'autel un objet de chaque catégorie : arme lourde, arme légère, arc ou arbalète, bouclier, pièce d'armure et un parchemin ou livre de sort.
-254 Offrande des 6 guildes
-255 Épreuve des deux murs
-256 Invoquez un boss de rite à l'autel et vainquez-le avec les disciplines de vos deux murs choisis, avec au moins 25 % des dégâts pour chacun (Armure : portez 3+ pièces ; Boucliers : bloquez 10 coups).
-257 Boss vaincu avec vos deux murs
-258 Maîtriser l'étranger
-259 Vainquez 40 ennemis avec la discipline de votre mur choisi.
-260 Ennemis vaincus avec votre mur
-261 Chef-d'œuvre
-262 Offrez sur l'autel un objet de haute qualité (diamant ou mieux, ou enchanté s'il n'a pas de palier) de la discipline de votre mur.
-263 Chef-d'œuvre de votre mur
-264 Duel de maîtrise
-265 Invoquez un boss de rite et vainquez-le en infligeant au moins 90 % des dégâts avec la discipline de votre mur.
-266 Boss vaincu avec votre mur (90 %)
-267 Chasse infernale
-268 Vainquez 30 monstres hostiles du Nether (piglins et hoglins ne comptent pas).
-269 Monstres du Nether vaincus
-270 Marché infernal
-271 Troquez 20 fois avec des piglins et offrez 16 quartz du Nether.
-272 Trocs avec des piglins
-273 16 quartz
-274 Rite du Nether
-275 Vainquez un boss de rite invoqué avec l'autel dans le Nether.
-276 Boss vaincu (autel dans le Nether)
-277 Tirs croisés
-278 Vainquez 40 ennemis avec vos sorts raciaux.
-279 Ennemis vaincus avec des sorts raciaux
-280 Combustible
-281 Offrez 8 boules de feu, 4 blocs de magma et 8 bâtons de blaze.
-282 Boules de feu, magma et blaze
-283 Blaze rituel
-284 Vainquez un boss de rite en infligeant au moins 50 % des dégâts avec des sorts raciaux.
-285 Boss vaincu avec 50 % de sorts raciaux
+136 Infernal
+137 Plus grand et plus robuste. Une fois par vie, il survit à un coup mortel avec un demi-cœur. En contrepartie, il consomme plus de faim et est plus facile à toucher.
+138 Orc
+139 Respire sous l'eau, nage plus vite, mine sous l'eau à vitesse normale et voit dans le noir sous l'eau. Le feu blesse davantage et dans le Nether il a Faiblesse.
+140 Triton
+141 Respire sous l'eau, sa faim est fixe et il régénère constamment de la santé (interrompue quelques secondes en cas de dégâts). La lumière directe du soleil le blesse même avec un casque, et ni les potions de soin ni les sorts ne le soignent.
+142 Mort-vivant
+143 Sous la roche
+144 Vainquez 30 ennemis sous terre (sans ciel au-dessus).
+145 Ennemis vaincus sous terre
+146 Tribut des filons
+147 Offrez 64 minerais d'au moins 3 types.
+148 64 minerais (3 types)
+149 Rite de l'abîme
+150 Vainquez un boss de rite invoqué avec l'autel sous terre.
+151 Boss vaincu (autel sous terre)
+152 Démolition
+153 Vainquez 20 ennemis avec vos propres explosions.
+154 Ennemis vaincus par des explosions
+155 Baril de poudre
+156 Fabriquez et offrez 16 TNT (fabriqués pendant ce rite).
+157 16 TNT fabriqués par vous
+158 Cataclysme
+159 Vainquez un boss de rite qui subit au moins 4 de vos explosions.
+160 Boss vaincu après 4 explosions
+161 Lame personnelle
+162 Vainquez 30 ennemis avec une arme que vous avez fabriquée.
+163 Ennemis vaincus avec votre arme
+164 Chef-d'œuvre du maître
+165 Offrez une armure en fer complète et une arme en fer fabriquées par vous.
+166 Armure et arme en fer fabriquées par vous
+167 Épreuve de la forge
+168 Vainquez un boss de rite en portant les 4 pièces d'armure en diamant (ou en netherite) fabriquées par vous.
+169 Boss vaincu dans votre armure en diamant
+170 Lame enchantée
+171 Vainquez 30 ennemis avec une arme que vous avez enchantée à la table.
+172 Ennemis vaincus avec votre arme enchantée
+173 Trois enchantements
+174 Enchantez 3 objets à la table et offrez-les.
+175 3 objets enchantés par vous
+176 Livres jumeaux
+177 Offrez 2 livres avec le même enchantement à son niveau maximal.
+178 2 livres jumeaux
+179 Chasse nocturne
+180 Vainquez 30 ennemis à un niveau de lumière de 7 ou moins.
+181 Ennemis vaincus dans le noir
+182 Offrande de fumée
+183 Offrez 8 feux de camp et 16 charbons de bois.
+184 Feux de camp et charbon
+185 Voile d'ombre
+186 Vainquez un boss de rite la nuit, en utilisant le Nuage de fumée au moins 3 fois pendant le combat.
+187 Boss vaincu la nuit avec 3 Nuages
+188 Rôdeur sylvestre
+189 Vainquez 30 ennemis dans les biomes forestiers.
+190 Ennemis vaincus en forêt
+191 Récolte rituelle
+192 Offrez 16 de chacune de 4 cultures différentes (64 au total).
+193 4 cultures × 16
+194 Cœur de la forêt
+195 Vainquez un boss de rite invoqué avec l'autel dans un biome forestier.
+196 Boss vaincu (autel en forêt)
+197 trop peu d'utilisations de la capacité
+198 trop peu d'alliés à proximité
+199 trop peu de coups subis du boss
+200 vous ne portiez pas votre armure en diamant
+201 vous lui avez à peine infligé de dégâts
+202 trop peu d'explosions
+203 vous êtes descendu du loup ou il est mort
+204 ce n'était pas la nuit
+205 trop peu de projectiles subis
+206 trop peu de dégâts avec les sorts raciaux
+207 trop peu de Collets
+208 trop peu de soins de la Soif
+209 trop peu de dégâts avec la discipline de votre mur
+210 Doigts agiles
+211 Volez avec succès 30 monstres.
+212 Vols sur des monstres
+213 Butin varié
+214 Offrez 64 objets de butin de monstres d'au moins 8 types.
+215 64 butins de monstres (8 types)
+216 Grand casse
+217 Offrez 3 pièces d'équipement de monstres (volées ou lâchées par des monstres que vous avez tués) et vainquez un boss de rite.
+218 3 pièces d'équipement de monstres
+219 Boss de rite vaincu
+220 Chasseur de pièges
+221 Vainquez 20 ennemis pris dans votre Collet.
+222 Ennemis piégés vaincus
+223 Mécanismes
+224 Offrez 4 distributeurs, 4 pistons et 16 ficelles.
+225 Distributeurs, pistons et ficelle
+226 Proie piégée
+227 Vainquez un boss de rite immobilisé par votre Collet au moins 3 fois.
+228 Boss vaincu après 3 Collets
+229 Cavalcade
+230 Vainquez 30 ennemis en selle.
+231 Ennemis vaincus en selle
+232 Meute
+233 Offrez 32 os et 16 viandes cuites.
+234 Os et viande
+235 Cavalier inséparable
+236 Vainquez un boss de rite monté sur votre loup durant tout le combat sans qu'il meure.
+237 Boss vaincu sans descendre de selle
+238 Curiosité
+239 Vainquez 6 ennemis de chacun de 5 types de monstres différents.
+240 Types d'ennemis avec 6 victoires
+241 Bibliothèque
+242 Entourez l'autel de 15 bibliothèques (comme une table d'enchantement : à 2 blocs, à sa hauteur ou un bloc au-dessus) et offrez 10 livres.
+243 Bibliothèques autour de l'autel
+244 10 livres
+245 Les trois savoirs
+246 Offrez un livre avec un enchantement à son niveau maximal, une potion de niveau II et une carte explorée presque entièrement (90 %).
+247 Livre, potion et carte
+248 Les trois styles
+249 Vainquez 10 ennemis avec chacun de 3 styles de combat différents (magie, arc, armes lourdes, armes légères ou à mains nues).
+250 Styles avec 10 victoires
+251 Offrande des guildes
+252 Offrez sur l'autel un objet de chaque catégorie : arme lourde, arme légère, arc ou arbalète, bouclier, pièce d'armure et un parchemin ou livre de sort.
+253 Offrande des 6 guildes
+254 Épreuve des deux murs
+255 Invoquez un boss de rite à l'autel et vainquez-le avec les disciplines de vos deux murs choisis, avec au moins 25 % des dégâts pour chacun (Armure : portez 3+ pièces ; Boucliers : bloquez 10 coups).
+256 Boss vaincu avec vos deux murs
+257 Maîtriser l'étranger
+258 Vainquez 40 ennemis avec la discipline de votre mur choisi.
+259 Ennemis vaincus avec votre mur
+260 Chef-d'œuvre
+261 Offrez sur l'autel un objet de haute qualité (diamant ou mieux, ou enchanté s'il n'a pas de palier) de la discipline de votre mur.
+262 Chef-d'œuvre de votre mur
+263 Duel de maîtrise
+264 Invoquez un boss de rite et vainquez-le en infligeant au moins 90 % des dégâts avec la discipline de votre mur.
+265 Boss vaincu avec votre mur (90 %)
+266 Chasse infernale
+267 Vainquez 30 monstres hostiles du Nether (piglins et hoglins ne comptent pas).
+268 Monstres du Nether vaincus
+269 Marché infernal
+270 Troquez 20 fois avec des piglins et offrez 16 quartz du Nether.
+271 Trocs avec des piglins
+272 16 quartz
+273 Rite du Nether
+274 Vainquez un boss de rite invoqué avec l'autel dans le Nether.
+275 Boss vaincu (autel dans le Nether)
+276 Tirs croisés
+277 Vainquez 40 ennemis avec vos sorts raciaux.
+278 Ennemis vaincus avec des sorts raciaux
+279 Combustible
+280 Offrez 8 boules de feu, 4 blocs de magma et 8 bâtons de blaze.
+281 Boules de feu, magma et blaze
+282 Blaze rituel
+283 Vainquez un boss de rite en infligeant au moins 50 % des dégâts avec des sorts raciaux.
+284 Boss vaincu avec 50 % de sorts raciaux

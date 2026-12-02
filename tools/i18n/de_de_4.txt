@@ -134,153 +134,152 @@
 133 Goblin
 134 Vielseitig: mildert die Nachteile seiner Klasse. Nach der Klassenwahl wählt er eine Mauer, deren Malus je nach Rang verringert wird; die negativen Grundmerkmale der Klasse werden auf dieselbe Weise verringert. Keine Umweltvorteile.
 135 Mensch
-136 Immun gegen Feuer und Lava, aber Kälte und Wasser verletzen stärker, und das Betreten von Wasser verbrennt ihn langsam. Mit Iron's Spells hat er stets verfügbare rassische Feuerzauber, die wie jeder Zauber unter der Magie-Mauer deiner Klasse leiden. Eisengolems greifen ihn immer an, und Dorfbewohner verlangen mehr von ihm.
-137 Infernal
-138 Größer und zäher. Einmal pro Leben überlebt er einen tödlichen Treffer mit einem halben Herzen. Dafür verbraucht er mehr Hunger und ist leichter zu treffen.
-139 Ork
-140 Atmet unter Wasser, schwimmt schneller, baut unter Wasser mit normaler Geschwindigkeit ab und sieht unter Wasser im Dunkeln. Feuer verletzt stärker, und im Nether hat er Schwäche.
-141 Triton
-142 Atmet unter Wasser, sein Hunger ist fest und er regeneriert ständig Gesundheit (bei Schaden einige Sekunden unterbrochen). Direktes Sonnenlicht schadet ihm auch mit Helm, und weder Heiltränke noch Heilzauber heilen ihn.
-143 Untoter
-144 Unter dem Fels
-145 Besiege 30 Feinde unter der Erde (kein Himmel darüber).
-146 Unter der Erde besiegte Feinde
-147 Tribut der Adern
-148 Opfere 64 Erze von mindestens 3 Arten.
-149 64 Erze (3 Arten)
-150 Ritual des Abgrunds
-151 Besiege einen Ritual-Boss, der mit dem Altar unter der Erde beschworen wurde.
-152 Boss besiegt (Altar unter der Erde)
-153 Abriss
-154 Besiege 20 Feinde mit deinen eigenen Explosionen.
-155 Mit Explosionen besiegte Feinde
-156 Pulverfass
-157 Stelle 16 TNT her und opfere sie (während dieses Rituals hergestellt).
-158 16 von dir hergestellte TNT
-159 Kataklysmus
-160 Besiege einen Ritual-Boss, der mindestens 4 deiner Explosionen abbekommt.
-161 Boss nach 4 Explosionen besiegt
-162 Eigene Klinge
-163 Besiege 30 Feinde mit einer Waffe, die du hergestellt hast.
-164 Mit deiner Waffe besiegte Feinde
-165 Meisterwerk
-166 Opfere ein Eisenrüstungsset und eine Eisenwaffe, die du hergestellt hast.
-167 Von dir gefertigte Eisenrüstung und -waffe
-168 Prüfung der Schmiede
-169 Besiege einen Ritual-Boss, während du alle 4 von dir hergestellten Diamant- (oder Netherit-)Rüstungsteile trägst.
-170 Boss in deiner Diamantrüstung besiegt
-171 Verzauberte Klinge
-172 Besiege 30 Feinde mit einer Waffe, die du am Tisch verzaubert hast.
-173 Mit deiner verzauberten Waffe besiegte Feinde
-174 Drei Verzauberungen
-175 Verzaubere 3 Gegenstände am Tisch und opfere sie.
-176 3 von dir verzauberte Gegenstände
-177 Zwillingsbücher
-178 Opfere 2 Bücher mit derselben Verzauberung auf Höchststufe.
-179 2 Zwillingsbücher
-180 Nachtjagd
-181 Besiege 30 Feinde bei Lichtstärke 7 oder weniger.
-182 Im Dunkeln besiegte Feinde
-183 Opfergabe des Rauchs
-184 Opfere 8 Lagerfeuer und 16 Holzkohle.
-185 Lagerfeuer und Holzkohle
-186 Schleier des Schattens
-187 Besiege nachts einen Ritual-Boss und nutze dabei mindestens 3-mal die Rauchwolke im Kampf.
-188 Boss nachts mit 3 Wolken besiegt
-189 Waldläufer
-190 Besiege 30 Feinde in Waldbiomen.
-191 Im Wald besiegte Feinde
-192 Rituelle Ernte
-193 Opfere je 16 von 4 verschiedenen Feldfrüchten (64 insgesamt).
-194 4 Feldfrüchte × 16
-195 Herz des Waldes
-196 Besiege einen Ritual-Boss, der mit dem Altar in einem Waldbiom beschworen wurde.
-197 Boss besiegt (Altar im Wald)
-198 zu wenige Nutzungen der Fähigkeit
-199 zu wenige Verbündete in der Nähe
-200 zu wenige Treffer vom Boss eingesteckt
-201 du trugst deine Diamantrüstung nicht
-202 du hast ihm kaum Schaden zugefügt
-203 zu wenige Explosionen
-204 du bist vom Wolf abgestiegen oder er ist gestorben
-205 es war nicht Nacht
-206 zu wenige Projektile eingesteckt
-207 zu wenig Schaden mit rassischen Zaubern
-208 zu wenige Schlingen
-209 zu wenig Heilung durch Durst
-210 zu wenig Schaden mit der Disziplin deiner Mauer
-211 Flinke Finger
-212 Stiehl erfolgreich von 30 Mobs.
-213 Diebstähle bei Mobs
-214 Gemischte Beute
-215 Opfere 64 Beutegegenstände von Mobs von mindestens 8 Arten.
-216 64 Mob-Drops (8 Arten)
-217 Großer Coup
-218 Opfere 3 Stücke Mob-Ausrüstung (gestohlen oder von getöteten Mobs fallen gelassen) und besiege einen Ritual-Boss.
-219 3 Stücke Mob-Ausrüstung
-220 Ritual-Boss besiegt
-221 Fallensteller
-222 Besiege 20 Feinde, die in deiner Schlinge gefangen waren.
-223 Gefangene Feinde besiegt
-224 Apparaturen
-225 Opfere 4 Werfer, 4 Kolben und 16 Fäden.
-226 Werfer, Kolben und Fäden
-227 Gefangene Beute
-228 Besiege einen Ritual-Boss, der mindestens 3-mal von deiner Schlinge festgesetzt wurde.
-229 Boss nach 3 Schlingen besiegt
-230 Kavalkade
-231 Besiege 30 Feinde im Sattel.
-232 Im Sattel besiegte Feinde
-233 Rudel
-234 Opfere 32 Knochen und 16 gegartes Fleisch.
-235 Knochen und Fleisch
-236 Unzertrennlicher Reiter
-237 Besiege einen Ritual-Boss, während du den ganzen Kampf über auf deinem Wolf reitest, ohne dass er stirbt.
-238 Boss ohne Absteigen besiegt
-239 Neugier
-240 Besiege je 6 Feinde von 5 verschiedenen Mob-Arten.
-241 Feindarten mit 6 Siegen
-242 Bibliothek
-243 Umgib den Altar mit 15 Bücherregalen (wie bei einem Verzauberungstisch: 2 Blöcke entfernt, auf seiner Höhe oder einen höher) und opfere 10 Bücher.
-244 Bücherregale um den Altar
-245 10 Bücher
-246 Die drei Lehren
-247 Opfere ein Buch mit einer Verzauberung auf Höchststufe, einen Trank der Stufe II und eine fast vollständig erkundete Karte (90 %).
-248 Buch, Trank und Karte
-249 Die drei Stile
-250 Besiege je 10 Feinde mit 3 verschiedenen Kampfstilen (Magie, Bogen, schwere Waffen, leichte Waffen oder unbewaffnet).
-251 Stile mit 10 Siegen
-252 Opfergabe der Gilden
-253 Opfere auf dem Altar je einen Gegenstand jeder Kategorie: schwere Waffe, leichte Waffe, Bogen oder Armbrust, Schild, Rüstungsteil und eine Zauberschriftrolle oder ein Zauberbuch.
-254 Opfergabe der 6 Gilden
-255 Prüfung der zwei Mauern
-256 Beschwöre am Altar einen Ritual-Boss und besiege ihn mit den Disziplinen deiner zwei gewählten Mauern, mit mindestens 25 % des Schadens in jeder (Rüstung: 3+ Teile tragen; Schilde: 10 Treffer blocken).
-257 Boss mit deinen beiden Mauern besiegt
-258 Das Fremde meistern
-259 Besiege 40 Feinde mit der Disziplin deiner gewählten Mauer.
-260 Mit deiner Mauer besiegte Feinde
-261 Meisterstück
-262 Opfere auf dem Altar einen hochwertigen Gegenstand (Diamant oder besser, oder verzaubert, falls er keine Stufe hat) der Disziplin deiner Mauer.
-263 Meisterstück deiner Mauer
-264 Duell der Meisterschaft
-265 Beschwöre einen Ritual-Boss und besiege ihn, wobei mindestens 90 % des Schadens mit der Disziplin deiner Mauer verursacht werden.
-266 Boss mit deiner Mauer besiegt (90 %)
-267 Höllenjagd
-268 Besiege 30 feindliche Nether-Mobs (Piglins und Hoglins zählen nicht).
-269 Besiegte Nether-Mobs
-270 Höllenhandel
-271 Tausche 20-mal mit Piglins und opfere 16 Nether-Quarz.
-272 Tauschgeschäfte mit Piglins
-273 16 Quarz
-274 Ritual des Nethers
-275 Besiege einen Ritual-Boss, der mit dem Altar im Nether beschworen wurde.
-276 Boss besiegt (Altar im Nether)
-277 Kreuzfeuer
-278 Besiege 40 Feinde mit deinen rassischen Zaubern.
-279 Mit rassischen Zaubern besiegte Feinde
-280 Brennstoff
-281 Opfere 8 Feuerkugeln, 4 Magmablöcke und 8 Lohenruten.
-282 Feuerkugeln, Magma und Lohen
-283 Rituelle Lohe
-284 Besiege einen Ritual-Boss und verursache dabei mindestens 50 % des Schadens mit rassischen Zaubern.
-285 Boss mit 50 % rassischen Zaubern besiegt
+136 Infernal
+137 Größer und zäher. Einmal pro Leben überlebt er einen tödlichen Treffer mit einem halben Herzen. Dafür verbraucht er mehr Hunger und ist leichter zu treffen.
+138 Ork
+139 Atmet unter Wasser, schwimmt schneller, baut unter Wasser mit normaler Geschwindigkeit ab und sieht unter Wasser im Dunkeln. Feuer verletzt stärker, und im Nether hat er Schwäche.
+140 Triton
+141 Atmet unter Wasser, sein Hunger ist fest und er regeneriert ständig Gesundheit (bei Schaden einige Sekunden unterbrochen). Direktes Sonnenlicht schadet ihm auch mit Helm, und weder Heiltränke noch Heilzauber heilen ihn.
+142 Untoter
+143 Unter dem Fels
+144 Besiege 30 Feinde unter der Erde (kein Himmel darüber).
+145 Unter der Erde besiegte Feinde
+146 Tribut der Adern
+147 Opfere 64 Erze von mindestens 3 Arten.
+148 64 Erze (3 Arten)
+149 Ritual des Abgrunds
+150 Besiege einen Ritual-Boss, der mit dem Altar unter der Erde beschworen wurde.
+151 Boss besiegt (Altar unter der Erde)
+152 Abriss
+153 Besiege 20 Feinde mit deinen eigenen Explosionen.
+154 Mit Explosionen besiegte Feinde
+155 Pulverfass
+156 Stelle 16 TNT her und opfere sie (während dieses Rituals hergestellt).
+157 16 von dir hergestellte TNT
+158 Kataklysmus
+159 Besiege einen Ritual-Boss, der mindestens 4 deiner Explosionen abbekommt.
+160 Boss nach 4 Explosionen besiegt
+161 Eigene Klinge
+162 Besiege 30 Feinde mit einer Waffe, die du hergestellt hast.
+163 Mit deiner Waffe besiegte Feinde
+164 Meisterwerk
+165 Opfere ein Eisenrüstungsset und eine Eisenwaffe, die du hergestellt hast.
+166 Von dir gefertigte Eisenrüstung und -waffe
+167 Prüfung der Schmiede
+168 Besiege einen Ritual-Boss, während du alle 4 von dir hergestellten Diamant- (oder Netherit-)Rüstungsteile trägst.
+169 Boss in deiner Diamantrüstung besiegt
+170 Verzauberte Klinge
+171 Besiege 30 Feinde mit einer Waffe, die du am Tisch verzaubert hast.
+172 Mit deiner verzauberten Waffe besiegte Feinde
+173 Drei Verzauberungen
+174 Verzaubere 3 Gegenstände am Tisch und opfere sie.
+175 3 von dir verzauberte Gegenstände
+176 Zwillingsbücher
+177 Opfere 2 Bücher mit derselben Verzauberung auf Höchststufe.
+178 2 Zwillingsbücher
+179 Nachtjagd
+180 Besiege 30 Feinde bei Lichtstärke 7 oder weniger.
+181 Im Dunkeln besiegte Feinde
+182 Opfergabe des Rauchs
+183 Opfere 8 Lagerfeuer und 16 Holzkohle.
+184 Lagerfeuer und Holzkohle
+185 Schleier des Schattens
+186 Besiege nachts einen Ritual-Boss und nutze dabei mindestens 3-mal die Rauchwolke im Kampf.
+187 Boss nachts mit 3 Wolken besiegt
+188 Waldläufer
+189 Besiege 30 Feinde in Waldbiomen.
+190 Im Wald besiegte Feinde
+191 Rituelle Ernte
+192 Opfere je 16 von 4 verschiedenen Feldfrüchten (64 insgesamt).
+193 4 Feldfrüchte × 16
+194 Herz des Waldes
+195 Besiege einen Ritual-Boss, der mit dem Altar in einem Waldbiom beschworen wurde.
+196 Boss besiegt (Altar im Wald)
+197 zu wenige Nutzungen der Fähigkeit
+198 zu wenige Verbündete in der Nähe
+199 zu wenige Treffer vom Boss eingesteckt
+200 du trugst deine Diamantrüstung nicht
+201 du hast ihm kaum Schaden zugefügt
+202 zu wenige Explosionen
+203 du bist vom Wolf abgestiegen oder er ist gestorben
+204 es war nicht Nacht
+205 zu wenige Projektile eingesteckt
+206 zu wenig Schaden mit rassischen Zaubern
+207 zu wenige Schlingen
+208 zu wenig Heilung durch Durst
+209 zu wenig Schaden mit der Disziplin deiner Mauer
+210 Flinke Finger
+211 Stiehl erfolgreich von 30 Mobs.
+212 Diebstähle bei Mobs
+213 Gemischte Beute
+214 Opfere 64 Beutegegenstände von Mobs von mindestens 8 Arten.
+215 64 Mob-Drops (8 Arten)
+216 Großer Coup
+217 Opfere 3 Stücke Mob-Ausrüstung (gestohlen oder von getöteten Mobs fallen gelassen) und besiege einen Ritual-Boss.
+218 3 Stücke Mob-Ausrüstung
+219 Ritual-Boss besiegt
+220 Fallensteller
+221 Besiege 20 Feinde, die in deiner Schlinge gefangen waren.
+222 Gefangene Feinde besiegt
+223 Apparaturen
+224 Opfere 4 Werfer, 4 Kolben und 16 Fäden.
+225 Werfer, Kolben und Fäden
+226 Gefangene Beute
+227 Besiege einen Ritual-Boss, der mindestens 3-mal von deiner Schlinge festgesetzt wurde.
+228 Boss nach 3 Schlingen besiegt
+229 Kavalkade
+230 Besiege 30 Feinde im Sattel.
+231 Im Sattel besiegte Feinde
+232 Rudel
+233 Opfere 32 Knochen und 16 gegartes Fleisch.
+234 Knochen und Fleisch
+235 Unzertrennlicher Reiter
+236 Besiege einen Ritual-Boss, während du den ganzen Kampf über auf deinem Wolf reitest, ohne dass er stirbt.
+237 Boss ohne Absteigen besiegt
+238 Neugier
+239 Besiege je 6 Feinde von 5 verschiedenen Mob-Arten.
+240 Feindarten mit 6 Siegen
+241 Bibliothek
+242 Umgib den Altar mit 15 Bücherregalen (wie bei einem Verzauberungstisch: 2 Blöcke entfernt, auf seiner Höhe oder einen höher) und opfere 10 Bücher.
+243 Bücherregale um den Altar
+244 10 Bücher
+245 Die drei Lehren
+246 Opfere ein Buch mit einer Verzauberung auf Höchststufe, einen Trank der Stufe II und eine fast vollständig erkundete Karte (90 %).
+247 Buch, Trank und Karte
+248 Die drei Stile
+249 Besiege je 10 Feinde mit 3 verschiedenen Kampfstilen (Magie, Bogen, schwere Waffen, leichte Waffen oder unbewaffnet).
+250 Stile mit 10 Siegen
+251 Opfergabe der Gilden
+252 Opfere auf dem Altar je einen Gegenstand jeder Kategorie: schwere Waffe, leichte Waffe, Bogen oder Armbrust, Schild, Rüstungsteil und eine Zauberschriftrolle oder ein Zauberbuch.
+253 Opfergabe der 6 Gilden
+254 Prüfung der zwei Mauern
+255 Beschwöre am Altar einen Ritual-Boss und besiege ihn mit den Disziplinen deiner zwei gewählten Mauern, mit mindestens 25 % des Schadens in jeder (Rüstung: 3+ Teile tragen; Schilde: 10 Treffer blocken).
+256 Boss mit deinen beiden Mauern besiegt
+257 Das Fremde meistern
+258 Besiege 40 Feinde mit der Disziplin deiner gewählten Mauer.
+259 Mit deiner Mauer besiegte Feinde
+260 Meisterstück
+261 Opfere auf dem Altar einen hochwertigen Gegenstand (Diamant oder besser, oder verzaubert, falls er keine Stufe hat) der Disziplin deiner Mauer.
+262 Meisterstück deiner Mauer
+263 Duell der Meisterschaft
+264 Beschwöre einen Ritual-Boss und besiege ihn, wobei mindestens 90 % des Schadens mit der Disziplin deiner Mauer verursacht werden.
+265 Boss mit deiner Mauer besiegt (90 %)
+266 Höllenjagd
+267 Besiege 30 feindliche Nether-Mobs (Piglins und Hoglins zählen nicht).
+268 Besiegte Nether-Mobs
+269 Höllenhandel
+270 Tausche 20-mal mit Piglins und opfere 16 Nether-Quarz.
+271 Tauschgeschäfte mit Piglins
+272 16 Quarz
+273 Ritual des Nethers
+274 Besiege einen Ritual-Boss, der mit dem Altar im Nether beschworen wurde.
+275 Boss besiegt (Altar im Nether)
+276 Kreuzfeuer
+277 Besiege 40 Feinde mit deinen rassischen Zaubern.
+278 Mit rassischen Zaubern besiegte Feinde
+279 Brennstoff
+280 Opfere 8 Feuerkugeln, 4 Magmablöcke und 8 Lohenruten.
+281 Feuerkugeln, Magma und Lohen
+282 Rituelle Lohe
+283 Besiege einen Ritual-Boss und verursache dabei mindestens 50 % des Schadens mit rassischen Zaubern.
+284 Boss mit 50 % rassischen Zaubern besiegt

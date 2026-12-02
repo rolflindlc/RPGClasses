@@ -159,109 +159,108 @@
 158 Abgrundtief
 159 Fische beißen früher an, und beim Angeln hast du rassisches Glück des Meeres; mit Rängen zusätzlicher Fang, mehr Schätze und mehr Erfahrung.
 160 Fischer
-161 Rassische Wasserzauber immer im Iron's-Rad: Wasserschuss; Überlauf (Stufe 3) auf Rang 1; Dampfstrahl auf Rang 2 und Gezeitengriff auf Rang 3. Sie kosten Mana und leiden unter der Magie-Mauer deiner Klasse. Benötigt T.O Magic 'n Extras.
-162 Former
-163 Skelette sind dir gegenüber neutral, solange du sie nicht angreifst, und du erleidest weniger Projektilschaden. Auf Rang 3 wird deine Regeneration kürzer unterbrochen.
-164 Skelett
-165 Du erleidest keinen Fallschaden und fällst langsam (Ducken verhindert das). Ätherische Gestalt (Rassentaste 1, Rang 1): einige Sekunden, in denen du weder Schaden erleiden noch angreifen kannst; schützt nicht vor der Sonne.
-166 Spektrum
-167 Durst: Töten heilt dich, und mit Rängen raubst du Leben aus dem von dir verursachten Schaden (mit einer Grenze pro Sekunde).
-168 Vampir
-169 Zwergenschmiede: +%s %% Haltbarkeit
-170 Fähigkeiten
-171 Verwandte Disziplinen (kein Malus): %s
-172 Verbündeten markieren
-173  · hat dich als Verbündeten
-174 Verbündete
-175 Verbündete: %s · Seite %s/%s
-176 Es sind keine anderen Spieler online.
-177 Deine Unterstützung erreicht nur deine Verbündeten, und deine Angriffe betreffen sie nicht. Alle anderen zählen als Feinde.
-178  · offline
-179 Verbündeten entfernen
-180 Verbündeter
-181 Feind
-182 Verbündete
-183 Das Tragen eines beliebigen Rüstungsteils schaltet deine „Ohne Rüstung“-Passiven ab, außer deiner Klassenausrüstung (Barbarengeschirre oder Mönchsroben).
-184 Gebunden (%s/%s)
-185 Lösen
-186 Ziel beim Tod
-187 Spawnpunkt
-188 Band
-189 In der Nähe, ungebunden
-190 Du hast keine ungebundenen Tiere im Umkreis von %s Blöcken.
-191 Du hast noch keine gebundenen Tiere.
-192 Punkt %s: leer
-193 Punkt %s: %s, %s, %s (%s)
-194 Hier speichern
-195 Gesundheit %s/%s · Schaden %s · Tempo %s
-196 Buch der Bande
-197 Nicht geladen: Geh näher heran, um es zu sehen oder freizulassen
-198 Benutzen
-199 Gesperrt: Du nutzt bereits 3 Zweige. Wird beim Zurücksetzen deiner Klasse freigeschaltet.
-200 Zweige (je 10 Punkte; jeder Punkt erhöht alle ihre Passiven). Du kannst 3 der 5 nutzen: Wenn du Punkte in drei steckst, sind die anderen beiden gesperrt, bis du deine Klasse zurücksetzt.
-201 %s wählen
-202 Schließen
-203 Den Perk %s wählen?
-204 Er ist kostenlos, aber du kannst ihn erst ändern, wenn du deine Klasse zurücksetzt.
-205 %s wählen?
-206 Du kannst nur eine Unterklasse gleichzeitig haben. Du kannst sie zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
-207 Du kannst nur eine Klasse haben. Du kannst sie später zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
-208 %s wählen?
-209 (nur ohne Rüstung)
-210 Kritisch: %s Chance, ×%s Schaden plus die Zweigboni
-211 %s: %s
-212 Keine Zahlenwerte.
-213 %s: %s pro Punkt, %s bei 10
-214 (Perk, fester Wert)
-215 %s: von %s (Stufe 1) bis %s (Stufe 10)
-216 Passiven (Unterklassenstufe 1 bis 10)
-217 %s pro Stufe: %s
-218 EP-Kosten
-219 Stufe n: %s EP. Gesamt: %s bis Stufe 30 und %s für die 10 Unterklassenstufen.
-220 Deine Unterklasse
-221 Startausrüstung mit unendlicher Haltbarkeit.
-222 Du musst eine Klasse wählen, um mit dem Spielen zu beginnen.
-223 Keine Startausrüstung.
-224 keine Taste
-225 Wähle einen Perk:
-226 %s: %s
-227 Perk bei vollem Zweig (du wählst einen, kostenlos, bis du die Klasse zurücksetzt):
-228 Gesamtstufe %s/40  |  EP: %s  |  %s
-229 Rasse
-230 Merkmale der Unterrasse. R0–R3 = Wert auf jedem Rang (Ränge 1–3 werden durch Rituale verdient).
-231 Rasse und Unterrasse sind DAUERHAFT. Sie können nicht geändert oder zurückgesetzt werden, auch nicht beim Zurücksetzen deiner Klasse.
-232  (ab Rang %s)
-233 Deine Rasse · Rang %s
-234 Unterrasse
-235 Deine Rasse. Unterrasse: %s. Rang %s.
-236 Rasse und Unterrasse sind dauerhaft: Sie können nicht geändert werden.
-237 Wähle deine Rasse und Unterrasse
-238 Rassen
-239 Mensch: Wähle deine Mauer
-240 Rassenmerkmale (Rang 0)
-241 Noch nicht verfügbar: Ihre Merkmale sind in Entwicklung.
-242 %s: −%s %% → −%s (bei 30 Punkten)
-243 Anpassungsfähig verringert den Malus der Mauer, die du wählst. Sie wird bei der Klassenwahl gewählt und ändert sich nur beim Zurücksetzen der Klasse.
-244 Vielseitig: Wähle eine zweite Mauer, die die Hälfte der Verringerung erhält.
-245 Klasse zurücksetzen
-246 Unterklasse zurücksetzen
-247 Du verlierst %s der für das Zurückgesetzte ausgegebenen EP; der Rest wird erstattet. Im Kampf nicht möglich.
-248 Rolle: %s
-249 Stufe %s (aktuelle Grenze %s, Maximum 10)
-250 Die Unterklasse wird bei %s Basisklassenpunkten freigeschaltet (du hast %s).
-251 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet. Sie hat 10 Stufen.
-252 Wähle deine Unterklasse:
-253 Zweige und Fähigkeiten
-254 Genaue Daten
-255 Talentbaum
-256 Unterklassen
-257 Übersicht
-258 Klassen
-259 Wähle deine Klasse
-260 Basisklassenmerkmal (voll ab der Klassenwahl)
-261 Unterklassenstufe %s
-262 Gesamtstufe %s
-263 Verbessert %s: bleibt ruhend, bis du es hast.
-264 %s: -%s im Maximum
-265 Disziplinmauern
-266 Die Mauer wächst mit deinen Basisklassenpunkten und erreicht bei 30 ihr Maximum. Mit %s Punkten hättest du %s.
+161 Former
+162 Skelette sind dir gegenüber neutral, solange du sie nicht angreifst, und du erleidest weniger Projektilschaden. Auf Rang 3 wird deine Regeneration kürzer unterbrochen.
+163 Skelett
+164 Du erleidest keinen Fallschaden und fällst langsam (Ducken verhindert das). Ätherische Gestalt (Rassentaste 1, Rang 1): einige Sekunden, in denen du weder Schaden erleiden noch angreifen kannst; schützt nicht vor der Sonne.
+165 Spektrum
+166 Durst: Töten heilt dich, und mit Rängen raubst du Leben aus dem von dir verursachten Schaden (mit einer Grenze pro Sekunde).
+167 Vampir
+168 Zwergenschmiede: +%s %% Haltbarkeit
+169 Fähigkeiten
+170 Verwandte Disziplinen (kein Malus): %s
+171 Verbündeten markieren
+172  · hat dich als Verbündeten
+173 Verbündete
+174 Verbündete: %s · Seite %s/%s
+175 Es sind keine anderen Spieler online.
+176 Deine Unterstützung erreicht nur deine Verbündeten, und deine Angriffe betreffen sie nicht. Alle anderen zählen als Feinde.
+177  · offline
+178 Verbündeten entfernen
+179 Verbündeter
+180 Feind
+181 Verbündete
+182 Das Tragen eines beliebigen Rüstungsteils schaltet deine „Ohne Rüstung“-Passiven ab, außer deiner Klassenausrüstung (Barbarengeschirre oder Mönchsroben).
+183 Gebunden (%s/%s)
+184 Lösen
+185 Ziel beim Tod
+186 Spawnpunkt
+187 Band
+188 In der Nähe, ungebunden
+189 Du hast keine ungebundenen Tiere im Umkreis von %s Blöcken.
+190 Du hast noch keine gebundenen Tiere.
+191 Punkt %s: leer
+192 Punkt %s: %s, %s, %s (%s)
+193 Hier speichern
+194 Gesundheit %s/%s · Schaden %s · Tempo %s
+195 Buch der Bande
+196 Nicht geladen: Geh näher heran, um es zu sehen oder freizulassen
+197 Benutzen
+198 Gesperrt: Du nutzt bereits 3 Zweige. Wird beim Zurücksetzen deiner Klasse freigeschaltet.
+199 Zweige (je 10 Punkte; jeder Punkt erhöht alle ihre Passiven). Du kannst 3 der 5 nutzen: Wenn du Punkte in drei steckst, sind die anderen beiden gesperrt, bis du deine Klasse zurücksetzt.
+200 %s wählen
+201 Schließen
+202 Den Perk %s wählen?
+203 Er ist kostenlos, aber du kannst ihn erst ändern, wenn du deine Klasse zurücksetzt.
+204 %s wählen?
+205 Du kannst nur eine Unterklasse gleichzeitig haben. Du kannst sie zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
+206 Du kannst nur eine Klasse haben. Du kannst sie später zurücksetzen, aber jedes Zurücksetzen verliert einen Teil der ausgegebenen EP.
+207 %s wählen?
+208 (nur ohne Rüstung)
+209 Kritisch: %s Chance, ×%s Schaden plus die Zweigboni
+210 %s: %s
+211 Keine Zahlenwerte.
+212 %s: %s pro Punkt, %s bei 10
+213 (Perk, fester Wert)
+214 %s: von %s (Stufe 1) bis %s (Stufe 10)
+215 Passiven (Unterklassenstufe 1 bis 10)
+216 %s pro Stufe: %s
+217 EP-Kosten
+218 Stufe n: %s EP. Gesamt: %s bis Stufe 30 und %s für die 10 Unterklassenstufen.
+219 Deine Unterklasse
+220 Startausrüstung mit unendlicher Haltbarkeit.
+221 Du musst eine Klasse wählen, um mit dem Spielen zu beginnen.
+222 Keine Startausrüstung.
+223 keine Taste
+224 Wähle einen Perk:
+225 %s: %s
+226 Perk bei vollem Zweig (du wählst einen, kostenlos, bis du die Klasse zurücksetzt):
+227 Gesamtstufe %s/40  |  EP: %s  |  %s
+228 Rasse
+229 Merkmale der Unterrasse. R0–R3 = Wert auf jedem Rang (Ränge 1–3 werden durch Rituale verdient).
+230 Rasse und Unterrasse sind DAUERHAFT. Sie können nicht geändert oder zurückgesetzt werden, auch nicht beim Zurücksetzen deiner Klasse.
+231  (ab Rang %s)
+232 Deine Rasse · Rang %s
+233 Unterrasse
+234 Deine Rasse. Unterrasse: %s. Rang %s.
+235 Rasse und Unterrasse sind dauerhaft: Sie können nicht geändert werden.
+236 Wähle deine Rasse und Unterrasse
+237 Rassen
+238 Mensch: Wähle deine Mauer
+239 Rassenmerkmale (Rang 0)
+240 Noch nicht verfügbar: Ihre Merkmale sind in Entwicklung.
+241 %s: −%s %% → −%s (bei 30 Punkten)
+242 Anpassungsfähig verringert den Malus der Mauer, die du wählst. Sie wird bei der Klassenwahl gewählt und ändert sich nur beim Zurücksetzen der Klasse.
+243 Vielseitig: Wähle eine zweite Mauer, die die Hälfte der Verringerung erhält.
+244 Klasse zurücksetzen
+245 Unterklasse zurücksetzen
+246 Du verlierst %s der für das Zurückgesetzte ausgegebenen EP; der Rest wird erstattet. Im Kampf nicht möglich.
+247 Rolle: %s
+248 Stufe %s (aktuelle Grenze %s, Maximum 10)
+249 Die Unterklasse wird bei %s Basisklassenpunkten freigeschaltet (du hast %s).
+250 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet. Sie hat 10 Stufen.
+251 Wähle deine Unterklasse:
+252 Zweige und Fähigkeiten
+253 Genaue Daten
+254 Talentbaum
+255 Unterklassen
+256 Übersicht
+257 Klassen
+258 Wähle deine Klasse
+259 Basisklassenmerkmal (voll ab der Klassenwahl)
+260 Unterklassenstufe %s
+261 Gesamtstufe %s
+262 Verbessert %s: bleibt ruhend, bis du es hast.
+263 %s: -%s im Maximum
+264 Disziplinmauern
+265 Die Mauer wächst mit deinen Basisklassenpunkten und erreicht bei 30 ihr Maximum. Mit %s Punkten hättest du %s.

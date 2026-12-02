@@ -128,7 +128,7 @@ public final class DraconicBreath {
             return;
         }
         level.playSound(null, p.blockPosition(), sound(ch.element()), SoundSource.PLAYERS, 0.8f, 1.0f);
-        float damage = (float) (m.number("damage_per_second", 3) * PULSE_TICKS / 20.0 * magicFactor(p));
+        float damage = (float) (m.number("damage_per_second", 3) * PULSE_TICKS / 20.0);
         Set<LivingEntity> hit = new HashSet<>();
         for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, p.getBoundingBox().inflate(range + 1),
                 e -> e != p && e.isAlive() && inCone(eye, look, e, range))) {
@@ -140,16 +140,7 @@ public final class DraconicBreath {
         if ("water".equals(ch.element())) douse(level, eye, look, range);
     }
 
-    /** Multiplicador del muro de Magia de la clase (el aliento cuenta como magia). */
-    private static double magicFactor(ServerPlayer p) {
-        PlayerClassData data = PlayerClassDataProvider.get(p);
-        if (data == null || data.state.classId == null) return 1;
-        var classDef = DefinitionStore.SERVER.classDef(data.state.classId);
-        if (classDef == null) return 1;
-        var subDef = DefinitionStore.SERVER.subclassDef(data.state.subclassId);
-        double wall = StatCalculator.wall(data.state, classDef, subDef, StatEngine.race(data.state), Ids.MAGIC);
-        return StatMath.wallDamageFactor(wall);
-    }
+    // Revisión 01-12-2026: el aliento es racial y no sufre el muro de Magia de la clase.
 
     private static boolean inCone(Vec3 eye, Vec3 look, LivingEntity e, double range) {
         Vec3 to = e.getBoundingBox().getCenter().subtract(eye);

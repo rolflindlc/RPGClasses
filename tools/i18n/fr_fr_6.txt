@@ -22,287 +22,280 @@
 21 Béni
 22 Pas de dégâts de chute ; vous rebondissez en atterrissant sur n'importe quel bloc (s'accroupir l'empêche).
 23 Corps élastique
-24 Cône canalisé de votre élément (touche raciale 1). Coûte du mana et subit le mur de Magie.
-25 Souffle
-26 Votre souffle applique la Corrosion : moins d'armure et de robustesse.
-27 Souffle d'acide
-28 Votre souffle enflamme la cible.
-29 Souffle de feu
-30 Votre souffle ralentit.
-31 Souffle de glace
-32 La foudre de votre souffle saute vers les ennemis proches.
-33 Souffle de tempête
-34 Votre souffle empoisonne (Lenteur contre les morts-vivants).
-35 Souffle toxique
-36 Votre souffle repousse et éteint le feu.
-37 Souffle d'eau
-38 Accélération, charge, saut chargé et passagers alliés.
-39 Corps de cheval
-40 Votre air dure plus longtemps.
-41 Branchies
-42 Les créatures sauvages de votre élément (dragons d'Ice and Fire, serpents de mer, gorgones ou hydres) ne vous attaquent pas tant qu'elles ne sont pas provoquées.
-43 Sang de dragon
-44 Moins de dégâts de votre élément.
-45 Écailles
-46 Vous survivez à des chutes plus hautes sans dégâts.
-47 Longue foulée
-48 En tombant de haut, vous planez sans dégâts.
-49 Ailes
-50 Vous doublez votre taille avec une seconde barre de vie.
-51 Croissance
-52 Vous ne savez pas nager : vous coulez et marchez au fond.
-53 Poids de pierre
-54 Dans les airs, vous glissez lentement le long des murs.
-55 Mur de miel
-56 Votre charge inflige plus de dégâts.
-57 Corne
-58 Les alliés proches régénèrent leur mana plus vite (cela ne vous affecte pas).
-59 Aura de mana
-60 Quand un ennemi porte un coup mortel, vous vous divisez en deux copies au lieu de mourir.
-61 Mitose
-62 Vous ne pouvez monter ni animaux ni bateaux.
-63 Sans monture
-64 Immunisé contre l'effet Poison.
-65 Sang toxique
-66 Vos coups de mêlée appliquent la Lenteur (moins sur les boss).
-67 Frappe visqueuse
-68 Vous subissez plus de recul des coups.
-69 Corps mou
-70 Saut chargé en étant accroupi qui vous propulse là où vous regardez.
-71 Saut à ressort
-72 Adhérence
-73 Vous vous divisez en petits slimes qui vous suivent ; s'ils meurent tous, vous mourez.
-74 Essaim
-75 Vous piétinez les cultures en marchant dessus (pas en étant accroupi).
-76 Piétinement
-77 Dégâts de mêlée selon votre vitesse ; la charge vous ralentit moins.
-78 Galop de guerre
-79 Votre ceinture n'a plus de place pour d'autres blocs
-80 Pas assez de mana pour votre souffle
-81 Seconde barre de vie
-82 Temps jusqu'à la vitesse maximale
-83 Contrôle aérien
-84 Air ×
-85 Rebond ×
-86 Chute min. pour rebondir (blocs)
-87 Poussée du souffle
-88 Dégâts des sauts
-89 Sauts de foudre
-90 Canalisation max.
-91 Charge max.
+24 Souffle
+25 Votre souffle applique la Corrosion : moins d'armure et de robustesse.
+26 Souffle d'acide
+27 Votre souffle enflamme la cible.
+28 Souffle de feu
+29 Votre souffle ralentit.
+30 Souffle de glace
+31 La foudre de votre souffle saute vers les ennemis proches.
+32 Souffle de tempête
+33 Votre souffle empoisonne (Lenteur contre les morts-vivants).
+34 Souffle toxique
+35 Votre souffle repousse et éteint le feu.
+36 Souffle d'eau
+37 Accélération, charge, saut chargé et passagers alliés.
+38 Corps de cheval
+39 Votre air dure plus longtemps.
+40 Branchies
+41 Les créatures sauvages de votre élément (dragons d'Ice and Fire, serpents de mer, gorgones ou hydres) ne vous attaquent pas tant qu'elles ne sont pas provoquées.
+42 Sang de dragon
+43 Moins de dégâts de votre élément.
+44 Écailles
+45 Vous survivez à des chutes plus hautes sans dégâts.
+46 Longue foulée
+47 En tombant de haut, vous planez sans dégâts.
+48 Ailes
+49 Vous doublez votre taille avec une seconde barre de vie.
+50 Croissance
+51 Vous ne savez pas nager : vous coulez et marchez au fond.
+52 Poids de pierre
+53 Dans les airs, vous glissez lentement le long des murs.
+54 Mur de miel
+55 Votre charge inflige plus de dégâts.
+56 Corne
+57 Les alliés proches régénèrent leur mana plus vite (cela ne vous affecte pas).
+58 Aura de mana
+59 Quand un ennemi porte un coup mortel, vous vous divisez en deux copies au lieu de mourir.
+60 Mitose
+61 Vous ne pouvez monter ni animaux ni bateaux.
+62 Sans monture
+63 Immunisé contre l'effet Poison.
+64 Sang toxique
+65 Vos coups de mêlée appliquent la Lenteur (moins sur les boss).
+66 Frappe visqueuse
+67 Vous subissez plus de recul des coups.
+68 Corps mou
+69 Saut chargé en étant accroupi qui vous propulse là où vous regardez.
+70 Saut à ressort
+71 Adhérence
+72 Vous vous divisez en petits slimes qui vous suivent ; s'ils meurent tous, vous mourez.
+73 Essaim
+74 Vous piétinez les cultures en marchant dessus (pas en étant accroupi).
+75 Piétinement
+76 Dégâts de mêlée selon votre vitesse ; la charge vous ralentit moins.
+77 Galop de guerre
+78 Votre ceinture n'a plus de place pour d'autres blocs
+79 Pas assez de mana pour votre souffle
+80 Seconde barre de vie
+81 Temps jusqu'à la vitesse maximale
+82 Contrôle aérien
+83 Air ×
+84 Rebond ×
+85 Chute min. pour rebondir (blocs)
+86 Poussée du souffle
+87 Dégâts des sauts
+88 Sauts de foudre
+89 Canalisation max.
+90 Charge max.
+91 Corrosion
 92 Corrosion
-93 Corrosion
-94 Élément
-95 Chute sans danger (blocs)
-96 Battement d'ailes : recharge
-97 Adhérence
-98 Soins reçus
-99 Charge du saut
-100 Recul subi
-101 Distance max. (blocs)
-102 Mana par seconde
-103 Régénération de mana des alliés
-104 Slimes max.
-105 Vitesse max. raciale
-106 Santé après fusion
-107 Temps de fusion
-108 Charge min.
-109 Plané à partir de (blocs)
-110 Vitesse par passager
-111 Passagers
-112 Puissance (Torrent)
-113 Dégâts de charge
-114 Charge max.
-115 Poussée de charge (blocs)
-116 Vitesse perdue en chargeant
-117 Charge à partir de
-118 Libéré par un coup de (PV)
-119 Rayon du tremblement (blocs)
-120 Glissade (blocs/tick)
-121 Vitesse des slimes
-122 Slimes par cœur
-123 Emplacements de ceinture
-124 Limite technique de vitesse ×
-125 Vitesse
-126 Dégâts de contact
-127 Poison
-128 Rebond mur et sol ×
-129 Corps de cheval : accélère progressivement en courant en ligne droite et, au-dessus de 40 % de sa vitesse maximale, charge tout ce qu'il touche (en perdant de la vitesse). Saut chargé comme un cheval (maintenez saut) et un allié peut monter sur son dos. Ne passe pas dans les passages d'1 bloc et ne peut monter ni animaux ni bateaux.
-130 Centaure
-131 Deux fois la taille et deux fois la santé (sans plafond). Casse des blocs dans un cube 2×2×2 (un par un en étant accroupi), et sa portée, son pas, son saut et sa chute sans danger croissent avec sa taille. En échange : plus de faim, ne sait pas nager (coule), les monstres le détectent de plus loin, piétine les cultures et ne peut monter ni animaux ni bateaux.
-132 Colosse
-133 Descendant des dragons : résiste aux dégâts de son élément et exhale un souffle de cet élément (touche raciale 1), qui coûte du mana et subit le mur de Magie de votre classe. Les dragons sauvages de son élément (Ice and Fire) ne l'attaquent pas tant qu'ils ne sont pas provoqués. Consomme plus de faim.
-134 Draconide
-135 Ne subit pas de dégâts de chute, rebondit en atterrissant sur n'importe quel bloc (s'accroupir l'empêche) et saute deux fois plus haut. En échange, moins de santé et il est repoussé plus loin.
-136 Slime
-137 Monture ailée
-138 Vainquez 20 ennemis avec votre charge et faites 20 chutes lentes d'au moins 8 blocs.
-139 Ennemis vaincus avec la charge
-140 Planés depuis 8 blocs
-141 Plumage
-142 Offrez 64 plumes, 16 membranes de fantôme et 8 fusées de feu d'artifice.
-143 Plumes, membranes et fusées
-144 Toit du monde
-145 Avec l'autel à une hauteur de 150 ou plus, vainquez un boss de rite en planant au moins 3 fois pendant le combat.
-146 Boss vaincu en altitude avec 3 planés
-147 Corne d'argent
-148 Vainquez 30 ennemis avec votre charge.
-149 Ennemis vaincus avec la charge
-150 Offrande lunaire
-151 Offrez 4 pommes dorées, 8 éclats d'améthyste, 16 lingots d'or et 8 fleurs d'au moins 4 types.
-152 Pommes dorées, améthyste, or et fleurs
-153 Aura radieuse
-154 Vainquez un boss de rite avec au moins 2 alliés dans votre aura, en infligeant au moins 40 % des dégâts avec votre charge.
-155 Boss vaincu avec des alliés dans l'aura
-156 Charge de guerre
-157 Vainquez 30 ennemis avec des attaques de mêlée à au moins 40 % de votre vitesse maximale.
-158 Ennemis vaincus au galop
-159 Panoplie
-160 Offrez une armure complète en fer, 1 arme en fer, 8 cuirs et 16 lingots de fer.
-161 Armure et arme en fer, cuir et fer
-162 Galop ininterrompu
-163 Vainquez un boss de rite en enchaînant au moins 10 coups de mêlée sans descendre sous 40 % de votre vitesse.
-164 Boss vaincu avec 10 coups au galop
-165 Lourde charge
-166 Vainquez 30 ennemis avec au moins 3 emplacements de ceinture remplis.
-167 Ennemis vaincus avec la ceinture chargée
-168 Ceinture de cuir
-169 Offrez 4 coffres, 2 fourneaux, 1 établi, 16 cuirs et 16 lingots de fer.
-170 Coffres, fourneaux, établi, cuir et fer
-171 Caravane
-172 Vainquez un boss de rite avec un allié monté sur vous qui inflige au moins 25 % des dégâts.
-173 Boss vaincu avec un passager
-174 Pas lourds
-175 Vainquez 20 ennemis et cassez 200 blocs avec la casse de zone (debout).
-176 Ennemis vaincus
-177 Blocs cassés en zone
-178 Pierre sur pierre
-179 Offrez 4 blocs de fer, 8 obsidiennes, 64 pierres et 1 enclume.
-180 Fer, obsidienne, pierre et enclume
-181 Rugissement du Titan
-182 Vainquez un boss de rite avec la forme de Titan active et infligez dans cette forme au moins 50 % des dégâts.
-183 Boss vaincu en forme de Titan
-184 Corrosion
-185 Vainquez 30 ennemis en armure corrodés par votre souffle.
-186 Ennemis en armure corrodés vaincus
-187 Alchimie corrosive
-188 Offrez 4 potions de Dégâts, 16 yeux d'araignée et 16 boules de slime.
-189 Potions de dégâts, yeux d'araignée et slime
-190 Fondre le fer
-191 Vainquez un boss de rite en lui appliquant la Corrosion au moins 5 fois.
-192 Boss vaincu avec 5 corrosions
-193 Souffle brûlant
-194 Vainquez 30 ennemis avec votre souffle.
-195 Ennemis vaincus avec le souffle
-196 Braises
-197 Offrez 8 bâtons de blaze, 16 charbons de bois et 4 seaux de lave.
-198 Blaze, charbon et lave
-199 Bûcher du dragon
-200 Avec l'autel dans le Nether, vainquez un boss de rite en infligeant au moins 50 % des dégâts avec votre souffle.
-201 Boss vaincu avec le souffle (Nether)
-202 Souffle de givre
-203 Vainquez 30 ennemis avec votre souffle.
-204 Ennemis vaincus avec le souffle
-205 Givre
-206 Offrez 64 blocs de neige, 16 glaces compactées et 4 glaces bleues.
-207 Neige et glace
-208 Hiver éternel
-209 Avec l'autel dans un biome enneigé ou gelé, vainquez un boss de rite en infligeant au moins 50 % des dégâts avec votre souffle.
-210 Boss vaincu avec le souffle (neige)
-211 Souffle de tempête
-212 Vainquez 30 ennemis avec votre souffle (les sauts de foudre comptent).
-213 Ennemis vaincus avec le souffle
-214 Paratonnerres
-215 Offrez 4 paratonnerres, 32 lingots de cuivre et 16 redstones.
-216 Paratonnerres, cuivre et redstone
-217 Tempête rituelle
-218 Invoquez un boss de rite pendant un orage, avec l'autel à ciel ouvert, et vainquez-le en infligeant au moins 50 % des dégâts avec votre souffle.
-219 Boss vaincu avec le souffle (orage)
-220 Souffle toxique
-221 Vainquez 30 ennemis empoisonnés par votre souffle (les morts-vivants ne comptent pas).
-222 Ennemis empoisonnés vaincus
-223 Antidote
-224 Offrez 16 yeux d'araignée, 4 potions de Poison, 8 pommes de terre empoisonnées et 4 poissons-globes.
-225 Yeux d'araignée, poison, pommes de terre et poissons-globes
-226 Venin mortel
-227 Vainquez un boss de rite en l'empoisonnant avec votre souffle au moins 5 fois.
-228 Boss vaincu avec 5 empoisonnements
-229 Souffle de la mer
-230 Vainquez 30 ennemis avec votre souffle, dont 10 pendant que vous êtes immergé.
-231 Ennemis vaincus avec le souffle
-232 Vaincus avec le souffle en étant immergé
-233 Offrande des marées
-234 Offrez 16 poissons d'au moins 3 types, 32 algues et 8 potions de Respiration aquatique.
-235 Poissons, algues et potions
-236 Cour de l'océan
-237 Avec l'autel sous l'eau (d'au moins 3 blocs de profondeur), vainquez un boss de rite en infligeant au moins 50 % des dégâts avec votre souffle.
-238 Boss vaincu avec le souffle (sous l'eau)
-239 vous n'avez pas accompli les actions du rite pendant le combat
-240 il restait trop peu de slimes
-241 trop peu de dégâts avec votre trait racial
-242 sous au moins 3 blocs d'eau
-243 à une hauteur de 150 ou plus
-244 dans un biome enneigé ou gelé
-245 à ciel ouvert pendant un orage
-246 Deux en un
-247 Divisez-vous (par un coup ennemi) et refusionnez avec votre copie 2 fois.
-248 Divisions avec fusion
-249 Moule de gelée
-250 Offrez 2 objets identiques de chacun de 6 types différents de qualité fer ou supérieure.
-251 6 paires d'objets de qualité fer ou supérieure
-252 Jumeaux
-253 Vainquez un boss de rite après vous être divisé pendant le combat, et fusionnez avec votre copie vivante à la fin.
-254 Boss vaincu après division et fusion
-255 Propulsé
-256 Faites 40 propulsions avec au moins 2 s de charge et vainquez 15 ennemis avec l'impact d'une propulsion.
-257 Propulsions chargées
-258 Ennemis vaincus avec l'impact
-259 Ressorts
-260 Offrez 8 pistons, 4 pistons collants, 16 boules de slime et 4 blocs de slime.
-261 Pistons et slime
-262 Bond de géant
-263 Vainquez un boss de rite en le frappant avec au moins 3 impacts de propulsion pendant le combat.
-264 Boss vaincu avec 3 impacts
-265 Première division
-266 Vainquez 30 ennemis avec le contact de vos petits slimes.
-267 Ennemis vaincus par vos slimes
-268 Couvée de gelée
-269 Offrez 32 boules de slime, 4 blocs de slime et 3 potions de Soin.
-270 Slime et potions de soin
-271 Marée de gelée
-272 Vainquez un boss de rite en étant divisé, avec au moins 6 slimes vivants à la fin et au moins 50 % des dégâts par contact.
-273 Boss vaincu par l'Essaim
-274 Collant
-275 Sève et miel
-276 Offrez 8 blocs de miel, 16 bouteilles de miel, 16 boules de slime et 8 toiles d'araignée.
-277 Miel, slime et toiles d'araignée
-278 Tique
-279 En tombant de haut, vous planez lentement et sans dégâts ; avec les rangs, depuis moins haut, avec contrôle aérien et battement d'ailes.
-280 Pégase
-281 Les alliés proches régénèrent leur mana plus vite, vous recevez plus de soins des potions et des sorts, et votre corne charge plus fort.
-282 Licorne
-283 À 40 % de votre vitesse maximale ou plus, vous attaquez sans ralentir (Epic Fight) et infligez plus de dégâts de mêlée plus vous allez vite. La charge vous ralentit moins.
-284 Guerrier
-285 Vous portez une ceinture de coffres, fourneaux et établis que vous pouvez utiliser en marchant (touche raciale 1 ; les alliés l'ouvrent en s'accroupissant et en faisant un clic droit sur vous), et vos alliés peuvent monter sur vous. Un peu plus lent, et davantage avec des passagers.
-286 Porteur
-287 Croissance (touche raciale 1) : vous doublez de nouveau votre taille avec une seconde barre de vie, cassez en 3×3×3 et le sol tremble à chaque pas.
-288 Titan
-289 Vous résistez à l'acide, la nourriture ne vous fait jamais de mal et votre souffle corrode l'armure de la cible. Les hydres sauvages ne vous attaquent pas tant qu'elles ne sont pas provoquées.
-290 Acide
-291 Vous résistez au feu et votre souffle enflamme les ennemis. Les dragons de feu sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
-292 Feu
-293 Vous résistez à la glace et au gel, et votre souffle ralentit. Les dragons de glace sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
-294 Glace
-295 Vous résistez à la foudre et la foudre de votre souffle saute vers les ennemis proches. Les dragons de foudre sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
-296 Foudre
-297 Vous résistez aux dégâts toxiques (immunisé contre le Poison à partir du Rang 2) et votre souffle empoisonne. Les gorgones sauvages ne vous attaquent pas tant qu'elles ne sont pas provoquées.
-298 Venimeux
-299 Vous résistez à l'eau et à la noyade, votre air dure trois fois plus longtemps (vous respirez sous l'eau à partir du Rang 2) et votre souffle repousse et éteint le feu. Les serpents de mer sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
-300 Eau
-301 Encore moins de santé, mais quand un ennemi porte un coup mortel, vous vous divisez en deux copies de demi-taille. Accroupissez-vous près de votre copie pour fusionner.
-302 Mitotique
-303 Accroupissez-vous pour charger un saut ; en sautant, vous êtes propulsé là où vous regardez (comme Torrent), sans dégâts d'impact et en rebondissant sur le sol et les murs.
-304 Ressort
-305 Touche raciale 1 : vous vous divisez en un petit slime par cœur (max. 25) qui n'infligent que des dégâts de contact. Chaque coup tue un slime et les dégâts excédentaires ne se reportent pas. Se soigner en étant divisé fait apparaître de nouveaux slimes. Appuyez à nouveau pour fusionner.
-306 Essaim
-307 Visqueux
+93 Élément
+94 Chute sans danger (blocs)
+95 Battement d'ailes : recharge
+96 Adhérence
+97 Soins reçus
+98 Charge du saut
+99 Recul subi
+100 Distance max. (blocs)
+101 Mana par seconde
+102 Régénération de mana des alliés
+103 Slimes max.
+104 Vitesse max. raciale
+105 Santé après fusion
+106 Temps de fusion
+107 Charge min.
+108 Plané à partir de (blocs)
+109 Vitesse par passager
+110 Passagers
+111 Puissance (Torrent)
+112 Dégâts de charge
+113 Charge max.
+114 Poussée de charge (blocs)
+115 Vitesse perdue en chargeant
+116 Charge à partir de
+117 Libéré par un coup de (PV)
+118 Rayon du tremblement (blocs)
+119 Glissade (blocs/tick)
+120 Vitesse des slimes
+121 Slimes par cœur
+122 Emplacements de ceinture
+123 Limite technique de vitesse ×
+124 Vitesse
+125 Dégâts de contact
+126 Poison
+127 Rebond mur et sol ×
+128 Corps de cheval : accélère progressivement en courant en ligne droite et, au-dessus de 40 % de sa vitesse maximale, charge tout ce qu'il touche (en perdant de la vitesse). Saut chargé comme un cheval (maintenez saut) et un allié peut monter sur son dos. Ne passe pas dans les passages d'1 bloc et ne peut monter ni animaux ni bateaux.
+129 Centaure
+130 Deux fois la taille et deux fois la santé (sans plafond). Casse des blocs dans un cube 2×2×2 (un par un en étant accroupi), et sa portée, son pas, son saut et sa chute sans danger croissent avec sa taille. En échange : plus de faim, ne sait pas nager (coule), les monstres le détectent de plus loin, piétine les cultures et ne peut monter ni animaux ni bateaux.
+131 Colosse
+132 Draconide
+133 Ne subit pas de dégâts de chute, rebondit en atterrissant sur n'importe quel bloc (s'accroupir l'empêche) et saute deux fois plus haut. En échange, moins de santé et il est repoussé plus loin.
+134 Slime
+135 Monture ailée
+136 Vainquez 20 ennemis avec votre charge et faites 20 chutes lentes d'au moins 8 blocs.
+137 Ennemis vaincus avec la charge
+138 Planés depuis 8 blocs
+139 Plumage
+140 Offrez 64 plumes, 16 membranes de fantôme et 8 fusées de feu d'artifice.
+141 Plumes, membranes et fusées
+142 Toit du monde
+143 Avec l'autel à une hauteur de 150 ou plus, vainquez un boss de rite en planant au moins 3 fois pendant le combat.
+144 Boss vaincu en altitude avec 3 planés
+145 Corne d'argent
+146 Vainquez 30 ennemis avec votre charge.
+147 Ennemis vaincus avec la charge
+148 Offrande lunaire
+149 Offrez 4 pommes dorées, 8 éclats d'améthyste, 16 lingots d'or et 8 fleurs d'au moins 4 types.
+150 Pommes dorées, améthyste, or et fleurs
+151 Aura radieuse
+152 Boss vaincu avec des alliés dans l'aura
+153 Charge de guerre
+154 Ennemis vaincus au galop
+155 Panoplie
+156 Offrez une armure complète en fer, 1 arme en fer, 8 cuirs et 16 lingots de fer.
+157 Armure et arme en fer, cuir et fer
+158 Galop ininterrompu
+159 Boss vaincu avec 10 coups au galop
+160 Lourde charge
+161 Vainquez 30 ennemis avec au moins 3 emplacements de ceinture remplis.
+162 Ennemis vaincus avec la ceinture chargée
+163 Ceinture de cuir
+164 Offrez 4 coffres, 2 fourneaux, 1 établi, 16 cuirs et 16 lingots de fer.
+165 Coffres, fourneaux, établi, cuir et fer
+166 Caravane
+167 Pas lourds
+168 Vainquez 20 ennemis et cassez 200 blocs avec la casse de zone (debout).
+169 Ennemis vaincus
+170 Blocs cassés en zone
+171 Pierre sur pierre
+172 Offrez 4 blocs de fer, 8 obsidiennes, 64 pierres et 1 enclume.
+173 Fer, obsidienne, pierre et enclume
+174 Rugissement du Titan
+175 Vainquez un boss de rite avec la forme de Titan active et infligez dans cette forme au moins 50 % des dégâts.
+176 Boss vaincu en forme de Titan
+177 Corrosion
+178 Vainquez 30 ennemis en armure corrodés par votre souffle.
+179 Ennemis en armure corrodés vaincus
+180 Alchimie corrosive
+181 Offrez 4 potions de Dégâts, 16 yeux d'araignée et 16 boules de slime.
+182 Potions de dégâts, yeux d'araignée et slime
+183 Fondre le fer
+184 Vainquez un boss de rite en lui appliquant la Corrosion au moins 5 fois.
+185 Boss vaincu avec 5 corrosions
+186 Souffle brûlant
+187 Vainquez 30 ennemis avec votre souffle.
+188 Ennemis vaincus avec le souffle
+189 Braises
+190 Offrez 8 bâtons de blaze, 16 charbons de bois et 4 seaux de lave.
+191 Blaze, charbon et lave
+192 Bûcher du dragon
+193 Avec l'autel dans le Nether, vainquez un boss de rite en infligeant au moins 50 % des dégâts avec votre souffle.
+194 Boss vaincu avec le souffle (Nether)
+195 Souffle de givre
+196 Vainquez 30 ennemis avec votre souffle.
+197 Ennemis vaincus avec le souffle
+198 Givre
+199 Offrez 64 blocs de neige, 16 glaces compactées et 4 glaces bleues.
+200 Neige et glace
+201 Hiver éternel
+202 Avec l'autel dans un biome enneigé ou gelé, vainquez un boss de rite en infligeant au moins 50 % des dégâts avec votre souffle.
+203 Boss vaincu avec le souffle (neige)
+204 Souffle de tempête
+205 Vainquez 30 ennemis avec votre souffle (les sauts de foudre comptent).
+206 Ennemis vaincus avec le souffle
+207 Paratonnerres
+208 Offrez 4 paratonnerres, 32 lingots de cuivre et 16 redstones.
+209 Paratonnerres, cuivre et redstone
+210 Tempête rituelle
+211 Invoquez un boss de rite pendant un orage, avec l'autel à ciel ouvert, et vainquez-le en infligeant au moins 50 % des dégâts avec votre souffle.
+212 Boss vaincu avec le souffle (orage)
+213 Souffle toxique
+214 Vainquez 30 ennemis empoisonnés par votre souffle (les morts-vivants ne comptent pas).
+215 Ennemis empoisonnés vaincus
+216 Antidote
+217 Offrez 16 yeux d'araignée, 4 potions de Poison, 8 pommes de terre empoisonnées et 4 poissons-globes.
+218 Yeux d'araignée, poison, pommes de terre et poissons-globes
+219 Venin mortel
+220 Vainquez un boss de rite en l'empoisonnant avec votre souffle au moins 5 fois.
+221 Boss vaincu avec 5 empoisonnements
+222 Souffle de la mer
+223 Vainquez 30 ennemis avec votre souffle, dont 10 pendant que vous êtes immergé.
+224 Ennemis vaincus avec le souffle
+225 Vaincus avec le souffle en étant immergé
+226 Offrande des marées
+227 Offrez 16 poissons d'au moins 3 types, 32 algues et 8 potions de Respiration aquatique.
+228 Poissons, algues et potions
+229 Cour de l'océan
+230 Avec l'autel sous l'eau (d'au moins 3 blocs de profondeur), vainquez un boss de rite en infligeant au moins 50 % des dégâts avec votre souffle.
+231 Boss vaincu avec le souffle (sous l'eau)
+232 vous n'avez pas accompli les actions du rite pendant le combat
+233 il restait trop peu de slimes
+234 trop peu de dégâts avec votre trait racial
+235 sous au moins 3 blocs d'eau
+236 à une hauteur de 150 ou plus
+237 dans un biome enneigé ou gelé
+238 à ciel ouvert pendant un orage
+239 Deux en un
+240 Divisez-vous (par un coup ennemi) et refusionnez avec votre copie 2 fois.
+241 Divisions avec fusion
+242 Moule de gelée
+243 Offrez 2 objets identiques de chacun de 6 types différents de qualité fer ou supérieure.
+244 6 paires d'objets de qualité fer ou supérieure
+245 Jumeaux
+246 Vainquez un boss de rite après vous être divisé pendant le combat, et fusionnez avec votre copie vivante à la fin.
+247 Boss vaincu après division et fusion
+248 Propulsé
+249 Faites 40 propulsions avec au moins 2 s de charge et vainquez 15 ennemis avec l'impact d'une propulsion.
+250 Propulsions chargées
+251 Ennemis vaincus avec l'impact
+252 Ressorts
+253 Offrez 8 pistons, 4 pistons collants, 16 boules de slime et 4 blocs de slime.
+254 Pistons et slime
+255 Bond de géant
+256 Vainquez un boss de rite en le frappant avec au moins 3 impacts de propulsion pendant le combat.
+257 Boss vaincu avec 3 impacts
+258 Première division
+259 Vainquez 30 ennemis avec le contact de vos petits slimes.
+260 Ennemis vaincus par vos slimes
+261 Couvée de gelée
+262 Offrez 32 boules de slime, 4 blocs de slime et 3 potions de Soin.
+263 Slime et potions de soin
+264 Marée de gelée
+265 Vainquez un boss de rite en étant divisé, avec au moins 6 slimes vivants à la fin et au moins 50 % des dégâts par contact.
+266 Boss vaincu par l'Essaim
+267 Collant
+268 Sève et miel
+269 Offrez 8 blocs de miel, 16 bouteilles de miel, 16 boules de slime et 8 toiles d'araignée.
+270 Miel, slime et toiles d'araignée
+271 Tique
+272 En tombant de haut, vous planez lentement et sans dégâts ; avec les rangs, depuis moins haut, avec contrôle aérien et battement d'ailes.
+273 Pégase
+274 Les alliés proches régénèrent leur mana plus vite, vous recevez plus de soins des potions et des sorts, et votre corne charge plus fort.
+275 Licorne
+276 À 40 % de votre vitesse maximale ou plus, vous attaquez sans ralentir (Epic Fight) et infligez plus de dégâts de mêlée plus vous allez vite. La charge vous ralentit moins.
+277 Guerrier
+278 Vous portez une ceinture de coffres, fourneaux et établis que vous pouvez utiliser en marchant (touche raciale 1 ; les alliés l'ouvrent en s'accroupissant et en faisant un clic droit sur vous), et vos alliés peuvent monter sur vous. Un peu plus lent, et davantage avec des passagers.
+279 Porteur
+280 Croissance (touche raciale 1) : vous doublez de nouveau votre taille avec une seconde barre de vie, cassez en 3×3×3 et le sol tremble à chaque pas.
+281 Titan
+282 Vous résistez à l'acide, la nourriture ne vous fait jamais de mal et votre souffle corrode l'armure de la cible. Les hydres sauvages ne vous attaquent pas tant qu'elles ne sont pas provoquées.
+283 Acide
+284 Vous résistez au feu et votre souffle enflamme les ennemis. Les dragons de feu sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
+285 Feu
+286 Vous résistez à la glace et au gel, et votre souffle ralentit. Les dragons de glace sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
+287 Glace
+288 Vous résistez à la foudre et la foudre de votre souffle saute vers les ennemis proches. Les dragons de foudre sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
+289 Foudre
+290 Vous résistez aux dégâts toxiques (immunisé contre le Poison à partir du Rang 2) et votre souffle empoisonne. Les gorgones sauvages ne vous attaquent pas tant qu'elles ne sont pas provoquées.
+291 Venimeux
+292 Vous résistez à l'eau et à la noyade, votre air dure trois fois plus longtemps (vous respirez sous l'eau à partir du Rang 2) et votre souffle repousse et éteint le feu. Les serpents de mer sauvages ne vous attaquent pas tant qu'ils ne sont pas provoqués.
+293 Eau
+294 Encore moins de santé, mais quand un ennemi porte un coup mortel, vous vous divisez en deux copies de demi-taille. Accroupissez-vous près de votre copie pour fusionner.
+295 Mitotique
+296 Accroupissez-vous pour charger un saut ; en sautant, vous êtes propulsé là où vous regardez (comme Torrent), sans dégâts d'impact et en rebondissant sur le sol et les murs.
+297 Ressort
+298 Touche raciale 1 : vous vous divisez en un petit slime par cœur (max. 25) qui n'infligent que des dégâts de contact. Chaque coup tue un slime et les dégâts excédentaires ne se reportent pas. Se soigner en étant divisé fait apparaître de nouveaux slimes. Appuyez à nouveau pour fusionner.
+299 Essaim
+300 Visqueux

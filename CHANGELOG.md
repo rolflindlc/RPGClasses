@@ -27,6 +27,9 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Fixed-power spells (06-12-2026).** New server config list `fixedPowerSpells` (default
+  `lubbocks_item_n_extra:dragon_shot`): those spells suffer no Magic wall from any class (or from unclassed players) and
+  do not scale with spell power: general and school spell power are held at ×1 while casting.
 - **Translations (02-12-2026).** The texts changed on 01–02-12 (Viscous Slime, Chronomancer, Evocation, racial spells
   without class walls, Centaur and group rites, staggered abilities) are translated into the nine other languages
   (`tools/i18n/*_21` to `*_24`); none of them falls back to English any more.

@@ -32,6 +32,7 @@ public final class ServerConfig {
     public static final ForgeConfigSpec.BooleanValue PROTECT_UNCLASSED;
     public static final ForgeConfigSpec.DoubleValue BASE_CRIT_CHANCE;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> DISABLED_CLASSES;
+    public static final ForgeConfigSpec.ConfigValue<List<? extends String>> FIXED_POWER_SPELLS;
     public static final ForgeConfigSpec.BooleanValue DEBUG_LOG;
     public static final ForgeConfigSpec.BooleanValue ALLY_FRIENDLY_FIRE;
     public static final ForgeConfigSpec.BooleanValue ALLY_SCOREBOARD_TEAMS;
@@ -192,6 +193,11 @@ public final class ServerConfig {
         DISABLED_CLASSES = b
                 .comment("Clases que no se pueden elegir en este servidor, p. ej. [\"rites_and_paths:mage\"].")
                 .defineListAllowEmpty(List.of("disabledClasses"), () -> List.<String>of(), o -> o instanceof String);
+        FIXED_POWER_SPELLS = b
+                .comment("Conjuros que no sufren el muro de Magia de ninguna clase y que no escalan con el poder de hechizo "
+                        + "(ni el general ni el de su escuela): siempre hacen su poder estándar.")
+                .defineListAllowEmpty(List.of("fixedPowerSpells"), () -> List.of("lubbocks_item_n_extra:dragon_shot"),
+                        o -> o instanceof String);
         b.pop();
         b.push("combat");
         BASE_CRIT_CHANCE = b

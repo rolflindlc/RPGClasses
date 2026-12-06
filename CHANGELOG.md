@@ -27,6 +27,12 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Riders hidden in first person (07-12-2026).** A Centaur or Colossus Carrier no longer has the rider it carries
+  drawn over its own camera in first person; in third person (F5) the rider is shown as before.
+- **Mitotic Slime diagnostics (07-12-2026).** Every lethal blow on a Mitotic Slime writes one line to `latest.log`
+  (`[Rites & Paths] Mitosis ...`) with the damage type, the attacker and whether it split or why not (cooldown, not an
+  enemy blow, last copy, or a Slime without the mitosis mechanic). Dying with the split on cooldown now shows the time
+  left in the action bar.
 - **Fixed-power spells (06-12-2026).** New server config list `fixedPowerSpells` (default
   `lubbocks_item_n_extra:dragon_shot`): those spells suffer no Magic wall from any class (or from unclassed players) and
   do not scale with spell power: general and school spell power are held at ×1 while casting.

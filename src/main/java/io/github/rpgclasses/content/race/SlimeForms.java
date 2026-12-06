@@ -334,11 +334,32 @@ public final class SlimeForms {
      */
     private static boolean tryMitosis(ServerPlayer p, DamageSource source) {
         ActiveMechanic m = Races.find(p, "race_mitosis");
+        if (m == null && Races.has(p, "race_bouncy")) {
+            // Un Slime sin la mecánica: o no es Mitótico o no se le han cargado los rasgos de subraza.
+            io.github.rpgclasses.RpgClasses.LOGGER.info("[Rites & Paths] Mitosis {}: lethal {}, slime without race_mitosis mechanic",
+                    p.getGameProfile().getName(), source.getMsgId());
+        }
         if (m == null || SWARMS.containsKey(p.getUUID())) return false;
+        boolean saved = tryMitosisInner(p, m, source);
+        // Siempre en latest.log (sin depender del registro de depuración): el golpe letal y si salvó o no al jugador.
+        io.github.rpgclasses.RpgClasses.LOGGER.info("[Rites & Paths] Mitosis {}: lethal {} from {} -> {}",
+                p.getGameProfile().getName(), source.getMsgId(),
+                source.getEntity() == null ? "none" : source.getEntity().getType().toShortString(),
+                saved ? "saved" : LAST_MITOSIS_REASON);
+        return saved;
+    }
+
+    /** Motivo de la última división fallida, para el registro. */
+    private static String LAST_MITOSIS_REASON = "";
+
+    private static boolean tryMitosisInner(ServerPlayer p, ActiveMechanic m, DamageSource source) {
         Mitosis st = SPLITS.get(p.getUUID());
         if (st != null) {
             if (st.copy == null || !st.copy.isAlive() || st.copy.level() != p.level()
-                    || source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) return false; // la última copia: muere
+                    || source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+                LAST_MITOSIS_REASON = "last copy";
+                return false; // la última copia: muere
+            }
             MitosisCopy copy = st.copy;
             p.serverLevel().sendParticles(ParticleTypes.ITEM_SLIME, p.getX(), p.getY() + 0.5, p.getZ(), 20, 0.3, 0.4, 0.3, 0.05);
             p.connection.teleport(copy.getX(), copy.getY(), copy.getZ(), p.getYRot(), p.getXRot());
@@ -353,11 +374,17 @@ public final class SlimeForms {
         }
         if (!enemyBlow(p, source)) {
             DebugLog.event(p, "raza", "Mitosis: no se divide (el golpe letal no es de un enemigo: {})", source.getMsgId());
+            LAST_MITOSIS_REASON = "not an enemy blow";
             return false;
         }
         long cd = AbilityService.remainingTicks(p, MITOSIS_KEY);
         if (cd > 0) {
             DebugLog.event(p, "raza", "Mitosis: no se divide (enfriamiento, {} s)", cd / 20);
+            LAST_MITOSIS_REASON = "cooldown " + cd / 20 + " s";
+            // A la vista: si mueres con la división en enfriamiento, el aviso dice cuánto le faltaba.
+            p.displayClientMessage(Component.translatable("msg.rites_and_paths.ability_cooldown",
+                    Component.translatable("mechanic.rites_and_paths.race_mitosis.name"),
+                    String.format(java.util.Locale.ROOT, "%.1f", cd / 20.0)), true);
             return false;
         }
         divide(p, m);

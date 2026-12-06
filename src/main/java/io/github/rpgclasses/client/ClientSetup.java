@@ -118,6 +118,7 @@ public final class ClientSetup {
         MinecraftForge.EVENT_BUS.addListener(ClientSetup::onFov);
         MinecraftForge.EVENT_BUS.addListener(ClientSetup::onMovementInput);
         MinecraftForge.EVENT_BUS.addListener(ClientSetup::onRenderPlayer);
+        MinecraftForge.EVENT_BUS.addListener(net.minecraftforge.eventbus.api.EventPriority.HIGHEST, ClientSetup::onRenderOwnRider);
         ChronoFx.register(modBus);
         // Clérigo: Ojo del Sanador, tumbados, Santuario, Plegaria y Ángel.
         io.github.rpgclasses.client.cleric.ClericClient.register(modBus);
@@ -197,6 +198,17 @@ public final class ClientSetup {
     private static void onRenderPlayer(net.minecraftforge.client.event.RenderPlayerEvent.Pre event) {
         var player = event.getEntity();
         if (player.isInvisible() && player.isCrouching() && !player.isSpectator()) event.setCanceled(true);
+    }
+
+    /**
+     * Centauro y Coloso Porteador: en primera persona no se dibuja al jinete que llevas encima, porque va sentado
+     * sobre la cámara y tapa la pantalla. En tercera persona (F5) se ve con normalidad. Va antes que todos los
+     * demás manejadores (ninguno llega a abrir la PoseStack) y antes del render de Epic Fight.
+     */
+    private static void onRenderOwnRider(net.minecraftforge.client.event.RenderPlayerEvent.Pre event) {
+        Minecraft mc = Minecraft.getInstance();
+        if (mc.player == null || event.getEntity() == mc.player || !mc.options.getCameraType().isFirstPerson()) return;
+        if (mc.getCameraEntity() == mc.player && mc.player.hasIndirectPassenger(event.getEntity())) event.setCanceled(true);
     }
 
     /** Enano Herrero: los objetos con Forja Enana lo indican en su descripción. */

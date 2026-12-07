@@ -18,7 +18,7 @@
     {
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:shadow_double",
-      "lifetime_seconds": 8,
+      "lifetime_seconds": 6,
       "mob_hits": 1,
       "player_hits": 1,
       "swing_seconds": 1,

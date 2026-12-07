@@ -4,6 +4,6 @@
   "armed_seconds": 8,
   "arrows": 5,
   "spread_degrees": 8,
-  "arrow_damage": 0.6,
+  "arrow_damage": 0.5,
   "arrow_cost": 3
 }

@@ -156,7 +156,7 @@
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:engineer_streak",
           "per_stack": {
-            "to": 0.05
+            "to": 0.06
           },
           "max_stacks": 6,
           "idle_seconds": 15
@@ -241,7 +241,7 @@
             "to": -0.4
           },
           "far_bonus": {
-            "to": 0.1
+            "to": 0.15
           },
           "far_distance": 15
         }

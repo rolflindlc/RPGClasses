@@ -7,7 +7,6 @@
   "ability.rites_and_paths.crescendo.name": "Crescendo",
   "ability.rites_and_paths.harmony.desc": "If you play perfectly (every note and no extra presses), each cycle of bursts raises one stage and your auras grow stronger. A miss or an extra press drops two stages.",
   "ability.rites_and_paths.harmony.name": "Harmony",
-  "ability.rites_and_paths.recital.desc": "After casting three different spells from your instrument in a short time, the next one costs no mana and loses half of its cooldown (with a minimum time between uses).",
   "ability.rites_and_paths.recital.name": "Recital",
   "ability.rites_and_paths.rhythm.desc": "With an instrument in hand you play a rhythm minigame: each note asks for left click, right click, Shift or Space, and the action really happens. Only failing to press the requested lane in time is a miss (pressing other lanes isn't punished). Each hit raises your combo, gives musical power and speeds up the tempo; a miss costs you half your combo. Notes come in bursts with rests between them. A left click on the beat deals extra damage. Each musical spell needs a minimum combo to be cast.",
   "ability.rites_and_paths.rhythm.name": "Rhythm",

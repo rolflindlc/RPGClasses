@@ -113,7 +113,6 @@
   "subclass.rites_and_paths.elementalist.name": "Elementalist",
   "subclass.rites_and_paths.heavy_palm.desc": "Hits that knock back and reach farther. While crouching you charge the palm (more damage and knockback; at full charge it breaks guard). If the launched enemy crashes into a block or another enemy, it takes extra damage and is stunned and disabled.",
   "subclass.rites_and_paths.heavy_palm.name": "Heavy Palm",
-  "subclass.rites_and_paths.indestructible.desc": "More health and the Gamble with Death: on a fatal hit a coin is flipped; on the ankh you survive (75% the first time, then 50%).",
   "subclass.rites_and_paths.indestructible.name": "Indestructible",
   "subclass.rites_and_paths.shadow_illusionist.name": "Shadow Illusionist",
   "subclass.rites_and_paths.sniper.name": "Sniper",

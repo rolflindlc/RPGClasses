@@ -27,6 +27,19 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Numeric balance pass (07-12-2026).** After the reworks above, every class and subclass is within ±4% of the average
+  in the balance audit (vanilla armor):
+  - **Mage:** Plenitude +12% (was +15% in the first pass). **Ranger:** Headshot +20% (was +25%), Volley arrows at 50%
+    (were 60%). **Engineer:** Perfect Streak +6% per stack (was +5%), Steady Sights +15% beyond 15 blocks (was +10%).
+  - **Grapple Arrow:** 20-block reach (was 24), 4 s between pulls (was 3), +15% for air shots (was +25%) and −20% draw
+    speed on the ground (was −15%). **Beast Master:** pets +20% health and damage (were +30%), up to 6 (were 8).
+    **Sniper:** +40% bow damage (was +45%) and +15% for the first shot from the Hideout.
+  - **Indestructible:** +4 max health (was +10) and the first coin at 70% (was 75%). **Plague Host:** sated life steal 4%
+    (was 6%) and +1.5 reach (was +2); hungry +10% damage (was +15%); releasing the parasite every 60 s (was 45).
+  - **Shadow Illusionist:** the double lasts 6 s (was 8). **Arcane Blade:** Spell in the Blade +18%/+32% (was +20%/+35%).
+  - **War Chanter:** Martial Combo up to +38% (was +30%) and Resonant Strike up to 110% (was 100%). **Minstrel:** Recital
+    takes three quarters off the cooldown (was half), every 10 s (was 12). **Enchanter:** control effects +80% (was +65%).
+  - **Martyr:** +15% max health (was +10%) and Resolve −25% damage taken (was −20%).
 - **Suicidal Berserker: Frenzy (07-12-2026).** Replaces the +15% damage and the Last Immortal Fury (too close to the
   Indestructible's "don't die" coin). Each kill adds a stack (up to 5) and renews a 5 s window; each stack gives +6%
   attack speed and 2% melee life steal. While it lasts you can't block with a shield or eat. New effect icon.
@@ -53,23 +66,23 @@
     8 s. The level-30 free-cast slot is now the second slot (`/clase conjuro 2`) with 5 charges (the old II and III
     together) and a 200-mana cost limit. Saves with a spell bound to the old third slot move it to the second one if
     it is free.
-  - **Full-branch traits:** **Power** +30% spell power (was +40%); full, spells cast with 75% mana or more deal +15%
+  - **Full-branch traits:** **Power** +30% spell power (was +40%); full, spells cast with 75% mana or more deal +12%
     (**Plenitude**). **Reserve** +150 max mana (was +200); full, dropping below 15% mana restores 30% at once, every
     90 s (**Arcane Second Wind**). **Cadence** −15% cooldowns (was −20%); full, casting a spell from a different school
     than the previous one takes 1 s off your other spell cooldowns (**Alternation**).
 - **Ranger (07-12-2026).**
-  - **Volley (new active, level 10, 20 s):** for 8 s, your next bow or crossbow shot fires a fan of 5 arrows at 60%
+  - **Volley (new active, level 10, 20 s):** for 8 s, your next bow or crossbow shot fires a fan of 5 arrows at 50%
     damage each. It spends 3 arrows (2 from your inventory, the way your weapon looks for ammo; with fewer, the fan is
     smaller) and the extra arrows can't be picked up. They copy the shot arrow: potion, fire, bow bonus and perks.
     It is the Ranger's first active ability, on the first ability key.
   - **Full-branch traits:** the three base branches keep about 75% of their numbers and gain a trait at 10 points.
-    **Aim:** +22% bow damage (was +30%); full, arrows that hit the head deal +25% (**Headshot**). **Tension:** +22%
+    **Aim:** +22% bow damage (was +30%); full, arrows that hit the head deal +20% (**Headshot**). **Tension:** +22%
     draw speed (was +30%); full, after a kill the next arrow you draw within 8 s is fully drawn at once (**Instinctive
     Draw**, no damage penalty). **Range:** +75% projectile speed (was +100%); full, your arrows don't drop for their
     first 24 blocks (**Straight Shot**).
 - **Sniper: Camouflage → Hideout (07-12-2026).** It no longer makes you invisible. Crouched and still for 2 s, mobs
   farther than 12 blocks can't detect you and the ones chasing you from farther away lose you; other players don't see
-  your name. Your first shot from hiding deals +20%. Moving, standing up or shooting breaks it. Network protocol bumped
+  your name. Your first shot from hiding deals +15%. Moving, standing up or shooting breaks it. Network protocol bumped
   to 29 (client and server must match).
 - **Paladin: one hit counter (07-12-2026).** Divine Smite is now the only hit counter of the class; Judgement and
   Shockwave fire with it instead of counting their own hits.

@@ -9,7 +9,7 @@
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:hypnotic_voice",
       "control_duration": {
-        "to": 0.65
+        "to": 0.8
       }
     },
     {

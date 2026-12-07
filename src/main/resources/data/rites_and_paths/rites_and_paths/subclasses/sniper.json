@@ -15,7 +15,7 @@
         },
         {
           "attribute": "rites_and_paths:bow_damage",
-          "to": 0.45,
+          "to": 0.4,
           "operation": "add"
         }
       ]

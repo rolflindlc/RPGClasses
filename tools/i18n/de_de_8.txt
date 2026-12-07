@@ -6,284 +6,283 @@
 5 Crescendo
 6 Wenn du perfekt spielst (jede Note und keine zusätzlichen Eingaben), steigt jeder Salvenzyklus eine Stufe und deine Auren werden stärker. Ein Fehler oder eine zusätzliche Eingabe senkt um zwei Stufen.
 7 Harmonie
-8 Nachdem du in kurzer Zeit drei verschiedene Zauber deines Instruments gewirkt hast, kostet der nächste kein Mana und verliert die Hälfte seiner Abklingzeit (mit einer Mindestzeit zwischen den Anwendungen).
-9 Rezital
-10 Mit einem Instrument in der Hand spielst du ein Rhythmus-Minispiel: Jede Note verlangt Linksklick, Rechtsklick, Shift oder Leertaste, und die Aktion geschieht wirklich. Nur die verlangte Spur nicht rechtzeitig zu drücken, ist ein Fehler (andere Spuren zu drücken wird nicht bestraft). Jeder Treffer erhöht deine Kombo, gibt musikalische Kraft und beschleunigt das Tempo; ein Fehler kostet dich die Hälfte deiner Kombo. Die Noten kommen in Salven mit Pausen dazwischen. Ein Linksklick im Takt verursacht zusätzlichen Schaden. Jeder musikalische Zauber braucht eine Mindestkombo zum Wirken.
-11 Rhythmus
-12 Bei Harmonie auf Stufe 3 oder höher verursachst du mehr Nahkampfschaden.
-13 Rhythmische Wut
-14 Musikalische Magieresistenz
-15 Kraft der Musikschule
-16 Erhöht die Kraft der Musikschule.
-17 Takt
-18 Spielen bremst dich nicht mehr aus, und du rennst schneller, solange eines deiner Lieder spielt (zählt zur Tempogrenze).
-19 Tanz
-20 Ein größeres Trefferfenster, und mit mehr Punkten kostet ein Fehler weniger Kombo (bis hinunter zu einem Viertel).
-21 Absolutes Gehör
-22 Erhöht den Radius deiner Auren.
-23 Resonanz
-24 Die Effekte deiner Auren halten noch einige Sekunden an, nachdem du sie verlassen hast oder das Lied endet.
-25 Nachhall
-26 Halb Magier, halb Kämpfer, der kämpft, während er spielt: Mit einem Instrument in der Hand spielt er ein Rhythmus-Minispiel mit Linksklick, Rechtsklick, Shift und Leertaste (jede Spur führt weiterhin ihre übliche Aktion aus). Treffer auf Noten erhöhen die Kombo, die die Musikschule antreibt, die dem Barden vorbehalten ist. Seine Zauber sind Noten, die im Instrument (Nebenhand) gespeichert und per Rechtsklick gewirkt werden: Die meisten sind Auren für seine Verbündeten.
-27 Barde
-28 Klassenmerkmal: etwas weniger maximale Gesundheit.
+8 Rezital
+9 Mit einem Instrument in der Hand spielst du ein Rhythmus-Minispiel: Jede Note verlangt Linksklick, Rechtsklick, Shift oder Leertaste, und die Aktion geschieht wirklich. Nur die verlangte Spur nicht rechtzeitig zu drücken, ist ein Fehler (andere Spuren zu drücken wird nicht bestraft). Jeder Treffer erhöht deine Kombo, gibt musikalische Kraft und beschleunigt das Tempo; ein Fehler kostet dich die Hälfte deiner Kombo. Die Noten kommen in Salven mit Pausen dazwischen. Ein Linksklick im Takt verursacht zusätzlichen Schaden. Jeder musikalische Zauber braucht eine Mindestkombo zum Wirken.
+10 Rhythmus
+11 Bei Harmonie auf Stufe 3 oder höher verursachst du mehr Nahkampfschaden.
+12 Rhythmische Wut
+13 Musikalische Magieresistenz
+14 Kraft der Musikschule
+15 Erhöht die Kraft der Musikschule.
+16 Takt
+17 Spielen bremst dich nicht mehr aus, und du rennst schneller, solange eines deiner Lieder spielt (zählt zur Tempogrenze).
+18 Tanz
+19 Ein größeres Trefferfenster, und mit mehr Punkten kostet ein Fehler weniger Kombo (bis hinunter zu einem Viertel).
+20 Absolutes Gehör
+21 Erhöht den Radius deiner Auren.
+22 Resonanz
+23 Die Effekte deiner Auren halten noch einige Sekunden an, nachdem du sie verlassen hast oder das Lied endet.
+24 Nachhall
+25 Halb Magier, halb Kämpfer, der kämpft, während er spielt: Mit einem Instrument in der Hand spielt er ein Rhythmus-Minispiel mit Linksklick, Rechtsklick, Shift und Leertaste (jede Spur führt weiterhin ihre übliche Aktion aus). Treffer auf Noten erhöhen die Kombo, die die Musikschule antreibt, die dem Barden vorbehalten ist. Seine Zauber sind Noten, die im Instrument (Nebenhand) gespeichert und per Rechtsklick gewirkt werden: Die meisten sind Auren für seine Verbündeten.
+26 Barde
+27 Klassenmerkmal: etwas weniger maximale Gesundheit.
+28 %1$s wurde vom Klavier von %2$s zerquetscht
 29 %1$s wurde vom Klavier von %2$s zerquetscht
-30 %1$s wurde vom Klavier von %2$s zerquetscht
+30 %1$s erlag der Musik von %2$s
 31 %1$s erlag der Musik von %2$s
-32 %1$s erlag der Musik von %2$s
+32 %1$s wurde von der Schallwelle von %2$s weggesprengt
 33 %1$s wurde von der Schallwelle von %2$s weggesprengt
-34 %1$s wurde von der Schallwelle von %2$s weggesprengt
-35 Bezaubert
-36 Erzwungener Tanz
-37 Eiserner Choral
-38 Manakadenz
-39 Marsch
-40 Eifer des Requiems
-41 Ballade der Ruhe
-42 Schuppen gegen Feuer
-43 Schuppen gegen Eis
-44 Schuppen gegen Blitz
-45 Geteilter Schritt
-46 Zum Schweigen gebracht
-47 Kriegshymne
-48 Schneidender Ton
-49 Konzertflügel
-50 x%s
-51 Crescendo
-52 Gut
-53 Fehler
-54 Perfekt!
-55 Abgrundorgel
-56 Abgrundrohrblatt
-57 Arkaner Faden
-58 Dudelsack
-59 Glockenspiel
-60 Trommel des Kolosses
-61 Trommelfell des Kolosses
-62 Kristallharfe
-63 Trommel
-64 Laute der Ewigen Sonne
-65 Flöte
-66 Gitarrenaxt
-67 Harfe
-68 Drehleier
-69 Laute
-70 Leier
-71 Musiknote
-72 Okarina
-73 Panflöte
-74 Resonanter Splitter
-75 Leier der Feuerskala
-76 Leier der Eisskala
-77 Leier der Blitzskala
-78 Notenblatt
-79 Notenblatt: %s
-80 Geisterhafte Geige
-81 Tamburin
-82 Geige
-83 Kriegshorn
-84 Auren-Nachwirkung
-85 Aurenradius
-86 Aurenform
-87 Tanz
-88 Chor
-89 Ansteckung
-90 Erweitertes Repertoire
-91 Feines Ohr
-92 Hypnotische Stimme
-93 Letzter Ton
-94 Kampfkombo
-95 Musikalische Kraft
-96 Perfekter Marsch
-97 Resonanter Schlag
-98 Geteilter Schritt
-99 Solist
-100 Tempo Largo
-101 Tempo Presto
-102 Trefferfenster
-103 Spur
-104 %s braucht eine Kombo von %s (du hast %s)
-105 Crescendo!
-106 Musikalische Zauber benötigen Iron's Spells 'n Spellbooks
-107 Kein Ziel in Sicht
-108 Nur ein Barde weiß, wie man dieses Instrument spielt.
-109 Wähle einen Zauber deines Instruments im Rad
-110 Rezital: Dein nächster Zauber ist kostenlos
-111 Musikalische Zauber werden durch Spielen des Instruments gewirkt (Rechtsklick)
-112 Bonus für Verbündete
-113 Kraft ohne Verbündete in der Nähe
-114 Kraft ohne Verbündete
-115 Basis-Aurenradius (Blöcke)
-116 Dauer des Aureneffekts ohne Nachwirkung
-117 Basistempo (Schläge pro Minute)
-118 Schaden des Schlags im Takt
-119 Aurenstärke pro Stufe
-120 Anteil der musikalischen Kraft, den Buffs und Debuffs erhalten
-121 Max. gezählte Verbündete
-122 Mindestkombo gesenkt um
-123 Kontrolldauer
-124 Entfernte Abklingzeit
-125 Kraft mit Verbündeten in der Nähe
-126 Verschiedene Zauber
-127 Zusätzlicher Radius (Blöcke)
-128 Zusätzliche Notenblatt-Plätze
-129 Verziehene zusätzliche Eingaben pro Phrase
-130 Wert jedes Treffers ×
-131 Kombo verloren nach Wegstecken des Instruments für
-132 Stärke während der Nachwirkung
-133 Maximales Tempo (Schläge pro Minute)
-134 Maximale Kombo
-135 Max. zusätzliche Tänzer
-136 Max. Stufen
-137 Ab Harmoniestufe
-138 Bei Fehler behaltene Kombo
-139 Musikalische Kraft
-140 Obergrenze der musikalischen Kraft
-141 Schläge mit Note
-142 Kraft pro Verbündetem in der Nähe
-143 Schaden pro Treffer
-144 Perfektes Trefferfenster (ms)
-145 Schläge pro Phrase
-146 Tempo beim Spielen
-147 Aurenstärke
-148 Musikalische Kraft
-149 Musikalische Kraft pro Treffer (Gesamtstufe 1)
-150 Musikalische Kraft pro Treffer (Gesamtstufe 15)
-151 Musikalische Kraft pro Treffer (Gesamtstufe 30)
-152 Aurenradius
-153 Verbleibende Abklingzeit entfernt
-154 Pause zwischen Phrasen (Schläge)
-155 Dein Bonus
-156 Schallschaden
-157 Verlorene Stufen pro Fehler
-158 Tempo
-159 Tempo pro Stufe
-160 Trefferfenster
-161 Trefferfenster (ms)
-162 Mehr musikalische Kraft für jeden Verbündeten in der Nähe (bis zu 4); weniger, wenn du allein spielst.
-163 Chor
-164 Mehr musikalische Kraft ohne Verbündete in der Nähe; etwas weniger, wenn welche da sind.
-165 Solist
-166 Der Tempobonus des Tanzes ist höher, aber nur, solange die Harmonie läuft.
-167 Perfekter Marsch
-168 Verbündete in deiner Aura erhalten die Hälfte deines Tanz-Tempobonus; du erhältst etwas weniger.
-169 Geteilter Schritt
-170 Langsameres Tempo (einschließlich seines Anstiegs durch die Kombo) und ein noch größeres Trefferfenster, auf Kosten von etwas musikalischer Kraft.
-171 Tempo Largo
-172 Eine zusätzliche Eingabe pro Phrase bricht die Harmonie nicht, aber das Basistempo ist schneller.
-173 Tempo Presto
-174 Deine Auren reichen viel weiter, aber ihre Effekte sind etwas schwächer.
-175 Fernes Echo
-176 Deine Auren decken weniger Fläche ab, aber ihre Effekte sind viel stärker.
-177 Innerer Kreis
-178 Wenn eine Aura endet, setzt sie eine Welle frei, die Feinde in der Nähe zurückstößt und etwas Schallschaden verursacht.
-179 Letzter Ton
-180 Effekte halten nach der Aura länger an, sind dabei aber schwächer.
-181 Spur
-182 Musikalisch
-183 Schneidender Ton
-184 Du feuerst einen scharfen Ton ab, der Schallschaden verursacht. Auf hohen Stufen durchbohrt er Feinde.
-185 Dissonanz
-186 Ein zerbrochener Ton um dich: Feinde werden zum Schweigen gebracht (keine Zauber) und kurz betäubt.
-187 Elegie
-188 Aura: Feinde in der Nähe werden schwach und langsam.
-189 Finales Requiem
-190 Das große Finale: enormer Schallschaden um dich und mehr Schaden für deine Verbündeten für einige Sekunden.
-191 Erzwungener Tanz
-192 Dein Ziel beginnt zu tanzen: Es kann nicht angreifen, zaubern oder Gegenstände benutzen. Bosse sind immun.
-193 Konzertflügel
-194 Ein Schatten wächst unter deinem Ziel und folgt ihm; am Ende bleibt er stehen und ein Klavier fällt. Geh aus dem Weg!
-195 Mindestkombo: %s
-196 Stille %s s und Betäubung %s s
-197 Schaden: %s
-198 +%s %% Schaden
-199 Tanz %s s (Spieler %s s)
-200 Schwäche I und Verlangsamung I
-201 Dauer: %s s
-202 +%s %% Manaregeneration
-203 Durchbohrt %s Feinde
-204 Radius: %s Blöcke
-205 Reichweite: %s Blöcke
-206 −%s %% erlittener Schaden
-207 %s Gesundheit pro Sekunde
-208 +%s %% Schaden für deine Verbündeten für %s s
-209 Ein zweites Klavier fällt mit halbem Schaden
-210 +%s %% Bewegungstempo und +%s %% Angriffstempo
-211 Eiserner Choral
-212 Aura: Du und deine Verbündeten erleidet weniger Schaden.
-213 Manakadenz
-214 Aura: Du und deine Verbündeten regeneriert Mana schneller.
-215 Marsch
-216 Aura: Du und deine Verbündeten rennt und greift schneller an.
-217 Ballade der Ruhe
-218 Aura: Du und deine Verbündeten regeneriert Gesundheit.
-219 Grollen
-220 Ein Schallkegel vor dir, der Feinde verletzt und zurückstößt.
-221 Kriegshymne
-222 Aura: Du und deine Verbündeten verursacht mehr Schaden.
-223 Meister der Kontrolle. Deine Kontrolleffekte halten länger, der Tanz breitet sich auf Mobs in der Nähe aus, und ab Stufe 5 bleiben Mobs, die aus dem Tanz oder der Dissonanz kommen, verzaubert und kämpfen gegeneinander.
-224 Bezauberer
-225 Der Vielseitigste: mehr Notenblatt-Plätze in deinen Instrumenten, Zauber mit niedrigerer Mindestkombo und ab Stufe 5 das Rezital: Nach drei verschiedenen Zaubern in Folge ist der nächste kostenlos und lädt sich schneller auf.
-226 Minnesänger
-227 Ein Barde an der Frontlinie. Jede getroffene Note fügt Schaden mit leichten und schweren Waffen hinzu (zusätzlich zu deinen Mauern), jeder fünfte Schlag im Takt setzt eine Schallwelle frei, und bei hoher Harmonie schlägst du noch härter zu.
-228 Kriegssänger
-229 +%s %% Zaubertempo
-230 −%s %% Zauber-Abklingzeit
-231 %s-Instrument (nur Barde):
-232 Rechtsklick: Wirkt den im Iron's-Rad gewählten Zauber. Shift + Rechtsklick (außerhalb des Kampfes, in der Haupthand): Notenständer. Notenblätter lassen sich auch am Inschriftentisch von Iron's einsetzen.
-233 +%s %% Manaregeneration
-234 +%s max. Mana
-235 Passiv: %s
-236 Deine Auren haben 25 % mehr Radius, und Letzter Ton verursacht doppelten Schaden mit 25 % mehr Radius.
-237 Alle 10 Treffer in Folge setzt es ein Dröhnen frei, das Feinde im Umkreis von 4 Blöcken 1 s betäubt (keine Bosse).
-238 Alle 10 Treffer in Folge erhältst du 5 % deines maximalen Manas zurück.
-239 Perfekte Treffer heilen Verbündete im Umkreis von 8 Blöcken um 0,5 Gesundheit und dich um 0,25 (höchstens jede halbe Sekunde).
-240 Zweihändige Axt, die man auch spielen kann. Der Barde hat damit keine Schwere-Waffen-Mauer; andere Klassen benutzen sie als normale Axt.
-241 Deine Auren verringern den Feuerschaden für dich und deine Verbündeten um 25 %.
-242 Deine Auren verringern den Eisschaden für dich und deine Verbündeten um 25 %.
-243 Deine Auren verringern den Blitzschaden für dich und deine Verbündeten um 25 %.
-244 Fehler kosten dich nur halb so viel Kombo wie sonst.
-245 Deine Auren haben 25 % mehr Radius.
-246 +%s %% musikalische Kraft
-247 Gewöhnlich
-248 Episch
-249 Legendär
-250 Selten
-251 Notenblätter: %s/%s · spielt jedes Notenblatt bis %s %% seiner Höchststufe
-252  ♪ %s (Stufe %s)
-253  ♪ %s (Stufe %s, begrenzt auf %s)
-254 Mindestkombo: %s
-255 Leeres Notenblatt
-256 Wird in einem Instrument verwahrt (Notenständer oder Inschriftentisch von Iron's). Mit Tinte an der Werkbank aufwerten.
-257 Stufe %s von %s
-258 Lege Notenblätter in die Plätze. Graue Plätze übersteigen deine Plätze: Sie können nur geleert werden.
-259 Notenständer: %s
-260 Tempo pro Kombopunkt
-261 Fuge
-262 Wiegenlied
-263 Auflösung
-264 Echo
-265 Phantomchor
-266 Harmoniebarriere
-267 Sirenengesang
-268 Großes Solo
-269 Ewiges Wiegenlied
-270 Du stürmst sofort nach vorn (etwa 7 Blöcke, weniger bei einer Wand) und hinterlässt eine Notenspur: Gegner, durch die du hindurchstürmst, werden zurückgestoßen und eine halbe Sekunde betäubt.
-271 Ein Kegel sanften Gesangs vor dir: normale Gegner, die er trifft, schlafen ein. Jeder Schaden weckt sie auf. Bosse sind immun, Spieler schlafen nur halb so lang.
-272 Ein Akkord, der die Spannung auflöst: Du und deine Verbündeten in der Nähe verlieren alle negativen Effekte und erhalten für einige Sekunden einen Absorptionsschild.
-273 Wiederholt deinen letzten Musikzauber mit halber Stärke, ohne dessen Mana oder Abklingzeit zu verbrauchen. Funktioniert nur, wenn du ihn kürzlich gewirkt hast.
-274 Drei Geistersänger singen einige Sekunden lang um dich herum: Gegner in der Nähe jagen dich und deine Verbündeten nicht mehr, sondern kommen zum Zuhören und erleiden jede Sekunde Schallschaden.
-275 Eine Kuppel aus Noten bleibt dort, wo du sie wirkst: Sie absorbiert gegnerische Projektile und verringert den Schaden, den du und deine Verbündeten darin erleiden.
-276 Ein unwiderstehliches Lied: Gegner in der Nähe werden einige Sekunden lang zu dir gezogen (Bosse langsamer). Perfekt, um sie vor einem Grollen oder einer Dissonanz zu bündeln.
-277 Du spielst ein Solo: Einige Sekunden lang ist deine Kombo am Maximum und Fehler kosten sie nichts, und der nächste Zauber hat keine Abklingzeit.
-278 Ein Wiegenlied, das deine Verbündeten in der Nähe schützt: Der erste tödliche Treffer, den jeder von ihnen währenddessen erleidet, tötet sie nicht; sie überleben mit einem Teil ihrer Gesundheit und ohne negative Effekte.
-279 Sprung von %s Blöcken; betäubt %s s
-280 Schlaf %s s (Schaden weckt sie auf)
-281 Entfernt negative Effekte und gibt %s Absorption für %s s
-282 Wiederholt deinen letzten Zauber mit %s%% Stärke (bis zu %s s danach)
-283 Drei Sänger für %s s: %s Schaden pro Sekunde in ihrer Nähe
-284 Absorbiert Projektile und −%s%% erlittener Schaden für %s s
-285 Zieht Gegner %s s lang zu dir
-286 Kombo am Maximum ohne Verlust für %s s; dein nächster Zauber hat keine Abklingzeit
-287 Überleben einen tödlichen Treffer mit %s%% Gesundheit (%s s)
-288 Es gibt keinen kürzlichen Zauber zum Wiederholen
+34 Bezaubert
+35 Erzwungener Tanz
+36 Eiserner Choral
+37 Manakadenz
+38 Marsch
+39 Eifer des Requiems
+40 Ballade der Ruhe
+41 Schuppen gegen Feuer
+42 Schuppen gegen Eis
+43 Schuppen gegen Blitz
+44 Geteilter Schritt
+45 Zum Schweigen gebracht
+46 Kriegshymne
+47 Schneidender Ton
+48 Konzertflügel
+49 x%s
+50 Crescendo
+51 Gut
+52 Fehler
+53 Perfekt!
+54 Abgrundorgel
+55 Abgrundrohrblatt
+56 Arkaner Faden
+57 Dudelsack
+58 Glockenspiel
+59 Trommel des Kolosses
+60 Trommelfell des Kolosses
+61 Kristallharfe
+62 Trommel
+63 Laute der Ewigen Sonne
+64 Flöte
+65 Gitarrenaxt
+66 Harfe
+67 Drehleier
+68 Laute
+69 Leier
+70 Musiknote
+71 Okarina
+72 Panflöte
+73 Resonanter Splitter
+74 Leier der Feuerskala
+75 Leier der Eisskala
+76 Leier der Blitzskala
+77 Notenblatt
+78 Notenblatt: %s
+79 Geisterhafte Geige
+80 Tamburin
+81 Geige
+82 Kriegshorn
+83 Auren-Nachwirkung
+84 Aurenradius
+85 Aurenform
+86 Tanz
+87 Chor
+88 Ansteckung
+89 Erweitertes Repertoire
+90 Feines Ohr
+91 Hypnotische Stimme
+92 Letzter Ton
+93 Kampfkombo
+94 Musikalische Kraft
+95 Perfekter Marsch
+96 Resonanter Schlag
+97 Geteilter Schritt
+98 Solist
+99 Tempo Largo
+100 Tempo Presto
+101 Trefferfenster
+102 Spur
+103 %s braucht eine Kombo von %s (du hast %s)
+104 Crescendo!
+105 Musikalische Zauber benötigen Iron's Spells 'n Spellbooks
+106 Kein Ziel in Sicht
+107 Nur ein Barde weiß, wie man dieses Instrument spielt.
+108 Wähle einen Zauber deines Instruments im Rad
+109 Rezital: Dein nächster Zauber ist kostenlos
+110 Musikalische Zauber werden durch Spielen des Instruments gewirkt (Rechtsklick)
+111 Bonus für Verbündete
+112 Kraft ohne Verbündete in der Nähe
+113 Kraft ohne Verbündete
+114 Basis-Aurenradius (Blöcke)
+115 Dauer des Aureneffekts ohne Nachwirkung
+116 Basistempo (Schläge pro Minute)
+117 Schaden des Schlags im Takt
+118 Aurenstärke pro Stufe
+119 Anteil der musikalischen Kraft, den Buffs und Debuffs erhalten
+120 Max. gezählte Verbündete
+121 Mindestkombo gesenkt um
+122 Kontrolldauer
+123 Entfernte Abklingzeit
+124 Kraft mit Verbündeten in der Nähe
+125 Verschiedene Zauber
+126 Zusätzlicher Radius (Blöcke)
+127 Zusätzliche Notenblatt-Plätze
+128 Verziehene zusätzliche Eingaben pro Phrase
+129 Wert jedes Treffers ×
+130 Kombo verloren nach Wegstecken des Instruments für
+131 Stärke während der Nachwirkung
+132 Maximales Tempo (Schläge pro Minute)
+133 Maximale Kombo
+134 Max. zusätzliche Tänzer
+135 Max. Stufen
+136 Ab Harmoniestufe
+137 Bei Fehler behaltene Kombo
+138 Musikalische Kraft
+139 Obergrenze der musikalischen Kraft
+140 Schläge mit Note
+141 Kraft pro Verbündetem in der Nähe
+142 Schaden pro Treffer
+143 Perfektes Trefferfenster (ms)
+144 Schläge pro Phrase
+145 Tempo beim Spielen
+146 Aurenstärke
+147 Musikalische Kraft
+148 Musikalische Kraft pro Treffer (Gesamtstufe 1)
+149 Musikalische Kraft pro Treffer (Gesamtstufe 15)
+150 Musikalische Kraft pro Treffer (Gesamtstufe 30)
+151 Aurenradius
+152 Verbleibende Abklingzeit entfernt
+153 Pause zwischen Phrasen (Schläge)
+154 Dein Bonus
+155 Schallschaden
+156 Verlorene Stufen pro Fehler
+157 Tempo
+158 Tempo pro Stufe
+159 Trefferfenster
+160 Trefferfenster (ms)
+161 Mehr musikalische Kraft für jeden Verbündeten in der Nähe (bis zu 4); weniger, wenn du allein spielst.
+162 Chor
+163 Mehr musikalische Kraft ohne Verbündete in der Nähe; etwas weniger, wenn welche da sind.
+164 Solist
+165 Der Tempobonus des Tanzes ist höher, aber nur, solange die Harmonie läuft.
+166 Perfekter Marsch
+167 Verbündete in deiner Aura erhalten die Hälfte deines Tanz-Tempobonus; du erhältst etwas weniger.
+168 Geteilter Schritt
+169 Langsameres Tempo (einschließlich seines Anstiegs durch die Kombo) und ein noch größeres Trefferfenster, auf Kosten von etwas musikalischer Kraft.
+170 Tempo Largo
+171 Eine zusätzliche Eingabe pro Phrase bricht die Harmonie nicht, aber das Basistempo ist schneller.
+172 Tempo Presto
+173 Deine Auren reichen viel weiter, aber ihre Effekte sind etwas schwächer.
+174 Fernes Echo
+175 Deine Auren decken weniger Fläche ab, aber ihre Effekte sind viel stärker.
+176 Innerer Kreis
+177 Wenn eine Aura endet, setzt sie eine Welle frei, die Feinde in der Nähe zurückstößt und etwas Schallschaden verursacht.
+178 Letzter Ton
+179 Effekte halten nach der Aura länger an, sind dabei aber schwächer.
+180 Spur
+181 Musikalisch
+182 Schneidender Ton
+183 Du feuerst einen scharfen Ton ab, der Schallschaden verursacht. Auf hohen Stufen durchbohrt er Feinde.
+184 Dissonanz
+185 Ein zerbrochener Ton um dich: Feinde werden zum Schweigen gebracht (keine Zauber) und kurz betäubt.
+186 Elegie
+187 Aura: Feinde in der Nähe werden schwach und langsam.
+188 Finales Requiem
+189 Das große Finale: enormer Schallschaden um dich und mehr Schaden für deine Verbündeten für einige Sekunden.
+190 Erzwungener Tanz
+191 Dein Ziel beginnt zu tanzen: Es kann nicht angreifen, zaubern oder Gegenstände benutzen. Bosse sind immun.
+192 Konzertflügel
+193 Ein Schatten wächst unter deinem Ziel und folgt ihm; am Ende bleibt er stehen und ein Klavier fällt. Geh aus dem Weg!
+194 Mindestkombo: %s
+195 Stille %s s und Betäubung %s s
+196 Schaden: %s
+197 +%s %% Schaden
+198 Tanz %s s (Spieler %s s)
+199 Schwäche I und Verlangsamung I
+200 Dauer: %s s
+201 +%s %% Manaregeneration
+202 Durchbohrt %s Feinde
+203 Radius: %s Blöcke
+204 Reichweite: %s Blöcke
+205 −%s %% erlittener Schaden
+206 %s Gesundheit pro Sekunde
+207 +%s %% Schaden für deine Verbündeten für %s s
+208 Ein zweites Klavier fällt mit halbem Schaden
+209 +%s %% Bewegungstempo und +%s %% Angriffstempo
+210 Eiserner Choral
+211 Aura: Du und deine Verbündeten erleidet weniger Schaden.
+212 Manakadenz
+213 Aura: Du und deine Verbündeten regeneriert Mana schneller.
+214 Marsch
+215 Aura: Du und deine Verbündeten rennt und greift schneller an.
+216 Ballade der Ruhe
+217 Aura: Du und deine Verbündeten regeneriert Gesundheit.
+218 Grollen
+219 Ein Schallkegel vor dir, der Feinde verletzt und zurückstößt.
+220 Kriegshymne
+221 Aura: Du und deine Verbündeten verursacht mehr Schaden.
+222 Meister der Kontrolle. Deine Kontrolleffekte halten länger, der Tanz breitet sich auf Mobs in der Nähe aus, und ab Stufe 5 bleiben Mobs, die aus dem Tanz oder der Dissonanz kommen, verzaubert und kämpfen gegeneinander.
+223 Bezauberer
+224 Der Vielseitigste: mehr Notenblatt-Plätze in deinen Instrumenten, Zauber mit niedrigerer Mindestkombo und ab Stufe 5 das Rezital: Nach drei verschiedenen Zaubern in Folge ist der nächste kostenlos und lädt sich schneller auf.
+225 Minnesänger
+226 Ein Barde an der Frontlinie. Jede getroffene Note fügt Schaden mit leichten und schweren Waffen hinzu (zusätzlich zu deinen Mauern), jeder fünfte Schlag im Takt setzt eine Schallwelle frei, und bei hoher Harmonie schlägst du noch härter zu.
+227 Kriegssänger
+228 +%s %% Zaubertempo
+229 −%s %% Zauber-Abklingzeit
+230 %s-Instrument (nur Barde):
+231 Rechtsklick: Wirkt den im Iron's-Rad gewählten Zauber. Shift + Rechtsklick (außerhalb des Kampfes, in der Haupthand): Notenständer. Notenblätter lassen sich auch am Inschriftentisch von Iron's einsetzen.
+232 +%s %% Manaregeneration
+233 +%s max. Mana
+234 Passiv: %s
+235 Deine Auren haben 25 % mehr Radius, und Letzter Ton verursacht doppelten Schaden mit 25 % mehr Radius.
+236 Alle 10 Treffer in Folge setzt es ein Dröhnen frei, das Feinde im Umkreis von 4 Blöcken 1 s betäubt (keine Bosse).
+237 Alle 10 Treffer in Folge erhältst du 5 % deines maximalen Manas zurück.
+238 Perfekte Treffer heilen Verbündete im Umkreis von 8 Blöcken um 0,5 Gesundheit und dich um 0,25 (höchstens jede halbe Sekunde).
+239 Zweihändige Axt, die man auch spielen kann. Der Barde hat damit keine Schwere-Waffen-Mauer; andere Klassen benutzen sie als normale Axt.
+240 Deine Auren verringern den Feuerschaden für dich und deine Verbündeten um 25 %.
+241 Deine Auren verringern den Eisschaden für dich und deine Verbündeten um 25 %.
+242 Deine Auren verringern den Blitzschaden für dich und deine Verbündeten um 25 %.
+243 Fehler kosten dich nur halb so viel Kombo wie sonst.
+244 Deine Auren haben 25 % mehr Radius.
+245 +%s %% musikalische Kraft
+246 Gewöhnlich
+247 Episch
+248 Legendär
+249 Selten
+250 Notenblätter: %s/%s · spielt jedes Notenblatt bis %s %% seiner Höchststufe
+251  ♪ %s (Stufe %s)
+252  ♪ %s (Stufe %s, begrenzt auf %s)
+253 Mindestkombo: %s
+254 Leeres Notenblatt
+255 Wird in einem Instrument verwahrt (Notenständer oder Inschriftentisch von Iron's). Mit Tinte an der Werkbank aufwerten.
+256 Stufe %s von %s
+257 Lege Notenblätter in die Plätze. Graue Plätze übersteigen deine Plätze: Sie können nur geleert werden.
+258 Notenständer: %s
+259 Tempo pro Kombopunkt
+260 Fuge
+261 Wiegenlied
+262 Auflösung
+263 Echo
+264 Phantomchor
+265 Harmoniebarriere
+266 Sirenengesang
+267 Großes Solo
+268 Ewiges Wiegenlied
+269 Du stürmst sofort nach vorn (etwa 7 Blöcke, weniger bei einer Wand) und hinterlässt eine Notenspur: Gegner, durch die du hindurchstürmst, werden zurückgestoßen und eine halbe Sekunde betäubt.
+270 Ein Kegel sanften Gesangs vor dir: normale Gegner, die er trifft, schlafen ein. Jeder Schaden weckt sie auf. Bosse sind immun, Spieler schlafen nur halb so lang.
+271 Ein Akkord, der die Spannung auflöst: Du und deine Verbündeten in der Nähe verlieren alle negativen Effekte und erhalten für einige Sekunden einen Absorptionsschild.
+272 Wiederholt deinen letzten Musikzauber mit halber Stärke, ohne dessen Mana oder Abklingzeit zu verbrauchen. Funktioniert nur, wenn du ihn kürzlich gewirkt hast.
+273 Drei Geistersänger singen einige Sekunden lang um dich herum: Gegner in der Nähe jagen dich und deine Verbündeten nicht mehr, sondern kommen zum Zuhören und erleiden jede Sekunde Schallschaden.
+274 Eine Kuppel aus Noten bleibt dort, wo du sie wirkst: Sie absorbiert gegnerische Projektile und verringert den Schaden, den du und deine Verbündeten darin erleiden.
+275 Ein unwiderstehliches Lied: Gegner in der Nähe werden einige Sekunden lang zu dir gezogen (Bosse langsamer). Perfekt, um sie vor einem Grollen oder einer Dissonanz zu bündeln.
+276 Du spielst ein Solo: Einige Sekunden lang ist deine Kombo am Maximum und Fehler kosten sie nichts, und der nächste Zauber hat keine Abklingzeit.
+277 Ein Wiegenlied, das deine Verbündeten in der Nähe schützt: Der erste tödliche Treffer, den jeder von ihnen währenddessen erleidet, tötet sie nicht; sie überleben mit einem Teil ihrer Gesundheit und ohne negative Effekte.
+278 Sprung von %s Blöcken; betäubt %s s
+279 Schlaf %s s (Schaden weckt sie auf)
+280 Entfernt negative Effekte und gibt %s Absorption für %s s
+281 Wiederholt deinen letzten Zauber mit %s%% Stärke (bis zu %s s danach)
+282 Drei Sänger für %s s: %s Schaden pro Sekunde in ihrer Nähe
+283 Absorbiert Projektile und −%s%% erlittener Schaden für %s s
+284 Zieht Gegner %s s lang zu dir
+285 Kombo am Maximum ohne Verlust für %s s; dein nächster Zauber hat keine Abklingzeit
+286 Überleben einen tödlichen Treffer mit %s%% Gesundheit (%s s)
+287 Es gibt keinen kürzlichen Zauber zum Wiederholen

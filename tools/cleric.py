@@ -72,8 +72,8 @@ SUBS = {
         [ms(5, "angelic_form", True)]),
     # Mártir: solo Vida Entregada y Resolución, y Sacrificio en el nivel 5.
     "martyr": ("minecraft:redstone", [
-        attr([(MC + "max_health", to(.10, "multiply_base"))]),
-        mech("martyr_resolve", damage_reduction={"to": .20}, health_threshold=.50)],
+        attr([(MC + "max_health", to(.15, "multiply_base"))]),  # 07-12-2026: +10 → +15 % y Resolución −20 → −25 %
+        mech("martyr_resolve", damage_reduction={"to": .25}, health_threshold=.50)],
         [ms(1, "blood_bond", True), ms(5, "sacrifice", True)]),
     # Intercesor: Plegaria desde el nivel 1, Ángel Guardián desde el 5 (revisión 01-12-2026), Voz Lejana y Cuerpo en Oración.
     "intercessor": ("minecraft:end_rod", [

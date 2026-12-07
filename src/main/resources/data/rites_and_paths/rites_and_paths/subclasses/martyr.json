@@ -10,7 +10,7 @@
       "modifiers": [
         {
           "attribute": "minecraft:generic.max_health",
-          "to": 0.1,
+          "to": 0.15,
           "operation": "multiply_base"
         }
       ]
@@ -19,7 +19,7 @@
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:martyr_resolve",
       "damage_reduction": {
-        "to": 0.2
+        "to": 0.25
       },
       "health_threshold": 0.5
     }

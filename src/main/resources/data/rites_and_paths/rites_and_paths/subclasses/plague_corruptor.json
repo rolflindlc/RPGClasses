@@ -33,10 +33,10 @@
       "decay_interval_seconds": 30,
       "sated_threshold": 0.6,
       "hungry_threshold": 0.2,
-      "sated_reach": 2,
-      "sated_lifesteal": 0.06,
+      "sated_reach": 1.5,
+      "sated_lifesteal": 0.04,
       "hungry_damage": 0.5,
-      "hungry_bonus": 0.15
+      "hungry_bonus": 0.1
     }
   ],
   "milestones": [

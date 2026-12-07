@@ -101,5 +101,7 @@
   "param.rites_and_paths.injured_below": "Injured below health",
   "param.rites_and_paths.lifesteal_per_stack": "Life steal per stack",
   "param.rites_and_paths.max_injured": "Injured allies at most",
-  "param.rites_and_paths.regen_per_ally": "Mana regeneration per injured ally"
+  "param.rites_and_paths.regen_per_ally": "Mana regeneration per injured ally",
+  "subclass.rites_and_paths.indestructible.desc": "More health and the Gamble with Death: on a fatal hit a coin is flipped; on the ankh you survive (70% the first time, then 50%).",
+  "ability.rites_and_paths.recital.desc": "After casting three different spells from your instrument in a short time, the next one costs no mana and loses three quarters of its cooldown (with a minimum time between uses)."
 }

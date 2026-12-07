@@ -57,8 +57,8 @@
           2
         ]
       },
-      "power_bonus": 0.2,
-      "stealth_bonus": 0.35,
+      "power_bonus": 0.18,
+      "stealth_bonus": 0.32,
       "mana_drain": 0.02,
       "backlash_fraction": 0.5,
       "offensive_spells": [

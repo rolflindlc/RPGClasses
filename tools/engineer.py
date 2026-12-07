@@ -59,12 +59,12 @@ CLASS = dict(icon=CGS + "revolver", roles=["distancia", "munición"], kit=CLASS_
 EXTRA_BRANCHES = [
     # Racha Perfecta: +0,5 % de daño por punto y por recarga perfecta seguida (+5 % por carga con 10), hasta 6 cargas.
     # Se pierde al encasquillar o tras 15 s sin disparar (propuesta).
-    ("perfect_streak", [mech("engineer_streak", per_stack={"to": .05}, max_stacks=6, idle_seconds=15)]),
+    ("perfect_streak", [mech("engineer_streak", per_stack={"to": .06}, max_stacks=6, idle_seconds=15)]),
     # Cartuchera: las armas de fuego de la barra rápida que no llevas en la mano se recargan solas, al 5 % por punto
     # de la velocidad normal (50 % con 10), con munición de tu inventario.
     ("holster", [mech("engineer_holster", speed={"to": .50})]),
     # Puntería: −4 % de dispersión y +1 % de daño a más de 15 bloques por punto.
-    ("marksman", [mech("engineer_marksman", spread={"to": -.40}, far_bonus={"to": .10}, far_distance=15)]),
+    ("marksman", [mech("engineer_marksman", spread={"to": -.40}, far_bonus={"to": .15}, far_distance=15)]),
 ]
 
 TRAITS = []

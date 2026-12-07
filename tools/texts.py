@@ -15,7 +15,7 @@ ABILITIES = {
     "steady_guard": dict(passive=True, damage_bonus=0.15),
     "bulwark": dict(damage_reduction_min=0.4, damage_reduction_max=0.5, duration_min_seconds=6, duration_max_seconds=8, cooldown_seconds=60),
     # Huésped de la Plaga (adenda de subclases del 29-11-2026): soltar el parásito sobre lo que miras.
-    "release_parasite": dict(cooldown_seconds=45, range=8, symbiosis_seconds=20, gnaw_seconds=15, nest_seconds=30, gnaw_damage=1,
+    "release_parasite": dict(cooldown_seconds=60, range=8, symbiosis_seconds=20, gnaw_seconds=15, nest_seconds=30, gnaw_damage=1,
                              boss_factor=.5, gnaw_satiety=.02, symbiosis_lifesteal=.10, symbiosis_satiety=.02,
                              nest_damage=.5, nest_bite_satiety=.01, larvae_min=1, larvae=3,
                              larva_seconds=20, nest_satiety=.2),
@@ -64,9 +64,9 @@ ABILITIES = {
     "wall_climb": dict(passive=True),
     "lethal_shot": dict(passive=True, thresholds_seconds=[1, 2, 3, 6], damage_bonuses=[0.25, 0.5, 1.0, 1.5]),
     # Revisión de balance del 07-12-2026: Volea (activa, nivel 10).
-    "volley": dict(cooldown_seconds=20, armed_seconds=8, arrows=5, spread_degrees=8, arrow_damage=.6, arrow_cost=3),
+    "volley": dict(cooldown_seconds=20, armed_seconds=8, arrows=5, spread_degrees=8, arrow_damage=.5, arrow_cost=3),
     # Francotirador (rev. 2.22). Escondite (07-12-2026, antes Camuflaje): ya no es invisibilidad.
-    "camouflage": dict(passive=True, still_seconds=2, hidden_range=12, first_shot_bonus=.2),
+    "camouflage": dict(passive=True, still_seconds=2, hidden_range=12, first_shot_bonus=.15),
     "sniper_mark": dict(passive=True, study_seconds=5, mark_seconds=30, damage_bonus=.5, range=96),
     # Monje
     # Rev. 2.9: cargas de postura (MonkCharges). Las ramas Puño, Viento y Piel potencian cada postura.
@@ -256,7 +256,7 @@ SUBCLASS_DESC = {
     "blessed_guardian": "El escudo del grupo. Con el escudo levantado proyectas delante un muro de luz que para los proyectiles y a los enemigos, también para los aliados que van detrás; si se rompe, tienes que bajar el escudo hasta que se recargue. Cada proyectil parado carga tu siguiente golpe, que aturde. Desde el nivel 5, tu Baluarte cierra el muro en una cúpula.",
     "unyielding_bastion": "Tierra Consagrada. Quieto consagras el suelo a tu alrededor: tus aliados reciben menos daño y se curan, los enemigos van más despacio, los no-muertos arden y a ti no te mueven los empujones. Si te alejas, el círculo se apaga; te mueves algo más despacio. Desde el nivel 5, tu Baluarte levanta una muralla de luz en el borde.",
     "charging_juggernaut": "Una montaña de vida que gana Impulso andando en línea recta: aparta a los mobs que se cruzan y su siguiente golpe pega más fuerte. Su Baluarte es una carga imparable que arrastra a los enemigos y los estampa contra las paredes. Salta menos y nada peor.",
-    "indestructible": "Más vida y la Apuesta con la Muerte: ante un golpe mortal se lanza una moneda; con el anj sobrevives (75 % la primera vez, luego 50 %).",
+    "indestructible": "Más vida y la Apuesta con la Muerte: ante un golpe mortal se lanza una moneda; con el anj sobrevives (70 % la primera vez, luego 50 %).",
     "suicidal_berserker": "Frenesí: cada muerte en poco tiempo suma una carga (hasta 5) que da velocidad de ataque y robo de vida. Mientras dura no puedes bloquear con escudo ni comer.",
     "plague_corruptor": "Lleva un parásito dentro, con su propia hambre: cada muerte lo sacia y se vacía con el tiempo. Saciado, sus golpes llegan más lejos, roban vida y contagian la Plaga; hambriento, el parásito le muerde pero pega más fuerte. Puede soltarlo sobre un aliado (simbiosis), un enemigo (lo roe) o un animal (cría larvas). Inmune a hambre, veneno y wither.",
     "face_changer": "Espía y suplantador. Con un catalejo estudias a jugadores y a mobs humanoides hasta aprender su rostro, y luego te disfrazas de ellos: con un rostro de mob su facción te ignora, y con el de un jugador los demás te confunden con él.",

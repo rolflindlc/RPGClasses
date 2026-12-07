@@ -3,5 +3,5 @@
   "passive": true,
   "still_seconds": 2,
   "hidden_range": 12,
-  "first_shot_bonus": 0.2
+  "first_shot_bonus": 0.15
 }

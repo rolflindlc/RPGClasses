@@ -101,3 +101,5 @@
 100 Furto di vita per carica
 101 Alleati feriti al massimo
 102 Rigenerazione di mana per alleato ferito
+103 Più salute e la Scommessa con la morte: su un colpo mortale viene lanciata una moneta; se esce l'ankh sopravvivi (70% la prima volta, poi 50%).
+104 Dopo aver lanciato tre incantesimi diversi dal tuo strumento in poco tempo, il successivo non costa mana e perde tre quarti della ricarica (con un tempo minimo tra un uso e l'altro).

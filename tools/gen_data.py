@@ -42,7 +42,7 @@ classes = {
    # Revisión de balance del 29-11-2026 (Mago +8 %): Poder +50 → +40 %, Reserva +250 → +200, Cadencia −25 → −20 %.
    # Revisión del 07-12-2026: ~75 % de esos números y un rasgo de rama llena (Plenitud, Segundo Aliento, Alternancia).
    branches=[("power",[attr([(IR+"spell_power", to(.3,"multiply_base"))]),
-                       mech("plenitude", mana_threshold=.75, full_mana_bonus=.15, min_points=10)]),
+                       mech("plenitude", mana_threshold=.75, full_mana_bonus=.12, min_points=10)]),
              ("reserve",[attr([(IR+"max_mana", to(RESERVE_MANA)), (IR+"mana_regen", RESERVE_REGEN)]),
                          mech("arcane_second_wind", mana_floor=.15, restore_fraction=.3, cooldown_seconds=90, min_points=10)]),
              ("cadence",[attr([(IR+"cooldown_reduction", to(.15,"multiply_base"))]),
@@ -78,7 +78,7 @@ classes = {
  "ranger": dict(icon="minecraft:bow", roles=["distancia","daño"], kit="ranger", crit=0.0,
    walls=dict(magic=.4, heavy=.45, light=.35, shield=.30),
    # Revisión de balance del 07-12-2026: las ramas guardan ~75 % de su número y ganan un rasgo de rama llena.
-   branches=[("aim",[attr([(R("bow_damage"), to(.22)), (R("zoom"), to(.35))]), mech("headshot", headshot_bonus=.25, min_points=10)]),
+   branches=[("aim",[attr([(R("bow_damage"), to(.22)), (R("zoom"), to(.35))]), mech("headshot", headshot_bonus=.20, min_points=10)]),
              ("cadence",[attr([(R("draw_speed"), to(.22))]), mech("instinctive_draw", window_seconds=8, min_points=10)]),
              ("range",[attr([(R("projectile_velocity"), to(.75))]), mech("straight_shot", straight_blocks=24, min_points=10)])],
    # Volea (07-12-2026): la primera activa del Ranger.
@@ -248,8 +248,9 @@ subs = {
           (R("jump_bonus"), fixed(-.20)), ("forge:swim_speed", fixed(-.50,"multiply_base"))]),
      mech("juggernaut_momentum", build_seconds=2, turn_degrees=45, shove_threshold=.5, shove_strength=.5, hit_bonus=.40)],
      [ms(5,"charging_bulwark",True,"bulwark")]),
- "indestructible": ("barbarian","minecraft:totem_of_undying",[attr([(MC+"max_health", to(10))]),
-     mech("death_gamble", first_chance=.75, chance=.5, flip_seconds=1.6, result_seconds=1.5, immortal_seconds=1,
+ # Ajuste numérico del 07-12-2026 (auditoría +6 %): +10 → +4 de vida y la primera moneda al 70 % (antes 75 %).
+ "indestructible": ("barbarian","minecraft:totem_of_undying",[attr([(MC+"max_health", to(4))]),
+     mech("death_gamble", first_chance=.70, chance=.5, flip_seconds=1.6, result_seconds=1.5, immortal_seconds=1,
           area_damage=1, radius=3, knockback_blocks=5)], []),
  # Frenesí (revisión de balance del 07-12-2026): sustituye al +15 % de daño y a la Última Furia Inmortal.
  "suicidal_berserker": ("barbarian","minecraft:netherite_axe",[
@@ -258,15 +259,15 @@ subs = {
  "plague_corruptor": ("barbarian","minecraft:rotten_flesh",[
      mech("resistant_blood", effects=["minecraft:hunger","minecraft:poison","minecraft:wither"], duration_reduction={"to":1.0}),
      mech("afflicting_strike", damage_per_second=2, duration_seconds=6, boss_factor=.5, contagion_radius=5),
-     mech("plague_host", kill_satiety_health_divisor=5, decay_per_second=.01, decay_interval_seconds=30, sated_threshold=.6, hungry_threshold=.2, sated_reach=2,
-          sated_lifesteal=.06, hungry_damage=.5, hungry_bonus=.15)], [ms(1,"release_parasite",True)]),  # balance 29-11: robo 10 → 6 %
+     mech("plague_host", kill_satiety_health_divisor=5, decay_per_second=.01, decay_interval_seconds=30, sated_threshold=.6, hungry_threshold=.2, sated_reach=1.5,
+          sated_lifesteal=.04, hungry_damage=.5, hungry_bonus=.10)], [ms(1,"release_parasite",True)]),  # balance 29-11: robo 10 → 6 %; 07-12: 4 %, alcance +1,5 y hambre +10 %
  # Cambiarrostros (sustituye al Caminante de Sombras): Catalejo de Espía y Disfraz.
  "face_changer": ("rogue","minecraft:spyglass",[], [ms(1,"spy_glass",True), ms(1,"disguise",True)]),
  # Ilusionista (adenda de subclases del 29-11-2026): el Señuelo pasa a ser el Doble de Sombras.
  # Revisión de balance del 29-11-2026 (+9 %): detección −25 → −10 %, el doble aguanta 1 golpe de mob, pierde el 60 % del
  # Sigilo al romperse y el crítico asegurado solo vale en el primer golpe a cada perseguidor.
  "shadow_illusionist": ("rogue","minecraft:armor_stand",[attr([(R("mob_detection"), to(-.10))]),
-     mech("shadow_double", lifetime_seconds=8, mob_hits=1, player_hits=1, swing_seconds=1, blind_seconds=3, blind_radius=3,
+     mech("shadow_double", lifetime_seconds=6, mob_hits=1, player_hits=1, swing_seconds=1, blind_seconds=3, blind_radius=3,
           stealth_loss=.60)], [ms(1,"decoy",True)]),
  "arcane_blade": ("rogue","minecraft:amethyst_shard",[
      attr([(IR+"cooldown_reduction", to(.15,"multiply_base")), (IR+"spell_power", to(.15,"multiply_base")),
@@ -276,23 +277,25 @@ subs = {
      # Balance 29-11: +25/+50 % → +20/+35 %.
      # Revisión 01-12: solo se guardan conjuros ofensivos (los que muestran daño, más offensive_spells) y nunca los
      # continuos ni los de support_spells; el resto se lanza normal.
-     mech("spell_blade", max_stored={"values":[1,1,1,1,2,2,2,2,2,2]}, power_bonus=.20, stealth_bonus=.35, mana_drain=.02,
+     mech("spell_blade", max_stored={"values":[1,1,1,1,2,2,2,2,2,2]}, power_bonus=.18, stealth_bonus=.32, mana_drain=.02,
           backlash_fraction=.5,
           offensive_spells=[IR+s for s in ("slow","root","blight","acid_orb","black_hole","frostwave","blizzard","heat_surge",
                                            "ice_tomb","gust","snowball","firefly_swarm","arcane_shackle","gravity_well","earthquake")],
           support_spells=[])], []),
  "beast_master": ("ranger","minecraft:bone",[
-     mech("wild_bond", health=.30, damage=.30, speed=.25, max_pets=8),
+     mech("wild_bond", health=.20, damage=.20, speed=.25, max_pets=6),  # 07-12: +30/+30 % y 8 mascotas → +20/+20 % y 6
      mech("beast_safeguard", cooldown_seconds=300, idle_seconds=60, invulnerable_seconds=5)], []),
  # Flecha Garfio (id agile_scout; adenda de subclases del 29-11-2026): flechas de cuerda y disparo suspendido.
  "agile_scout": ("ranger","minecraft:tripwire_hook",[
      attr([(MC+"movement_speed", to(.05,"multiply_base"))]),
      # Balance 29-11 (+9 %): 3 s entre tirones; a los jugadores, la mitad de fuerza y nada si bloquean con escudo.
-     mech("grapple_arrow", range=24, max_pull=2.0, big_volume=2.5, suspend_seconds=1.5, air_shot_bonus=.25, ground_draw_penalty=-.15,
-          pull_cooldown_seconds=3, player_pull_factor=.5)],
+     # Ajuste del 07-12-2026 (auditoría +5 %): 20 bloques (antes 24), +15 % en el aire (antes +25 %), −20 % en el suelo
+     # (antes −15 %) y 4 s entre tirones (antes 3).
+     mech("grapple_arrow", range=20, max_pull=2.0, big_volume=2.5, suspend_seconds=1.5, air_shot_bonus=.15, ground_draw_penalty=-.20,
+          pull_cooldown_seconds=4, player_pull_factor=.5)],
      [ms(1,"triple_jump",True,"double_jump")]),
  "sniper": ("ranger","minecraft:spyglass",[
-     attr([(R("projectile_velocity"), to(2.0)), (R("bow_damage"), to(.45))]),
+     attr([(R("projectile_velocity"), to(2.0)), (R("bow_damage"), to(.40))]),  # 07-12: +45 → +40 % (Escondite)
      attr([(R("draw_speed"), to(-1.0,"multiply_total"))])],
      [ms(1,"lethal_shot",True,"heavy_shot"), ms(4,"sniper_mark",True), ms(7,"camouflage",True)]),  # revisión 01-12: repartidas por niveles
  # Adenda de subclases del 29-11-2026: el id breeze_master es ahora la Danza Aérea y triworld_guardian la Fusión Elemental.

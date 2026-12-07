@@ -60,12 +60,12 @@ PERKS = {
 SUBS = {
     # Cantor de Guerra: +1 % de daño por acierto con armas ligeras y pesadas (tope +30 %, sumado al muro) y Golpe Resonante.
     "war_chanter": ("minecraft:goat_horn", [
-        mech("martial_combo", per_hit=.01, cap=.30),
-        mech("resonant_strike", every_hits=5, radius=3, damage_fraction={"from": .30, "to": 1.0})],
+        mech("martial_combo", per_hit=.01, cap=.38),  # 07-12-2026: tope +30 → +38 % y Golpe Resonante hasta el 110 %
+        mech("resonant_strike", every_hits=5, radius=3, damage_fraction={"from": .30, "to": 1.1})],
         [ms(5, "rhythmic_fury", True)]),
     # Encantador: los efectos de control duran +5 % por nivel; Contagio del baile; Hechizar en el nivel 5.
     "enchanter": ("minecraft:amethyst_cluster", [
-        mech("hypnotic_voice", control_duration={"to": .65}),  # balance 29-11: +50 → +65 %
+        mech("hypnotic_voice", control_duration={"to": .80}),  # balance 29-11: +50 → +65 %; 07-12: +80 %
         mech("dance_contagion", radius=3, chance=.65, max_extra=5)],
         [ms(5, "bewitch", True)]),
     # Juglar: +1 ranura en los niveles 3, 6 y 9; −1 de combo mínimo cada 2 niveles; Recital en el nivel 5.
@@ -94,7 +94,7 @@ ABILITIES = {
     # Subclases (hito del nivel 5).
     "rhythmic_fury": dict(passive=True, min_stage=3, damage_bonus=.10),
     "bewitch": dict(passive=True, duration_seconds=6),
-    "recital": dict(passive=True, distinct_spells=3, window_seconds=12, cooldown_cut=.5, icd_seconds=12),
+    "recital": dict(passive=True, distinct_spells=3, window_seconds=12, cooldown_cut=.75, icd_seconds=10),  # 07-12: .5/12 s → .75/10 s
 }
 
 # ------------------------------------------------------------------ textos de clase
@@ -138,7 +138,7 @@ ABILITY_TEXT = {
     "crescendo": ("Crescendo", "Durante unos segundos el combo no baja con los fallos y cada acierto cuenta doble."),
     "rhythmic_fury": ("Furia Rítmica", "Con la Armonía en la etapa 3 o más, haces más daño cuerpo a cuerpo."),
     "bewitch": ("Hechizar", "Al terminar el Baile Forzado o la Disonancia, los mobs normales quedan hechizados unos segundos: no te atacan y pelean entre sí. Los jefes son inmunes."),
-    "recital": ("Recital", "Al lanzar tres conjuros distintos de tu instrumento en poco tiempo, el siguiente no cuesta maná y pierde la mitad de su recarga (con un tiempo mínimo entre usos)."),
+    "recital": ("Recital", "Al lanzar tres conjuros distintos de tu instrumento en poco tiempo, el siguiente no cuesta maná y pierde tres cuartas partes de su recarga (con un tiempo mínimo entre usos)."),
 }
 MECHANIC_NAMES = {
     "music_power": "Poder musical", "aura_radius": "Radio de las auras", "timing_window": "Ventana de acierto",

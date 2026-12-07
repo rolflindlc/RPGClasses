@@ -86,7 +86,7 @@
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:plenitude",
           "mana_threshold": 0.75,
-          "full_mana_bonus": 0.15,
+          "full_mana_bonus": 0.12,
           "min_points": 10
         }
       ],

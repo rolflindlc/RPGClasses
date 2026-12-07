@@ -10,7 +10,7 @@
       "modifiers": [
         {
           "attribute": "minecraft:generic.max_health",
-          "to": 10,
+          "to": 4,
           "operation": "add"
         }
       ]
@@ -18,7 +18,7 @@
     {
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:death_gamble",
-      "first_chance": 0.75,
+      "first_chance": 0.7,
       "chance": 0.5,
       "flip_seconds": 1.6,
       "result_seconds": 1.5,

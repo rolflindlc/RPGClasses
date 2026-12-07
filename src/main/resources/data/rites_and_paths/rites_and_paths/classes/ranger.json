@@ -82,7 +82,7 @@
         {
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:headshot",
-          "headshot_bonus": 0.25,
+          "headshot_bonus": 0.2,
           "min_points": 10
         }
       ],

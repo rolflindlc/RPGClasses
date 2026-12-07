@@ -388,6 +388,62 @@ REV2911_SUB = {
 CLASSES = [apply_rev(r, r["name"], REV2911_CLASS) for r in CLASSES]
 SUBCLASSES = [(g, apply_rev(apply_rev(r, g, REV2911_CLASS), r["name"], REV2911_SUB)) for g, r in SUBCLASSES]
 
+# Revisión de balance del 07-12-2026 (mecánicas en vez de números sueltos y ajuste final a ±4 %):
+# (movilidad +, ×vida, ×DPS, utilidad +).
+# Paladín: un solo contador (Juicio en área sin −10 %, Onda de Choque solo empuja), Condena → Juramento (sin +15 %,
+#   protege) y Estandarte de Vida diferido: DPS ×0,97 de media entre perks, +0,5 de utilidad.
+# Mago: Poder +40 → +30 % (×0,929) con Plenitud (+12 % con el maná ≥ 75 %, ~mitad de los conjuros: ×1,06);
+#   Cadencia −20 → −15 % (×0,97, −0,25 de movilidad) con Alternancia (×1,03, +0,25 de movilidad); Reserva +200 → +150
+#   (×0,98) con Segundo Aliento (vida ×1,02, +0,25 util); Sobrecarga (+2 niveles cada 40 s: ×1,03, +0,25 util).
+# Ranger: Puntería +30 → +22 % (×0,938) con Tiro a la Cabeza (+20 % en ~30 % de los impactos: ×1,06); Tensión +30 → +22 %
+#   (×0,938) con Tensado Instintivo (×1,04); Tiro Recto (puntería a distancia: ×1,02, +0,25 util); Volea (5 flechas al
+#   50 % cada 20 s: ×1,033 de media, +0,5 util).
+# Pícaro: Filo +25/+75 → +20/+60 % (×0,926) con Ciclo del Asesino (×1,04); Sombra Persistente (×1,03), Golpe de Gracia
+#   (×1,03), Desvanecerse (una huida cada 40 s: vida ×1,06); Viento +35 → +28 % (−0,25 de movilidad) con Pasos
+#   Silenciosos; +0,75 de utilidad.
+# Bárbaro: Sobremuerte (daño sobrante en área: ×1,02, +0,25 util).
+# Clérigo: Fervor (+100 de maná y regeneración por aliado herido en vez de +300 y +40 %): vida ×0,97, −0,25 util.
+# Ingeniero (−5 % tras las subidas de los demás): Racha Perfecta +5 → +6 % por carga (×1,026) y Mira Fija +10 → +15 %
+#   a más de 15 bloques (×1,02).
+REV0712_CLASS = {"Paladín": (0, 1.0, 0.97, 0.5),
+                 "Mago": (0, 1.02, 0.929 * 1.06 * 0.97 * 1.03 * 0.98 * 1.03, 0.5),
+                 "Ranger": (0, 1.0, 0.938 * 1.06 * 0.938 * 1.04 * 1.02 * 1.033, 0.75),
+                 "Pícaro": (-0.25, 1.06, 0.926 * 1.04 * 1.03 * 1.03, 0.75),
+                 "Bárbaro": (0, 1.0, 1.02, 0.25),
+                 "Clérigo": (0, 0.97, 1.0, -0.25),
+                 "Ingeniero": (0, 1.0, 1.026 * 1.02, 0)}
+# Francotirador: Camuflaje → Escondite (sin invisibilidad: vida ×1,1 en vez de ×1,2 y −0,5 util; +15 % al primer disparo
+#   escondido, ~mitad de los disparos: ×1,075) y su bonus de arco +45 → +40 % (×1,62/1,67).
+# Berserker Suicida: Frenesí en vez de +15 % de daño y la Última Furia (×1/1,15 de daño, ~+15 % de velocidad de ataque de
+#   media; robo de vida ×1,08 de vida, pero sin segunda vida ni escudo mientras dura: vida ×0,95).
+# Ajuste final (todo dentro de ±4 %):
+#   Flecha Garfio: 20 bloques (antes 24) y 4 s entre tirones (antes 3): −0,75 de movilidad; +15 % en el aire (antes +25 %)
+#     y −20 % en el suelo (antes −15 %): ×(0,3·1,15 + 0,7/1,20)/(0,3·1,25 + 0,7/1,15).
+#   Maestro de Bestias: mascotas +20/+20 % (antes +30/+30 %) y 6 como máximo (antes 8): vida ×0,95 y DPS ×0,95.
+#   Indestructible: +4 de vida (antes +10: ×24/30) y la primera moneda al 70 % (antes 75 %: ×0,97).
+#   Huésped de la Plaga: robo de vida 6 → 4 % (×0,981), alcance +2 → +1,5 y hambre +15 → +10 % (×0,968); soltar el
+#     parásito cada 60 s (antes 45): −0,25 util.
+#   Ilusionista de Sombras: el doble dura 6 s (antes 8): vida ×0,95 y −0,25 util.
+#   Hoja Arcana: Hechizo en la hoja +18/+32 % (antes +20/+35 %): ×0,985.
+#   Cantor de Guerra: Combo Marcial hasta +38 % (antes +30 %) y Golpe Resonante hasta el 110 % (antes 100 %): ×1,068.
+#   Juglar: Recital quita 3/4 de la recarga (antes la mitad) y cada 10 s (antes 12): ×1,07.
+#   Encantador: control +80 % (antes +65 %): vida ×1,08.
+#   Mártir: vida +15 % (antes +10 %) y Resolución −25 % (antes −20 %): vida ×1,097.
+REV0712_SUB = {"Francotirador": (0, 1.1 / 1.2, 1.075 * 1.62 / 1.67, -0.5),
+               "Berserker Suicida": (0, 0.95, 1.15 / 1.15, 0.25),
+               "Flecha Garfio": (-0.75, 1.0, (0.3 * 1.15 + 0.7 / 1.20) / (0.3 * 1.25 + 0.7 / 1.15), 0),
+               "Maestro de Bestias": (0, 0.95, 0.95, 0),
+               "Indestructible": (0, 24 / 30 * 0.97, 1.0, 0),
+               "Huésped de la Plaga": (0, 0.981, 0.968, -0.25),
+               "Ilusionista de Sombras": (0, 0.95, 1.0, -0.25),
+               "Hoja Arcana": (0, 1.0, 0.985, 0),
+               "Cantor de Guerra": (0, 1.0, 1.068, 0),
+               "Juglar": (0, 1.0, 1.07, 0),
+               "Encantador": (0, 1.08, 1.0, 0),
+               "Mártir": (0, 1.097, 1.0, 0)}
+CLASSES = [apply_rev(r, r["name"], REV0712_CLASS) for r in CLASSES]
+SUBCLASSES = [(g, apply_rev(apply_rev(r, g, REV0712_CLASS), r["name"], REV0712_SUB)) for g, r in SUBCLASSES]
+
 # ---------------------------------------------------------------- cálculo
 
 def tier(delta):

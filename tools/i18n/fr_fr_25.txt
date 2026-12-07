@@ -101,3 +101,5 @@
 100 Vol de vie par charge
 101 Alliés blessés au maximum
 102 Régénération de mana par allié blessé
+103 Plus de santé et le Pari avec la mort : sur un coup mortel, une pièce est lancée ; sur l'ankh, vous survivez (70 % la première fois, puis 50 %).
+104 Après avoir lancé trois sorts différents de votre instrument en peu de temps, le suivant ne coûte pas de mana et perd les trois quarts de sa recharge (avec un délai minimal entre les utilisations).

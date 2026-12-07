@@ -101,3 +101,5 @@
 100 Roubo de vida por carga
 101 Aliados feridos no máximo
 102 Regeneração de mana por aliado ferido
+103 Mais vida e a Aposta com a Morte: em um golpe fatal uma moeda é lançada; se cair no ankh você sobrevive (70% da primeira vez, depois 50%).
+104 Depois de lançar três feitiços diferentes do seu instrumento em pouco tempo, o próximo não custa mana e perde três quartos da recarga (com um tempo mínimo entre usos).

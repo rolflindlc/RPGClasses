@@ -9,7 +9,7 @@
       "type": "rites_and_paths:mechanic",
       "id": "rites_and_paths:martial_combo",
       "per_hit": 0.01,
-      "cap": 0.3
+      "cap": 0.38
     },
     {
       "type": "rites_and_paths:mechanic",
@@ -18,7 +18,7 @@
       "radius": 3,
       "damage_fraction": {
         "from": 0.3,
-        "to": 1.0
+        "to": 1.1
       }
     }
   ],

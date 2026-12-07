@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cooldown_seconds": 45,
+  "cooldown_seconds": 60,
   "range": 8,
   "symbiosis_seconds": 20,
   "gnaw_seconds": 15,

@@ -192,7 +192,10 @@ public class StatCalculatorTest {
         java.util.List<StatCalculator.ActiveMechanic> m = StatCalculator.mechanics(s, STORE.classDef(s.classId), null);
         assertEquals(1, m.size());
         assertEquals("rites_and_paths:shockwave", m.get(0).id());
-        assertEquals(5, m.get(0).number("every_hits", 0), EPS);
+        // 07-12-2026: sale con el Castigo Divino (sin contador propio) y solo empuja.
+        assertEquals(3, m.get(0).number("radius", 0), EPS);
+        assertEquals(0.8, m.get(0).number("knockback_strength", 0), EPS);
+        assertEquals(0, m.get(0).number("every_hits", 0), EPS);
         // Mecánica de rama que escala: Toxinas al 3% por punto.
         ProgressState r = player("rogue", 0, null, 0);
         r.branchPoints.put("toxins", 4);

@@ -45,3 +45,22 @@
 44 Détecté à moins de (blocs)
 45 Écart entre les flèches (degrés)
 46 Distance sans chute (blocs)
+47 Deuxième emplacement d'incantation libre (utilisez /clase conjuro 2), avec 5 charges et la limite de coût la plus élevée. Se débloque au niveau 30.
+48 Augmente la puissance de tous vos sorts. Branche pleine, les sorts lancés avec beaucoup de mana infligent plus de dégâts.
+49 Augmente votre mana maximal et la vitesse à laquelle vous le récupérez (+40 % de mana par seconde à 10 points). Iron's régénère selon le mana maximal, l'attribut de régénération est donc abaissé en compensation. Branche pleine, quand vous êtes presque à court de mana, vous en récupérez une partie d'un coup (avec un temps de recharge).
+50 Réduit le délai de recharge de vos sorts. Branche pleine, lancer un sort d'une autre école que le précédent raccourcit la recharge des autres.
+51 Surcharge
+52 Le prochain sort que vous lancez dans les secondes qui suivent sort 2 niveaux plus haut (sans dépasser le maximum du sort), avec le coût en mana de ce niveau. Ensuite, vous ne régénérez pas de mana pendant quelques secondes. Se débloque au niveau 15.
+53 Plénitude
+54 Second souffle arcanique
+55 Alternance
+56 Surcharge : votre prochain sort sort à un niveau plus élevé
+57 Surcharge : %s passe au niveau %s ; pas de régénération de mana pendant quelques secondes
+58 Second souffle arcanique : vous récupérez du mana
+59 Recharge que perdent les autres
+60 Dégâts avec beaucoup de mana
+61 Sous le mana
+62 Avec le mana au-dessus de
+63 Sans régénération de mana
+64 Mana récupéré
+65 Niveaux de sort en plus

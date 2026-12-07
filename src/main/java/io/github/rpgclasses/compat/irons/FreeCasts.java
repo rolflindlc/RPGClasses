@@ -13,7 +13,8 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 
 /**
- * Conjuros Gratuitos por Cargas (Mago, hitos 5/15/30). Cada ranura fija para siempre un conjuro
+ * Conjuros Gratuitos por Cargas (Mago, hitos 5 y 30; revisión de balance del 07-12-2026: la Sobrecarga ocupa el nivel 15
+ * y la ranura del nivel 30 es la segunda, con las cargas de la antigua II y III juntas). Cada ranura fija para siempre un conjuro
  * (<code>/clase conjuro &lt;ranura&gt;</code> con el conjuro elegido en la rueda de Iron's). Si quedan cargas,
  * el coste base del conjuro no supera el límite de la ranura y no hay ICD, el lanzamiento gasta una carga
  * en lugar de maná (cuenta como 0 de maná gastado). Recarga propia de 120 s por carga, sin CDR.
@@ -23,7 +24,7 @@ import net.minecraft.server.level.ServerPlayer;
  * Se borran al reiniciar la clase.
  */
 public final class FreeCasts {
-    public static final int SLOTS = 3;
+    public static final int SLOTS = 2;
     private static final String ICD = "rites_and_paths:free_cast_icd";
 
     public static String abilityId(int slot) {
@@ -68,6 +69,7 @@ public final class FreeCasts {
     static void recharge(ServerPlayer player) {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null) return;
+        migrateThirdSlot(player, data);
         for (int slot = 1; slot <= SLOTS; slot++) {
             if (AbilityService.has(player, abilityId(slot))) recharge(player, data, slot, AbilityService.params(abilityId(slot)));
         }
@@ -87,6 +89,24 @@ public final class FreeCasts {
             AbilityService.setCooldown(player, rechargeKey(slot), AbilityService.ticks(p, "recharge_seconds", 120));
             data.counters.put(timerKey, 1);
         }
+    }
+
+    /**
+     * Partidas de antes del 07-12-2026: la tercera ranura ya no existe. Si la segunda está libre, su conjuro (y sus cargas
+     * gastadas) pasan a la segunda; si no, se descarta.
+     */
+    private static void migrateThirdSlot(ServerPlayer player, PlayerClassData data) {
+        String old = data.texts.remove("free_cast_spell_3");
+        Integer used = data.counters.remove("free_cast_used_3");
+        data.counters.remove("free_cast_timer_3");
+        data.cooldowns.remove(rechargeKey(3));
+        if (old == null) return;
+        if (!data.texts.containsKey("free_cast_spell_2")) {
+            data.texts.put("free_cast_spell_2", old);
+            if (used != null && used > 0) data.counters.put("free_cast_used_2", used);
+        }
+        io.github.rpgclasses.server.DebugLog.event(player, "conjuro", "Conjuro Gratuito III ({}) pasa a la segunda ranura", old);
+        io.github.rpgclasses.network.Net.syncPlayer(player);
     }
 
     /** /clase conjuro &lt;ranura&gt;: fija el conjuro seleccionado en la rueda de Iron's. */

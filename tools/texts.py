@@ -5,8 +5,10 @@
 ABILITIES = {
     # Mago
     "free_cast_slot_1": dict(passive=True, charges=1, max_mana_cost=75, recharge_seconds=120, icd_seconds=3),
-    "free_cast_slot_2": dict(passive=True, charges=2, max_mana_cost=125, recharge_seconds=120, icd_seconds=3),
-    "free_cast_slot_3": dict(passive=True, charges=3, max_mana_cost=200, recharge_seconds=120, icd_seconds=3),
+    # 07-12-2026: la segunda ranura llega al nivel 30 con las cargas de la antigua II y III juntas (2 + 3).
+    "free_cast_slot_2": dict(passive=True, charges=5, max_mana_cost=200, recharge_seconds=120, icd_seconds=3),
+    # Sobrecarga (Mago, nivel 15): el siguiente conjuro sube 2 niveles (sin pasar del máximo) y luego no regeneras maná.
+    "overload": dict(cooldown_seconds=40, window_seconds=10, spell_levels=2, regen_lock_seconds=8),
     # Paladín
     "divine_smite": dict(passive=True, every_hits=3, damage_bonus=.5, undead_nether_multiplier=2),
     "taunt": dict(radius=20, cooldown_seconds=30, slow_seconds=3, damage_reduction=0.2, reduction_seconds=4),
@@ -84,8 +86,8 @@ ABILITIES = {
 
 ABILITY_TEXT = {
     "free_cast_slot_1": ("Conjuro Gratuito I", "Eliges un conjuro (selecciónalo en la rueda y usa /clase conjuro 1) que queda fijado para siempre en esta ranura. Mientras tengas cargas, lanzarlo gasta una carga en lugar de maná."),
-    "free_cast_slot_2": ("Conjuro Gratuito II", "Segunda ranura de conjuro gratuito, con más cargas y un límite de coste mayor."),
-    "free_cast_slot_3": ("Conjuro Gratuito III", "Tercera ranura de conjuro gratuito, la de mayor coste permitido."),
+    "free_cast_slot_2": ("Conjuro Gratuito II", "Segunda ranura de conjuro gratuito (usa /clase conjuro 2), con 5 cargas y el límite de coste más alto. Se desbloquea en el nivel 30."),
+    "overload": ("Sobrecarga", "El siguiente conjuro que lances en unos segundos sale con 2 niveles más (sin pasar del máximo del conjuro), con su coste de maná. Después no regeneras maná durante unos segundos. Se desbloquea en el nivel 15."),
     "taunt": ("Provocación", "Obliga a los mobs cercanos a atacarte, los ralentiza y reduce durante unos segundos el daño que recibes."),
     "steady_guard": ("Guardia Firme", "Haces más daño a los enemigos que te tienen como objetivo."),
     "bulwark": ("Baluarte", "Durante unos segundos reduces gran parte de todo el daño que recibes."),
@@ -128,9 +130,9 @@ CLASS_DESC = {
 }
 
 BRANCH_DESC = {
-    ("mage", "power"): "Aumenta el poder de todos tus hechizos.",
-    ("mage", "reserve"): "Aumenta tu maná máximo y la velocidad a la que lo recuperas (+40 % de maná por segundo con 10 puntos). Iron's regenera según el maná máximo, así que el atributo de regeneración baja para compensar.",
-    ("mage", "cadence"): "Reduce el tiempo de reutilización de tus hechizos.",
+    ("mage", "power"): "Aumenta el poder de todos tus hechizos. Con la rama llena, los conjuros que lanzas con el maná alto hacen más daño.",
+    ("mage", "reserve"): "Aumenta tu maná máximo y la velocidad a la que lo recuperas (+40 % de maná por segundo con 10 puntos). Iron's regenera según el maná máximo, así que el atributo de regeneración baja para compensar. Con la rama llena, al quedarte casi sin maná recuperas de golpe una parte (con cooldown).",
+    ("mage", "cadence"): "Reduce el tiempo de reutilización de tus hechizos. Con la rama llena, lanzar un conjuro de otra escuela que el anterior acorta la recarga de los demás.",
     ("paladin", "cuirass"): "Multiplica la armadura y la dureza que te dan las piezas que llevas puestas.",
     ("paladin", "will"): "Los efectos negativos te duran menos.",
     ("paladin", "push"): "Te empujan menos y tú empujas más a los enemigos.",
@@ -275,6 +277,7 @@ MECHANIC_NAMES = {
     "smite": "Castigo", "charge_upgrade": "Embestida mejorada", "hardened": "Curtido", "toxin": "Toxina",
     "acrobatics": "Esquiva de Epic Fight", "potion_arrows": "Flechas con poción", "retreat": "Retirada",
     "headshot": "Tiro a la Cabeza", "instinctive_draw": "Tensado Instintivo", "straight_shot": "Tiro Recto",
+    "plenitude": "Plenitud", "arcane_second_wind": "Segundo Aliento Arcano", "alternation": "Alternancia",
     "stance_mastery": "Eficacia de descargas y efectos propios", "meditation": "Meditación", "distance_power": "Poder según la distancia",
     "blood_magic": "Magia de Sangre", "summon_count": "Invocaciones por conjuro", "cast_speed_burst": "Paso Arcano",
     "feather_fall": "Caída de Pluma", "effect_immunity": "Inmunidad a efectos", "shield_counter": "Contragolpe de Escudo",
@@ -305,6 +308,9 @@ PARAMS = {
     "headshot_bonus": "Daño en la cabeza|%", "straight_blocks": "Distancia sin caer (bloques)", "armed_seconds": "Tiempo para disparar|s",
     "arrows": "Flechas por disparo", "spread_degrees": "Apertura entre flechas (grados)", "arrow_damage": "Daño de cada flecha|%",
     "arrow_cost": "Flechas gastadas", "hidden_range": "Te detectan a menos de (bloques)", "first_shot_bonus": "Daño del primer disparo|%",
+    "spell_levels": "Niveles de más del conjuro", "regen_lock_seconds": "Sin regenerar maná|s", "mana_threshold": "Con el maná por encima de|%",
+    "full_mana_bonus": "Daño con el maná alto|%", "mana_floor": "Por debajo de maná|%", "restore_fraction": "Maná recuperado|%",
+    "cooldown_cut_seconds": "Recarga que pierden los demás|s",
     "pull_cooldown_seconds": "Tiempo entre tirones|s", "player_pull_factor": "Fuerza del tirón a jugadores|%",
     # Adenda de subclases del 29-11-2026 (Ranger y Bárbaro).
     "max_pull": "Fuerza máxima del tirón", "big_volume": "Tamaño desde el que el mob te arrastra a ti", "suspend_seconds": "Suspendido en el aire|s",
@@ -666,6 +672,10 @@ UI = {
     "msg.rites_and_paths.volley.armed": "Volea preparada: tu siguiente disparo sale en abanico",
     "msg.rites_and_paths.volley.short": "Volea con menos flechas: te falta munición",
     "msg.rites_and_paths.hideout.hidden": "Escondido: los mobs lejanos no te detectan",
+    # Mago (07-12-2026): Sobrecarga y Segundo Aliento Arcano.
+    "msg.rites_and_paths.overload.armed": "Sobrecarga: tu siguiente conjuro sale con más nivel",
+    "msg.rites_and_paths.overload.cast": "Sobrecarga: %s sube a nivel %s; no regeneras maná unos segundos",
+    "msg.rites_and_paths.second_wind": "Segundo Aliento Arcano: recuperas maná",
     "key.rites_and_paths.hud_editor": "Editar el HUD",
     "hud_editor.rites_and_paths.title": "Editor del HUD",
     "hud_editor.rites_and_paths.help": "Arrastra para mover · Clic derecho: ocultar o mostrar · Flechas: ajustar (Mayús ×10) · R: a su sitio",

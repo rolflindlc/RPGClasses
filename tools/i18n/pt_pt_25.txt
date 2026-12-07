@@ -45,3 +45,22 @@
 44 Detetam-te a menos de (blocos)
 45 Abertura entre flechas (graus)
 46 Distância sem cair (blocos)
+47 Segundo espaço de lançamento livre (usa /clase conjuro 2), com 5 cargas e o maior limite de custo. Desbloqueia no nível 30.
+48 Aumenta o poder de todos os teus feitiços. Com o ramo completo, os feitiços que lanças com a mana alta causam mais dano.
+49 Aumenta a tua mana máxima e a rapidez com que a recuperas (+40% de mana por segundo com 10 pontos). O Iron's regenera com base na mana máxima, por isso o atributo de regeneração é reduzido para compensar. Com o ramo completo, quando a mana está quase a acabar recuperas parte dela de uma vez (com recarga).
+50 Reduz a recarga dos teus feitiços. Com o ramo completo, lançar um feitiço de outra escola que o anterior encurta a recarga dos outros.
+51 Sobrecarga
+52 O próximo feitiço que lançares em alguns segundos sai 2 níveis acima (sem passar do máximo do feitiço), com o custo de mana desse nível. Depois não regeneras mana durante alguns segundos. Desbloqueia no nível 15.
+53 Plenitude
+54 Segundo Fôlego Arcano
+55 Alternância
+56 Sobrecarga: o teu próximo feitiço sai com mais nível
+57 Sobrecarga: %s sobe para o nível %s; sem regenerar mana durante alguns segundos
+58 Segundo Fôlego Arcano: recuperas mana
+59 Recarga que os outros perdem
+60 Dano com mana alta
+61 Abaixo de mana
+62 Com a mana acima de
+63 Sem regenerar mana
+64 Mana recuperada
+65 Níveis extra do feitiço

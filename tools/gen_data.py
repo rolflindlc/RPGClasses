@@ -33,17 +33,22 @@ NOARM = "no_armor"
 # Iron's regenera un % del maná máximo: el bono de maná máximo ya acelera la regeneración. Este modificador
 # compensa para que la regeneración real (maná/s) suba solo un 4 % por punto (+40 % con 10) sobre 100 de maná base.
 # Revisión de balance del 29-11-2026: Reserva +250 → +200 de maná (20 por punto; antes la fórmula suponía 30).
-RESERVE_MANA = 200
+RESERVE_MANA = 150  # 07-12-2026: 200 → 150, con el Segundo Aliento Arcano de rama llena
 RESERVE_REGEN = {"values": [round((1 + .04 * l) * 100 / (100 + RESERVE_MANA / 10 * l) - 1, 3) for l in range(1, 11)], "operation": "multiply_base"}
 
 classes = {
  "mage": dict(icon="minecraft:enchanted_book", roles=["magia","daño"], kit="mage", crit=0.0,
    walls=dict(bow=.25, heavy=.5, light=.5, armor=.25, shield=.5),
    # Revisión de balance del 29-11-2026 (Mago +8 %): Poder +50 → +40 %, Reserva +250 → +200, Cadencia −25 → −20 %.
-   branches=[("power",[attr([(IR+"spell_power", to(.4,"multiply_base"))])]),
-             ("reserve",[attr([(IR+"max_mana", to(RESERVE_MANA)), (IR+"mana_regen", RESERVE_REGEN)])]),
-             ("cadence",[attr([(IR+"cooldown_reduction", to(.20,"multiply_base"))])])],
-   milestones=[ms(5,"free_cast_slot_1"), ms(15,"free_cast_slot_2"), ms(30,"free_cast_slot_3")],
+   # Revisión del 07-12-2026: ~75 % de esos números y un rasgo de rama llena (Plenitud, Segundo Aliento, Alternancia).
+   branches=[("power",[attr([(IR+"spell_power", to(.3,"multiply_base"))]),
+                       mech("plenitude", mana_threshold=.75, full_mana_bonus=.15, min_points=10)]),
+             ("reserve",[attr([(IR+"max_mana", to(RESERVE_MANA)), (IR+"mana_regen", RESERVE_REGEN)]),
+                         mech("arcane_second_wind", mana_floor=.15, restore_fraction=.3, cooldown_seconds=90, min_points=10)]),
+             ("cadence",[attr([(IR+"cooldown_reduction", to(.15,"multiply_base"))]),
+                         mech("alternation", cooldown_cut_seconds=1, min_points=10)])],
+   # 07-12-2026: Sobrecarga sustituye a la segunda ranura gratuita; la de nivel 30 es ahora la segunda (5 cargas).
+   milestones=[ms(5,"free_cast_slot_1"), ms(15,"overload"), ms(30,"free_cast_slot_2")],
    subs=["chronomancer","elementalist","battle_mage"]),
  "paladin": dict(icon="minecraft:shield", roles=["tanque","apoyo"], kit="paladin", crit=0.0,
    walls=dict(magic=.75, bow=.75),

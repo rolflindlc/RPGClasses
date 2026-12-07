@@ -45,3 +45,22 @@
 44 Entdeckt innerhalb von (Blöcke)
 45 Streuung zwischen Pfeilen (Grad)
 46 Strecke ohne Absinken (Blöcke)
+47 Zweiter Platz für freies Wirken (benutze /clase conjuro 2), mit 5 Ladungen und der höchsten Kostengrenze. Wird auf Stufe 30 freigeschaltet.
+48 Erhöht die Stärke all deiner Zauber. Bei vollem Zweig verursachen Zauber, die du mit viel Mana wirkst, mehr Schaden.
+49 Erhöht dein maximales Mana und wie schnell du es zurückgewinnst (+40 % Mana pro Sekunde bei 10 Punkten). Iron's regeneriert anhand des maximalen Manas, daher wird das Regenerationsattribut zum Ausgleich gesenkt. Bei vollem Zweig gewinnst du einen Teil auf einmal zurück, wenn dir fast das Mana ausgeht (mit Abklingzeit).
+50 Verringert die Abklingzeit deiner Zauber. Bei vollem Zweig verkürzt ein Zauber aus einer anderen Schule als der vorige die Abklingzeit der übrigen.
+51 Überladung
+52 Der nächste Zauber, den du innerhalb weniger Sekunden wirkst, kommt 2 Stufen höher heraus (nie über das Maximum des Zaubers), mit den Manakosten dieser Stufe. Danach regenerierst du einige Sekunden lang kein Mana. Wird auf Stufe 15 freigeschaltet.
+53 Fülle
+54 Arkaner zweiter Atem
+55 Wechselspiel
+56 Überladung: dein nächster Zauber kommt mit höherer Stufe
+57 Überladung: %s steigt auf Stufe %s; einige Sekunden keine Manaregeneration
+58 Arkaner zweiter Atem: du gewinnst Mana zurück
+59 Abklingzeit, die die anderen verlieren
+60 Schaden bei hohem Mana
+61 Unter Mana
+62 Mit Mana über
+63 Keine Manaregeneration
+64 Zurückgewonnenes Mana
+65 Zusätzliche Zauberstufen

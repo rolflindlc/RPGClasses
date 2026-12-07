@@ -1,8 +1,0 @@
-{
-  "schema_version": 1,
-  "passive": true,
-  "charges": 3,
-  "max_mana_cost": 200,
-  "recharge_seconds": 120,
-  "icd_seconds": 3
-}

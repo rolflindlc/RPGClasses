@@ -45,3 +45,22 @@
 44 Ti individuano entro (blocchi)
 45 Apertura tra le frecce (gradi)
 46 Distanza senza cadere (blocchi)
+47 Secondo slot di lancio libero (usa /clase conjuro 2), con 5 cariche e il limite di costo più alto. Si sblocca al livello 30.
+48 Aumenta la potenza di tutti i tuoi incantesimi. Con il ramo completo, gli incantesimi lanciati con il mana alto infliggono più danno.
+49 Aumenta il tuo mana massimo e la velocità con cui lo recuperi (+40% di mana al secondo a 10 punti). Iron's rigenera in base al mana massimo, quindi l'attributo di rigenerazione viene abbassato per compensare. Con il ramo completo, quando il mana sta per finire ne recuperi una parte in un colpo (con ricarica).
+50 Riduce la ricarica dei tuoi incantesimi. Con il ramo completo, lanciare un incantesimo di una scuola diversa dal precedente accorcia la ricarica degli altri.
+51 Sovraccarico
+52 Il prossimo incantesimo che lanci entro pochi secondi esce di 2 livelli più alto (senza superare il massimo dell'incantesimo), con il costo di mana di quel livello. Dopo non rigeneri mana per qualche secondo. Si sblocca al livello 15.
+53 Pienezza
+54 Secondo respiro arcano
+55 Alternanza
+56 Sovraccarico: il tuo prossimo incantesimo esce di livello più alto
+57 Sovraccarico: %s sale al livello %s; niente rigenerazione di mana per qualche secondo
+58 Secondo respiro arcano: recuperi mana
+59 Ricarica che perdono gli altri
+60 Danno con mana alto
+61 Sotto il mana
+62 Con il mana sopra
+63 Senza rigenerare mana
+64 Mana recuperato
+65 Livelli extra dell'incantesimo

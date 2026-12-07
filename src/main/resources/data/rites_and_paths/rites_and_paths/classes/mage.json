@@ -77,10 +77,17 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:spell_power",
-              "to": 0.4,
+              "to": 0.3,
               "operation": "multiply_base"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:plenitude",
+          "mana_threshold": 0.75,
+          "full_mana_bonus": 0.15,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -124,26 +131,34 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:max_mana",
-              "to": 200,
+              "to": 150,
               "operation": "add"
             },
             {
               "attribute": "irons_spellbooks:mana_regen",
               "values": [
-                -0.133,
-                -0.229,
-                -0.3,
-                -0.356,
+                -0.096,
+                -0.169,
+                -0.228,
+                -0.275,
+                -0.314,
+                -0.347,
+                -0.376,
                 -0.4,
-                -0.436,
-                -0.467,
-                -0.492,
-                -0.514,
-                -0.533
+                -0.421,
+                -0.44
               ],
               "operation": "multiply_base"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:arcane_second_wind",
+          "mana_floor": 0.15,
+          "restore_fraction": 0.3,
+          "cooldown_seconds": 90,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -201,10 +216,16 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:cooldown_reduction",
-              "to": 0.2,
+              "to": 0.15,
               "operation": "multiply_base"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:alternation",
+          "cooldown_cut_seconds": 1,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -351,11 +372,11 @@
     },
     {
       "total_level": 15,
-      "grants": "rites_and_paths:free_cast_slot_2"
+      "grants": "rites_and_paths:overload"
     },
     {
       "total_level": 30,
-      "grants": "rites_and_paths:free_cast_slot_3"
+      "grants": "rites_and_paths:free_cast_slot_2"
     }
   ],
   "subclasses": [

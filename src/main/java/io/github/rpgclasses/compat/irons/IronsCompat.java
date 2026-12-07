@@ -129,6 +129,8 @@ public final class IronsCompat {
         MinecraftForge.EVENT_BUS.register(new ClericSpells());
         ClericSpells.init();
         installChronoBridge();
+        // Mago (revisión de balance del 07-12-2026): Sobrecarga y rasgos de rama llena.
+        MageTraits.init();
         // Aliento del Dracónido (adenda de razas 0.7): gasta maná de Iron's.
         io.github.rpgclasses.content.race.DraconicBreath.manaBridge = (player, cost) -> {
             MagicData magic = MagicData.getPlayerMagicData(player);
@@ -415,6 +417,36 @@ public final class IronsCompat {
         }
     }
 
+    /**
+     * Alternancia del Mago: los conjuros en recarga (menos {@code except}) pierden {@code ticks}, sin bajar de cero.
+     * Por reflexión, como el Retroceso Temporal: PlayerCooldowns no está en la API de Iron's.
+     */
+    static void cutCooldowns(ServerPlayer player, int ticks, String except) {
+        if (ticks <= 0) return;
+        Method getCooldowns = method("io.redspace.ironsspellbooks.api.magic.MagicData", "getPlayerCooldowns");
+        Method all = method(PLAYER_COOLDOWNS, "getSpellCooldowns");
+        Method remaining = method(COOLDOWN_INSTANCE, "getCooldownRemaining");
+        Method decrement = method(COOLDOWN_INSTANCE, "decrementBy", int.class);
+        Method sync = method(PLAYER_COOLDOWNS, "syncToPlayer", ServerPlayer.class);
+        if (getCooldowns == null || all == null || remaining == null || decrement == null) return;
+        try {
+            Object cooldowns = getCooldowns.invoke(MagicData.getPlayerMagicData(player));
+            if (cooldowns == null) return;
+            boolean changed = false;
+            for (Map.Entry<?, ?> e : ((Map<?, ?>) all.invoke(cooldowns)).entrySet()) {
+                if (String.valueOf(e.getKey()).equals(except)) continue;
+                int left = (Integer) remaining.invoke(e.getValue());
+                int amount = Math.min(ticks, left);
+                if (amount <= 0) continue;
+                decrement.invoke(e.getValue(), amount);
+                changed = true;
+            }
+            if (changed && sync != null) sync.invoke(cooldowns, player);
+        } catch (ReflectiveOperationException | RuntimeException e) {
+            RpgClasses.LOGGER.debug("[rites_and_paths] Iron's: no se pudieron acortar las recargas (Alternancia)", e);
+        }
+    }
+
     private static final String PLAYER_COOLDOWNS = "io.redspace.ironsspellbooks.capabilities.magic.PlayerCooldowns";
     private static final String COOLDOWN_INSTANCE = "io.redspace.ironsspellbooks.capabilities.magic.CooldownInstance";
 
@@ -535,7 +567,10 @@ public final class IronsCompat {
         }
 
         // Hoja Arcana: el conjuro descargado desde la hoja pega más (más aún desde invisibilidad).
-        factor *= SpellBlade.damageFactor(player, spellId(source));
+        String spellId = spellId(source);
+        factor *= SpellBlade.damageFactor(player, spellId);
+        // Plenitud (rama Poder llena del Mago): conjuro lanzado con el maná alto.
+        factor *= MageTraits.damageFactor(player, spellId);
 
         if (factor != 1) event.setAmount((float) Math.max(0, event.getAmount() * factor));
         ElementalDebuffs.onSpellHit(player, event.getEntity(), source, event.getAmount(), tick);

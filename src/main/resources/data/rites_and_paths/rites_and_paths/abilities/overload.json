@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "cooldown_seconds": 40,
+  "window_seconds": 10,
+  "spell_levels": 2,
+  "regen_lock_seconds": 8
+}

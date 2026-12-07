@@ -27,6 +27,16 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Mage (07-12-2026).**
+  - **Overload (new active, level 15, 40 s)** replaces Free Cast II: the next spell you cast within 10 s comes out
+    2 levels higher (never above the spell's maximum), paying that level's mana; then you don't regenerate mana for
+    8 s. The level-30 free-cast slot is now the second slot (`/clase conjuro 2`) with 5 charges (the old II and III
+    together) and a 200-mana cost limit. Saves with a spell bound to the old third slot move it to the second one if
+    it is free.
+  - **Full-branch traits:** **Power** +30% spell power (was +40%); full, spells cast with 75% mana or more deal +15%
+    (**Plenitude**). **Reserve** +150 max mana (was +200); full, dropping below 15% mana restores 30% at once, every
+    90 s (**Arcane Second Wind**). **Cadence** −15% cooldowns (was −20%); full, casting a spell from a different school
+    than the previous one takes 1 s off your other spell cooldowns (**Alternation**).
 - **Ranger (07-12-2026).**
   - **Volley (new active, level 10, 20 s):** for 8 s, your next bow or crossbow shot fires a fan of 5 arrows at 60%
     damage each. It spends 3 arrows (2 from your inventory, the way your weapon looks for ammo; with fewer, the fan is

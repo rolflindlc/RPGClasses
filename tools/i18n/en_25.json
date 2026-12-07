@@ -103,5 +103,12 @@
   "param.rites_and_paths.max_injured": "Injured allies at most",
   "param.rites_and_paths.regen_per_ally": "Mana regeneration per injured ally",
   "subclass.rites_and_paths.indestructible.desc": "More health and the Gamble with Death: on a fatal hit a coin is flipped; on the ankh you survive (70% the first time, then 50%).",
-  "ability.rites_and_paths.recital.desc": "After casting three different spells from your instrument in a short time, the next one costs no mana and loses three quarters of its cooldown (with a minimum time between uses)."
+  "ability.rites_and_paths.recital.desc": "After casting three different spells from your instrument in a short time, the next one costs no mana and loses three quarters of its cooldown (with a minimum time between uses).",
+  "branch.rites_and_paths.spin_master.scan.desc": "More critical chance and damage; your critical hits with balls ignore part of the armor. With the branch full, your critical hits with balls give double Spin.",
+  "branch.rites_and_paths.spin_master.curve.desc": "The curved throw (right click) curves more and your balls fly farther. With the branch full, a curved ball that hits after bending can't be blocked with a shield and deals more damage.",
+  "mechanic.rites_and_paths.certain_spin.name": "Precise Spin",
+  "mechanic.rites_and_paths.magnus.name": "Magnus Effect",
+  "param.rites_and_paths.crit_spin_factor": "Spin from crits x",
+  "param.rites_and_paths.bend_degrees": "Minimum curve bend (degrees)",
+  "param.rites_and_paths.magnus_bonus": "Magnus Effect damage"
 }

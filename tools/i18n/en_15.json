@@ -22,8 +22,6 @@
   "branch.rites_and_paths.spin_master.rotation.desc": "Your balls deal more damage ticks while they spin stuck in the target (more damage on single hits) and your Spin rises faster.",
   "branch.rites_and_paths.spin_master.rebound.desc": "More bounces, and balls that bounce from one enemy to another keep more damage.",
   "branch.rites_and_paths.spin_master.sphere_return.desc": "Your balls are ready sooner after coming back and, with the full branch, you can have one more in flight.",
-  "branch.rites_and_paths.spin_master.scan.desc": "More critical chance and damage; your critical hits with balls ignore part of the armor.",
-  "branch.rites_and_paths.spin_master.curve.desc": "The curved throw (right click) curves more and your balls fly farther.",
   "perk.rites_and_paths.spin_master.rotation.heavy_spin.name": "Heavy Spin",
   "perk.rites_and_paths.spin_master.rotation.heavy_spin.desc": "Your balls deal more damage while they spin stuck in the target, but Spin rises a bit slower.",
   "perk.rites_and_paths.spin_master.rotation.swift_spin.name": "Swift Spin",

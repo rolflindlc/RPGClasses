@@ -72,6 +72,9 @@ public class SphereEntity extends Projectile {
     /** Clic izquierdo: va hacia donde apunta el lanzador (hasta el primer rebote o salto). */
     boolean aimed;
     boolean curved, mine, golden, dry, guided, guidedUsed, swiftReturn;
+    /** Efecto Magnus (rama Curva llena): dirección del lanzamiento y si el impacto actual lo cumple (no se puede bloquear). */
+    Vec3 launchDir = Vec3.ZERO;
+    boolean magnus;
     /** Energía del Caballo: Ball Breaker (atraviesa a todos en línea, sin rebotes ni clavarse). */
     boolean breaker;
     /** Hilos de Giro: Giro que ya ha dado esta mina mientras estaba armada. */
@@ -581,6 +584,7 @@ public class SphereEntity extends Projectile {
     void finishSpin(ServerPlayer owner, boolean targetGone) {
         stuck = null;
         critDecided = null;
+        magnus = false;
         if (broken) {
             // Sin durabilidad: se rompe en el sitio.
             if (level() instanceof ServerLevel sl) {

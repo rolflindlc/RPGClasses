@@ -53,6 +53,9 @@ public final class SpinMaster {
     public static final String REBOUND = "rebound";
     public static final String RETURN = "sphere_return";
     public static final String SCAN = "scan";
+    /** Rasgos de rama llena (revisión de balance del 07-12-2026): Escaneo y Curva. */
+    public static final String CERTAIN_SPIN = "certain_spin";
+    public static final String MAGNUS = "magnus";
     public static final String CURVE = "curve";
     public static final String HEAVY_SPIN = "heavy_spin";
     public static final String SWIFT_SPIN = "swift_spin";
@@ -80,6 +83,7 @@ public final class SpinMaster {
         MinecraftForge.EVENT_BUS.register(new SpinState());
         MinecraftForge.EVENT_BUS.register(new SpinSubclasses());
         MinecraftForge.EVENT_BUS.addListener(SphereHits::onKnockback);
+        MinecraftForge.EVENT_BUS.addListener(SphereHits::onShieldBlock);
         MinecraftForge.EVENT_BUS.register(new MuscleSpin());
         MinecraftForge.EVENT_BUS.register(new GoldenRectangle());
     }

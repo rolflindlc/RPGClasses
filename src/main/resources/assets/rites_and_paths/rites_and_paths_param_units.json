@@ -256,6 +256,7 @@
   "magma_armor_seconds": "s",
   "magma_burn_seconds": "s",
   "magma_trail_seconds": "s",
+  "magnus_bonus": "%",
   "mana_cost": "%",
   "mana_drain": "%",
   "mana_floor": "%",

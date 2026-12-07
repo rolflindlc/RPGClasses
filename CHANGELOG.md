@@ -27,6 +27,10 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Spin Master (experimental), full-branch traits (07-12-2026).** **Scan** full: critical hits with balls give double
+  Spin (**Precise Spin**). **Curve** full: a curved ball that hits at least 25° away from where it was thrown (still in
+  its curved flight, no bounce or redirect) can't be blocked with a shield and deals +15% (**Magnus Effect**). The
+  class stays out of the balance average; the audit now puts it at −9%.
 - **Numeric balance pass (07-12-2026).** After the reworks above, every class and subclass is within ±4% of the average
   in the balance audit (vanilla armor):
   - **Mage:** Plenitude +12% (was +15% in the first pass). **Ranger:** Headshot +20% (was +25%), Volley arrows at 50%

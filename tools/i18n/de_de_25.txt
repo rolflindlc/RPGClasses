@@ -103,3 +103,10 @@
 102 Manaregeneration pro verletztem Verbündeten
 103 Mehr Gesundheit und das Spiel mit dem Tod: Bei einem tödlichen Treffer wird eine Münze geworfen; bei Ankh überlebst du (beim ersten Mal 70 %, danach 50 %).
 104 Nachdem du in kurzer Zeit drei verschiedene Zauber deines Instruments gewirkt hast, kostet der nächste kein Mana und verliert drei Viertel seiner Abklingzeit (mit einer Mindestzeit zwischen den Anwendungen).
+105 Mehr kritische Trefferchance und kritischer Schaden; deine kritischen Kugeltreffer ignorieren einen Teil der Rüstung. Bei vollem Zweig geben deine kritischen Kugeltreffer doppelte Drehung.
+106 Der Kurvenwurf (Rechtsklick) krümmt sich stärker und deine Kugeln fliegen weiter. Bei vollem Zweig kann eine Kurvenkugel, die nach dem Abbiegen trifft, nicht mit einem Schild geblockt werden und verursacht mehr Schaden.
+107 Treffsichere Drehung
+108 Magnus-Effekt
+109 Drehung durch Krits x
+110 Mindestkrümmung (Grad)
+111 Schaden mit Magnus-Effekt

@@ -21,278 +21,276 @@
 20 Tes boules infligent plus de ticks de dégâts pendant qu'elles tournent plantées dans la cible (plus de dégâts sur les coups uniques) et ta Rotation monte plus vite.
 21 Plus de rebonds, et les boules qui rebondissent d'un ennemi à l'autre conservent plus de dégâts.
 22 Tes boules sont prêtes plus tôt après leur retour et, avec la branche complète, tu peux en avoir une de plus en vol.
-23 Plus de chances et de dégâts critiques ; tes coups critiques avec les boules ignorent une partie de l'armure.
-24 Le lancer courbe (clic droit) se courbe davantage et tes boules vont plus loin.
-25 Rotation Lourde
-26 Tes boules infligent plus de dégâts pendant qu'elles tournent plantées dans la cible, mais la Rotation monte un peu plus lentement.
-27 Rotation Rapide
-28 La Rotation monte beaucoup plus vite, mais tes boules infligent un peu moins de dégâts.
-29 Billard
-30 Un rebond de plus, mais chaque rebond enchaîné inflige moins de dégâts que le précédent.
-31 Rebond Sec
-32 Tes boules ne rebondissent plus sur les blocs, mais sautent vers deux ennemis de plus.
-33 Double Main
-34 Une boule de plus en vol en même temps, mais elles mettent plus de temps à être prêtes après leur retour.
-35 Retour Rapide
-36 Si elles touchent, tes boules reviennent instantanément dans ta main, mais tu as une boule de moins en vol (au moins une).
-37 Œil Froid
-38 Le premier impact sur chaque cible est un critique assuré (de temps en temps par cible), mais ta chance de critique générale baisse.
-39 Œil Constant
-40 Chaque impact consécutif sur la même cible inflige plus de dégâts ; le bonus se perd en changeant de cible.
-41 Courbe Serrée
-42 Le lancer courbe se courbe deux fois plus, mais tes boules vont moins loin.
-43 Boule Guidée
-44 Pendant qu'une boule vole, un clic droit la redirige une fois, instantanément, vers où tu regardes (au lieu d'en charger une autre). Tes boules sont un peu plus lentes.
-45 Trait de classe : un peu moins de santé maximale.
-46 Rotation
-47 Rebond
-48 Retour
-49 Analyse
-50 Courbe
-51 Rotation Lourde
-52 Rotation Rapide
-53 Billard
-54 Rebond Sec
-55 Double Main
-56 Retour Rapide
-57 Œil Froid
-58 Œil Constant
-59 Courbe Serrée
-60 Boule Guidée
-61 Mines Plantées
-62 Gain de Rotation
-63 Rebonds supplémentaires
-64 Dégâts conservés en rebondissant entre ennemis
-65 Réduction du délai de retour
-66 Boules supplémentaires en vol
-67 Armure ignorée par tes critiques
-68 Courbure supplémentaire
-69 Portée supplémentaire
-70 Dégâts en moins par rebond enchaîné
-71 Ennemis supplémentaires vers lesquels elle saute
-72 Variation du délai de retour
-73 Bonus maximal
-74 Courbure x
-75 Variation de portée
-76 Variation de vitesse de la boule
-77 Vitesse minimale (de la maximale)
-78 Durée de la mine
-79 Rayon de déclenchement (blocs)
-80 Dégâts de la mine x
-81 Niveau de Lenteur
-82 Mines simultanées
-83 Distance pour la ramasser (blocs)
-84 Dégâts de référence (épée en fer)
-85 Dégâts d'un impact de la boule de fer (de l'épée)
-86 Vitesse (blocs par tick)
-87 Portée (blocs)
-88 Vitesse de retour (blocs par tick)
-89 Délai de retour
-90 Rebonds de base
-91 Vitesse conservée au rebond
-92 Temps minimal entre deux lancers
-93 Boules en vol de base
-94 Boule supplémentaire au Niveau total
-95 Plafond de rebonds supplémentaires (branches et enchantements)
-96 Plafond de portée supplémentaire
-97 Portée minimale de chaque rebond sur un ennemi (blocs)
-98 Dégâts en rebondissant entre ennemis (sans la branche)
-99 Courbure du lancer courbe (degrés par tick)
-100 Rebond cinétique : dégâts par bloc rebondi
-101 Rebond cinétique : maximum
-102 Fenêtre de Prise Parfaite
-103 Rotation de la Prise Parfaite
-104 Temps minimal entre deux Prises Parfaites
-105 Dégâts de la boule de fer x
-106 Dégâts de la boule de diamant x
-107 Dégâts de la boule de netherite x
-108 Amélioration Slime : dégâts x
-109 Amélioration Cuivre : dégâts x
-110 Amélioration Améthyste : dégâts x
-111 Amélioration Perle de l'Ender : dégâts x
-112 Amélioration Or : dégâts x
-113 Amélioration Redstone : dégâts x
-114 Amélioration Spéléothème : dégâts x
-115 Fer : recul
-116 Diamant : armure ignorée
-117 Netherite : brûlure
-118 Netherite : recul
-119 Slime : rebonds supplémentaires
-120 Slime : vitesse conservée au rebond
-121 Cuivre : ennemis vers lesquels elle saute
-122 Cuivre : dégâts du saut
-123 Cuivre : distance du saut (blocs)
-124 Cuivre : chance de foudre par orage
-125 Améthyste : longueur de l'onde (blocs)
-126 Améthyste : dégâts de l'onde
-127 Améthyste : cécité
-128 Perle de l'Ender : délai de retour
-129 Or : vitesse supplémentaire
-130 Or : délai de retour
-131 Redstone : ticks de signal
-132 Redstone : ticks de signal avec Rotation II
-133 Stalactite : blocs par lancer
-134 Stalactite : dureté maximale
-135 Rotation par impact
-136 Enchaînement : temps entre impacts
-137 Enchaînement : multiplicateur par maillon
-138 Enchaînement : multiplicateur maximal x
-139 Rotation perdue en cas d'échec
-140 Rotation I dès
-141 Rotation II dès
-142 Rotation I : rebonds supplémentaires
-143 Rotation II : effet du matériau x
-144 Rotation II : dégâts supplémentaires
-145 Attraction (blocs)
-146 Temps pendant lequel la boule reste plantée
-147 Élan vers le haut
-148 Rotation supplémentaire au prochain impact
-149 Temps pour en profiter
-150 Distance à laquelle tes alliés la voient (blocs)
-151 Boule
-152 Signal de boule
-153 Rotation Dorée
-154 Bandoulière à sphères
-155 Sphères
-156 %1$s a succombé à une boule tournoyante
-157 %1$s a succombé à la boule de %2$s
-158 %1$s a été pris dans la rotation d'une boule
-159 %1$s a été pris dans la rotation de la boule de %2$s
-160 Capacité 4
-161 Changer de boule (Maître de la Rotation)
-162 Expérimentales
-163 Classe expérimentale
-164 Son équilibrage n'est pas garanti et peut changer à chaque version.
-165 Attention : c'est une classe expérimentale. Son équilibrage n'est pas garanti et peut changer à chaque version.
-166 %s : -%s fixe (dès le choix de la classe)
-167 Dégâts : x%s
-168 Seul le Maître de la Rotation sait la lancer, depuis la bandoulière.
-169 Boule choisie : %s
-170 %s/%s boules
-171 Vide
-172 Clic droit avec une boule sur le curseur pour la ranger ; clic droit sur un emplacement vide pour en sortir une.
-173 En main : clic gauche, guidée ; clic droit (maintenir pour charger), courbe ; %s : changer de boule.
-174 Rotation
-175 Rectangle d'Or prêt ! (%s)
-176 %s : %s/%s
-177 Seul le Maître de la Rotation sait lancer ces boules.
-178 Ta bandoulière est vide.
-179 %s : aucune prête pour l'instant.
-180 Tu as déjà %s boules en vol.
-181 Boule : %s
-182 Cassée : %s.
-183 Il te faut la Rotation à 100 %%.
-184 Tu n'as aucune boule plantée et tu n'as touché personne récemment.
-185 Tu as déjà %s mines plantées.
-186 Tu ramasses la mine.
-187 Prise Parfaite !
-188 Rectangle d'Or !
-189 Boule de fer
-190 Léger recul.
-191 Boule de diamant
-192 Ignore une partie de l'armure de la cible.
-193 Boule de netherite
-194 Brûle et repousse fort. Résiste au feu et à la lave.
-195 Slime : Rebondit beaucoup plus et ne perd presque pas de vitesse.
-196 Cuivre : Saute vers les ennemis proches. Par orage, elle attire la foudre.
-197 Améthyste : Libère une onde sonique en ligne qui traverse les blocs et aveugle.
-198 Perle de l'Ender : À son retour, elle t'emmène au point d'impact.
-199 Or : Très rapide et prête plus tôt.
-200 Redstone : Active la redstone qu'elle touche.
-201 Spéléothème : Casse les blocs tendres et te les rapporte.
-202 Friction
-203 Tes boules mettent le feu aux ennemis et aux blocs inflammables qu'elles touchent.
-204 Densité
-205 Plus de dégâts, moins de portée.
-206 Légèreté
-207 Plus de portée, moins de dégâts.
-208 Aimant
-209 Tes boules sont prêtes plus tôt après leur retour, mais infligent un peu moins de dégâts.
-210 Griffe
-211 La boule reste plantée plus longtemps et Rotation Inverse attire plus fort, mais elle vole un peu plus lentement.
-212 Élasticité
-213 Plus de rebonds, mais chaque rebond inflige un peu moins de dégâts.
-214 Durée plantée en rotation
-215 Dégâts toutes les
-216 Micro-pause à l'impact (ticks)
-217 Clic gauche : guidage vers le viseur (degrés par tick)
-218 Clic gauche : vitesse
-219 Clic gauche : portée
-220 Clic droit : temps de charge complète
-221 Clic droit chargé : portée x
-222 Clic droit chargé : armure ignorée
-223 Clic droit chargé : Garde brisée et bouclier désactivé
-224 Coups de la trajectoire
-225 Portée pour la première cible (blocs)
-226 Distance entre les ennemis de la trajectoire (blocs)
-227 Cône du viseur (degrés)
-228 Rebond à côté d'un ennemi seul (blocs)
-229 Coup au passage (d'un impact)
-230 Dégâts en plus par coup précédent
-231 Vitesse sur la trajectoire (blocs par tick)
-232 Portée pour choisir la cible (blocs)
-233 Rayon où le temps s'arrête (blocs)
-234 Dégâts de chaque impulsion de rotation (de l'épée)
-235 Coup final (de l'épée)
-236 Ennemis touchés par la propagation
-237 Portée de la propagation (blocs)
-238 Dégâts de la propagation (de l'épée)
-239 Aucun ennemi en vue.
-240 Foret : dégâts x
-241 Masse : dégâts x
-242 Foret : durée plantée x
-243 Foret : dégâts par tick x
-244 Masse : vitesse
-245 Masse : temps de retour
-246 Masse : recul
-247 Ticks de dégâts en plus
-248 Améliore-la à l'établi avec quelques unités d'un matériau (par exemple, 4 lingots de cuivre).
-249 %s (%s)
-250 slime
-251 cuivre
-252 améthyste
-253 perle de l'Ender
-254 or
-255 redstone
-256 spéléothème
-257 silex
-258 obsidienne
-259 Foret (silex) : moins de dégâts par tick, mais elle reste plantée bien plus longtemps et inflige plus de dégâts au total.
-260 Masse (obsidienne) : tous les dégâts d'un seul coup, sans rester plantée ; elle est plus lente et met plus de temps à être de nouveau prête.
-261 Ange (Clerc) : tant que ça dure, tu peux voler, lentement et sans sprinter.
-262 Mage (Fluidité) : +30 % de vitesse de déplacement après avoir lancé un sort.
-263 Tu es dans l'aura de l'Étendard d'un Paladin : plus d'armure et des effets négatifs plus courts ; selon l'étendard, aussi plus de dégâts ou de régénération pour les alliés.
-264 Rage du berserker (Barbare) : tu attaques plus vite et infliges plus de dégâts, mais tu en subis aussi davantage.
-265 Rempart (Paladin) : tu subis beaucoup moins de dégâts de toutes les sources.
-266 Potion de Défi : la difficulté de zone te compte 20 % de niveau de classe en plus par niveau d'effet, donc les monstres qui apparaissent près de toi sont plus forts. Le lait l'enlève.
-267 Charmé (Barde) : il n'attaque ni le Barde ni ses alliés et combat d'autres monstres.
-268 Corrosion (Draconide acide) : −5 % d'armure et de robustesse d'armure par niveau.
-269 À terre (Miracle du Clerc) : un coup mortel t'a laissé au sol avec un demi-cœur. Tu ne peux rien faire, mais tu ne subis aucun dégât ; si un allié te soigne avec un sort ou une capacité du Clerc, tu te relèves. Si ça s'écoule, tu meurs.
-270 Endurance (Barbare) : tu subis moins de dégâts.
-271 Danse forcée (Barde) : il danse sur place et ne peut ni attaquer, ni lancer de sorts, ni utiliser d'objets.
-272 Gigantisme (monstres d'élite) : la créature est plus grande ; le niveau de l'effet indique sa taille.
-273 Rotation Dorée (Maître de la Rotation) : tu es en plein Rectangle d'Or. Tu ne peux ni bouger ni agir, mais tu ne subis aucun dégât.
-274 Marque du chasseur (Rôdeur) : la cible marquée subit plus de dégâts de toutes les sources.
-275 Choral de fer (Barde) : tu subis moins de dégâts.
-276 Cadence de mana (Barde) : tu régénères le mana plus vite (1 % par niveau).
-277 Marche (Barde) : tu te déplaces et attaques plus vite.
-278 Peste (Barbare) : dégâts sur la durée qui touchent même les morts-vivants. Le lait l'enlève.
-279 Ferveur du requiem (Barde) : tu infliges plus de dégâts quelques secondes après le Requiem final.
-280 Ballade du repos (Barde) : tu régénères de la vie chaque seconde.
-281 Retraite (Rôdeur) : +25 % de vitesse de déplacement.
-282 Écailles contre le feu (Barde) : tu subis 25 % de dégâts de feu en moins.
-283 Écailles contre la glace (Barde) : tu subis 25 % de dégâts de glace en moins.
-284 Écailles contre la foudre (Barde) : tu subis 25 % de dégâts de foudre en moins.
-285 Pas partagé (Barde) : tu te déplaces plus vite.
-286 Réduit au silence (Barde) : il ne peut pas lancer de sorts.
-287 Provocation : tu subis moins de dégâts pendant que les monstres provoqués s'en prennent à toi.
-288 Toxine (Voleur) : dégâts lents sur la durée, qui ne se cumulent pas. Le lait l'enlève.
-289 Potion de Tranquillité : la difficulté de zone te compte 20 % de niveau de classe en moins par niveau d'effet, donc les monstres qui apparaissent près de toi sont plus faibles. Le lait l'enlève.
-290 Hymne de guerre (Barde) : tu infliges plus de dégâts.
-291 Boule du Maître de la Rotation : elle se lance depuis la Bandoulière à sphères. À l'établi, combine-la avec 4 unités d'un matériau (2 perles de l'Ender) pour lui donner une amélioration : slime, cuivre, améthyste, perle de l'Ender, or, redstone, spéléothème, silex (Foret) ou obsidienne (Masse). Une nouvelle amélioration remplace la précédente et la boule garde sa durabilité et ses enchantements.
-292 Contient jusqu'à 9 boules : clic droit avec une boule sur le curseur pour la ranger, clic droit sur un emplacement vide pour en sortir une. Le Maître de la Rotation la tient en main pour lancer les boules ; la touche de changement de boule choisit laquelle.
-293 Partition du Barde. Elle se fabrique à la forge de parchemins d'Iron's avec un sort musical (comme un parchemin, avec un disque de musique, un bloc musical ou un juke-box comme focus). Elle se range dans un instrument au pupitre ou à la table d'inscription, et monte d'un niveau à l'établi avec la rareté d'encre demandée.
-294 Instrument légendaire du Barde : lâché par Barako et Umvuthi (Mowzie's Mobs) quand un joueur les tue.
-295 Lâché par le Léviathan (L_Ender's Cataclysm) quand un joueur le tue. Sert à fabriquer l'Orgue abyssal à la table de forgeron.
-296 Lâché par la Monstruosité de netherite (L_Ender's Cataclysm) quand un joueur la tue. Sert à fabriquer le Tambour du colosse à la table de forgeron.
-297 Créatif uniquement, pour les tests : tant qu'il est dans ton inventaire, tous les temps de recharge de classe et de race sont à 0.
+23 Rotation Lourde
+24 Tes boules infligent plus de dégâts pendant qu'elles tournent plantées dans la cible, mais la Rotation monte un peu plus lentement.
+25 Rotation Rapide
+26 La Rotation monte beaucoup plus vite, mais tes boules infligent un peu moins de dégâts.
+27 Billard
+28 Un rebond de plus, mais chaque rebond enchaîné inflige moins de dégâts que le précédent.
+29 Rebond Sec
+30 Tes boules ne rebondissent plus sur les blocs, mais sautent vers deux ennemis de plus.
+31 Double Main
+32 Une boule de plus en vol en même temps, mais elles mettent plus de temps à être prêtes après leur retour.
+33 Retour Rapide
+34 Si elles touchent, tes boules reviennent instantanément dans ta main, mais tu as une boule de moins en vol (au moins une).
+35 Œil Froid
+36 Le premier impact sur chaque cible est un critique assuré (de temps en temps par cible), mais ta chance de critique générale baisse.
+37 Œil Constant
+38 Chaque impact consécutif sur la même cible inflige plus de dégâts ; le bonus se perd en changeant de cible.
+39 Courbe Serrée
+40 Le lancer courbe se courbe deux fois plus, mais tes boules vont moins loin.
+41 Boule Guidée
+42 Pendant qu'une boule vole, un clic droit la redirige une fois, instantanément, vers où tu regardes (au lieu d'en charger une autre). Tes boules sont un peu plus lentes.
+43 Trait de classe : un peu moins de santé maximale.
+44 Rotation
+45 Rebond
+46 Retour
+47 Analyse
+48 Courbe
+49 Rotation Lourde
+50 Rotation Rapide
+51 Billard
+52 Rebond Sec
+53 Double Main
+54 Retour Rapide
+55 Œil Froid
+56 Œil Constant
+57 Courbe Serrée
+58 Boule Guidée
+59 Mines Plantées
+60 Gain de Rotation
+61 Rebonds supplémentaires
+62 Dégâts conservés en rebondissant entre ennemis
+63 Réduction du délai de retour
+64 Boules supplémentaires en vol
+65 Armure ignorée par tes critiques
+66 Courbure supplémentaire
+67 Portée supplémentaire
+68 Dégâts en moins par rebond enchaîné
+69 Ennemis supplémentaires vers lesquels elle saute
+70 Variation du délai de retour
+71 Bonus maximal
+72 Courbure x
+73 Variation de portée
+74 Variation de vitesse de la boule
+75 Vitesse minimale (de la maximale)
+76 Durée de la mine
+77 Rayon de déclenchement (blocs)
+78 Dégâts de la mine x
+79 Niveau de Lenteur
+80 Mines simultanées
+81 Distance pour la ramasser (blocs)
+82 Dégâts de référence (épée en fer)
+83 Dégâts d'un impact de la boule de fer (de l'épée)
+84 Vitesse (blocs par tick)
+85 Portée (blocs)
+86 Vitesse de retour (blocs par tick)
+87 Délai de retour
+88 Rebonds de base
+89 Vitesse conservée au rebond
+90 Temps minimal entre deux lancers
+91 Boules en vol de base
+92 Boule supplémentaire au Niveau total
+93 Plafond de rebonds supplémentaires (branches et enchantements)
+94 Plafond de portée supplémentaire
+95 Portée minimale de chaque rebond sur un ennemi (blocs)
+96 Dégâts en rebondissant entre ennemis (sans la branche)
+97 Courbure du lancer courbe (degrés par tick)
+98 Rebond cinétique : dégâts par bloc rebondi
+99 Rebond cinétique : maximum
+100 Fenêtre de Prise Parfaite
+101 Rotation de la Prise Parfaite
+102 Temps minimal entre deux Prises Parfaites
+103 Dégâts de la boule de fer x
+104 Dégâts de la boule de diamant x
+105 Dégâts de la boule de netherite x
+106 Amélioration Slime : dégâts x
+107 Amélioration Cuivre : dégâts x
+108 Amélioration Améthyste : dégâts x
+109 Amélioration Perle de l'Ender : dégâts x
+110 Amélioration Or : dégâts x
+111 Amélioration Redstone : dégâts x
+112 Amélioration Spéléothème : dégâts x
+113 Fer : recul
+114 Diamant : armure ignorée
+115 Netherite : brûlure
+116 Netherite : recul
+117 Slime : rebonds supplémentaires
+118 Slime : vitesse conservée au rebond
+119 Cuivre : ennemis vers lesquels elle saute
+120 Cuivre : dégâts du saut
+121 Cuivre : distance du saut (blocs)
+122 Cuivre : chance de foudre par orage
+123 Améthyste : longueur de l'onde (blocs)
+124 Améthyste : dégâts de l'onde
+125 Améthyste : cécité
+126 Perle de l'Ender : délai de retour
+127 Or : vitesse supplémentaire
+128 Or : délai de retour
+129 Redstone : ticks de signal
+130 Redstone : ticks de signal avec Rotation II
+131 Stalactite : blocs par lancer
+132 Stalactite : dureté maximale
+133 Rotation par impact
+134 Enchaînement : temps entre impacts
+135 Enchaînement : multiplicateur par maillon
+136 Enchaînement : multiplicateur maximal x
+137 Rotation perdue en cas d'échec
+138 Rotation I dès
+139 Rotation II dès
+140 Rotation I : rebonds supplémentaires
+141 Rotation II : effet du matériau x
+142 Rotation II : dégâts supplémentaires
+143 Attraction (blocs)
+144 Temps pendant lequel la boule reste plantée
+145 Élan vers le haut
+146 Rotation supplémentaire au prochain impact
+147 Temps pour en profiter
+148 Distance à laquelle tes alliés la voient (blocs)
+149 Boule
+150 Signal de boule
+151 Rotation Dorée
+152 Bandoulière à sphères
+153 Sphères
+154 %1$s a succombé à une boule tournoyante
+155 %1$s a succombé à la boule de %2$s
+156 %1$s a été pris dans la rotation d'une boule
+157 %1$s a été pris dans la rotation de la boule de %2$s
+158 Capacité 4
+159 Changer de boule (Maître de la Rotation)
+160 Expérimentales
+161 Classe expérimentale
+162 Son équilibrage n'est pas garanti et peut changer à chaque version.
+163 Attention : c'est une classe expérimentale. Son équilibrage n'est pas garanti et peut changer à chaque version.
+164 %s : -%s fixe (dès le choix de la classe)
+165 Dégâts : x%s
+166 Seul le Maître de la Rotation sait la lancer, depuis la bandoulière.
+167 Boule choisie : %s
+168 %s/%s boules
+169 Vide
+170 Clic droit avec une boule sur le curseur pour la ranger ; clic droit sur un emplacement vide pour en sortir une.
+171 En main : clic gauche, guidée ; clic droit (maintenir pour charger), courbe ; %s : changer de boule.
+172 Rotation
+173 Rectangle d'Or prêt ! (%s)
+174 %s : %s/%s
+175 Seul le Maître de la Rotation sait lancer ces boules.
+176 Ta bandoulière est vide.
+177 %s : aucune prête pour l'instant.
+178 Tu as déjà %s boules en vol.
+179 Boule : %s
+180 Cassée : %s.
+181 Il te faut la Rotation à 100 %%.
+182 Tu n'as aucune boule plantée et tu n'as touché personne récemment.
+183 Tu as déjà %s mines plantées.
+184 Tu ramasses la mine.
+185 Prise Parfaite !
+186 Rectangle d'Or !
+187 Boule de fer
+188 Léger recul.
+189 Boule de diamant
+190 Ignore une partie de l'armure de la cible.
+191 Boule de netherite
+192 Brûle et repousse fort. Résiste au feu et à la lave.
+193 Slime : Rebondit beaucoup plus et ne perd presque pas de vitesse.
+194 Cuivre : Saute vers les ennemis proches. Par orage, elle attire la foudre.
+195 Améthyste : Libère une onde sonique en ligne qui traverse les blocs et aveugle.
+196 Perle de l'Ender : À son retour, elle t'emmène au point d'impact.
+197 Or : Très rapide et prête plus tôt.
+198 Redstone : Active la redstone qu'elle touche.
+199 Spéléothème : Casse les blocs tendres et te les rapporte.
+200 Friction
+201 Tes boules mettent le feu aux ennemis et aux blocs inflammables qu'elles touchent.
+202 Densité
+203 Plus de dégâts, moins de portée.
+204 Légèreté
+205 Plus de portée, moins de dégâts.
+206 Aimant
+207 Tes boules sont prêtes plus tôt après leur retour, mais infligent un peu moins de dégâts.
+208 Griffe
+209 La boule reste plantée plus longtemps et Rotation Inverse attire plus fort, mais elle vole un peu plus lentement.
+210 Élasticité
+211 Plus de rebonds, mais chaque rebond inflige un peu moins de dégâts.
+212 Durée plantée en rotation
+213 Dégâts toutes les
+214 Micro-pause à l'impact (ticks)
+215 Clic gauche : guidage vers le viseur (degrés par tick)
+216 Clic gauche : vitesse
+217 Clic gauche : portée
+218 Clic droit : temps de charge complète
+219 Clic droit chargé : portée x
+220 Clic droit chargé : armure ignorée
+221 Clic droit chargé : Garde brisée et bouclier désactivé
+222 Coups de la trajectoire
+223 Portée pour la première cible (blocs)
+224 Distance entre les ennemis de la trajectoire (blocs)
+225 Cône du viseur (degrés)
+226 Rebond à côté d'un ennemi seul (blocs)
+227 Coup au passage (d'un impact)
+228 Dégâts en plus par coup précédent
+229 Vitesse sur la trajectoire (blocs par tick)
+230 Portée pour choisir la cible (blocs)
+231 Rayon où le temps s'arrête (blocs)
+232 Dégâts de chaque impulsion de rotation (de l'épée)
+233 Coup final (de l'épée)
+234 Ennemis touchés par la propagation
+235 Portée de la propagation (blocs)
+236 Dégâts de la propagation (de l'épée)
+237 Aucun ennemi en vue.
+238 Foret : dégâts x
+239 Masse : dégâts x
+240 Foret : durée plantée x
+241 Foret : dégâts par tick x
+242 Masse : vitesse
+243 Masse : temps de retour
+244 Masse : recul
+245 Ticks de dégâts en plus
+246 Améliore-la à l'établi avec quelques unités d'un matériau (par exemple, 4 lingots de cuivre).
+247 %s (%s)
+248 slime
+249 cuivre
+250 améthyste
+251 perle de l'Ender
+252 or
+253 redstone
+254 spéléothème
+255 silex
+256 obsidienne
+257 Foret (silex) : moins de dégâts par tick, mais elle reste plantée bien plus longtemps et inflige plus de dégâts au total.
+258 Masse (obsidienne) : tous les dégâts d'un seul coup, sans rester plantée ; elle est plus lente et met plus de temps à être de nouveau prête.
+259 Ange (Clerc) : tant que ça dure, tu peux voler, lentement et sans sprinter.
+260 Mage (Fluidité) : +30 % de vitesse de déplacement après avoir lancé un sort.
+261 Tu es dans l'aura de l'Étendard d'un Paladin : plus d'armure et des effets négatifs plus courts ; selon l'étendard, aussi plus de dégâts ou de régénération pour les alliés.
+262 Rage du berserker (Barbare) : tu attaques plus vite et infliges plus de dégâts, mais tu en subis aussi davantage.
+263 Rempart (Paladin) : tu subis beaucoup moins de dégâts de toutes les sources.
+264 Potion de Défi : la difficulté de zone te compte 20 % de niveau de classe en plus par niveau d'effet, donc les monstres qui apparaissent près de toi sont plus forts. Le lait l'enlève.
+265 Charmé (Barde) : il n'attaque ni le Barde ni ses alliés et combat d'autres monstres.
+266 Corrosion (Draconide acide) : −5 % d'armure et de robustesse d'armure par niveau.
+267 À terre (Miracle du Clerc) : un coup mortel t'a laissé au sol avec un demi-cœur. Tu ne peux rien faire, mais tu ne subis aucun dégât ; si un allié te soigne avec un sort ou une capacité du Clerc, tu te relèves. Si ça s'écoule, tu meurs.
+268 Endurance (Barbare) : tu subis moins de dégâts.
+269 Danse forcée (Barde) : il danse sur place et ne peut ni attaquer, ni lancer de sorts, ni utiliser d'objets.
+270 Gigantisme (monstres d'élite) : la créature est plus grande ; le niveau de l'effet indique sa taille.
+271 Rotation Dorée (Maître de la Rotation) : tu es en plein Rectangle d'Or. Tu ne peux ni bouger ni agir, mais tu ne subis aucun dégât.
+272 Marque du chasseur (Rôdeur) : la cible marquée subit plus de dégâts de toutes les sources.
+273 Choral de fer (Barde) : tu subis moins de dégâts.
+274 Cadence de mana (Barde) : tu régénères le mana plus vite (1 % par niveau).
+275 Marche (Barde) : tu te déplaces et attaques plus vite.
+276 Peste (Barbare) : dégâts sur la durée qui touchent même les morts-vivants. Le lait l'enlève.
+277 Ferveur du requiem (Barde) : tu infliges plus de dégâts quelques secondes après le Requiem final.
+278 Ballade du repos (Barde) : tu régénères de la vie chaque seconde.
+279 Retraite (Rôdeur) : +25 % de vitesse de déplacement.
+280 Écailles contre le feu (Barde) : tu subis 25 % de dégâts de feu en moins.
+281 Écailles contre la glace (Barde) : tu subis 25 % de dégâts de glace en moins.
+282 Écailles contre la foudre (Barde) : tu subis 25 % de dégâts de foudre en moins.
+283 Pas partagé (Barde) : tu te déplaces plus vite.
+284 Réduit au silence (Barde) : il ne peut pas lancer de sorts.
+285 Provocation : tu subis moins de dégâts pendant que les monstres provoqués s'en prennent à toi.
+286 Toxine (Voleur) : dégâts lents sur la durée, qui ne se cumulent pas. Le lait l'enlève.
+287 Potion de Tranquillité : la difficulté de zone te compte 20 % de niveau de classe en moins par niveau d'effet, donc les monstres qui apparaissent près de toi sont plus faibles. Le lait l'enlève.
+288 Hymne de guerre (Barde) : tu infliges plus de dégâts.
+289 Boule du Maître de la Rotation : elle se lance depuis la Bandoulière à sphères. À l'établi, combine-la avec 4 unités d'un matériau (2 perles de l'Ender) pour lui donner une amélioration : slime, cuivre, améthyste, perle de l'Ender, or, redstone, spéléothème, silex (Foret) ou obsidienne (Masse). Une nouvelle amélioration remplace la précédente et la boule garde sa durabilité et ses enchantements.
+290 Contient jusqu'à 9 boules : clic droit avec une boule sur le curseur pour la ranger, clic droit sur un emplacement vide pour en sortir une. Le Maître de la Rotation la tient en main pour lancer les boules ; la touche de changement de boule choisit laquelle.
+291 Partition du Barde. Elle se fabrique à la forge de parchemins d'Iron's avec un sort musical (comme un parchemin, avec un disque de musique, un bloc musical ou un juke-box comme focus). Elle se range dans un instrument au pupitre ou à la table d'inscription, et monte d'un niveau à l'établi avec la rareté d'encre demandée.
+292 Instrument légendaire du Barde : lâché par Barako et Umvuthi (Mowzie's Mobs) quand un joueur les tue.
+293 Lâché par le Léviathan (L_Ender's Cataclysm) quand un joueur le tue. Sert à fabriquer l'Orgue abyssal à la table de forgeron.
+294 Lâché par la Monstruosité de netherite (L_Ender's Cataclysm) quand un joueur la tue. Sert à fabriquer le Tambour du colosse à la table de forgeron.
+295 Créatif uniquement, pour les tests : tant qu'il est dans ton inventaire, tous les temps de recharge de classe et de race sont à 0.

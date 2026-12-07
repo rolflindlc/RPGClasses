@@ -76,6 +76,11 @@ public final class SpinState {
 
     /** Un impacto en un enemigo: sube el Giro (con la cadena) y se apunta para Giro Reverso. */
     static void onImpact(ServerPlayer p, LivingEntity target, int clawLevel) {
+        onImpact(p, target, clawLevel, false);
+    }
+
+    /** Impacto que sube el Giro; {@code crit}: si fue crítico (Giro Certero, rama Escaneo llena, lo dobla). */
+    static void onImpact(ServerPlayer p, LivingEntity target, int clawLevel, boolean crit) {
         State s = of(p);
         long now = p.level().getGameTime();
         double chainTicks = SpinMaster.g("chain_seconds", 3) * 20;
@@ -85,6 +90,11 @@ public final class SpinState {
         double rate = 1 + SpinMaster.mech(p, SpinMaster.ROTATION, "spin_rate", 0) + SpinMaster.mech(p, SpinMaster.HEAVY_SPIN, "spin_rate", 0)
                 + SpinMaster.mech(p, SpinMaster.SWIFT_SPIN, "spin_rate", 0);
         double gain = SpinMaster.g("spin_gain", 0.04) * chainMult * Math.max(0, rate);
+        if (crit) {
+            io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic certain =
+                    io.github.rpgclasses.server.MechanicService.findFull(p, SpinMaster.CERTAIN_SPIN);
+            if (certain != null) gain *= certain.number("crit_spin_factor", 2);
+        }
         if (now <= s.stepUntil) {
             gain += s.stepBonus;
             s.stepUntil = 0;

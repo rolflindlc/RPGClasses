@@ -70,9 +70,14 @@ CLASS = dict(icon=R("iron_sphere"), roles=["escaramuzador", "híbrido"], kit="sp
 
 EXTRA_BRANCHES = [
     # Escaneo: +1,5 puntos de crítico y +2 % de daño crítico por punto; los críticos con bola ignoran hasta el 15 % de armadura.
-    ("scan", [attr([(R("crit_chance"), to(.15)), (R("crit_damage"), to(.20))]), mech("scan", crit_pierce={"to": .15})]),
+    # Rasgo de rama llena (revisión de balance del 07-12-2026): Giro Certero, los críticos con bola dan el doble de Giro.
+    ("scan", [attr([(R("crit_chance"), to(.15)), (R("crit_damage"), to(.20))]), mech("scan", crit_pierce={"to": .15}),
+              mech("certain_spin", crit_spin_factor=2, min_points=10)]),
     # Curva: curvatura del lanzamiento curvo +10 % y alcance +3 % por punto.
-    ("curve", [mech("curve", curvature={"to": 1.0}, range_bonus={"to": .30})]),
+    # Rasgo de rama llena (07-12-2026): Efecto Magnus, la bola curva que impacta tras doblar (25° o más desde el lanzamiento)
+    # no se puede bloquear con escudo y hace +15 %.
+    ("curve", [mech("curve", curvature={"to": 1.0}, range_bonus={"to": .30}),
+               mech("magnus", bend_degrees=25, magnus_bonus=.15, min_points=10)]),
 ]
 
 # Rasgo base (adenda, 2): −10 % de vida máxima (18 HP).
@@ -183,8 +188,8 @@ BRANCH_DESC = {
     "rotation": "Tus bolas hacen más ticks de daño mientras giran clavadas (en los golpes únicos, más daño) y tu Giro sube más rápido.",
     "rebound": "Más rebotes, y las bolas que rebotan de un enemigo a otro conservan más daño.",
     "sphere_return": "Tus bolas tardan menos en estar listas al volver y, con la rama llena, puedes tener una más en vuelo.",
-    "scan": "Más probabilidad y daño de crítico; tus críticos con bola ignoran parte de la armadura.",
-    "curve": "El lanzamiento curvo (clic derecho) se curva más y tus bolas llegan más lejos.",
+    "scan": "Más probabilidad y daño de crítico; tus críticos con bola ignoran parte de la armadura. Con la rama llena, tus críticos con bola dan el doble de Giro.",
+    "curve": "El lanzamiento curvo (clic derecho) se curva más y tus bolas llegan más lejos. Con la rama llena, una bola curva que impacta después de doblar no se puede bloquear con escudo y hace más daño.",
 }
 PERK_TEXT = {
     ("rotation", "heavy_spin"): ("Giro Pesado", "Tus bolas hacen más daño mientras giran clavadas, pero el Giro sube algo más despacio."),
@@ -218,12 +223,13 @@ MECHANIC_NAMES = {
     "heavy_spin": "Giro Pesado", "swift_spin": "Giro Veloz", "billiards": "Billar", "dry_rebound": "Rebote Seco",
     "double_hand": "Doble Mano", "swift_return": "Retorno Veloz", "cold_eye": "Ojo Frío", "steady_eye": "Ojo Constante",
     "tight_curve": "Curva Cerrada", "guided_ball": "Bola Guiada", "horse_energy": "Energía del Caballo", "scan_vision": "Visión de Escaneo",
-    "spin_mine": "Minas Clavadas",
+    "spin_mine": "Minas Clavadas", "certain_spin": "Giro Certero", "magnus": "Efecto Magnus",
 }
 PARAMS = {
     "spin_rate": "Ritmo de ganancia de Giro|%", "extra_bounces": "Rebotes extra", "hop_keep": "Daño que conserva al rebotar en enemigos|%",
     "return_reduction": "Cooldown de retorno menos|%", "extra_spheres": "Bolas simultáneas extra", "crit_pierce": "Armadura que ignoran tus críticos|%",
-    "curvature": "Curvatura extra|%", "range_bonus": "Alcance extra|%", "chain_falloff": "Daño menos por rebote encadenado|%",
+    "curvature": "Curvatura extra|%", "range_bonus": "Alcance extra|%", "crit_spin_factor": "Giro de los críticos x",
+    "bend_degrees": "Giro mínimo de la curva (grados)", "magnus_bonus": "Daño con Efecto Magnus|%", "chain_falloff": "Daño menos por rebote encadenado|%",
     "extra_hops": "Enemigos extra a los que salta", "return_change": "Cambio del cooldown de retorno|%",
     "max_bonus": "Bonus máximo|%", "curve_factor": "Curvatura x", "range_change": "Cambio de alcance|%",
     "speed_change": "Cambio de velocidad de la bola|%", "speed_threshold": "Velocidad mínima (de la máxima)|%",

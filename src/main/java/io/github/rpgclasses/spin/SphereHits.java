@@ -105,6 +105,14 @@ public final class SphereHits {
             s.spinTicks = 1;
             s.lingerTicks = 0;
         }
+        // Efecto Magnus (rama Curva llena): la bola curva que impacta tras doblar pega más y no se puede bloquear.
+        s.magnus = magnusHit(s, owner, incoming);
+        if (s.magnus) {
+            total *= 1 + SpinMaster.mech(owner, SpinMaster.MAGNUS, "magnus_bonus", 0.15);
+            ServerLevel ml = (ServerLevel) s.level();
+            ml.sendParticles(ParticleTypes.ENCHANTED_HIT, at.x, at.y, at.z, 12, 0.25, 0.25, 0.25, 0.3);
+            ml.playSound(null, at.x, at.y, at.z, SoundEvents.TRIDENT_RIPTIDE_1, SoundSource.PLAYERS, 0.5f, 1.6f);
+        }
         s.pulseHits = pulses;
         s.pulsesDone = 1;
         s.damagePerTick = (float) (total / pulses);
@@ -121,7 +129,7 @@ public final class SphereHits {
         subclassEffects(s, owner, target);
         if (s.guardBreak) breakGuard(s, owner, target, at);
         if (!s.virtual) {
-            SpinState.onImpact(owner, target, s.clawLevel);
+            SpinState.onImpact(owner, target, s.clawLevel, Boolean.TRUE.equals(s.critDecided));
             if (Bandolier.damage(owner, s.throwId, 1)) broke(s, owner);
         }
         ServerLevel level = (ServerLevel) s.level();
@@ -185,6 +193,22 @@ public final class SphereHits {
         t.hurtMarked = true;
     }
 
+    /**
+     * Efecto Magnus: la bola sigue en su vuelo curvo (sin rebotes ni redirección) y llega con al menos
+     * {@code bend_degrees} (25°) de diferencia con la dirección en que se lanzó.
+     */
+    static boolean magnusHit(SphereEntity s, ServerPlayer owner, Vec3 incoming) {
+        if (!s.curved || s.trick != null || s.launchDir.lengthSqr() < 1.0E-6 || incoming.lengthSqr() < 1.0E-6) return false;
+        ActiveMechanic m = io.github.rpgclasses.server.MechanicService.findFull(owner, SpinMaster.MAGNUS);
+        if (m == null) return false;
+        return s.launchDir.dot(incoming.normalize()) <= Math.cos(Math.toRadians(m.number("bend_degrees", 25)));
+    }
+
+    /** Efecto Magnus: ningún escudo bloquea los pulsos de esa bola (ni de jugadores ni de mobs que lo usen). */
+    public static void onShieldBlock(net.minecraftforge.event.entity.living.ShieldBlockEvent event) {
+        if (event.getDamageSource().getDirectEntity() instanceof SphereEntity s && s.magnus) event.setCanceled(true);
+    }
+
     /** Un pulso del giro: una parte del daño, saltándose la invulnerabilidad del objetivo. No empuja. */
     static void dealTick(SphereEntity s, ServerPlayer owner, LivingEntity target) {
         if (s.damagePerTick <= 0) return;
@@ -217,7 +241,7 @@ public final class SphereHits {
         s.hitIds.add(target.getId());
         s.hitEnemy = true;
         s.lastImpact = at;
-        SpinState.onImpact(owner, target, s.clawLevel);
+        SpinState.onImpact(owner, target, s.clawLevel, crit);
         if (!s.virtual && Bandolier.damage(owner, s.throwId, 1)) broke(s, owner);
         ServerLevel level = (ServerLevel) s.level();
         level.sendParticles(ParticleTypes.CRIT, at.x, at.y, at.z, 8, 0.15, 0.15, 0.15, 0.35);

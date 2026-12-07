@@ -150,11 +150,12 @@ public final class SpinSubclasses {
         double total = SphereHits.impactDamage(s, owner, target, st, spinII) * s.upgradeTotal * (1 + s.extraTicks)
                 * (1 + (m == null ? 0.5 : m.number("breaker_bonus", 0.5)));
         s.critDecided = SphereHits.decideCrit(s, owner, target);
+        boolean crit = Boolean.TRUE.equals(s.critDecided);
         target.invulnerableTime = 0;
         target.hurt(SpinMaster.sphereSource(s.level(), s, owner), (float) total);
         s.critDecided = null;
         int gains = (int) Math.round(m == null ? 2 : m.number("breaker_spin", 2));
-        for (int i = 0; i < gains; i++) SpinState.onImpact(owner, target, s.clawLevel);
+        for (int i = 0; i < gains; i++) SpinState.onImpact(owner, target, s.clawLevel, crit);
         ServerLevel level = (ServerLevel) s.level();
         level.sendParticles(ParticleTypes.SWEEP_ATTACK, at.x, at.y, at.z, 1, 0, 0, 0, 0);
         level.sendParticles(ParticleTypes.FLAME, at.x, at.y, at.z, 8, 0.2, 0.2, 0.2, 0.05);

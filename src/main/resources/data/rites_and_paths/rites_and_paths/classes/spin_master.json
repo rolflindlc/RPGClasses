@@ -241,6 +241,12 @@
           "crit_pierce": {
             "to": 0.15
           }
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:certain_spin",
+          "crit_spin_factor": 2,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -293,6 +299,13 @@
           "range_bonus": {
             "to": 0.3
           }
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:magnus",
+          "bend_degrees": 25,
+          "magnus_bonus": 0.15,
+          "min_points": 10
         }
       ],
       "perks": [

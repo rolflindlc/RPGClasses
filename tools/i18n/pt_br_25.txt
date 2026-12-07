@@ -103,3 +103,10 @@
 102 Regeneração de mana por aliado ferido
 103 Mais vida e a Aposta com a Morte: em um golpe fatal uma moeda é lançada; se cair no ankh você sobrevive (70% da primeira vez, depois 50%).
 104 Depois de lançar três feitiços diferentes do seu instrumento em pouco tempo, o próximo não custa mana e perde três quartos da recarga (com um tempo mínimo entre usos).
+105 Mais chance e dano crítico; seus críticos com bola ignoram parte da armadura. Com o ramo completo, seus críticos com bola dão o dobro de Giro.
+106 O lançamento curvo (clique direito) faz mais curva e suas bolas vão mais longe. Com o ramo completo, uma bola curva que acerta depois de fazer a curva não pode ser bloqueada com escudo e causa mais dano.
+107 Giro Certeiro
+108 Efeito Magnus
+109 Giro dos críticos x
+110 Curva mínima (graus)
+111 Dano com Efeito Magnus

@@ -21,278 +21,276 @@
 20 Le tue sfere infliggono più tick di danno mentre girano conficcate nel bersaglio (più danno sui colpi singoli) e la tua Rotazione sale più in fretta.
 21 Più rimbalzi, e le sfere che rimbalzano da un nemico all'altro conservano più danno.
 22 Le tue sfere sono pronte prima dopo il ritorno e, con il ramo completo, puoi averne una in più in volo.
-23 Più probabilità e danno critico; i tuoi critici con le sfere ignorano parte dell'armatura.
-24 Il lancio curvo (clic destro) curva di più e le tue sfere arrivano più lontano.
-25 Rotazione Pesante
-26 Le tue sfere infliggono più danno mentre girano conficcate nel bersaglio, ma la Rotazione sale un po' più lentamente.
-27 Rotazione Rapida
-28 La Rotazione sale molto più in fretta, ma le tue sfere infliggono un po' meno danno.
-29 Biliardo
-30 Un rimbalzo in più, ma ogni rimbalzo concatenato infligge meno danno del precedente.
-31 Rimbalzo Secco
-32 Le tue sfere non rimbalzano più sui blocchi, ma saltano verso altri due nemici.
-33 Doppia Mano
-34 Una sfera in più in volo contemporaneamente, ma ci mettono di più a essere pronte dopo il ritorno.
-35 Ritorno Rapido
-36 Se colpiscono, le tue sfere tornano in mano all'istante, ma hai una sfera in meno in volo (almeno una).
-37 Occhio Freddo
-38 Il primo impatto su ogni bersaglio è un critico sicuro (di tanto in tanto per bersaglio), ma la tua probabilità di critico generale cala.
-39 Occhio Costante
-40 Ogni impatto consecutivo sullo stesso bersaglio infligge più danno; si perde cambiando bersaglio.
-41 Curva Stretta
-42 Il lancio curvo curva il doppio, ma le tue sfere arrivano meno lontano.
-43 Sfera Guidata
-44 Mentre una sfera vola, un clic destro la reindirizza all'istante una volta verso dove guardi (invece di caricarne un'altra). Le tue sfere sono un po' più lente.
-45 Tratto di classe: un po' meno salute massima.
-46 Rotazione
-47 Rimbalzo
-48 Ritorno
-49 Scansione
-50 Curva
-51 Rotazione Pesante
-52 Rotazione Rapida
-53 Biliardo
-54 Rimbalzo Secco
-55 Doppia Mano
-56 Ritorno Rapido
-57 Occhio Freddo
-58 Occhio Costante
-59 Curva Stretta
-60 Sfera Guidata
-61 Mine Conficcate
-62 Guadagno di Rotazione
-63 Rimbalzi extra
-64 Danno conservato rimbalzando tra nemici
-65 Riduzione della ricarica di ritorno
-66 Sfere extra in volo
-67 Armatura ignorata dai tuoi critici
-68 Curvatura extra
-69 Portata extra
-70 Danno in meno per rimbalzo concatenato
-71 Nemici extra verso cui salta
-72 Variazione della ricarica di ritorno
-73 Bonus massimo
-74 Curvatura x
-75 Variazione della portata
-76 Variazione della velocità della sfera
-77 Velocità minima (della massima)
-78 Durata della mina
-79 Raggio di attivazione (blocchi)
-80 Danno della mina x
-81 Livello di Lentezza
-82 Mine contemporanee
-83 Distanza per raccoglierla (blocchi)
-84 Danno di riferimento (spada di ferro)
-85 Danno di un impatto della sfera di ferro (della spada)
-86 Velocità (blocchi per tick)
-87 Portata (blocchi)
-88 Velocità di ritorno (blocchi per tick)
-89 Ricarica di ritorno
-90 Rimbalzi base
-91 Velocità conservata al rimbalzo
-92 Tempo minimo tra i lanci
-93 Sfere in volo base
-94 Sfera extra al Livello totale
-95 Limite di rimbalzi extra (rami e incantesimi)
-96 Limite di portata extra
-97 Gittata minima di ogni rimbalzo su un nemico (blocchi)
-98 Danno rimbalzando tra nemici (senza il ramo)
-99 Curvatura del lancio curvo (gradi per tick)
-100 Rimbalzo cinetico: danno per blocco rimbalzato
-101 Rimbalzo cinetico: massimo
-102 Finestra della Presa Perfetta
-103 Rotazione della Presa Perfetta
-104 Tempo minimo tra Prese Perfette
-105 Danno della sfera di ferro x
-106 Danno della sfera di diamante x
-107 Danno della sfera di netherite x
-108 Miglioramento Slime: danno x
-109 Miglioramento Rame: danno x
-110 Miglioramento Ametista: danno x
-111 Miglioramento Perla dell'Ender: danno x
-112 Miglioramento Oro: danno x
-113 Miglioramento Redstone: danno x
-114 Miglioramento Speleotema: danno x
-115 Ferro: contraccolpo
-116 Diamante: armatura ignorata
-117 Netherite: bruciatura
-118 Netherite: contraccolpo
-119 Slime: rimbalzi extra
-120 Slime: velocità conservata al rimbalzo
-121 Rame: nemici verso cui salta
-122 Rame: danno del salto
-123 Rame: distanza del salto (blocchi)
-124 Rame: probabilità di fulmine durante i temporali
-125 Ametista: lunghezza dell'onda (blocchi)
-126 Ametista: danno dell'onda
-127 Ametista: cecità
-128 Perla di Ender: ricarica di ritorno
-129 Oro: velocità extra
-130 Oro: ricarica di ritorno
-131 Redstone: tick di segnale
-132 Redstone: tick di segnale con Rotazione II
-133 Stalattite: blocchi per lancio
-134 Stalattite: durezza massima
-135 Rotazione per impatto
-136 Catena: tempo tra gli impatti
-137 Catena: moltiplicatore per anello
-138 Catena: moltiplicatore massimo x
-139 Rotazione persa mancando
-140 Rotazione I da
-141 Rotazione II da
-142 Rotazione I: rimbalzi extra
-143 Rotazione II: effetto del materiale x
-144 Rotazione II: danno extra
-145 Trascinamento (blocchi)
-146 Tempo in cui la sfera resta conficcata
-147 Spinta verso l'alto
-148 Rotazione extra al prossimo impatto
-149 Tempo per sfruttarla
-150 Distanza a cui la vedono i tuoi alleati (blocchi)
-151 Sfera
-152 Segnale della sfera
-153 Rotazione Dorata
-154 Bandoliera di sfere
-155 Sfere
-156 %1$s è caduto per una sfera rotante
-157 %1$s è caduto per la sfera di %2$s
-158 %1$s è stato travolto dalla rotazione di una sfera
-159 %1$s è stato travolto dalla rotazione della sfera di %2$s
-160 Abilità 4
-161 Cambia sfera (Maestro della Rotazione)
-162 Sperimentali
-163 Classe sperimentale
-164 Il suo bilanciamento non è garantito e può cambiare in qualsiasi versione.
-165 Attenzione: è una classe sperimentale. Il suo bilanciamento non è garantito e può cambiare in qualsiasi versione.
-166 %s: -%s fisso (da quando scegli la classe)
-167 Danno: x%s
-168 Solo il Maestro della Rotazione sa lanciarla, dalla bandoliera.
-169 Sfera scelta: %s
-170 %s/%s sfere
-171 Vuota
-172 Clic destro con una sfera sul cursore per riporla; clic destro su uno slot vuoto per estrarne una.
-173 In mano: clic sinistro, guidata; clic destro (tieni premuto per caricare), curva; %s: cambia sfera.
-174 Rotazione
-175 Rettangolo Aureo pronto! (%s)
-176 %s: %s/%s
-177 Solo il Maestro della Rotazione sa lanciare queste sfere.
-178 La tua bandoliera è vuota.
-179 %s: nessuna pronta al momento.
-180 Hai già %s sfere in volo.
-181 Sfera: %s
-182 Rotta: %s.
-183 Ti serve la Rotazione al 100 %%.
-184 Non hai nessuna sfera conficcata e non hai colpito nessuno di recente.
-185 Hai già %s mine piantate.
-186 Raccogli la mina.
-187 Presa Perfetta!
-188 Rettangolo Aureo!
-189 Sfera di ferro
-190 Contraccolpo leggero.
-191 Sfera di diamante
-192 Ignora parte dell'armatura del bersaglio.
-193 Sfera di netherite
-194 Brucia e respinge forte. Resiste al fuoco e alla lava.
-195 Slime: Rimbalza molto di più e quasi non perde velocità.
-196 Rame: Salta verso i nemici vicini. Durante i temporali attira i fulmini.
-197 Ametista: Emette un'onda sonica in linea che attraversa i blocchi e acceca.
-198 Perla dell'Ender: Al ritorno, ti porta al punto d'impatto.
-199 Oro: Molto veloce e pronta prima.
-200 Redstone: Attiva la redstone che colpisce.
-201 Speleotema: Rompe i blocchi teneri e te li riporta.
-202 Attrito
-203 Le tue sfere danno fuoco ai nemici e ai blocchi infiammabili che colpiscono.
-204 Densità
-205 Più danno, meno portata.
-206 Leggerezza
-207 Più portata, meno danno.
-208 Magnete
-209 Le tue sfere sono pronte prima dopo il ritorno, ma infliggono un po' meno danno.
-210 Artiglio
-211 La sfera resta conficcata più a lungo e Rotazione Inversa trascina di più, ma vola un po' più lentamente.
-212 Elasticità
-213 Più rimbalzi, ma ogni rimbalzo infligge un po' meno danno.
-214 Tempo conficcata in rotazione
-215 Danno ogni
-216 Micro-pausa all'impatto (tick)
-217 Clic sinistro: guida verso il mirino (gradi per tick)
-218 Clic sinistro: velocità
-219 Clic sinistro: gittata
-220 Clic destro: tempo di carica completa
-221 Clic destro carico: gittata x
-222 Clic destro carico: armatura ignorata
-223 Clic destro carico: Guardia Spezzata e scudo disattivato
-224 Colpi del percorso
-225 Gittata per il primo bersaglio (blocchi)
-226 Distanza tra i nemici del percorso (blocchi)
-227 Cono del mirino (gradi)
-228 Rimbalzo accanto a un nemico solo (blocchi)
-229 Colpo di passaggio (di un impatto)
-230 Danno extra per ogni colpo precedente
-231 Velocità sul percorso (blocchi per tick)
-232 Gittata per scegliere il bersaglio (blocchi)
-233 Raggio in cui il tempo si ferma (blocchi)
-234 Danno di ogni impulso della rotazione (della spada)
-235 Colpo finale (della spada)
-236 Nemici a cui si propaga
-237 Gittata della propagazione (blocchi)
-238 Danno della propagazione (della spada)
-239 Nessun nemico in vista.
-240 Trivella: danno x
-241 Mazzata: danno x
-242 Trivella: tempo conficcata x
-243 Trivella: danno per tick x
-244 Mazzata: velocità
-245 Mazzata: ricarica del ritorno
-246 Mazzata: contraccolpo
-247 Tick di danno extra
-248 Miglioràla al banco da lavoro con alcune unità di un materiale (per esempio, 4 lingotti di rame).
-249 %s (%s)
-250 slime
-251 rame
-252 ametista
-253 perla dell'Ender
-254 oro
-255 redstone
-256 speleotema
-257 selce
-258 ossidiana
-259 Trivella (selce): meno danno per tick, ma resta conficcata molto più a lungo e in totale infligge più danno.
-260 Mazzata (ossidiana): tutto il danno in un solo colpo, senza restare conficcata; è più lenta e ci mette di più a tornare pronta.
-261 Angelo (Chierico): finché dura puoi volare, lentamente e senza scattare.
-262 Mago (Fluidità): +30 % di velocità di movimento dopo aver lanciato un incantesimo.
-263 Sei nell'aura dello Stendardo di un Paladino: più armatura ed effetti negativi più brevi; a seconda dello stendardo, anche più danno o rigenerazione per gli alleati.
-264 Furia del berserker (Barbaro): attacchi più in fretta e infliggi più danno, ma ne subisci anche di più.
-265 Baluardo (Paladino): subisci molto meno danno da ogni fonte.
-266 Pozione della Sfida: la difficoltà di zona ti conta il 20 % di livello di classe in più per livello dell'effetto, quindi i mob che compaiono vicino sono più forti. Il latte la rimuove.
-267 Ammaliato (Bardo): non attacca il Bardo né i suoi alleati e combatte contro altri mob.
-268 Corrosione (Draconide acido): −5 % di armatura e di robustezza dell'armatura per livello.
-269 Atterrato (Miracolo del Chierico): un colpo mortale ti ha lasciato a terra con mezzo cuore. Non puoi fare nulla, ma non subisci danni; se un alleato ti cura con un incantesimo o un'abilità del Chierico, ti rialzi. Se finisce, muori.
-270 Resistenza (Barbaro): subisci meno danno.
-271 Danza forzata (Bardo): balla sul posto e non può attaccare, lanciare incantesimi né usare oggetti.
-272 Gigantismo (mob d'élite): la creatura è più grande; il livello dell'effetto indica la sua taglia.
-273 Rotazione Dorata (Maestro della Rotazione): sei nel pieno del Rettangolo Aureo. Non puoi muoverti né agire, ma non subisci danni.
-274 Marchio del cacciatore (Ranger): il bersaglio marchiato subisce più danno da ogni fonte.
-275 Corale di ferro (Bardo): subisci meno danno.
-276 Cadenza di mana (Bardo): rigeneri il mana più in fretta (1 % per livello).
-277 Marcia (Bardo): ti muovi e attacchi più in fretta.
-278 Peste (Barbaro): danno nel tempo che colpisce anche i non morti. Il latte la rimuove.
-279 Fervore del requiem (Bardo): infliggi più danno per qualche secondo dopo il Requiem finale.
-280 Ballata del riposo (Bardo): rigeneri vita ogni secondo.
-281 Ritirata (Ranger): +25 % di velocità di movimento.
-282 Scaglie contro il fuoco (Bardo): subisci il 25 % di danno da fuoco in meno.
-283 Scaglie contro il ghiaccio (Bardo): subisci il 25 % di danno da ghiaccio in meno.
-284 Scaglie contro i fulmini (Bardo): subisci il 25 % di danno da fulmine in meno.
-285 Passo condiviso (Bardo): ti muovi più in fretta.
-286 Silenziato (Bardo): non può lanciare incantesimi.
-287 Provocazione: subisci meno danno mentre i mob provocati vengono contro di te.
-288 Tossina (Ladro): danno lento nel tempo che non si accumula. Il latte la rimuove.
-289 Pozione della Tranquillità: la difficoltà di zona ti conta il 20 % di livello di classe in meno per livello dell'effetto, quindi i mob che compaiono vicino sono più deboli. Il latte la rimuove.
-290 Inno di guerra (Bardo): infliggi più danno.
-291 Sfera del Maestro della Rotazione: si lancia dalla Bandoliera di sfere. Al banco da lavoro, combinala con 4 unità di un materiale (2 perle dell'Ender) per darle un miglioramento: slime, rame, ametista, perla dell'Ender, oro, redstone, speleotema, selce (Trivella) o ossidiana (Mazzata). Un nuovo miglioramento sostituisce il precedente e la sfera conserva durabilità e incantesimi.
-292 Contiene fino a 9 sfere: clic destro con una sfera sul cursore per metterla dentro, clic destro su uno spazio vuoto per tirarne fuori una. Il Maestro della Rotazione la tiene in mano per lanciare le sfere; il tasto per cambiare sfera sceglie quale.
-293 Spartito del Bardo. Si crea alla forgia di pergamene di Iron's con un incantesimo musicale (come una pergamena, con un disco musicale, un blocco sonoro o un jukebox come focus). Si conserva in uno strumento sul leggio o sul tavolo d'iscrizione e sale di un livello al banco da lavoro con la rarità di inchiostro richiesta.
-294 Strumento leggendario del Bardo: lo lasciano Barako e Umvuthi (Mowzie's Mobs) quando un giocatore li uccide.
-295 La lascia il Leviatano (L_Ender's Cataclysm) quando un giocatore lo uccide. Serve a creare l'Organo abissale al tavolo da forgiatura.
-296 La lascia la Mostruosità di netherite (L_Ender's Cataclysm) quando un giocatore la uccide. Serve a creare il Tamburo del colosso al tavolo da forgiatura.
-297 Solo in creativa, per i test: finché è nel tuo inventario, tutte le ricariche di classe e di razza sono 0.
+23 Rotazione Pesante
+24 Le tue sfere infliggono più danno mentre girano conficcate nel bersaglio, ma la Rotazione sale un po' più lentamente.
+25 Rotazione Rapida
+26 La Rotazione sale molto più in fretta, ma le tue sfere infliggono un po' meno danno.
+27 Biliardo
+28 Un rimbalzo in più, ma ogni rimbalzo concatenato infligge meno danno del precedente.
+29 Rimbalzo Secco
+30 Le tue sfere non rimbalzano più sui blocchi, ma saltano verso altri due nemici.
+31 Doppia Mano
+32 Una sfera in più in volo contemporaneamente, ma ci mettono di più a essere pronte dopo il ritorno.
+33 Ritorno Rapido
+34 Se colpiscono, le tue sfere tornano in mano all'istante, ma hai una sfera in meno in volo (almeno una).
+35 Occhio Freddo
+36 Il primo impatto su ogni bersaglio è un critico sicuro (di tanto in tanto per bersaglio), ma la tua probabilità di critico generale cala.
+37 Occhio Costante
+38 Ogni impatto consecutivo sullo stesso bersaglio infligge più danno; si perde cambiando bersaglio.
+39 Curva Stretta
+40 Il lancio curvo curva il doppio, ma le tue sfere arrivano meno lontano.
+41 Sfera Guidata
+42 Mentre una sfera vola, un clic destro la reindirizza all'istante una volta verso dove guardi (invece di caricarne un'altra). Le tue sfere sono un po' più lente.
+43 Tratto di classe: un po' meno salute massima.
+44 Rotazione
+45 Rimbalzo
+46 Ritorno
+47 Scansione
+48 Curva
+49 Rotazione Pesante
+50 Rotazione Rapida
+51 Biliardo
+52 Rimbalzo Secco
+53 Doppia Mano
+54 Ritorno Rapido
+55 Occhio Freddo
+56 Occhio Costante
+57 Curva Stretta
+58 Sfera Guidata
+59 Mine Conficcate
+60 Guadagno di Rotazione
+61 Rimbalzi extra
+62 Danno conservato rimbalzando tra nemici
+63 Riduzione della ricarica di ritorno
+64 Sfere extra in volo
+65 Armatura ignorata dai tuoi critici
+66 Curvatura extra
+67 Portata extra
+68 Danno in meno per rimbalzo concatenato
+69 Nemici extra verso cui salta
+70 Variazione della ricarica di ritorno
+71 Bonus massimo
+72 Curvatura x
+73 Variazione della portata
+74 Variazione della velocità della sfera
+75 Velocità minima (della massima)
+76 Durata della mina
+77 Raggio di attivazione (blocchi)
+78 Danno della mina x
+79 Livello di Lentezza
+80 Mine contemporanee
+81 Distanza per raccoglierla (blocchi)
+82 Danno di riferimento (spada di ferro)
+83 Danno di un impatto della sfera di ferro (della spada)
+84 Velocità (blocchi per tick)
+85 Portata (blocchi)
+86 Velocità di ritorno (blocchi per tick)
+87 Ricarica di ritorno
+88 Rimbalzi base
+89 Velocità conservata al rimbalzo
+90 Tempo minimo tra i lanci
+91 Sfere in volo base
+92 Sfera extra al Livello totale
+93 Limite di rimbalzi extra (rami e incantesimi)
+94 Limite di portata extra
+95 Gittata minima di ogni rimbalzo su un nemico (blocchi)
+96 Danno rimbalzando tra nemici (senza il ramo)
+97 Curvatura del lancio curvo (gradi per tick)
+98 Rimbalzo cinetico: danno per blocco rimbalzato
+99 Rimbalzo cinetico: massimo
+100 Finestra della Presa Perfetta
+101 Rotazione della Presa Perfetta
+102 Tempo minimo tra Prese Perfette
+103 Danno della sfera di ferro x
+104 Danno della sfera di diamante x
+105 Danno della sfera di netherite x
+106 Miglioramento Slime: danno x
+107 Miglioramento Rame: danno x
+108 Miglioramento Ametista: danno x
+109 Miglioramento Perla dell'Ender: danno x
+110 Miglioramento Oro: danno x
+111 Miglioramento Redstone: danno x
+112 Miglioramento Speleotema: danno x
+113 Ferro: contraccolpo
+114 Diamante: armatura ignorata
+115 Netherite: bruciatura
+116 Netherite: contraccolpo
+117 Slime: rimbalzi extra
+118 Slime: velocità conservata al rimbalzo
+119 Rame: nemici verso cui salta
+120 Rame: danno del salto
+121 Rame: distanza del salto (blocchi)
+122 Rame: probabilità di fulmine durante i temporali
+123 Ametista: lunghezza dell'onda (blocchi)
+124 Ametista: danno dell'onda
+125 Ametista: cecità
+126 Perla di Ender: ricarica di ritorno
+127 Oro: velocità extra
+128 Oro: ricarica di ritorno
+129 Redstone: tick di segnale
+130 Redstone: tick di segnale con Rotazione II
+131 Stalattite: blocchi per lancio
+132 Stalattite: durezza massima
+133 Rotazione per impatto
+134 Catena: tempo tra gli impatti
+135 Catena: moltiplicatore per anello
+136 Catena: moltiplicatore massimo x
+137 Rotazione persa mancando
+138 Rotazione I da
+139 Rotazione II da
+140 Rotazione I: rimbalzi extra
+141 Rotazione II: effetto del materiale x
+142 Rotazione II: danno extra
+143 Trascinamento (blocchi)
+144 Tempo in cui la sfera resta conficcata
+145 Spinta verso l'alto
+146 Rotazione extra al prossimo impatto
+147 Tempo per sfruttarla
+148 Distanza a cui la vedono i tuoi alleati (blocchi)
+149 Sfera
+150 Segnale della sfera
+151 Rotazione Dorata
+152 Bandoliera di sfere
+153 Sfere
+154 %1$s è caduto per una sfera rotante
+155 %1$s è caduto per la sfera di %2$s
+156 %1$s è stato travolto dalla rotazione di una sfera
+157 %1$s è stato travolto dalla rotazione della sfera di %2$s
+158 Abilità 4
+159 Cambia sfera (Maestro della Rotazione)
+160 Sperimentali
+161 Classe sperimentale
+162 Il suo bilanciamento non è garantito e può cambiare in qualsiasi versione.
+163 Attenzione: è una classe sperimentale. Il suo bilanciamento non è garantito e può cambiare in qualsiasi versione.
+164 %s: -%s fisso (da quando scegli la classe)
+165 Danno: x%s
+166 Solo il Maestro della Rotazione sa lanciarla, dalla bandoliera.
+167 Sfera scelta: %s
+168 %s/%s sfere
+169 Vuota
+170 Clic destro con una sfera sul cursore per riporla; clic destro su uno slot vuoto per estrarne una.
+171 In mano: clic sinistro, guidata; clic destro (tieni premuto per caricare), curva; %s: cambia sfera.
+172 Rotazione
+173 Rettangolo Aureo pronto! (%s)
+174 %s: %s/%s
+175 Solo il Maestro della Rotazione sa lanciare queste sfere.
+176 La tua bandoliera è vuota.
+177 %s: nessuna pronta al momento.
+178 Hai già %s sfere in volo.
+179 Sfera: %s
+180 Rotta: %s.
+181 Ti serve la Rotazione al 100 %%.
+182 Non hai nessuna sfera conficcata e non hai colpito nessuno di recente.
+183 Hai già %s mine piantate.
+184 Raccogli la mina.
+185 Presa Perfetta!
+186 Rettangolo Aureo!
+187 Sfera di ferro
+188 Contraccolpo leggero.
+189 Sfera di diamante
+190 Ignora parte dell'armatura del bersaglio.
+191 Sfera di netherite
+192 Brucia e respinge forte. Resiste al fuoco e alla lava.
+193 Slime: Rimbalza molto di più e quasi non perde velocità.
+194 Rame: Salta verso i nemici vicini. Durante i temporali attira i fulmini.
+195 Ametista: Emette un'onda sonica in linea che attraversa i blocchi e acceca.
+196 Perla dell'Ender: Al ritorno, ti porta al punto d'impatto.
+197 Oro: Molto veloce e pronta prima.
+198 Redstone: Attiva la redstone che colpisce.
+199 Speleotema: Rompe i blocchi teneri e te li riporta.
+200 Attrito
+201 Le tue sfere danno fuoco ai nemici e ai blocchi infiammabili che colpiscono.
+202 Densità
+203 Più danno, meno portata.
+204 Leggerezza
+205 Più portata, meno danno.
+206 Magnete
+207 Le tue sfere sono pronte prima dopo il ritorno, ma infliggono un po' meno danno.
+208 Artiglio
+209 La sfera resta conficcata più a lungo e Rotazione Inversa trascina di più, ma vola un po' più lentamente.
+210 Elasticità
+211 Più rimbalzi, ma ogni rimbalzo infligge un po' meno danno.
+212 Tempo conficcata in rotazione
+213 Danno ogni
+214 Micro-pausa all'impatto (tick)
+215 Clic sinistro: guida verso il mirino (gradi per tick)
+216 Clic sinistro: velocità
+217 Clic sinistro: gittata
+218 Clic destro: tempo di carica completa
+219 Clic destro carico: gittata x
+220 Clic destro carico: armatura ignorata
+221 Clic destro carico: Guardia Spezzata e scudo disattivato
+222 Colpi del percorso
+223 Gittata per il primo bersaglio (blocchi)
+224 Distanza tra i nemici del percorso (blocchi)
+225 Cono del mirino (gradi)
+226 Rimbalzo accanto a un nemico solo (blocchi)
+227 Colpo di passaggio (di un impatto)
+228 Danno extra per ogni colpo precedente
+229 Velocità sul percorso (blocchi per tick)
+230 Gittata per scegliere il bersaglio (blocchi)
+231 Raggio in cui il tempo si ferma (blocchi)
+232 Danno di ogni impulso della rotazione (della spada)
+233 Colpo finale (della spada)
+234 Nemici a cui si propaga
+235 Gittata della propagazione (blocchi)
+236 Danno della propagazione (della spada)
+237 Nessun nemico in vista.
+238 Trivella: danno x
+239 Mazzata: danno x
+240 Trivella: tempo conficcata x
+241 Trivella: danno per tick x
+242 Mazzata: velocità
+243 Mazzata: ricarica del ritorno
+244 Mazzata: contraccolpo
+245 Tick di danno extra
+246 Miglioràla al banco da lavoro con alcune unità di un materiale (per esempio, 4 lingotti di rame).
+247 %s (%s)
+248 slime
+249 rame
+250 ametista
+251 perla dell'Ender
+252 oro
+253 redstone
+254 speleotema
+255 selce
+256 ossidiana
+257 Trivella (selce): meno danno per tick, ma resta conficcata molto più a lungo e in totale infligge più danno.
+258 Mazzata (ossidiana): tutto il danno in un solo colpo, senza restare conficcata; è più lenta e ci mette di più a tornare pronta.
+259 Angelo (Chierico): finché dura puoi volare, lentamente e senza scattare.
+260 Mago (Fluidità): +30 % di velocità di movimento dopo aver lanciato un incantesimo.
+261 Sei nell'aura dello Stendardo di un Paladino: più armatura ed effetti negativi più brevi; a seconda dello stendardo, anche più danno o rigenerazione per gli alleati.
+262 Furia del berserker (Barbaro): attacchi più in fretta e infliggi più danno, ma ne subisci anche di più.
+263 Baluardo (Paladino): subisci molto meno danno da ogni fonte.
+264 Pozione della Sfida: la difficoltà di zona ti conta il 20 % di livello di classe in più per livello dell'effetto, quindi i mob che compaiono vicino sono più forti. Il latte la rimuove.
+265 Ammaliato (Bardo): non attacca il Bardo né i suoi alleati e combatte contro altri mob.
+266 Corrosione (Draconide acido): −5 % di armatura e di robustezza dell'armatura per livello.
+267 Atterrato (Miracolo del Chierico): un colpo mortale ti ha lasciato a terra con mezzo cuore. Non puoi fare nulla, ma non subisci danni; se un alleato ti cura con un incantesimo o un'abilità del Chierico, ti rialzi. Se finisce, muori.
+268 Resistenza (Barbaro): subisci meno danno.
+269 Danza forzata (Bardo): balla sul posto e non può attaccare, lanciare incantesimi né usare oggetti.
+270 Gigantismo (mob d'élite): la creatura è più grande; il livello dell'effetto indica la sua taglia.
+271 Rotazione Dorata (Maestro della Rotazione): sei nel pieno del Rettangolo Aureo. Non puoi muoverti né agire, ma non subisci danni.
+272 Marchio del cacciatore (Ranger): il bersaglio marchiato subisce più danno da ogni fonte.
+273 Corale di ferro (Bardo): subisci meno danno.
+274 Cadenza di mana (Bardo): rigeneri il mana più in fretta (1 % per livello).
+275 Marcia (Bardo): ti muovi e attacchi più in fretta.
+276 Peste (Barbaro): danno nel tempo che colpisce anche i non morti. Il latte la rimuove.
+277 Fervore del requiem (Bardo): infliggi più danno per qualche secondo dopo il Requiem finale.
+278 Ballata del riposo (Bardo): rigeneri vita ogni secondo.
+279 Ritirata (Ranger): +25 % di velocità di movimento.
+280 Scaglie contro il fuoco (Bardo): subisci il 25 % di danno da fuoco in meno.
+281 Scaglie contro il ghiaccio (Bardo): subisci il 25 % di danno da ghiaccio in meno.
+282 Scaglie contro i fulmini (Bardo): subisci il 25 % di danno da fulmine in meno.
+283 Passo condiviso (Bardo): ti muovi più in fretta.
+284 Silenziato (Bardo): non può lanciare incantesimi.
+285 Provocazione: subisci meno danno mentre i mob provocati vengono contro di te.
+286 Tossina (Ladro): danno lento nel tempo che non si accumula. Il latte la rimuove.
+287 Pozione della Tranquillità: la difficoltà di zona ti conta il 20 % di livello di classe in meno per livello dell'effetto, quindi i mob che compaiono vicino sono più deboli. Il latte la rimuove.
+288 Inno di guerra (Bardo): infliggi più danno.
+289 Sfera del Maestro della Rotazione: si lancia dalla Bandoliera di sfere. Al banco da lavoro, combinala con 4 unità di un materiale (2 perle dell'Ender) per darle un miglioramento: slime, rame, ametista, perla dell'Ender, oro, redstone, speleotema, selce (Trivella) o ossidiana (Mazzata). Un nuovo miglioramento sostituisce il precedente e la sfera conserva durabilità e incantesimi.
+290 Contiene fino a 9 sfere: clic destro con una sfera sul cursore per metterla dentro, clic destro su uno spazio vuoto per tirarne fuori una. Il Maestro della Rotazione la tiene in mano per lanciare le sfere; il tasto per cambiare sfera sceglie quale.
+291 Spartito del Bardo. Si crea alla forgia di pergamene di Iron's con un incantesimo musicale (come una pergamena, con un disco musicale, un blocco sonoro o un jukebox come focus). Si conserva in uno strumento sul leggio o sul tavolo d'iscrizione e sale di un livello al banco da lavoro con la rarità di inchiostro richiesta.
+292 Strumento leggendario del Bardo: lo lasciano Barako e Umvuthi (Mowzie's Mobs) quando un giocatore li uccide.
+293 La lascia il Leviatano (L_Ender's Cataclysm) quando un giocatore lo uccide. Serve a creare l'Organo abissale al tavolo da forgiatura.
+294 La lascia la Mostruosità di netherite (L_Ender's Cataclysm) quando un giocatore la uccide. Serve a creare il Tamburo del colosso al tavolo da forgiatura.
+295 Solo in creativa, per i test: finché è nel tuo inventario, tutte le ricariche di classe e di razza sono 0.

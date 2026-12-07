@@ -406,7 +406,11 @@ SUBCLASSES = [(g, apply_rev(apply_rev(r, g, REV2911_CLASS), r["name"], REV2911_S
 # Clérigo: Fervor (+100 de maná y regeneración por aliado herido en vez de +300 y +40 %): vida ×0,97, −0,25 util.
 # Ingeniero (−5 % tras las subidas de los demás): Racha Perfecta +5 → +6 % por carga (×1,026) y Mira Fija +10 → +15 %
 #   a más de 15 bloques (×1,02).
-REV0712_CLASS = {"Paladín": (0, 1.0, 0.97, 0.5),
+# Maestro del Giro (experimental, fuera de la media): Giro Certero (Escaneo llena: los críticos con bola dan el doble de
+#   Giro) y Efecto Magnus (Curva llena: +15 % e imbloqueable con escudo tras doblar). Solo una de las dos ramas suele ir
+#   llena: ×1,03 de DPS y +0,25 de utilidad.
+REV0712_CLASS = {"Maestro del Giro (exp.)": (0, 1.0, 1.03, 0.25),
+                 "Paladín": (0, 1.0, 0.97, 0.5),
                  "Mago": (0, 1.02, 0.929 * 1.06 * 0.97 * 1.03 * 0.98 * 1.03, 0.5),
                  "Ranger": (0, 1.0, 0.938 * 1.06 * 0.938 * 1.04 * 1.02 * 1.033, 0.75),
                  "Pícaro": (-0.25, 1.06, 0.926 * 1.04 * 1.03 * 1.03, 0.75),

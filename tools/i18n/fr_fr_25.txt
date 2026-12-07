@@ -103,3 +103,10 @@
 102 Régénération de mana par allié blessé
 103 Plus de santé et le Pari avec la mort : sur un coup mortel, une pièce est lancée ; sur l'ankh, vous survivez (70 % la première fois, puis 50 %).
 104 Après avoir lancé trois sorts différents de votre instrument en peu de temps, le suivant ne coûte pas de mana et perd les trois quarts de sa recharge (avec un délai minimal entre les utilisations).
+105 Plus de chances et de dégâts critiques ; tes coups critiques avec les boules ignorent une partie de l'armure. Branche pleine, tes coups critiques avec les boules donnent le double de Rotation.
+106 Le lancer courbe (clic droit) se courbe davantage et tes boules vont plus loin. Branche pleine, une boule courbe qui touche après avoir tourné ne peut pas être bloquée au bouclier et inflige plus de dégâts.
+107 Rotation précise
+108 Effet Magnus
+109 Rotation des critiques x
+110 Courbure minimale (degrés)
+111 Dégâts avec l'effet Magnus

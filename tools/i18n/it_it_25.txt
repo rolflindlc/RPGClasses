@@ -103,3 +103,10 @@
 102 Rigenerazione di mana per alleato ferito
 103 Più salute e la Scommessa con la morte: su un colpo mortale viene lanciata una moneta; se esce l'ankh sopravvivi (70% la prima volta, poi 50%).
 104 Dopo aver lanciato tre incantesimi diversi dal tuo strumento in poco tempo, il successivo non costa mana e perde tre quarti della ricarica (con un tempo minimo tra un uso e l'altro).
+105 Più probabilità e danno critico; i tuoi critici con le sfere ignorano parte dell'armatura. Con il ramo completo, i tuoi critici con le sfere danno il doppio di Rotazione.
+106 Il lancio curvo (clic destro) curva di più e le tue sfere arrivano più lontano. Con il ramo completo, una sfera curva che colpisce dopo aver curvato non si può parare con lo scudo e infligge più danno.
+107 Rotazione precisa
+108 Effetto Magnus
+109 Rotazione dai critici x
+110 Curvatura minima (gradi)
+111 Danno con Effetto Magnus

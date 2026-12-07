@@ -238,6 +238,7 @@ public final class SpinThrow {
         }
         e.setPos(start.x, start.y, start.z);
         e.setDeltaMovement(look.scale(e.speed));
+        e.launchDir = look.normalize();
         // El muro de Esferas del lanzador va grabado en la bola (como el de Arco en las flechas).
         double wall = StatEngine.wall(p, Ids.SPHERES);
         DamagePipeline.markProjectile(e, StatMath.wallDamageFactor(wall), true);

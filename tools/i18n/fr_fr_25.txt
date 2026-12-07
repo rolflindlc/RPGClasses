@@ -64,3 +64,23 @@
 63 Sans régénération de mana
 64 Mana récupéré
 65 Niveaux de sort en plus
+66 Vous attaquez plus vite et vos coups critiques infligent plus de dégâts. Branche pleine, tuer avec un coup critique vous rend une partie de la barre de Discrétion.
+67 Vous vous déplacez plus vite. Branche pleine, vos pas, chutes et éclaboussures ne font aucune vibration : vous ne déclenchez pas les capteurs de sculk et ne réveillez pas le Warden.
+68 Ombre persistante
+69 Si vous quittez la Discrétion juste après avoir attaqué depuis elle (ou si votre barre s'épuise en le faisant), vous restez invisible un instant pour tous sauf pour la cible frappée : votre prochain coup sur une autre cible compte comme depuis la Discrétion. Se débloque au niveau 5.
+70 Disparition
+71 Vous entrez instantanément en Discrétion et y restez quelques secondes sans dépenser de barre, même vide. Les mobs qui vous poursuivaient vous perdent et sont désorientés (Lenteur). Avec le Double d'ombre, votre double apparaît aussi. Se débloque au niveau 15.
+72 Coup de grâce
+73 Votre prochain coup de mêlée dans les secondes qui suivent ajoute une partie de la vie manquante de la cible (moins contre les boss, jusqu'à un maximum). Se débloque au niveau 30.
+74 Cycle de l'assassin
+75 Pas silencieux
+76 Coup de grâce : votre prochain coup achève la cible
+77 Vous disparaissez
+78 Barre de Discrétion rendue
+79 Vie manquante d'un boss
+80 Marge après le coup
+81 Vous perdent dans un rayon de (blocs)
+82 Dégâts supplémentaires maximum
+83 Vie manquante
+84 Vous restez invisible
+85 Discrétion sans dépenser de barre

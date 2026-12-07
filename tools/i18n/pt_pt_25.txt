@@ -64,3 +64,23 @@
 63 Sem regenerar mana
 64 Mana recuperada
 65 Níveis extra do feitiço
+66 Atacas mais rápido e os teus acertos críticos causam mais dano. Com o ramo completo, matar com um crítico devolve parte da barra de Furtividade.
+67 Moves-te mais rápido. Com o ramo completo, os teus passos, quedas e salpicos não fazem vibrações: não ativas sensores de sculk nem acordas o Warden.
+68 Sombra Persistente
+69 Se saíres da Furtividade logo depois de atacar a partir dela (ou a barra acabar ao fazê-lo), continuas invisível por um momento para todos menos para o atingido: o teu próximo golpe noutro alvo conta como vindo da Furtividade. Desbloqueia no nível 5.
+70 Desvanecer
+71 Entras na Furtividade de imediato e ficas alguns segundos sem gastar barra, mesmo vazia. Os mobs que te perseguiam perdem-te e ficam desorientados (Lentidão). Com o Duplo Sombrio, o teu duplo também aparece. Desbloqueia no nível 15.
+72 Golpe de Misericórdia
+73 O teu próximo golpe corpo a corpo em alguns segundos soma uma parte da vida que falta ao alvo (menos contra chefes, com um máximo). Desbloqueia no nível 30.
+74 Ciclo do Assassino
+75 Passos Silenciosos
+76 Golpe de Misericórdia: o teu próximo golpe finaliza
+77 Desapareces
+78 Barra de Furtividade devolvida
+79 Vida que falta a um chefe
+80 Margem após o golpe
+81 Perdem-te num raio de (blocos)
+82 Dano extra máximo
+83 Vida que falta
+84 Continuas invisível
+85 Furtividade sem gastar barra

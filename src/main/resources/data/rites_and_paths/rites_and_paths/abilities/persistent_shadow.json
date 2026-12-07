@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "passive": true,
+  "shadow_seconds": 1.5,
+  "break_window_seconds": 1
+}

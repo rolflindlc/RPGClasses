@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "cooldown_seconds": 45,
+  "window_seconds": 5,
+  "missing_health": 0.25,
+  "boss_missing_health": 0.1,
+  "max_bonus_damage": 40
+}

@@ -64,3 +64,23 @@
 63 Keine Manaregeneration
 64 Zurückgewonnenes Mana
 65 Zusätzliche Zauberstufen
+66 Du greifst schneller an und deine kritischen Treffer verursachen mehr Schaden. Bei vollem Zweig gibt dir ein Kill mit einem kritischen Treffer einen Teil der Tarnleiste zurück.
+67 Du bewegst dich schneller. Bei vollem Zweig erzeugen deine Schritte, Stürze und Spritzer keine Vibrationen: Du löst keine Sculk-Sensoren aus und weckst den Wärter nicht.
+68 Nachhallender Schatten
+69 Verlässt du die Tarnung direkt nach einem Angriff aus ihr (oder geht dir dabei die Leiste aus), bleibst du einen Moment lang für alle außer dem Getroffenen unsichtbar: Dein nächster Treffer gegen ein anderes Ziel zählt als aus der Tarnung. Wird auf Stufe 5 freigeschaltet.
+70 Verschwinden
+71 Du gehst sofort in Tarnung und verbrauchst einige Sekunden lang keine Leiste, selbst wenn sie leer ist. Mobs, die dich verfolgt haben, verlieren dich und sind orientierungslos (Langsamkeit). Mit dem Schattendoppelgänger erscheint auch dein Doppelgänger. Wird auf Stufe 15 freigeschaltet.
+72 Gnadenstoß
+73 Dein nächster Nahkampftreffer innerhalb weniger Sekunden fügt einen Teil der fehlenden Gesundheit des Ziels hinzu (weniger gegen Bosse, bis zu einem Maximum). Wird auf Stufe 30 freigeschaltet.
+74 Kreislauf des Assassinen
+75 Lautlose Schritte
+76 Gnadenstoß: dein nächster Treffer gibt den Rest
+77 Du verschwindest
+78 Zurückgegebene Tarnleiste
+79 Fehlende Gesundheit eines Bosses
+80 Zeitfenster nach dem Treffer
+81 Verlieren dich im Umkreis von (Blöcke)
+82 Maximaler Zusatzschaden
+83 Fehlende Gesundheit
+84 Du bleibst unsichtbar
+85 Tarnung ohne Leistenverbrauch

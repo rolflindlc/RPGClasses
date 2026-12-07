@@ -27,6 +27,18 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Rogue (07-12-2026): milestones at levels 5, 15 and 30** (before, only Stealth).
+  - **Lingering Shadow (level 5, passive):** if Stealth ends within 1 s of attacking from it (you stand up or the bar
+    runs out), you stay invisible for 1.5 s to everyone but the one you hit; your next hit on another target counts as
+    from Stealth (guaranteed crit).
+  - **Vanish (level 15, active, 40 s):** instant Stealth that spends no bar for 3 s, even if it is empty or locked.
+    Mobs within 24 blocks that were chasing you lose you and get Slowness II for 2 s. With the Shadow Double, your
+    double comes out too.
+  - **Coup de Grâce (level 30, active, 45 s):** your next melee hit on an enemy within 5 s adds 25% of the health it is
+    missing (10% against bosses), up to 40 extra damage.
+  - **Full-branch traits:** **Edge** +20% attack speed and +60% crit damage (were +25% and +75%); full, killing with a
+    crit gives back 30% of the Stealth bar (**Assassin's Cycle**). **Wind** +28% speed (was +35%); full, your steps,
+    falls, splashes and swimming make no vibrations (**Silent Steps**: no sculk sensors, no Warden).
 - **Mage (07-12-2026).**
   - **Overload (new active, level 15, 40 s)** replaces Free Cast II: the next spell you cast within 10 s comes out
     2 levels higher (never above the spell's maximum), paying that level's mana; then you don't regenerate mana for

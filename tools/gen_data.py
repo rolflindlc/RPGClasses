@@ -67,9 +67,12 @@ classes = {
  "rogue": dict(icon="minecraft:iron_sword", roles=["melee","sigilo"], kit="rogue", crit=-0.05,
    walls=dict(magic=.45, bow=.35, heavy=.55, armor=.40, shield=.70),
    branches=[("shadow",[attr([(R("mob_detection"), to(-.5)), (R("backstab_crit_damage"), to(1.0))])]),
-             ("edge",[attr([(MC+"attack_speed", to(.25,"multiply_base")), (R("crit_damage"), to(.75))])]),
-             ("wind",[attr([(MC+"movement_speed", to(.35,"multiply_base"))])])],
-   milestones=[ms(0,"stealth")],
+             # Revisión del 07-12-2026: ~80 % de sus números y un rasgo de rama llena.
+             ("edge",[attr([(MC+"attack_speed", to(.2,"multiply_base")), (R("crit_damage"), to(.6))]),
+                      mech("assassin_cycle", bar_refill=.3, min_points=10)]),
+             ("wind",[attr([(MC+"movement_speed", to(.28,"multiply_base"))]), mech("silent_steps", min_points=10)])],
+   # Revisión de balance del 07-12-2026: hitos en los niveles 5, 15 y 30 (antes solo el Sigilo).
+   milestones=[ms(0,"stealth"), ms(5,"persistent_shadow"), ms(15,"vanish"), ms(30,"coup_de_grace")],
    subs=["face_changer","shadow_illusionist","arcane_blade"]),
  "ranger": dict(icon="minecraft:bow", roles=["distancia","daño"], kit="ranger", crit=0.0,
    walls=dict(magic=.4, heavy=.45, light=.35, shield=.30),

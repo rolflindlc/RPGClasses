@@ -64,3 +64,23 @@
 63 Senza rigenerare mana
 64 Mana recuperato
 65 Livelli extra dell'incantesimo
+66 Attacchi più veloce e i tuoi colpi critici infliggono più danno. Con il ramo completo, uccidere con un critico restituisce parte della barra di Furtività.
+67 Ti muovi più veloce. Con il ramo completo, i tuoi passi, le cadute e gli schizzi non fanno vibrazioni: non attivi i sensori di sculk e non svegli il Warden.
+68 Ombra persistente
+69 Se esci dalla Furtività subito dopo aver attaccato da essa (o la barra finisce nel farlo), resti invisibile per un momento a tutti tranne che al colpito: il tuo prossimo colpo su un altro bersaglio conta come dalla Furtività. Si sblocca al livello 5.
+70 Svanire
+71 Entri subito in Furtività e per qualche secondo non consumi barra, anche se è vuota. I mob che ti inseguivano ti perdono e restano disorientati (Lentezza). Con il Doppio d'ombra, esce anche il tuo doppio. Si sblocca al livello 15.
+72 Colpo di grazia
+73 Il tuo prossimo colpo in mischia entro pochi secondi aggiunge una parte della vita che manca al bersaglio (meno contro i boss, fino a un massimo). Si sblocca al livello 30.
+74 Ciclo dell'assassino
+75 Passi silenziosi
+76 Colpo di grazia: il tuo prossimo colpo finisce il bersaglio
+77 Svanisci
+78 Barra di Furtività restituita
+79 Vita mancante di un boss
+80 Margine dopo il colpo
+81 Ti perdono entro (blocchi)
+82 Danno extra massimo
+83 Vita mancante
+84 Resti invisibile
+85 Furtività senza consumare barra

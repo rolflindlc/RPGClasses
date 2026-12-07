@@ -129,15 +129,21 @@
           "modifiers": [
             {
               "attribute": "minecraft:generic.attack_speed",
-              "to": 0.25,
+              "to": 0.2,
               "operation": "multiply_base"
             },
             {
               "attribute": "rites_and_paths:crit_damage",
-              "to": 0.75,
+              "to": 0.6,
               "operation": "add"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:assassin_cycle",
+          "bar_refill": 0.3,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -195,10 +201,15 @@
           "modifiers": [
             {
               "attribute": "minecraft:generic.movement_speed",
-              "to": 0.35,
+              "to": 0.28,
               "operation": "multiply_base"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:silent_steps",
+          "min_points": 10
         }
       ],
       "perks": [
@@ -345,6 +356,18 @@
     {
       "total_level": 0,
       "grants": "rites_and_paths:stealth"
+    },
+    {
+      "total_level": 5,
+      "grants": "rites_and_paths:persistent_shadow"
+    },
+    {
+      "total_level": 15,
+      "grants": "rites_and_paths:vanish"
+    },
+    {
+      "total_level": 30,
+      "grants": "rites_and_paths:coup_de_grace"
     }
   ],
   "subclasses": [

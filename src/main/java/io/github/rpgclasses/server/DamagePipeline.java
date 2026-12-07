@@ -364,6 +364,7 @@ public final class DamagePipeline {
             // Pícaro: todo golpe desde invisibilidad es crítico seguro y suma su bonus de Backstab.
             // Ilusionista: también contra quien persigue a tu Doble de Sombras.
             boolean backstab = sphereCrit == null && (RogueAbilities.isStealthed(attacker)
+                    || RogueAbilities.shadowStrike(attacker, target) // Sombra Persistente (07-12-2026)
                     || io.github.rpgclasses.content.rogue.ShadowDouble.distracted(attacker, target));
             boolean roll = sphereCrit != null ? sphereCrit : (backstab || attacker.getRandom().nextDouble() < chance);
             if (roll) {
@@ -374,6 +375,7 @@ public final class DamagePipeline {
                 damage *= multiplier * io.github.rpgclasses.gear.CurioEffects.critRoll(attacker, multiplier);
                 attacker.crit(target);
                 io.github.rpgclasses.gear.SetEffects.onCrit(attacker, target, damage, melee);
+                RogueAbilities.noteCrit(attacker, target); // Ciclo del Asesino
                 log.add(backstab ? " | CRÍTICO SEGURO (sigilo) x%.2f" : " | CRÍTICO (%.0f%%) x%.2f",
                         backstab ? new Object[] {multiplier} : new Object[] {chance * 100, multiplier});
             } else {
@@ -400,6 +402,12 @@ public final class DamagePipeline {
                 damage *= ignite;
                 log.add(" | golpe ígneo (armadura) x%.2f", ignite);
             }
+        }
+        // Golpe de Gracia (Pícaro, nivel 30): suma plana tras el crítico.
+        double grace = melee ? RogueAbilities.takeCoupDeGrace(attacker, target) : 0;
+        if (grace > 0) {
+            damage += grace;
+            log.add(" | golpe de gracia +%.2f", grace);
         }
         float result = StatMath.sanitizeDamage(damage);
         log.add(" = %.2f (antes de armadura)", result);

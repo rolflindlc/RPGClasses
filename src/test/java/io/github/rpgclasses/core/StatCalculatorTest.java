@@ -175,9 +175,9 @@ public class StatCalculatorTest {
         s.branchPoints.put("wind", 9);
         assertEquals(-0.15, totals(s, NO_ARMOR).get(new Key("minecraft:generic.max_health", "multiply_base")), EPS);
         s.branchPoints.put("wind", 10);
-        // Filo +25% + Ráfaga +25% de velocidad de ataque.
+        // Filo +20% (07-12-2026, antes +25%) + Ráfaga +25% de velocidad de ataque.
         s.perks.put("edge", "flurry");
-        assertEquals(0.50, totals(s, NO_ARMOR).get(new Key("minecraft:generic.attack_speed", "multiply_base")), EPS);
+        assertEquals(0.45, totals(s, NO_ARMOR).get(new Key("minecraft:generic.attack_speed", "multiply_base")), EPS);
         assertEquals(-0.12, totals(s, NO_ARMOR).get(new Key("minecraft:generic.attack_damage", "multiply_base")), EPS);
     }
 

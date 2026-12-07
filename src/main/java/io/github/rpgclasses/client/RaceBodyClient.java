@@ -278,9 +278,13 @@ public final class RaceBodyClient {
             try {
                 Class<?> keys = Class.forName("io.redspace.ironsspellbooks.player.KeyMappings");
                 for (java.lang.reflect.Field f : keys.getFields()) {
-                    if (java.lang.reflect.Modifier.isStatic(f.getModifiers()) && net.minecraft.client.KeyMapping.class.isAssignableFrom(f.getType())
-                            && f.getName().toUpperCase(java.util.Locale.ROOT).contains("CAST")) {
-                        CAST_KEYS.add((net.minecraft.client.KeyMapping) f.get(null));
+                    if (!java.lang.reflect.Modifier.isStatic(f.getModifiers()) || !f.getName().toUpperCase(java.util.Locale.ROOT).contains("CAST")) continue;
+                    Object value = f.get(null);
+                    if (value instanceof net.minecraft.client.KeyMapping k) {
+                        CAST_KEYS.add(k);
+                    } else if (value instanceof Iterable<?> list) {
+                        // Lanzamiento rápido (una tecla por ranura): Iron's las guarda en una lista.
+                        for (Object o : list) if (o instanceof net.minecraft.client.KeyMapping k) CAST_KEYS.add(k);
                     }
                 }
             } catch (Throwable ignored) {

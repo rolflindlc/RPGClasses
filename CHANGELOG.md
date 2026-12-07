@@ -61,6 +61,8 @@
   *Guardian Angel* at level 5. Face Changer is unchanged (Disguise depends on Spyglass).
 
 ### Fixed
+- **Viscous Slime and quick casts (07-12-2026).** Casting with Iron's quick-cast keys while stuck to a wall now drains
+  the grip bar too (only the main cast key and long casts did).
 - **Riders and the crosshair (07-12-2026).** A Colossus Carrier (or a Centaur) no longer aims at the ally it carries:
   the rider's box contains the camera, so every click hit the rider and the Carrier could not mine or attack ahead.
 - **Mitotic Slime did not split on death.** The split logic is shared by the damage hook and a new death hook (safety

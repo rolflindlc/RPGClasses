@@ -394,7 +394,8 @@ SUBCLASSES = [(g, apply_rev(apply_rev(r, g, REV2911_CLASS), r["name"], REV2911_S
 #   protege) y Estandarte de Vida diferido: DPS ×0,97 de media entre perks, +0,5 de utilidad.
 # Mago: Poder +40 → +30 % (×0,929) con Plenitud (+12 % con el maná ≥ 75 %, ~mitad de los conjuros: ×1,06);
 #   Cadencia −20 → −15 % (×0,97, −0,25 de movilidad) con Alternancia (×1,03, +0,25 de movilidad); Reserva +200 → +150
-#   (×0,98) con Segundo Aliento (vida ×1,02, +0,25 util); Sobrecarga (+2 niveles cada 40 s: ×1,03, +0,25 util).
+#   (×0,98) con Segundo Aliento (vida ×1,02, +0,25 util); Sobrecarga (+2 niveles cada 40 s, también por encima del
+#   máximo del conjuro: ×1,03, +0,25 util).
 # Ranger: Puntería +30 → +22 % (×0,938) con Tiro a la Cabeza (+20 % en ~30 % de los impactos: ×1,06); Tensión +30 → +22 %
 #   (×0,938) con Tensado Instintivo (×1,04); Tiro Recto (puntería a distancia: ×1,02, +0,25 util); Volea (5 flechas al
 #   50 % cada 20 s: ×1,033 de media, +0,5 util).

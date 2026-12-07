@@ -85,7 +85,7 @@
   "ability.rites_and_paths.light_wall_bulwark.name": "Baluarte de Luz",
   "ability.rites_and_paths.miracle.desc": "Si un aliado (también una mascota) iba a morir cerca de ti, queda tumbado unos segundos: no puede hacer nada ni recibir daño. Si otro jugador lo cura, se levanta; si no, muere. Cada aliado solo puede salvarse así cada cierto tiempo. No te salva a ti.",
   "ability.rites_and_paths.miracle.name": "Milagro",
-  "ability.rites_and_paths.overload.desc": "El siguiente conjuro que lances en unos segundos sale con 2 niveles más (sin pasar del máximo del conjuro), con su coste de maná. Después no regeneras maná durante unos segundos. Se desbloquea en el nivel 15.",
+  "ability.rites_and_paths.overload.desc": "El siguiente conjuro que lances en unos segundos sale con 2 niveles más (aunque pase del máximo del conjuro), con su coste de maná. Después no regeneras maná durante unos segundos. Se desbloquea en el nivel 15.",
   "ability.rites_and_paths.overload.name": "Sobrecarga",
   "ability.rites_and_paths.persistent_shadow.desc": "Si dejas el Sigilo justo después de atacar desde él (o se te acaba la barra al hacerlo), sigues invisible un momento para todos menos para el golpeado: tu siguiente golpe a otro objetivo cuenta como desde el Sigilo. Se desbloquea en el nivel 5.",
   "ability.rites_and_paths.persistent_shadow.name": "Sombra Persistente",

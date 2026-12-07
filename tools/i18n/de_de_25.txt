@@ -50,7 +50,7 @@
 49 Erhöht dein maximales Mana und wie schnell du es zurückgewinnst (+40 % Mana pro Sekunde bei 10 Punkten). Iron's regeneriert anhand des maximalen Manas, daher wird das Regenerationsattribut zum Ausgleich gesenkt. Bei vollem Zweig gewinnst du einen Teil auf einmal zurück, wenn dir fast das Mana ausgeht (mit Abklingzeit).
 50 Verringert die Abklingzeit deiner Zauber. Bei vollem Zweig verkürzt ein Zauber aus einer anderen Schule als der vorige die Abklingzeit der übrigen.
 51 Überladung
-52 Der nächste Zauber, den du innerhalb weniger Sekunden wirkst, kommt 2 Stufen höher heraus (nie über das Maximum des Zaubers), mit den Manakosten dieser Stufe. Danach regenerierst du einige Sekunden lang kein Mana. Wird auf Stufe 15 freigeschaltet.
+52 Der nächste Zauber, den du innerhalb weniger Sekunden wirkst, kommt 2 Stufen höher heraus (auch über das Maximum des Zaubers hinaus), mit den Manakosten dieser Stufe. Danach regenerierst du einige Sekunden lang kein Mana. Wird auf Stufe 15 freigeschaltet.
 53 Fülle
 54 Arkaner zweiter Atem
 55 Wechselspiel

@@ -63,7 +63,7 @@
   "ability.rites_and_paths.light_step.name": "轻盈步伐",
   "ability.rites_and_paths.miracle.desc": "若附近的盟友(包括宠物)即将死亡,他会改为倒地数秒:无法行动也不会受到伤害。若有其他玩家治疗他,他便会站起;否则就会死亡。每名盟友每隔一段时间才能被这样拯救一次。对你自己无效。",
   "ability.rites_and_paths.miracle.name": "奇迹",
-  "ability.rites_and_paths.overload.desc": "数秒内你施放的下一个法术等级提高 2 级(不超过该法术的上限),并按该等级消耗法力。之后数秒内你不会恢复法力。15 级解锁。",
+  "ability.rites_and_paths.overload.desc": "数秒内你施放的下一个法术等级提高 2 级(可以超过该法术的上限),并按该等级消耗法力。之后数秒内你不会恢复法力。15 级解锁。",
   "ability.rites_and_paths.overload.name": "超载",
   "ability.rites_and_paths.persistent_shadow.desc": "如果你在隐匿中攻击后立刻离开隐匿(或因此耗尽隐匿条),你会在片刻内对除被击中者以外的所有人保持隐身:你对另一个目标的下一次攻击视为在隐匿中发动。5 级解锁。",
   "ability.rites_and_paths.persistent_shadow.name": "残影",

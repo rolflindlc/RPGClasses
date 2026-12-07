@@ -51,7 +51,7 @@
   "branch.rites_and_paths.mage.reserve.desc": "Increases your maximum mana and how fast you recover it (+40% mana per second at 10 points). Iron's regenerates based on maximum mana, so the regeneration attribute is lowered to compensate. With the branch full, when you run almost out of mana you recover part of it at once (with a cooldown).",
   "branch.rites_and_paths.mage.cadence.desc": "Reduces the cooldown of your spells. With the branch full, casting a spell from a different school than the previous one shortens the cooldown of the others.",
   "ability.rites_and_paths.overload.name": "Overload",
-  "ability.rites_and_paths.overload.desc": "The next spell you cast within a few seconds comes out 2 levels higher (never above the spell's maximum), with that level's mana cost. Afterwards you don't regenerate mana for a few seconds. Unlocks at level 15.",
+  "ability.rites_and_paths.overload.desc": "The next spell you cast within a few seconds comes out 2 levels higher (even above the spell's maximum), with that level's mana cost. Afterwards you don't regenerate mana for a few seconds. Unlocks at level 15.",
   "mechanic.rites_and_paths.plenitude.name": "Plenitude",
   "mechanic.rites_and_paths.arcane_second_wind.name": "Arcane Second Wind",
   "mechanic.rites_and_paths.alternation.name": "Alternation",

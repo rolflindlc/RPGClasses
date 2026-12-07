@@ -63,7 +63,7 @@
   "ability.rites_and_paths.light_step.name": "Pas léger",
   "ability.rites_and_paths.miracle.desc": "Si un allié (familiers compris) allait mourir près de vous, il est mis à terre quelques secondes à la place : il ne peut rien faire ni subir de dégâts. Si un autre joueur le soigne, il se relève ; sinon, il meurt. Chaque allié ne peut être sauvé ainsi que de temps en temps. Cela ne vous sauve pas.",
   "ability.rites_and_paths.miracle.name": "Miracle",
-  "ability.rites_and_paths.overload.desc": "Le prochain sort que vous lancez dans les secondes qui suivent sort 2 niveaux plus haut (sans dépasser le maximum du sort), avec le coût en mana de ce niveau. Ensuite, vous ne régénérez pas de mana pendant quelques secondes. Se débloque au niveau 15.",
+  "ability.rites_and_paths.overload.desc": "Le prochain sort que vous lancez dans les secondes qui suivent sort 2 niveaux plus haut (même au-delà du maximum du sort), avec le coût en mana de ce niveau. Ensuite, vous ne régénérez pas de mana pendant quelques secondes. Se débloque au niveau 15.",
   "ability.rites_and_paths.overload.name": "Surcharge",
   "ability.rites_and_paths.persistent_shadow.desc": "Si vous quittez la Discrétion juste après avoir attaqué depuis elle (ou si votre barre s'épuise en le faisant), vous restez invisible un instant pour tous sauf pour la cible frappée : votre prochain coup sur une autre cible compte comme depuis la Discrétion. Se débloque au niveau 5.",
   "ability.rites_and_paths.persistent_shadow.name": "Ombre persistante",

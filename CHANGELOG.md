@@ -62,10 +62,10 @@
     falls, splashes and swimming make no vibrations (**Silent Steps**: no sculk sensors, no Warden).
 - **Mage (07-12-2026).**
   - **Overload (new active, level 15, 40 s)** replaces Free Cast II: the next spell you cast within 10 s comes out
-    2 levels higher (never above the spell's maximum), paying that level's mana; then you don't regenerate mana for
-    8 s. The level-30 free-cast slot is now the second slot (`/clase conjuro 2`) with 5 charges (the old II and III
-    together) and a 200-mana cost limit. Saves with a spell bound to the old third slot move it to the second one if
-    it is free.
+    2 levels higher (it can go above the spell's maximum, like Iron's affinity rings), paying that level's mana; then
+    you don't regenerate mana for 8 s. The level-30 free-cast slot is now the second slot (`/clase conjuro 2`) with
+    5 charges (the old II and III together) and a 200-mana cost limit. Saves with a spell bound to the old third slot
+    move it to the second one if it is free.
   - **Full-branch traits:** **Power** +30% spell power (was +40%); full, spells cast with 75% mana or more deal +12%
     (**Plenitude**). **Reserve** +150 max mana (was +200); full, dropping below 15% mana restores 30% at once, every
     90 s (**Arcane Second Wind**). **Cadence** −15% cooldowns (was −20%); full, casting a spell from a different school

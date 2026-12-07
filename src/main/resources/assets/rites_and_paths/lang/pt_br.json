@@ -63,7 +63,7 @@
   "ability.rites_and_paths.light_step.name": "Passo Leve",
   "ability.rites_and_paths.miracle.desc": "Se um aliado (inclusive um mascote) ia morrer perto de você, ele fica caído por alguns segundos: não pode fazer nada nem receber dano. Se outro jogador o curar, ele se levanta; se não, morre. Cada aliado só pode ser salvo assim de tempos em tempos. Não salva você.",
   "ability.rites_and_paths.miracle.name": "Milagre",
-  "ability.rites_and_paths.overload.desc": "O próximo feitiço que você lançar em alguns segundos sai 2 níveis acima (sem passar do máximo do feitiço), com o custo de mana desse nível. Depois você não regenera mana por alguns segundos. Desbloqueia no nível 15.",
+  "ability.rites_and_paths.overload.desc": "O próximo feitiço que você lançar em alguns segundos sai 2 níveis acima (mesmo passando do máximo do feitiço), com o custo de mana desse nível. Depois você não regenera mana por alguns segundos. Desbloqueia no nível 15.",
   "ability.rites_and_paths.overload.name": "Sobrecarga",
   "ability.rites_and_paths.persistent_shadow.desc": "Se você sair da Furtividade logo depois de atacar a partir dela (ou a barra acabar ao fazer isso), continua invisível por um momento para todos menos para o golpeado: seu próximo golpe em outro alvo conta como vindo da Furtividade. Desbloqueia no nível 5.",
   "ability.rites_and_paths.persistent_shadow.name": "Sombra Persistente",

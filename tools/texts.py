@@ -7,7 +7,7 @@ ABILITIES = {
     "free_cast_slot_1": dict(passive=True, charges=1, max_mana_cost=75, recharge_seconds=120, icd_seconds=3),
     # 07-12-2026: la segunda ranura llega al nivel 30 con las cargas de la antigua II y III juntas (2 + 3).
     "free_cast_slot_2": dict(passive=True, charges=5, max_mana_cost=200, recharge_seconds=120, icd_seconds=3),
-    # Sobrecarga (Mago, nivel 15): el siguiente conjuro sube 2 niveles (sin pasar del máximo) y luego no regeneras maná.
+    # Sobrecarga (Mago, nivel 15): el siguiente conjuro sube 2 niveles (07-12: puede pasar del máximo) y luego no regeneras maná.
     "overload": dict(cooldown_seconds=40, window_seconds=10, spell_levels=2, regen_lock_seconds=8),
     # Paladín
     "divine_smite": dict(passive=True, every_hits=3, damage_bonus=.5, undead_nether_multiplier=2),
@@ -91,7 +91,7 @@ ABILITIES = {
 ABILITY_TEXT = {
     "free_cast_slot_1": ("Conjuro Gratuito I", "Eliges un conjuro (selecciónalo en la rueda y usa /clase conjuro 1) que queda fijado para siempre en esta ranura. Mientras tengas cargas, lanzarlo gasta una carga en lugar de maná."),
     "free_cast_slot_2": ("Conjuro Gratuito II", "Segunda ranura de conjuro gratuito (usa /clase conjuro 2), con 5 cargas y el límite de coste más alto. Se desbloquea en el nivel 30."),
-    "overload": ("Sobrecarga", "El siguiente conjuro que lances en unos segundos sale con 2 niveles más (sin pasar del máximo del conjuro), con su coste de maná. Después no regeneras maná durante unos segundos. Se desbloquea en el nivel 15."),
+    "overload": ("Sobrecarga", "El siguiente conjuro que lances en unos segundos sale con 2 niveles más (aunque pase del máximo del conjuro), con su coste de maná. Después no regeneras maná durante unos segundos. Se desbloquea en el nivel 15."),
     "taunt": ("Provocación", "Obliga a los mobs cercanos a atacarte, los ralentiza y reduce durante unos segundos el daño que recibes."),
     "steady_guard": ("Guardia Firme", "Haces más daño a los enemigos que te tienen como objetivo."),
     "bulwark": ("Baluarte", "Durante unos segundos reduces gran parte de todo el daño que recibes."),

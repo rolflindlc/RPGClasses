@@ -85,7 +85,7 @@
   "ability.rites_and_paths.light_wall_bulwark.name": "Bulwark of Light",
   "ability.rites_and_paths.miracle.desc": "If an ally (pets too) was about to die near you, they are downed for a few seconds instead: they cannot act or take damage. If another player heals them, they get back up; if not, they die. Each ally can only be saved this way every so often. It does not save you.",
   "ability.rites_and_paths.miracle.name": "Miracle",
-  "ability.rites_and_paths.overload.desc": "The next spell you cast within a few seconds comes out 2 levels higher (never above the spell's maximum), with that level's mana cost. Afterwards you don't regenerate mana for a few seconds. Unlocks at level 15.",
+  "ability.rites_and_paths.overload.desc": "The next spell you cast within a few seconds comes out 2 levels higher (even above the spell's maximum), with that level's mana cost. Afterwards you don't regenerate mana for a few seconds. Unlocks at level 15.",
   "ability.rites_and_paths.overload.name": "Overload",
   "ability.rites_and_paths.persistent_shadow.desc": "If you leave Stealth right after attacking from it (or your bar runs out doing so), you stay invisible for a moment to everyone but the one you hit: your next hit on another target counts as from Stealth. Unlocks at level 5.",
   "ability.rites_and_paths.persistent_shadow.name": "Lingering Shadow",

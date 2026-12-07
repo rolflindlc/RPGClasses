@@ -63,7 +63,7 @@
   "ability.rites_and_paths.light_step.name": "Passo leggero",
   "ability.rites_and_paths.miracle.desc": "Se un alleato (anche un animale domestico) stava per morire vicino a te, resta invece atterrato per alcuni secondi: non può agire né subire danni. Se un altro giocatore lo cura, si rialza; altrimenti muore. Ogni alleato può essere salvato così solo ogni tanto. Non salva te.",
   "ability.rites_and_paths.miracle.name": "Miracolo",
-  "ability.rites_and_paths.overload.desc": "Il prossimo incantesimo che lanci entro pochi secondi esce di 2 livelli più alto (senza superare il massimo dell'incantesimo), con il costo di mana di quel livello. Dopo non rigeneri mana per qualche secondo. Si sblocca al livello 15.",
+  "ability.rites_and_paths.overload.desc": "Il prossimo incantesimo che lanci entro pochi secondi esce di 2 livelli più alto (anche oltre il massimo dell'incantesimo), con il costo di mana di quel livello. Dopo non rigeneri mana per qualche secondo. Si sblocca al livello 15.",
   "ability.rites_and_paths.overload.name": "Sovraccarico",
   "ability.rites_and_paths.persistent_shadow.desc": "Se esci dalla Furtività subito dopo aver attaccato da essa (o la barra finisce nel farlo), resti invisibile per un momento a tutti tranne che al colpito: il tuo prossimo colpo su un altro bersaglio conta come dalla Furtività. Si sblocca al livello 5.",
   "ability.rites_and_paths.persistent_shadow.name": "Ombra persistente",

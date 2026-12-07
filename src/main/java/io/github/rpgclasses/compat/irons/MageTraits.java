@@ -36,7 +36,8 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
  * Mago (revisión de balance del 07-12-2026): Sobrecarga y los rasgos de rama llena.
  * <ul>
  *   <li><b>Sobrecarga</b> (activa, nivel 15, en lugar de Conjuro Gratuito II): durante {@code window_seconds} (10 s) el
- *   siguiente conjuro sube {@code spell_levels} (2) niveles sin pasar de su máximo. Se hace en {@link ModifySpellLevelEvent}
+ *   siguiente conjuro sube {@code spell_levels} (2) niveles, aunque pase de su máximo (decisión del usuario del 07-12-2026;
+ *   Iron's ya lo permite con los anillos de afinidad, que tampoco tienen tope). Se hace en {@link ModifySpellLevelEvent}
  *   del servidor, así que ese lanzamiento cuesta, tarda y pega como el nivel nuevo. Al empezar a lanzarlo se gasta y el
  *   maná deja de regenerarse {@code regen_lock_seconds} (8 s): mana_regen a −100 %.</li>
  *   <li><b>Plenitud</b> (Poder llena): los conjuros lanzados con el maná en {@code mana_threshold} (75 %) o más hacen
@@ -137,9 +138,9 @@ public final class MageTraits {
                 ARMED.remove(player.getUUID());
                 return;
             }
+            // Sin tope: puede pasar del nivel máximo del conjuro, como los anillos de afinidad de Iron's.
             int extra = (int) Math.round(AbilityService.number(AbilityService.params(OVERLOAD), "spell_levels", 2));
-            int boosted = Math.min(event.getSpell().getMaxLevel(), event.getLevel() + extra);
-            if (boosted > event.getLevel()) event.setLevel(boosted);
+            if (extra > 0) event.setLevel(event.getLevel() + extra);
         }
 
         /** El conjuro sobrecargado empieza: la Sobrecarga se gasta y el maná deja de regenerarse. */

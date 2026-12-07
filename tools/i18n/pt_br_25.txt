@@ -50,7 +50,7 @@
 49 Aumenta sua mana máxima e a rapidez com que a recupera (+40% de mana por segundo com 10 pontos). O Iron's regenera com base na mana máxima, então o atributo de regeneração é reduzido para compensar. Com o ramo completo, quando a mana está quase acabando você recupera parte dela de uma vez (com recarga).
 50 Reduz a recarga dos seus feitiços. Com o ramo completo, lançar um feitiço de outra escola que o anterior encurta a recarga dos outros.
 51 Sobrecarga
-52 O próximo feitiço que você lançar em alguns segundos sai 2 níveis acima (sem passar do máximo do feitiço), com o custo de mana desse nível. Depois você não regenera mana por alguns segundos. Desbloqueia no nível 15.
+52 O próximo feitiço que você lançar em alguns segundos sai 2 níveis acima (mesmo passando do máximo do feitiço), com o custo de mana desse nível. Depois você não regenera mana por alguns segundos. Desbloqueia no nível 15.
 53 Plenitude
 54 Segundo Fôlego Arcano
 55 Alternância

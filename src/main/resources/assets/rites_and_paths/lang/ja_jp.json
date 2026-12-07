@@ -63,7 +63,7 @@
   "ability.rites_and_paths.light_step.name": "軽い足取り",
   "ability.rites_and_paths.miracle.desc": "近くの味方(ペットも含む)が死にそうになると、代わりに数秒間倒れた状態になる:行動できずダメージも受けない。他のプレイヤーが回復すれば起き上がり、そうでなければ死ぬ。各味方は一定時間に一度しかこれで救えない。自分は救えない。",
   "ability.rites_and_paths.miracle.name": "奇跡",
-  "ability.rites_and_paths.overload.desc": "数秒以内に唱える次の呪文が2レベル上がって発動する(呪文の最大レベルは超えない)。マナもそのレベル分消費する。その後数秒間マナが回復しない。レベル15で解放。",
+  "ability.rites_and_paths.overload.desc": "数秒以内に唱える次の呪文が2レベル上がって発動する(呪文の最大レベルを超えてもよい)。マナもそのレベル分消費する。その後数秒間マナが回復しない。レベル15で解放。",
   "ability.rites_and_paths.overload.name": "オーバーロード",
   "ability.rites_and_paths.persistent_shadow.desc": "隠密から攻撃した直後に隠密を解く(またはその攻撃でゲージが尽きる)と、攻撃した相手以外にはしばらく透明のままになる。別の標的への次の一撃は隠密からの攻撃として扱われる。レベル5で解放。",
   "ability.rites_and_paths.persistent_shadow.name": "残る影",

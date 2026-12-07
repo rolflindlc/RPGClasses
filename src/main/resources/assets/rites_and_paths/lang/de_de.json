@@ -63,7 +63,7 @@
   "ability.rites_and_paths.light_step.name": "Leichter Schritt",
   "ability.rites_and_paths.miracle.desc": "Wäre ein Verbündeter (auch ein Haustier) in deiner Nähe gestorben, wird er stattdessen für einige Sekunden niedergestreckt: Er kann nichts tun und erleidet keinen Schaden. Heilt ihn ein anderer Spieler, steht er wieder auf; sonst stirbt er. Jeder Verbündete kann nur von Zeit zu Zeit so gerettet werden. Dich selbst rettet es nicht.",
   "ability.rites_and_paths.miracle.name": "Wunder",
-  "ability.rites_and_paths.overload.desc": "Der nächste Zauber, den du innerhalb weniger Sekunden wirkst, kommt 2 Stufen höher heraus (nie über das Maximum des Zaubers), mit den Manakosten dieser Stufe. Danach regenerierst du einige Sekunden lang kein Mana. Wird auf Stufe 15 freigeschaltet.",
+  "ability.rites_and_paths.overload.desc": "Der nächste Zauber, den du innerhalb weniger Sekunden wirkst, kommt 2 Stufen höher heraus (auch über das Maximum des Zaubers hinaus), mit den Manakosten dieser Stufe. Danach regenerierst du einige Sekunden lang kein Mana. Wird auf Stufe 15 freigeschaltet.",
   "ability.rites_and_paths.overload.name": "Überladung",
   "ability.rites_and_paths.persistent_shadow.desc": "Verlässt du die Tarnung direkt nach einem Angriff aus ihr (oder geht dir dabei die Leiste aus), bleibst du einen Moment lang für alle außer dem Getroffenen unsichtbar: Dein nächster Treffer gegen ein anderes Ziel zählt als aus der Tarnung. Wird auf Stufe 5 freigeschaltet.",
   "ability.rites_and_paths.persistent_shadow.name": "Nachhallender Schatten",

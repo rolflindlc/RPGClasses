@@ -6,22 +6,12 @@
   },
   "effects": [
     {
-      "type": "rites_and_paths:attribute",
-      "modifiers": [
-        {
-          "attribute": "minecraft:generic.attack_damage",
-          "to": 0.15,
-          "operation": "multiply_base"
-        }
-      ]
-    },
-    {
       "type": "rites_and_paths:mechanic",
-      "id": "rites_and_paths:last_immortal_fury",
-      "min_seconds": 5,
-      "max_seconds": 5,
-      "cooldown_seconds": 300,
-      "weakness_seconds": 10
+      "id": "rites_and_paths:frenzy",
+      "max_stacks": 5,
+      "window_seconds": 5,
+      "attack_speed_per_stack": 0.06,
+      "lifesteal_per_stack": 0.02
     }
   ],
   "milestones": []

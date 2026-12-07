@@ -31,9 +31,9 @@ public final class ModEffects {
     /** Baluarte de Embestida: carrera forzada (cliente) y daño de contacto (content.PaladinSubclasses). */
     public static final RegistryObject<MobEffect> CHARGING_BULWARK =
             EFFECTS.register("charging_bulwark", () -> new StateEffect(MobEffectCategory.BENEFICIAL, 0xB4643C));
-    /** Última Furia Inmortal (Berserker Suicida): solo icono; la lógica está en content.BarbarianSubclasses. */
-    public static final RegistryObject<MobEffect> IMMORTAL_FURY =
-            EFFECTS.register("immortal_fury", () -> new StateEffect(MobEffectCategory.BENEFICIAL, 0x8C0A0A));
+    /** Frenesí del Berserker Suicida (07-12-2026; sustituye a la Última Furia): el nivel son las cargas. Solo icono. */
+    public static final RegistryObject<MobEffect> FRENZY =
+            EFFECTS.register("frenzy", () -> new StateEffect(MobEffectCategory.BENEFICIAL, 0xB01010));
     /** Plaga (Corruptor de Plagas): el daño periódico lo hace content.BarbarianSubclasses; la leche la cura. */
     /** Corrosión (Dracónido Ácido): −5 % de armadura y dureza por nivel del efecto. */
     public static final RegistryObject<MobEffect> CORROSION = EFFECTS.register("corrosion", () ->

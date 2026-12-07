@@ -376,6 +376,7 @@ public final class DamagePipeline {
                 attacker.crit(target);
                 io.github.rpgclasses.gear.SetEffects.onCrit(attacker, target, damage, melee);
                 RogueAbilities.noteCrit(attacker, target); // Ciclo del Asesino
+                BarbarianPerks.noteCrit(attacker, target); // Sobremuerte
                 log.add(backstab ? " | CRÍTICO SEGURO (sigilo) x%.2f" : " | CRÍTICO (%.0f%%) x%.2f",
                         backstab ? new Object[] {multiplier} : new Object[] {chance * 100, multiplier});
             } else {

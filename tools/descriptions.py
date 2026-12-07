@@ -25,7 +25,7 @@ EFFECT_DESC = {
     "guard_break": "Guardia Rota (Maestro del Giro): una bola cargada ha roto tu guardia. Tienes menos armadura y dureza.",
     "golden_spin": "Giro Dorado (Maestro del Giro): estás en pleno Rectángulo Dorado. No te puedes mover ni actuar, pero no recibes daño.",
     "hunters_mark": "Marca de Cazador (Ranger): el marcado recibe más daño de todas las fuentes.",
-    "immortal_fury": "Última Furia (Bárbaro): un golpe mortal te ha vuelto inmortal unos segundos. Si matas a tu agresor antes de que acabe, sobrevives.",
+    "frenzy": "Frenesí (Bárbaro): cada muerte suma una carga (hasta 5) con más velocidad de ataque y robo de vida. No puedes bloquear con escudo ni comer.",
     "iron_chorale": "Coral de Hierro (Bardo): recibes menos daño.",
     "mana_cadence": "Cadencia de Maná (Bardo): recuperas maná más rápido (un 1 % por nivel).",
     "march": "Marcha (Bardo): te mueves y atacas más rápido.",

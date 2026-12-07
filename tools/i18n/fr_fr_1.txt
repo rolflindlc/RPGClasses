@@ -267,17 +267,16 @@
 266 Marque du chasseur
 267 Lame imprégnée
 268 Jugement
-269 Dernière fureur immortelle
-270 Étendard de vie
-271 Pieds légers
-272 Longue roulade
-273 Écho martial
-274 Méditation
-275 Méditation (perk)
-276 Tireur mobile
-277 Impact
-278 Perforation
-279 Flèches de potion
-280 Contre rapide
-281 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
-282 Enfant de l'abîme
+269 Étendard de vie
+270 Pieds légers
+271 Longue roulade
+272 Écho martial
+273 Méditation
+274 Méditation (perk)
+275 Tireur mobile
+276 Impact
+277 Perforation
+278 Flèches de potion
+279 Contre rapide
+280 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
+281 Enfant de l'abîme

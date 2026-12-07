@@ -55,166 +55,164 @@
 54 Unbewaffneter Rückstoß
 55 Zoom
 56 Rassenaltar
-57 Deine kritischen Treffer verursachen deutlich mehr Schaden.
-58 Brutalität
-59 Wundenwut: Du verursachst mehr Schaden, je mehr Gesundheit dir fehlt.
-60 Wut
-61 Du erleidest weniger Schaden durch Stürze, Feuer und Explosionen und verlierst weniger Hunger.
-62 Abgehärtet
-63 Ohne Rüstung erhältst du Rüstung, Zähigkeit und Bewegungsgeschwindigkeit.
-64 Eisenhaut
-65 Der Sturmangriff reicht weiter und lädt schneller auf. Ruht, bis du den Sturmangriff hast.
-66 Stampede
-67 Kadenz
-68 Du bewegst dich schneller; bei vollem Zweig bremst dich das Zaubern nicht mehr ab.
-69 Fluss
-70 Macht
-71 Reserve
-72 Deine Beschwörungen haben mehr Gesundheit und verursachen mehr Schaden.
-73 Beschwörung
-74 Verstärkt die Feuerladungen: mehr Schaden pro Ladung und eine stärkere Entladungswelle.
-75 Wenn du dich einige Sekunden duckst und stillstehst, heilst du langsam bis zu einer Gesundheitsgrenze. Schaden unterbricht dies. Wenn du die Meditation beendest, erhältst du 4 Ladungen deiner Haltung, die 10 s lang nicht schwinden.
-76 Meditation
-77 Verstärkt die Steinladungen: mehr Rüstung und Zähigkeit pro Ladung und mehr Absorption bei der Entladung.
-78 Deine Entladungen beim Haltungswechsel und deine eigenen Haltungseffekte sind stärker: +20 % bei 5 Punkten und +40 % bei 10 (die maximalen Ladungen bleiben 10).
-79 Haltungsmeisterschaft
-80 Verstärkt die Wasserladungen: mehr Geschwindigkeit und Sprung pro Ladung und eine stärkere Entladung.
-81 Eine Aura um dich: Du und deine Verbündeten erhaltet Rüstung, und negative Effekte halten bei dir kürzer. Wird nicht mit der eines anderen Paladins gestapelt.
-82 Banner
-83 Vervielfacht die Rüstung und Zähigkeit der Teile, die du trägst.
-84 Kürass
-85 Du wirst weniger zurückgestoßen und stößt Feinde stärker zurück.
-86 Stoß
-87 Mehr Schaden gegen Untote und Nether-Mobs und etwas mehr Schaden insgesamt, wenn du keinen Schild trägst.
-88 Niederstrecken
-89 Negative Effekte halten bei dir kürzer.
-90 Wille
-91 Zielen
-92 Reichweite
-93 Bei vollem Zweig läufst du nach einem Nahkampftreffer einige Sekunden schneller.
-94 Rückzug
-95 Die Effekte deiner Trankpfeile halten länger an und sind stärker.
-96 Spezialpfeile
-97 Das Ausweichen von Epic Fight verbraucht weniger Ausdauer und seine Unverwundbarkeit hält länger.
-98 Akrobatik
-99 Schneide
-100 Mobs entdecken dich erst aus geringerer Entfernung, und deine kritischen Treffer aus der Unsichtbarkeit verursachen mehr Schaden.
-101 Schatten
-102 Deine Treffer können mit Toxin vergiften, einem langsamen Schaden, der sich nicht stapelt.
-103 Toxine
-104 Wind
-105 Ein ungepanzerter Krieger mit schweren Waffen. Je weniger Gesundheit er hat, desto mehr Schaden verursacht er, und seine kritischen Treffer sind die stärksten. Jedes Rüstungsteil schaltet seine natürliche Verteidigung ab, außer Barbarengeschirren (seiner Klassenausrüstung).
-106 Barbar
-107 Zauberwirker mit Iron's Spells. Viel Fernschaden und Nutzen im Tausch gegen sehr wenig Zähigkeit. Seine Zweige erhöhen Zauberstärke, Mana und Abklinggeschwindigkeit.
-108 Magier
-109 Klassenmerkmal: geringere maximale Gesundheit.
-110 Ein unbewaffneter, ungepanzerter Kämpfer. Seine Stufe gibt eine Grundlage an Schaden und Verteidigung; den Rest verdient er im Kampf, indem er Feuer-, Stein- oder Wasserladungen aufbaut. Rüstung schaltet seine Passiven ab und löscht die Ladungen, außer Mönchsroben (seiner Klassenausrüstung). Nunchaku, Sai, Bo und Schlagringe zählen als unbewaffnet.
-111 Mönch
-112 Kampfkörper: keine Rüstung (Mönchsroben zählen nicht), unbewaffneter Schaden, Rüstung und Zähigkeit wachsen mit deinen Basisklassenpunkten (voll bei 30). Feuer zieht 25 % von dieser Rüstung ab und Wasser 25 % von diesem Schaden.
-113 Der Tank der Gruppe. Hält mit Rüstung und Schild mehr aus als jeder andere, zieht Feinde an und schützt Verbündete. Verursacht allein wenig Schaden.
-114 Paladin
-115 Klassenmerkmal: mehr maximale Gesundheit.
-116 Bogenschütze. Stetiger Fernschaden, schnelle Pfeile mit großer Reichweite und gute Beweglichkeit. Kann Rüstung ohne Abzug tragen.
-117 Waldläufer
-118 Ein flinker Assassine mit leichten Waffen. Wird unsichtbar, schlägt überraschend mit garantierten kritischen Treffern zu und bewegt sich sehr schnell. Sehr zerbrechlich, wenn er erwischt wird.
-119 Schurke
-120 Klassenmerkmal: geringere maximale Gesundheit.
-121 Fällst du unter 30 % Gesundheit, werden Projektile im Umkreis von 6 Blöcken langsamer (60 s).
-122 Jeder 5. schadende Zauber bricht sich: 30 % davon springen auf einen weiteren Feind in der Nähe über.
-123 Wenn du die Unsichtbarkeit verlässt, blendet ein Krähenschwarm Feinde im Umkreis von 3 Blöcken für 1 s (15 s).
-124 Wenn du den Kampf beginnst, ertönt das Horn: Feinde im Umkreis von 16 Blöcken leuchten 8 s lang und deine Verbündeten erhalten 8 s lang Stärke (90 s).
-125 Jeder 11. Pfeil ist ein Drachenknochenpfeil: +50 % Schaden und durchbohrt einen Feind.
-126 Im Laub regenerierst du Gesundheit und Mobs, die weiter als 8 Blöcke entfernt sind, nehmen dich nicht ins Visier.
-127 Jeder getötete feindliche Mob fügt einen Fangzahn hinzu (max. 10, beim Tod verloren): +1 % Nahkampfschaden pro Fangzahn.
-128 Du lässt Wasser gefrieren, wenn du darauf gehst.
-129 2 s lang einen Nicht-Boss-Mob anzustarren versteinert ihn für 2 s (30 s).
-130 Wenn du zu einer Waffe einer anderen Disziplin wechselst, +10 % Nahkampfschaden für 3 s (6 s).
-131 Zieht Gegenstände und Erfahrungskugeln im Umkreis von 6 Blöcken an.
-132 Einen Bogen in der Luft zu spannen lässt dich gleiten.
-133 Wenn du stirbst, markiert eine Lichtsäule 10 min lang die Stelle, an der du gefallen bist.
-134 Jeder kritische Treffer würfelt: Bei einer 6 verursacht er zusätzlich ×1,5; bei einer 1 wird er zu einem normalen Treffer.
-135 Wenn du einen Nahkampftreffer einsteckst, besteht eine Chance von 15 %, den Angreifer in Brand zu setzen. Du hinterlässt leuchtende Fußspuren.
-136 Die Sonne verursacht bei dir nur halben Schaden.
-137 Erze im Umkreis von 4 Blöcken funkeln.
-138 Wer einen Mob trifft, der dich verfolgt (du oder deine Verbündeten), heilt 1 HP (einmal pro Sekunde).
-139 Ein tödlicher Treffer lässt dich in Flammen mit 30 % Gesundheit wiedergeboren werden (20 min). Wird nach Klassen- und Rassenfähigkeiten aufgelöst.
-140 Wenn du dich in der Luft duckst, schwebst du 3 s lang (10 s Abklingzeit).
-141 Du trägst ein goldenes Banner auf dem Rücken.
-142 Gewöhnlich
-143 Episch
-144 Selten
-145 Relikt
-146 Du kannst nur ein Relikt gleichzeitig tragen.
-147 Nur %s
-148 Nur Rasse %s
-149 Du schwimmst schneller und rennst nach dem Verlassen des Wassers 5 s lang schneller.
-150 Beim Haltungswechsel mit 8 oder mehr Ladungen springen die Perlen zwischen 3 Feinden hin und her.
-151 Wenn du einen Nahkampftreffer einsteckst, besteht eine Chance von 10 %, dass ein Blitz den Angreifer trifft (8 s).
-152 Wenn du die Meditation beendest, verlieren deine Verbündeten im Umkreis von 8 Blöcken einen negativen Effekt.
-153 Unter Wasser erholen deine Verbündeten im Umkreis von 5 Blöcken Luft. An Land löscht es das Feuer, wenn du brennst (10 s).
-154 Unter 6 Hungerkeulen isst du nur Essen aus deinem Inventar (ohne Effekte).
-155 5 % Chance, beim Töten einen gewöhnlichen Drop zu verdoppeln.
-156 Wenn dein Letztes Gefecht aktiviert wird, fliehen Mobs im Umkreis von 6 Blöcken.
-157 Wenn du einen Boss tötest, bewahrt der Schädel seine Trophäe auf und verleiht dir bis zum nächsten eine Eigenschaft dieses Bosses (Feuerimmunität, Verlangsamungsimmunität, Witherimmunität … oder +10 % Schaden).
-158 Der Schädel bewahrt die Trophäe von %s auf
-159 Die Berserkerwut schlägt die Trommeln: Deine Verbündeten im Umkreis von 10 Blöcken greifen 10 s lang schneller an.
-160 Alle 30 s fliegt ein Irrlicht zur nächsten Truhe oder zum nächsten Spawner im Umkreis von 24 Blöcken.
+57 Brutalität
+58 Wundenwut: Du verursachst mehr Schaden, je mehr Gesundheit dir fehlt.
+59 Wut
+60 Du erleidest weniger Schaden durch Stürze, Feuer und Explosionen und verlierst weniger Hunger.
+61 Abgehärtet
+62 Ohne Rüstung erhältst du Rüstung, Zähigkeit und Bewegungsgeschwindigkeit.
+63 Eisenhaut
+64 Der Sturmangriff reicht weiter und lädt schneller auf. Ruht, bis du den Sturmangriff hast.
+65 Stampede
+66 Kadenz
+67 Du bewegst dich schneller; bei vollem Zweig bremst dich das Zaubern nicht mehr ab.
+68 Fluss
+69 Macht
+70 Reserve
+71 Deine Beschwörungen haben mehr Gesundheit und verursachen mehr Schaden.
+72 Beschwörung
+73 Verstärkt die Feuerladungen: mehr Schaden pro Ladung und eine stärkere Entladungswelle.
+74 Wenn du dich einige Sekunden duckst und stillstehst, heilst du langsam bis zu einer Gesundheitsgrenze. Schaden unterbricht dies. Wenn du die Meditation beendest, erhältst du 4 Ladungen deiner Haltung, die 10 s lang nicht schwinden.
+75 Meditation
+76 Verstärkt die Steinladungen: mehr Rüstung und Zähigkeit pro Ladung und mehr Absorption bei der Entladung.
+77 Deine Entladungen beim Haltungswechsel und deine eigenen Haltungseffekte sind stärker: +20 % bei 5 Punkten und +40 % bei 10 (die maximalen Ladungen bleiben 10).
+78 Haltungsmeisterschaft
+79 Verstärkt die Wasserladungen: mehr Geschwindigkeit und Sprung pro Ladung und eine stärkere Entladung.
+80 Eine Aura um dich: Du und deine Verbündeten erhaltet Rüstung, und negative Effekte halten bei dir kürzer. Wird nicht mit der eines anderen Paladins gestapelt.
+81 Banner
+82 Vervielfacht die Rüstung und Zähigkeit der Teile, die du trägst.
+83 Kürass
+84 Du wirst weniger zurückgestoßen und stößt Feinde stärker zurück.
+85 Stoß
+86 Mehr Schaden gegen Untote und Nether-Mobs und etwas mehr Schaden insgesamt, wenn du keinen Schild trägst.
+87 Niederstrecken
+88 Negative Effekte halten bei dir kürzer.
+89 Wille
+90 Zielen
+91 Reichweite
+92 Bei vollem Zweig läufst du nach einem Nahkampftreffer einige Sekunden schneller.
+93 Rückzug
+94 Die Effekte deiner Trankpfeile halten länger an und sind stärker.
+95 Spezialpfeile
+96 Das Ausweichen von Epic Fight verbraucht weniger Ausdauer und seine Unverwundbarkeit hält länger.
+97 Akrobatik
+98 Schneide
+99 Mobs entdecken dich erst aus geringerer Entfernung, und deine kritischen Treffer aus der Unsichtbarkeit verursachen mehr Schaden.
+100 Schatten
+101 Deine Treffer können mit Toxin vergiften, einem langsamen Schaden, der sich nicht stapelt.
+102 Toxine
+103 Wind
+104 Ein ungepanzerter Krieger mit schweren Waffen. Je weniger Gesundheit er hat, desto mehr Schaden verursacht er, und seine kritischen Treffer sind die stärksten. Jedes Rüstungsteil schaltet seine natürliche Verteidigung ab, außer Barbarengeschirren (seiner Klassenausrüstung).
+105 Barbar
+106 Zauberwirker mit Iron's Spells. Viel Fernschaden und Nutzen im Tausch gegen sehr wenig Zähigkeit. Seine Zweige erhöhen Zauberstärke, Mana und Abklinggeschwindigkeit.
+107 Magier
+108 Klassenmerkmal: geringere maximale Gesundheit.
+109 Ein unbewaffneter, ungepanzerter Kämpfer. Seine Stufe gibt eine Grundlage an Schaden und Verteidigung; den Rest verdient er im Kampf, indem er Feuer-, Stein- oder Wasserladungen aufbaut. Rüstung schaltet seine Passiven ab und löscht die Ladungen, außer Mönchsroben (seiner Klassenausrüstung). Nunchaku, Sai, Bo und Schlagringe zählen als unbewaffnet.
+110 Mönch
+111 Kampfkörper: keine Rüstung (Mönchsroben zählen nicht), unbewaffneter Schaden, Rüstung und Zähigkeit wachsen mit deinen Basisklassenpunkten (voll bei 30). Feuer zieht 25 % von dieser Rüstung ab und Wasser 25 % von diesem Schaden.
+112 Der Tank der Gruppe. Hält mit Rüstung und Schild mehr aus als jeder andere, zieht Feinde an und schützt Verbündete. Verursacht allein wenig Schaden.
+113 Paladin
+114 Klassenmerkmal: mehr maximale Gesundheit.
+115 Bogenschütze. Stetiger Fernschaden, schnelle Pfeile mit großer Reichweite und gute Beweglichkeit. Kann Rüstung ohne Abzug tragen.
+116 Waldläufer
+117 Ein flinker Assassine mit leichten Waffen. Wird unsichtbar, schlägt überraschend mit garantierten kritischen Treffern zu und bewegt sich sehr schnell. Sehr zerbrechlich, wenn er erwischt wird.
+118 Schurke
+119 Klassenmerkmal: geringere maximale Gesundheit.
+120 Fällst du unter 30 % Gesundheit, werden Projektile im Umkreis von 6 Blöcken langsamer (60 s).
+121 Jeder 5. schadende Zauber bricht sich: 30 % davon springen auf einen weiteren Feind in der Nähe über.
+122 Wenn du die Unsichtbarkeit verlässt, blendet ein Krähenschwarm Feinde im Umkreis von 3 Blöcken für 1 s (15 s).
+123 Wenn du den Kampf beginnst, ertönt das Horn: Feinde im Umkreis von 16 Blöcken leuchten 8 s lang und deine Verbündeten erhalten 8 s lang Stärke (90 s).
+124 Jeder 11. Pfeil ist ein Drachenknochenpfeil: +50 % Schaden und durchbohrt einen Feind.
+125 Im Laub regenerierst du Gesundheit und Mobs, die weiter als 8 Blöcke entfernt sind, nehmen dich nicht ins Visier.
+126 Jeder getötete feindliche Mob fügt einen Fangzahn hinzu (max. 10, beim Tod verloren): +1 % Nahkampfschaden pro Fangzahn.
+127 Du lässt Wasser gefrieren, wenn du darauf gehst.
+128 2 s lang einen Nicht-Boss-Mob anzustarren versteinert ihn für 2 s (30 s).
+129 Wenn du zu einer Waffe einer anderen Disziplin wechselst, +10 % Nahkampfschaden für 3 s (6 s).
+130 Zieht Gegenstände und Erfahrungskugeln im Umkreis von 6 Blöcken an.
+131 Einen Bogen in der Luft zu spannen lässt dich gleiten.
+132 Wenn du stirbst, markiert eine Lichtsäule 10 min lang die Stelle, an der du gefallen bist.
+133 Jeder kritische Treffer würfelt: Bei einer 6 verursacht er zusätzlich ×1,5; bei einer 1 wird er zu einem normalen Treffer.
+134 Wenn du einen Nahkampftreffer einsteckst, besteht eine Chance von 15 %, den Angreifer in Brand zu setzen. Du hinterlässt leuchtende Fußspuren.
+135 Die Sonne verursacht bei dir nur halben Schaden.
+136 Erze im Umkreis von 4 Blöcken funkeln.
+137 Wer einen Mob trifft, der dich verfolgt (du oder deine Verbündeten), heilt 1 HP (einmal pro Sekunde).
+138 Ein tödlicher Treffer lässt dich in Flammen mit 30 % Gesundheit wiedergeboren werden (20 min). Wird nach Klassen- und Rassenfähigkeiten aufgelöst.
+139 Wenn du dich in der Luft duckst, schwebst du 3 s lang (10 s Abklingzeit).
+140 Du trägst ein goldenes Banner auf dem Rücken.
+141 Gewöhnlich
+142 Episch
+143 Selten
+144 Relikt
+145 Du kannst nur ein Relikt gleichzeitig tragen.
+146 Nur %s
+147 Nur Rasse %s
+148 Du schwimmst schneller und rennst nach dem Verlassen des Wassers 5 s lang schneller.
+149 Beim Haltungswechsel mit 8 oder mehr Ladungen springen die Perlen zwischen 3 Feinden hin und her.
+150 Wenn du einen Nahkampftreffer einsteckst, besteht eine Chance von 10 %, dass ein Blitz den Angreifer trifft (8 s).
+151 Wenn du die Meditation beendest, verlieren deine Verbündeten im Umkreis von 8 Blöcken einen negativen Effekt.
+152 Unter Wasser erholen deine Verbündeten im Umkreis von 5 Blöcken Luft. An Land löscht es das Feuer, wenn du brennst (10 s).
+153 Unter 6 Hungerkeulen isst du nur Essen aus deinem Inventar (ohne Effekte).
+154 5 % Chance, beim Töten einen gewöhnlichen Drop zu verdoppeln.
+155 Wenn dein Letztes Gefecht aktiviert wird, fliehen Mobs im Umkreis von 6 Blöcken.
+156 Wenn du einen Boss tötest, bewahrt der Schädel seine Trophäe auf und verleiht dir bis zum nächsten eine Eigenschaft dieses Bosses (Feuerimmunität, Verlangsamungsimmunität, Witherimmunität … oder +10 % Schaden).
+157 Der Schädel bewahrt die Trophäe von %s auf
+158 Die Berserkerwut schlägt die Trommeln: Deine Verbündeten im Umkreis von 10 Blöcken greifen 10 s lang schneller an.
+159 Alle 30 s fliegt ein Irrlicht zur nächsten Truhe oder zum nächsten Spawner im Umkreis von 24 Blöcken.
+160 %1$s wurde von einem Pfeil von %2$s in den Himmel gesprengt
 161 %1$s wurde von einem Pfeil von %2$s in den Himmel gesprengt
-162 %1$s wurde von einem Pfeil von %2$s in den Himmel gesprengt
+162 %1$s wurde von %2$s niedergetrampelt
 163 %1$s wurde von %2$s niedergetrampelt
-164 %1$s wurde von %2$s niedergetrampelt
+164 %1$s verbrannte in %2$ss Drachenfeuer
 165 %1$s verbrannte in %2$ss Drachenfeuer
-166 %1$s verbrannte in %2$ss Drachenfeuer
+166 %1$s erfror in %2$ss Drachenfrost
 167 %1$s erfror in %2$ss Drachenfrost
-168 %1$s erfror in %2$ss Drachenfrost
+168 %1$s wurde von %2$ss Drachenblitz niedergestreckt
 169 %1$s wurde von %2$ss Drachenblitz niedergestreckt
-170 %1$s wurde von %2$ss Drachenblitz niedergestreckt
+170 %1$s wurde von %2$s gerichtet
 171 %1$s wurde von %2$s gerichtet
-172 %1$s wurde von %2$s gerichtet
+172 %1$s fiel %2$ss Kampfkunst zum Opfer
 173 %1$s fiel %2$ss Kampfkunst zum Opfer
-174 %1$s fiel %2$ss Kampfkunst zum Opfer
-175 %1$s erlag der Seuche
-176 %1$s erlag %2$ss Seuche
-177 %1$s wurde vom Wasser gelöscht
+174 %1$s erlag der Seuche
+175 %1$s erlag %2$ss Seuche
+176 %1$s wurde vom Wasser gelöscht
+177 %1$s wurde von %2$ss Schockwelle niedergeworfen
 178 %1$s wurde von %2$ss Schockwelle niedergeworfen
-179 %1$s wurde von %2$ss Schockwelle niedergeworfen
-180 %1$s verdorrte in der Sonne
-181 %1$s starb an einer Toxinvergiftung
-182 %1$s starb an einer Toxinvergiftung auf der Flucht vor %2$s
-183 Rüstung
-184 Bogen
-185 Schwere Waffen
-186 Leichte Waffen
-187 Magie
-188 Schilde
-189 Arkaner Schritt
-190 Banner
-191 Berserkerwut
-192 Bollwerk
-193 Stürmendes Bollwerk
-194 Ausdauer
-195 Jägermal
-196 Letzte Wut
-197 Seuche
-198 Rückzug
-199 Spott
-200 Toxin
-201 Wasser
-202 Blut
-203 Unheimlich
-204 Ender
-205 Hervorrufung
-206 Feuer
-207 Eis
-208 Blitz
-209 Natur
-210 Köder
-211 Feuerschuppen: Jedes Teil verringert Feuerschaden.
-212 Eisschuppen: Jedes Teil verringert Eisschaden.
-213 Blitzschuppen: Jedes Teil verringert Blitzschaden.
-214 Schaltet die unbewaffneten Passiven des Barbaren nicht ab.
-215 Schaltet den Kampfkörper nicht ab und löscht die Ladungen des Mönchs nicht.
-216 Kriegsrasseln: Der erste Treffer nach 2 s Rennen schleudert stärker zurück.
-217 Kettenglieder-Geschirr
-218 Knirschen: Deine kritischen Treffer verlangsamen das Ziel für 1 s (einmal alle 3 s pro Ziel).
-219 Knochenbrecher-Geschirr
+179 %1$s verdorrte in der Sonne
+180 %1$s starb an einer Toxinvergiftung
+181 %1$s starb an einer Toxinvergiftung auf der Flucht vor %2$s
+182 Rüstung
+183 Bogen
+184 Schwere Waffen
+185 Leichte Waffen
+186 Magie
+187 Schilde
+188 Arkaner Schritt
+189 Banner
+190 Berserkerwut
+191 Bollwerk
+192 Stürmendes Bollwerk
+193 Ausdauer
+194 Jägermal
+195 Seuche
+196 Rückzug
+197 Spott
+198 Toxin
+199 Wasser
+200 Blut
+201 Unheimlich
+202 Ender
+203 Hervorrufung
+204 Feuer
+205 Eis
+206 Blitz
+207 Natur
+208 Köder
+209 Feuerschuppen: Jedes Teil verringert Feuerschaden.
+210 Eisschuppen: Jedes Teil verringert Eisschaden.
+211 Blitzschuppen: Jedes Teil verringert Blitzschaden.
+212 Schaltet die unbewaffneten Passiven des Barbaren nicht ab.
+213 Schaltet den Kampfkörper nicht ab und löscht die Ladungen des Mönchs nicht.
+214 Kriegsrasseln: Der erste Treffer nach 2 s Rennen schleudert stärker zurück.
+215 Kettenglieder-Geschirr
+216 Knirschen: Deine kritischen Treffer verlangsamen das Ziel für 1 s (einmal alle 3 s pro Ziel).
+217 Knochenbrecher-Geschirr

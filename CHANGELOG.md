@@ -27,6 +27,14 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Suicidal Berserker: Frenzy (07-12-2026).** Replaces the +15% damage and the Last Immortal Fury (too close to the
+  Indestructible's "don't die" coin). Each kill adds a stack (up to 5) and renews a 5 s window; each stack gives +6%
+  attack speed and 2% melee life steal. While it lasts you can't block with a shield or eat. New effect icon.
+- **Barbarian, Brutality:** keeps +50% crit damage; with the branch full, the damage left over from a killing crit
+  jumps to the nearest enemy within 4 blocks (**Overkill**; it doesn't crit again).
+- **Cleric: Divine Reserve → Fervor (07-12-2026).** +100 max mana (was +300 and +40% regeneration, the same branch as
+  the Mage's Reserve). Your base regeneration doesn't drop, and each injured ally (below 75% health) within 16 blocks
+  gives +8% mana regeneration, up to 4. Its perks (Faith Return, Blind Faith) stay.
 - **Rogue (07-12-2026): milestones at levels 5, 15 and 30** (before, only Stealth).
   - **Lingering Shadow (level 5, passive):** if Stealth ends within 1 s of attacking from it (you stand up or the bar
     runs out), you stay invisible for 1.5 s to everyone but the one you hit; your next hit on another target counts as

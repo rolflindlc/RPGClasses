@@ -60,7 +60,8 @@ classes = {
  "barbarian": dict(icon="minecraft:iron_axe", roles=["melee","daño"], kit="barbarian", crit=0.05, armor_rule=True,
    walls=dict(magic=.6, bow=.45, light=.45, armor=.25),  # Adenda del Clérigo, 11.1: Armadura −25 % (antes n/a)
    branches=[("fury",[{"type":R("wound_fury"),"per_missing_health_pct":{"from":.001,"to":.01},"cap":.75}]),
-             ("brutality",[attr([(R("crit_damage"), to(.5))])]),
+             # 07-12-2026: Sobremuerte con la rama llena (el +50 % de daño crítico se queda).
+             ("brutality",[attr([(R("crit_damage"), to(.5))]), mech("overkill", radius=4, min_points=10)]),
              ("iron_skin",[attr([(MC+"armor", to(16)), (MC+"armor_toughness", to(6)), (MC+"movement_speed", to(.25,"multiply_base"))], NOARM)])],
    milestones=[ms(5,"bloodthirst"), ms(15,"charge"), ms(30,"berserker_rage")],
    subs=["indestructible","suicidal_berserker","plague_corruptor"]),
@@ -250,8 +251,9 @@ subs = {
  "indestructible": ("barbarian","minecraft:totem_of_undying",[attr([(MC+"max_health", to(10))]),
      mech("death_gamble", first_chance=.75, chance=.5, flip_seconds=1.6, result_seconds=1.5, immortal_seconds=1,
           area_damage=1, radius=3, knockback_blocks=5)], []),
- "suicidal_berserker": ("barbarian","minecraft:netherite_axe",[attr([(MC+"attack_damage", to(.15,"multiply_base"))]),
-     mech("last_immortal_fury", min_seconds=5, max_seconds=5, cooldown_seconds=300, weakness_seconds=10)], []),
+ # Frenesí (revisión de balance del 07-12-2026): sustituye al +15 % de daño y a la Última Furia Inmortal.
+ "suicidal_berserker": ("barbarian","minecraft:netherite_axe",[
+     mech("frenzy", max_stacks=5, window_seconds=5, attack_speed_per_stack=.06, lifesteal_per_stack=.02)], []),
  # Huésped de la Plaga (id plague_corruptor; adenda de subclases del 29-11-2026): parásito con Saciedad y tecla propia.
  "plague_corruptor": ("barbarian","minecraft:rotten_flesh",[
      mech("resistant_blood", effects=["minecraft:hunger","minecraft:poison","minecraft:wither"], duration_reduction={"to":1.0}),

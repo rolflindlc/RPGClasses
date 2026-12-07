@@ -267,17 +267,16 @@
 266 Marchio del cacciatore
 267 Lama infusa
 268 Giudizio
-269 Ultima furia immortale
-270 Stendardo della vita
-271 Piedi leggeri
-272 Rotolata lunga
-273 Eco marziale
-274 Meditazione
-275 Meditazione (perk)
-276 Tiratore mobile
-277 Impatto
-278 Perforazione
-279 Frecce con pozione
-280 Contrattacco rapido
-281 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
-282 Figlio dell'abisso
+269 Stendardo della vita
+270 Piedi leggeri
+271 Rotolata lunga
+272 Eco marziale
+273 Meditazione
+274 Meditazione (perk)
+275 Tiratore mobile
+276 Impatto
+277 Perforazione
+278 Frecce con pozione
+279 Contrattacco rapido
+280 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
+281 Figlio dell'abisso

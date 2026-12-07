@@ -144,6 +144,8 @@ public class RpgClasses {
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.ranger.Volley());
         io.github.rpgclasses.content.ranger.Volley.register();
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.barbarian.PlagueHost());
+        // Frenesí del Berserker Suicida (revisión de balance del 07-12-2026).
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.barbarian.Frenzy());
         io.github.rpgclasses.content.barbarian.PlagueHost.register();
         MinecraftForge.EVENT_BUS.register(new BannerAura());
         MinecraftForge.EVENT_BUS.register(new RangerPerks());

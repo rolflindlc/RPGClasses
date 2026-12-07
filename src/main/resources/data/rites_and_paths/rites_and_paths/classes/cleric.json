@@ -162,26 +162,36 @@
           "modifiers": [
             {
               "attribute": "irons_spellbooks:max_mana",
-              "to": 300,
+              "to": 100,
               "operation": "add"
             },
             {
               "attribute": "irons_spellbooks:mana_regen",
               "values": [
-                -0.2,
-                -0.325,
-                -0.411,
-                -0.473,
-                -0.52,
-                -0.557,
-                -0.587,
-                -0.612,
-                -0.632,
-                -0.65
+                -0.091,
+                -0.167,
+                -0.231,
+                -0.286,
+                -0.333,
+                -0.375,
+                -0.412,
+                -0.444,
+                -0.474,
+                -0.5
               ],
               "operation": "multiply_base"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:fervor",
+          "regen_per_ally": {
+            "to": 0.08
+          },
+          "max_injured": 4,
+          "injured_below": 0.75,
+          "radius": 16
         }
       ],
       "perks": [

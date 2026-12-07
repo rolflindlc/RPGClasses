@@ -15,135 +15,133 @@
 14 Parte da cura excedente (acima da vida máxima) se converte em absorção por alguns segundos.
 15 Os efeitos benéficos que você dá com seus feitiços duram mais. Não afeta as habilidades de classe.
 16 Bênção
-17 Mais mana máxima e mais regeneração de mana.
-18 Reserva Divina
-19 Seus feitiços curam mais e dão mais absorção (também os que lança em si mesmo). Não afeta as habilidades de classe.
-20 Cura
-21 Suas curas encurtam os efeitos negativos de quem é curado.
-22 Purificação
-23 Curandeiro sagrado: uma espécie de mago de cura que compartilha a escola sagrada com o Paladino. Sua magia sagrada não tem muro e as demais escolas perdem 35%. É muito fraco com armas, armaduras e escudos. Cura, prolonga buffs, purifica, protege com escudos de luz e salva os aliados do golpe final.
-24 Clérigo
-25 Traço de classe: um pouco mais de vida máxima.
-26 %1$s deu a vida pelos aliados
-27 %1$s deu a vida pelos aliados lutando contra %2$s
-28 Forma Angelical
-29 Caído
-30 Caído: %s s
-31 Sacrifício final
-32 Absolvição
-33 Bênção
-34 Fé Cega
-35 Retorno de Fé
-36 Voz Distante
-37 Bênção Maior
-38 Auréola
-39 Cura
-40 Canal de Vida
-41 Determinação
-42 Fé Própria
-43 Penitência
-44 Corpo em Oração
-45 Purificação
-46 Bênção Egoísta
-47 Graça Alada
-48 %s caiu! Cure-o em %s s.
-49 Você caiu! Se um aliado curar você em %s s, você se levanta.
-50 Sacrifício final: pressione de novo para dar sua vida por %s.
-51 %s deu a vida por você.
-52 %s já está com a vida cheia.
-53 Você não tem mana suficiente.
-54 Você não está olhando para nenhum aliado ao alcance.
-55 Você para de rezar.
-56 A prece se rompeu: %s não está mais ao seu alcance.
-57 Não há aliados ao alcance por quem rezar.
-58 Você reza por %s.
-59 %s levantou você!
-60 Você levantou %s.
-61 O Santuário se rompeu.
-62 Nível de Absorção
-63 Duração da absorção
-64 Recarga por aliado
-65 Dura após soltar (do tempo canalizado)
-66 Mana por segundo canalizando
-67 Velocidade canalizando
-68 Em combate durante
-69 Tempo para confirmar
-70 Excedente convertido em absorção
-71 Conversão
-72 Vida máxima que você paga
-73 Duração dos efeitos negativos removida
-74 Tempo caído
-75 Duração dos seus buffs
-76 Duração dos seus buffs
-77 Tempo de expansão
-78 Níveis extras dos seus buffs
-79 Mana dos seus buffs
-80 Redução do dano de queda
-81 Corações dourados (da vida que tinha)
-82 Invulnerabilidade do Sacrifício final
-83 Vida que falta recuperada (Sacrifício final)
-84 Poder total até (blocos)
-85 Distância extra sem perda (blocos)
-86 Cura e absorção dos seus feitiços
-87 Regeneração de mana em combate
-88 Brilham abaixo de
-89 Mana do feitiço recuperada
-90 Nível máximo (0 = I)
-91 Canalização máxima
-92 Alvos que contam por lançamento
-93 Poder mínimo à distância
-94 Poder mínimo a partir de (blocos)
-95 Distância máxima até o aliado (blocos)
-96 Cura em outros
-97 Regeneração de mana fora de combate
-98 Você recupera do que cura
-99 Redução do ramo x
-100 Nível de Regeneração
-101 Imunidade ao se levantar
-102 Vida mínima ao se levantar
-103 Cura em você
-104 Vida do escudo
-105 Regeneração do escudo por segundo
-106 Queda lenta a partir do nível
-107 Duração passada ao inimigo
-108 Você converte muito menos excedente em absorção, mas o limite sobe para metade da vida máxima.
-109 Você converte mais excedente em absorção, mas o limite cai muito.
-110 Seus buffs sobem um nível (até III), mas custam mais mana e duram um pouco menos.
-111 Bênção Maior
-112 Seus buffs em área só afetam você, mas duram muito mais.
-113 Bênção Egoísta
-114 Você regenera muito mais mana fora de combate e um pouco menos em combate.
-115 Fé Cega
-116 Menos mana máxima; ao curar de verdade outra pessoa, você recupera parte da mana do feitiço.
-117 Retorno de Fé
-118 Seus feitiços curam muito menos você, mas você recupera metade do que cura nos outros (até 3 por lançamento).
-119 Canal de Vida
-120 Seus feitiços curam muito mais você, mas muito menos os outros.
-121 Fé Própria
-122 A primeira cura em cada aliado de tempos em tempos remove todos os efeitos negativos dele, mas a redução do ramo cai pela metade.
-123 Absolvição
-124 O que você encurta de um efeito negativo passa para o inimigo mais próximo, com metade dessa duração.
-125 Penitência
-126 Asas de luz: menos dano de queda e queda lenta, uma auréola que regenera os aliados próximos e, a partir do nível 5, a Forma Angelical: você voa por alguns segundos enquanto você e seus aliados regeneram e são purificados.
-127 Anjo
-128 Reze por um aliado mesmo sem vê-lo: seu corpo fica ajoelhado e você vira uma cabeça flutuante que o acompanha. Dela você lança seus feitiços, mais fracos quanto mais longe estiver seu corpo, e sua prece anula o primeiro golpe que o mataria.
-129 Intercessor
-130 Cura com o próprio sangue: mais vida, menos dano recebido quando está gravemente ferido e o Vínculo de Sangue, que o faz carregar a dor de um aliado e dividir a sua com um inimigo. A partir do nível 5, o Sacrifício: você paga vida para curar um aliado, sem recarga. Se não puder mais pagar, pode dar a vida por ele.
-131 Mártir
-132 %s (agora)
-133 %s (%s blocos)
-134 Parar de rezar
-135 Prece: por quem você reza?
-136 Raça
-137 Rank %s/%s
-138 Arraste para se mover · Roda: zoom · Passe o mouse sobre um nó para ver detalhes
-139 Atributos
-140 Rank máximo alcançado
-141 Rito concluído
-142 Rito em andamento
-143 Conclua o rito anterior para iniciar este.
-144 Novas habilidades: %s
-145 Melhorias neste Rank:
-146 Desbloqueia no Rank %s
-147 Tamanho da cabeça (blocos)
-148 Corpo em oração
+17 Seus feitiços curam mais e dão mais absorção (também os que lança em si mesmo). Não afeta as habilidades de classe.
+18 Cura
+19 Suas curas encurtam os efeitos negativos de quem é curado.
+20 Purificação
+21 Curandeiro sagrado: uma espécie de mago de cura que compartilha a escola sagrada com o Paladino. Sua magia sagrada não tem muro e as demais escolas perdem 35%. É muito fraco com armas, armaduras e escudos. Cura, prolonga buffs, purifica, protege com escudos de luz e salva os aliados do golpe final.
+22 Clérigo
+23 Traço de classe: um pouco mais de vida máxima.
+24 %1$s deu a vida pelos aliados
+25 %1$s deu a vida pelos aliados lutando contra %2$s
+26 Forma Angelical
+27 Caído
+28 Caído: %s s
+29 Sacrifício final
+30 Absolvição
+31 Bênção
+32 Fé Cega
+33 Retorno de Fé
+34 Voz Distante
+35 Bênção Maior
+36 Auréola
+37 Cura
+38 Canal de Vida
+39 Determinação
+40 Fé Própria
+41 Penitência
+42 Corpo em Oração
+43 Purificação
+44 Bênção Egoísta
+45 Graça Alada
+46 %s caiu! Cure-o em %s s.
+47 Você caiu! Se um aliado curar você em %s s, você se levanta.
+48 Sacrifício final: pressione de novo para dar sua vida por %s.
+49 %s deu a vida por você.
+50 %s já está com a vida cheia.
+51 Você não tem mana suficiente.
+52 Você não está olhando para nenhum aliado ao alcance.
+53 Você para de rezar.
+54 A prece se rompeu: %s não está mais ao seu alcance.
+55 Não há aliados ao alcance por quem rezar.
+56 Você reza por %s.
+57 %s levantou você!
+58 Você levantou %s.
+59 O Santuário se rompeu.
+60 Nível de Absorção
+61 Duração da absorção
+62 Recarga por aliado
+63 Dura após soltar (do tempo canalizado)
+64 Mana por segundo canalizando
+65 Velocidade canalizando
+66 Em combate durante
+67 Tempo para confirmar
+68 Excedente convertido em absorção
+69 Conversão
+70 Vida máxima que você paga
+71 Duração dos efeitos negativos removida
+72 Tempo caído
+73 Duração dos seus buffs
+74 Duração dos seus buffs
+75 Tempo de expansão
+76 Níveis extras dos seus buffs
+77 Mana dos seus buffs
+78 Redução do dano de queda
+79 Corações dourados (da vida que tinha)
+80 Invulnerabilidade do Sacrifício final
+81 Vida que falta recuperada (Sacrifício final)
+82 Poder total até (blocos)
+83 Distância extra sem perda (blocos)
+84 Cura e absorção dos seus feitiços
+85 Regeneração de mana em combate
+86 Brilham abaixo de
+87 Mana do feitiço recuperada
+88 Nível máximo (0 = I)
+89 Canalização máxima
+90 Alvos que contam por lançamento
+91 Poder mínimo à distância
+92 Poder mínimo a partir de (blocos)
+93 Distância máxima até o aliado (blocos)
+94 Cura em outros
+95 Regeneração de mana fora de combate
+96 Você recupera do que cura
+97 Redução do ramo x
+98 Nível de Regeneração
+99 Imunidade ao se levantar
+100 Vida mínima ao se levantar
+101 Cura em você
+102 Vida do escudo
+103 Regeneração do escudo por segundo
+104 Queda lenta a partir do nível
+105 Duração passada ao inimigo
+106 Você converte muito menos excedente em absorção, mas o limite sobe para metade da vida máxima.
+107 Você converte mais excedente em absorção, mas o limite cai muito.
+108 Seus buffs sobem um nível (até III), mas custam mais mana e duram um pouco menos.
+109 Bênção Maior
+110 Seus buffs em área só afetam você, mas duram muito mais.
+111 Bênção Egoísta
+112 Você regenera muito mais mana fora de combate e um pouco menos em combate.
+113 Fé Cega
+114 Menos mana máxima; ao curar de verdade outra pessoa, você recupera parte da mana do feitiço.
+115 Retorno de Fé
+116 Seus feitiços curam muito menos você, mas você recupera metade do que cura nos outros (até 3 por lançamento).
+117 Canal de Vida
+118 Seus feitiços curam muito mais você, mas muito menos os outros.
+119 Fé Própria
+120 A primeira cura em cada aliado de tempos em tempos remove todos os efeitos negativos dele, mas a redução do ramo cai pela metade.
+121 Absolvição
+122 O que você encurta de um efeito negativo passa para o inimigo mais próximo, com metade dessa duração.
+123 Penitência
+124 Asas de luz: menos dano de queda e queda lenta, uma auréola que regenera os aliados próximos e, a partir do nível 5, a Forma Angelical: você voa por alguns segundos enquanto você e seus aliados regeneram e são purificados.
+125 Anjo
+126 Reze por um aliado mesmo sem vê-lo: seu corpo fica ajoelhado e você vira uma cabeça flutuante que o acompanha. Dela você lança seus feitiços, mais fracos quanto mais longe estiver seu corpo, e sua prece anula o primeiro golpe que o mataria.
+127 Intercessor
+128 Cura com o próprio sangue: mais vida, menos dano recebido quando está gravemente ferido e o Vínculo de Sangue, que o faz carregar a dor de um aliado e dividir a sua com um inimigo. A partir do nível 5, o Sacrifício: você paga vida para curar um aliado, sem recarga. Se não puder mais pagar, pode dar a vida por ele.
+129 Mártir
+130 %s (agora)
+131 %s (%s blocos)
+132 Parar de rezar
+133 Prece: por quem você reza?
+134 Raça
+135 Rank %s/%s
+136 Arraste para se mover · Roda: zoom · Passe o mouse sobre um nó para ver detalhes
+137 Atributos
+138 Rank máximo alcançado
+139 Rito concluído
+140 Rito em andamento
+141 Conclua o rito anterior para iniciar este.
+142 Novas habilidades: %s
+143 Melhorias neste Rank:
+144 Desbloqueia no Rank %s
+145 Tamanho da cabeça (blocos)
+146 Corpo em oração

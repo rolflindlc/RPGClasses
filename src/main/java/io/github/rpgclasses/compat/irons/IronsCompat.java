@@ -131,6 +131,8 @@ public final class IronsCompat {
         installChronoBridge();
         // Mago (revisión de balance del 07-12-2026): Sobrecarga y rasgos de rama llena.
         MageTraits.init();
+        // Clérigo (07-12-2026): Fervor, regeneración de maná por aliado herido.
+        MinecraftForge.EVENT_BUS.register(new Fervor());
         // Aliento del Dracónido (adenda de razas 0.7): gasta maná de Iron's.
         io.github.rpgclasses.content.race.DraconicBreath.manaBridge = (player, cost) -> {
             MagicData magic = MagicData.getPlayerMagicData(player);

@@ -84,5 +84,22 @@
   "param.rites_and_paths.max_bonus_damage": "Maximum extra damage",
   "param.rites_and_paths.missing_health": "Missing health",
   "param.rites_and_paths.shadow_seconds": "You stay invisible",
-  "param.rites_and_paths.vanish_seconds": "Stealth without spending bar"
+  "param.rites_and_paths.vanish_seconds": "Stealth without spending bar",
+  "branch.rites_and_paths.barbarian.brutality.desc": "Your critical hits deal much more damage. With the branch full, the damage left over from a killing critical hit jumps to the nearest enemy.",
+  "branch.rites_and_paths.cleric.divine_reserve.name": "Fervor",
+  "branch.rites_and_paths.cleric.divine_reserve.desc": "More maximum mana, and you regenerate more mana for each injured ally near you (up to 4). Faith feeds on need.",
+  "subclass.rites_and_paths.suicidal_berserker.desc": "Frenzy: each kill in quick succession adds a stack (up to 5) that gives attack speed and life steal. While it lasts you can't block with a shield or eat.",
+  "death.attack.rites_and_paths.overkill": "%1$s fell to %2$s's leftover blow",
+  "death.attack.rites_and_paths.overkill.player": "%1$s fell to %2$s's leftover blow",
+  "effect.rites_and_paths.frenzy": "Frenzy",
+  "effect.rites_and_paths.frenzy.description": "Frenzy (Barbarian): each kill adds a stack (up to 5) with more attack speed and life steal. You can't block with a shield or eat.",
+  "mechanic.rites_and_paths.fervor.name": "Fervor",
+  "mechanic.rites_and_paths.frenzy.name": "Frenzy",
+  "mechanic.rites_and_paths.overkill.name": "Overkill",
+  "msg.rites_and_paths.frenzy.blocked": "Frenzy: you can't block or eat",
+  "param.rites_and_paths.attack_speed_per_stack": "Attack speed per stack",
+  "param.rites_and_paths.injured_below": "Injured below health",
+  "param.rites_and_paths.lifesteal_per_stack": "Life steal per stack",
+  "param.rites_and_paths.max_injured": "Injured allies at most",
+  "param.rites_and_paths.regen_per_ally": "Mana regeneration per injured ally"
 }

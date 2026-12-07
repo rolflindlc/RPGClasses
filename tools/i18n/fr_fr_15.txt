@@ -273,27 +273,26 @@
 272 Gigantisme (monstres d'élite) : la créature est plus grande ; le niveau de l'effet indique sa taille.
 273 Rotation Dorée (Maître de la Rotation) : tu es en plein Rectangle d'Or. Tu ne peux ni bouger ni agir, mais tu ne subis aucun dégât.
 274 Marque du chasseur (Rôdeur) : la cible marquée subit plus de dégâts de toutes les sources.
-275 Dernière fureur (Barbare) : un coup mortel t'a rendu immortel quelques secondes. Si tu tues ton agresseur avant la fin, tu survis.
-276 Choral de fer (Barde) : tu subis moins de dégâts.
-277 Cadence de mana (Barde) : tu régénères le mana plus vite (1 % par niveau).
-278 Marche (Barde) : tu te déplaces et attaques plus vite.
-279 Peste (Barbare) : dégâts sur la durée qui touchent même les morts-vivants. Le lait l'enlève.
-280 Ferveur du requiem (Barde) : tu infliges plus de dégâts quelques secondes après le Requiem final.
-281 Ballade du repos (Barde) : tu régénères de la vie chaque seconde.
-282 Retraite (Rôdeur) : +25 % de vitesse de déplacement.
-283 Écailles contre le feu (Barde) : tu subis 25 % de dégâts de feu en moins.
-284 Écailles contre la glace (Barde) : tu subis 25 % de dégâts de glace en moins.
-285 Écailles contre la foudre (Barde) : tu subis 25 % de dégâts de foudre en moins.
-286 Pas partagé (Barde) : tu te déplaces plus vite.
-287 Réduit au silence (Barde) : il ne peut pas lancer de sorts.
-288 Provocation : tu subis moins de dégâts pendant que les monstres provoqués s'en prennent à toi.
-289 Toxine (Voleur) : dégâts lents sur la durée, qui ne se cumulent pas. Le lait l'enlève.
-290 Potion de Tranquillité : la difficulté de zone te compte 20 % de niveau de classe en moins par niveau d'effet, donc les monstres qui apparaissent près de toi sont plus faibles. Le lait l'enlève.
-291 Hymne de guerre (Barde) : tu infliges plus de dégâts.
-292 Boule du Maître de la Rotation : elle se lance depuis la Bandoulière à sphères. À l'établi, combine-la avec 4 unités d'un matériau (2 perles de l'Ender) pour lui donner une amélioration : slime, cuivre, améthyste, perle de l'Ender, or, redstone, spéléothème, silex (Foret) ou obsidienne (Masse). Une nouvelle amélioration remplace la précédente et la boule garde sa durabilité et ses enchantements.
-293 Contient jusqu'à 9 boules : clic droit avec une boule sur le curseur pour la ranger, clic droit sur un emplacement vide pour en sortir une. Le Maître de la Rotation la tient en main pour lancer les boules ; la touche de changement de boule choisit laquelle.
-294 Partition du Barde. Elle se fabrique à la forge de parchemins d'Iron's avec un sort musical (comme un parchemin, avec un disque de musique, un bloc musical ou un juke-box comme focus). Elle se range dans un instrument au pupitre ou à la table d'inscription, et monte d'un niveau à l'établi avec la rareté d'encre demandée.
-295 Instrument légendaire du Barde : lâché par Barako et Umvuthi (Mowzie's Mobs) quand un joueur les tue.
-296 Lâché par le Léviathan (L_Ender's Cataclysm) quand un joueur le tue. Sert à fabriquer l'Orgue abyssal à la table de forgeron.
-297 Lâché par la Monstruosité de netherite (L_Ender's Cataclysm) quand un joueur la tue. Sert à fabriquer le Tambour du colosse à la table de forgeron.
-298 Créatif uniquement, pour les tests : tant qu'il est dans ton inventaire, tous les temps de recharge de classe et de race sont à 0.
+275 Choral de fer (Barde) : tu subis moins de dégâts.
+276 Cadence de mana (Barde) : tu régénères le mana plus vite (1 % par niveau).
+277 Marche (Barde) : tu te déplaces et attaques plus vite.
+278 Peste (Barbare) : dégâts sur la durée qui touchent même les morts-vivants. Le lait l'enlève.
+279 Ferveur du requiem (Barde) : tu infliges plus de dégâts quelques secondes après le Requiem final.
+280 Ballade du repos (Barde) : tu régénères de la vie chaque seconde.
+281 Retraite (Rôdeur) : +25 % de vitesse de déplacement.
+282 Écailles contre le feu (Barde) : tu subis 25 % de dégâts de feu en moins.
+283 Écailles contre la glace (Barde) : tu subis 25 % de dégâts de glace en moins.
+284 Écailles contre la foudre (Barde) : tu subis 25 % de dégâts de foudre en moins.
+285 Pas partagé (Barde) : tu te déplaces plus vite.
+286 Réduit au silence (Barde) : il ne peut pas lancer de sorts.
+287 Provocation : tu subis moins de dégâts pendant que les monstres provoqués s'en prennent à toi.
+288 Toxine (Voleur) : dégâts lents sur la durée, qui ne se cumulent pas. Le lait l'enlève.
+289 Potion de Tranquillité : la difficulté de zone te compte 20 % de niveau de classe en moins par niveau d'effet, donc les monstres qui apparaissent près de toi sont plus faibles. Le lait l'enlève.
+290 Hymne de guerre (Barde) : tu infliges plus de dégâts.
+291 Boule du Maître de la Rotation : elle se lance depuis la Bandoulière à sphères. À l'établi, combine-la avec 4 unités d'un matériau (2 perles de l'Ender) pour lui donner une amélioration : slime, cuivre, améthyste, perle de l'Ender, or, redstone, spéléothème, silex (Foret) ou obsidienne (Masse). Une nouvelle amélioration remplace la précédente et la boule garde sa durabilité et ses enchantements.
+292 Contient jusqu'à 9 boules : clic droit avec une boule sur le curseur pour la ranger, clic droit sur un emplacement vide pour en sortir une. Le Maître de la Rotation la tient en main pour lancer les boules ; la touche de changement de boule choisit laquelle.
+293 Partition du Barde. Elle se fabrique à la forge de parchemins d'Iron's avec un sort musical (comme un parchemin, avec un disque de musique, un bloc musical ou un juke-box comme focus). Elle se range dans un instrument au pupitre ou à la table d'inscription, et monte d'un niveau à l'établi avec la rareté d'encre demandée.
+294 Instrument légendaire du Barde : lâché par Barako et Umvuthi (Mowzie's Mobs) quand un joueur les tue.
+295 Lâché par le Léviathan (L_Ender's Cataclysm) quand un joueur le tue. Sert à fabriquer l'Orgue abyssal à la table de forgeron.
+296 Lâché par la Monstruosité de netherite (L_Ender's Cataclysm) quand un joueur la tue. Sert à fabriquer le Tambour du colosse à la table de forgeron.
+297 Créatif uniquement, pour les tests : tant qu'il est dans ton inventaire, tous les temps de recharge de classe et de race sont à 0.

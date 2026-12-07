@@ -15,135 +15,133 @@
 14 Une partie des soins excédentaires (au-delà de la santé maximale) se transforme en absorption pendant quelques secondes.
 15 Les effets bénéfiques que vous donnez avec vos sorts durent plus longtemps. N'affecte pas les capacités de classe.
 16 Bénédiction
-17 Plus de mana maximal et plus de régénération de mana.
-18 Réserve divine
-19 Vos sorts soignent davantage et donnent plus d'absorption (aussi ceux lancés sur vous). N'affecte pas les capacités de classe.
-20 Guérison
-21 Vos soins raccourcissent les effets négatifs de la cible soignée.
-22 Purification
-23 Guérisseur sacré : une sorte de mage de soin qui partage l'école sacrée avec le Paladin. Sa magie sacrée n'a pas de mur et toutes les autres écoles perdent 35 %. Très faible avec les armes, armures et boucliers. Soigne, prolonge les buffs, purifie, protège avec des boucliers de lumière et sauve ses alliés du coup de grâce.
-24 Clerc
-25 Trait de classe : santé maximale légèrement accrue.
-26 %1$s a donné sa vie pour ses alliés
-27 %1$s a donné sa vie pour ses alliés en combattant %2$s
-28 Forme angélique
-29 À terre
-30 À terre : %s s
-31 Sacrifice ultime
-32 Absolution
-33 Bénédiction
-34 Foi aveugle
-35 Retour de foi
-36 Voix lointaine
-37 Bénédiction majeure
-38 Auréole
-39 Guérison
-40 Canal de vie
-41 Résolution
-42 Foi personnelle
-43 Pénitence
-44 Corps en prière
-45 Purification
-46 Bénédiction égoïste
-47 Grâce ailée
-48 %s est à terre ! Soignez-le dans les %s s.
-49 Vous êtes à terre ! Si un allié vous soigne dans les %s s, vous vous relevez.
-50 Sacrifice ultime : appuyez à nouveau pour donner votre vie pour %s.
-51 %s a donné sa vie pour vous.
-52 %s a déjà toute sa santé.
-53 Vous n'avez pas assez de mana.
-54 Vous ne regardez aucun allié à portée.
-55 Vous cessez de prier.
-56 La prière est rompue : %s n'est plus à votre portée.
-57 Aucun allié à portée pour qui prier.
-58 Vous priez pour %s.
-59 %s vous a relevé !
-60 Vous avez relevé %s.
-61 Le Sanctuaire s'est brisé.
-62 Niveau d'Absorption
-63 Durée de l'absorption
-64 Délai par allié
-65 Dure après relâchement (du temps canalisé)
-66 Mana par seconde en canalisant
-67 Vitesse en canalisant
-68 En combat pendant
-69 Délai de confirmation
-70 Excédent converti en absorption
-71 Conversion
-72 Santé maximale payée
-73 Durée des effets négatifs retirée
-74 Temps à terre
-75 Durée de vos buffs
-76 Durée de vos buffs
-77 Temps d'expansion
-78 Niveaux supplémentaires de vos buffs
-79 Mana de vos buffs
-80 Réduction des dégâts de chute
-81 Cœurs dorés (de la santé qu'il avait)
-82 Invulnérabilité du Sacrifice ultime
-83 Santé manquante rendue (Sacrifice ultime)
-84 Pleine puissance jusqu'à (blocs)
-85 Distance supplémentaire sans perte (blocs)
-86 Soin et absorption de vos sorts
-87 Régénération de mana en combat
-88 Brillent sous
-89 Mana du sort récupéré
-90 Niveau maximal (0 = I)
-91 Canalisation maximale
-92 Cibles comptées par lancement
-93 Puissance minimale à distance
-94 Puissance minimale à partir de (blocs)
-95 Distance maximale à l'allié (blocs)
-96 Soin sur les autres
-97 Régénération de mana hors combat
-98 Vous récupérez de ce que vous soignez
-99 Réduction de la branche x
-100 Niveau de Régénération
-101 Immunité en se relevant
-102 Santé minimale en se relevant
-103 Soin sur vous
-104 Santé du bouclier
-105 Régénération du bouclier par seconde
-106 Chute lente à partir du niveau
-107 Durée transmise à l'ennemi
-108 Vous convertissez beaucoup moins d'excédent en absorption, mais le plafond monte à la moitié de la santé maximale.
-109 Vous convertissez davantage d'excédent en absorption, mais le plafond baisse beaucoup.
-110 Vos buffs gagnent un niveau (jusqu'à III), mais coûtent plus de mana et durent un peu moins.
-111 Bénédiction majeure
-112 Vos buffs de zone n'affectent que vous, mais durent beaucoup plus longtemps.
-113 Bénédiction égoïste
-114 Vous régénérez beaucoup plus de mana hors combat et un peu moins en combat.
-115 Foi aveugle
-116 Moins de mana maximal ; soigner réellement quelqu'un d'autre rend une partie du mana du sort.
-117 Retour de foi
-118 Vos sorts vous soignent beaucoup moins, mais vous récupérez la moitié de ce que vous soignez chez les autres (jusqu'à 3 par lancement).
-119 Canal de vie
-120 Vos sorts vous soignent beaucoup plus, mais beaucoup moins les autres.
-121 Foi personnelle
-122 Votre premier soin sur chaque allié, de temps en temps, retire tous ses effets négatifs, mais la réduction de la branche est divisée par deux.
-123 Absolution
-124 Ce que vous retirez d'un effet négatif passe à l'ennemi le plus proche, avec la moitié de cette durée.
-125 Pénitence
-126 Ailes de lumière : moins de dégâts de chute et chute lente, une auréole qui régénère les alliés proches et, dès le niveau 5, la Forme angélique : vous volez quelques secondes pendant que vous et vos alliés régénérez et êtes purifiés.
-127 Ange
-128 Prie pour un allié même sans le voir : ton corps reste agenouillé et tu deviens une tête flottante qui l'accompagne. De là tu lances tes sorts, moins puissants à mesure que ton corps est loin, et ta prière annule le premier coup qui le tuerait.
-129 Intercesseur
-130 Soigne avec son propre sang : plus de vie, moins de dégâts subis quand il est grièvement blessé, et le Lien de Sang, qui lui fait porter la douleur d'un allié et partager la sienne avec un ennemi. Dès le niveau 5, le Sacrifice : tu paies de ta vie pour soigner un allié, sans recharge. Si tu ne peux plus payer, tu peux donner ta vie pour lui.
-131 Martyr
-132 %s (en cours)
-133 %s (%s blocs)
-134 Arrêter de prier
-135 Prière : pour qui priez-vous ?
-136 Race
-137 Rang %s/%s
-138 Faites glisser pour vous déplacer · Molette : zoom · Survolez un nœud pour les détails
-139 Attributs
-140 Rang maximal atteint
-141 Rite accompli
-142 Rite en cours
-143 Accomplissez le rite précédent pour commencer celui-ci.
-144 Nouvelles capacités : %s
-145 Améliorations à ce Rang :
-146 Se débloque au Rang %s
-147 Taille de la tête (blocs)
-148 Corps en prière
+17 Vos sorts soignent davantage et donnent plus d'absorption (aussi ceux lancés sur vous). N'affecte pas les capacités de classe.
+18 Guérison
+19 Vos soins raccourcissent les effets négatifs de la cible soignée.
+20 Purification
+21 Guérisseur sacré : une sorte de mage de soin qui partage l'école sacrée avec le Paladin. Sa magie sacrée n'a pas de mur et toutes les autres écoles perdent 35 %. Très faible avec les armes, armures et boucliers. Soigne, prolonge les buffs, purifie, protège avec des boucliers de lumière et sauve ses alliés du coup de grâce.
+22 Clerc
+23 Trait de classe : santé maximale légèrement accrue.
+24 %1$s a donné sa vie pour ses alliés
+25 %1$s a donné sa vie pour ses alliés en combattant %2$s
+26 Forme angélique
+27 À terre
+28 À terre : %s s
+29 Sacrifice ultime
+30 Absolution
+31 Bénédiction
+32 Foi aveugle
+33 Retour de foi
+34 Voix lointaine
+35 Bénédiction majeure
+36 Auréole
+37 Guérison
+38 Canal de vie
+39 Résolution
+40 Foi personnelle
+41 Pénitence
+42 Corps en prière
+43 Purification
+44 Bénédiction égoïste
+45 Grâce ailée
+46 %s est à terre ! Soignez-le dans les %s s.
+47 Vous êtes à terre ! Si un allié vous soigne dans les %s s, vous vous relevez.
+48 Sacrifice ultime : appuyez à nouveau pour donner votre vie pour %s.
+49 %s a donné sa vie pour vous.
+50 %s a déjà toute sa santé.
+51 Vous n'avez pas assez de mana.
+52 Vous ne regardez aucun allié à portée.
+53 Vous cessez de prier.
+54 La prière est rompue : %s n'est plus à votre portée.
+55 Aucun allié à portée pour qui prier.
+56 Vous priez pour %s.
+57 %s vous a relevé !
+58 Vous avez relevé %s.
+59 Le Sanctuaire s'est brisé.
+60 Niveau d'Absorption
+61 Durée de l'absorption
+62 Délai par allié
+63 Dure après relâchement (du temps canalisé)
+64 Mana par seconde en canalisant
+65 Vitesse en canalisant
+66 En combat pendant
+67 Délai de confirmation
+68 Excédent converti en absorption
+69 Conversion
+70 Santé maximale payée
+71 Durée des effets négatifs retirée
+72 Temps à terre
+73 Durée de vos buffs
+74 Durée de vos buffs
+75 Temps d'expansion
+76 Niveaux supplémentaires de vos buffs
+77 Mana de vos buffs
+78 Réduction des dégâts de chute
+79 Cœurs dorés (de la santé qu'il avait)
+80 Invulnérabilité du Sacrifice ultime
+81 Santé manquante rendue (Sacrifice ultime)
+82 Pleine puissance jusqu'à (blocs)
+83 Distance supplémentaire sans perte (blocs)
+84 Soin et absorption de vos sorts
+85 Régénération de mana en combat
+86 Brillent sous
+87 Mana du sort récupéré
+88 Niveau maximal (0 = I)
+89 Canalisation maximale
+90 Cibles comptées par lancement
+91 Puissance minimale à distance
+92 Puissance minimale à partir de (blocs)
+93 Distance maximale à l'allié (blocs)
+94 Soin sur les autres
+95 Régénération de mana hors combat
+96 Vous récupérez de ce que vous soignez
+97 Réduction de la branche x
+98 Niveau de Régénération
+99 Immunité en se relevant
+100 Santé minimale en se relevant
+101 Soin sur vous
+102 Santé du bouclier
+103 Régénération du bouclier par seconde
+104 Chute lente à partir du niveau
+105 Durée transmise à l'ennemi
+106 Vous convertissez beaucoup moins d'excédent en absorption, mais le plafond monte à la moitié de la santé maximale.
+107 Vous convertissez davantage d'excédent en absorption, mais le plafond baisse beaucoup.
+108 Vos buffs gagnent un niveau (jusqu'à III), mais coûtent plus de mana et durent un peu moins.
+109 Bénédiction majeure
+110 Vos buffs de zone n'affectent que vous, mais durent beaucoup plus longtemps.
+111 Bénédiction égoïste
+112 Vous régénérez beaucoup plus de mana hors combat et un peu moins en combat.
+113 Foi aveugle
+114 Moins de mana maximal ; soigner réellement quelqu'un d'autre rend une partie du mana du sort.
+115 Retour de foi
+116 Vos sorts vous soignent beaucoup moins, mais vous récupérez la moitié de ce que vous soignez chez les autres (jusqu'à 3 par lancement).
+117 Canal de vie
+118 Vos sorts vous soignent beaucoup plus, mais beaucoup moins les autres.
+119 Foi personnelle
+120 Votre premier soin sur chaque allié, de temps en temps, retire tous ses effets négatifs, mais la réduction de la branche est divisée par deux.
+121 Absolution
+122 Ce que vous retirez d'un effet négatif passe à l'ennemi le plus proche, avec la moitié de cette durée.
+123 Pénitence
+124 Ailes de lumière : moins de dégâts de chute et chute lente, une auréole qui régénère les alliés proches et, dès le niveau 5, la Forme angélique : vous volez quelques secondes pendant que vous et vos alliés régénérez et êtes purifiés.
+125 Ange
+126 Prie pour un allié même sans le voir : ton corps reste agenouillé et tu deviens une tête flottante qui l'accompagne. De là tu lances tes sorts, moins puissants à mesure que ton corps est loin, et ta prière annule le premier coup qui le tuerait.
+127 Intercesseur
+128 Soigne avec son propre sang : plus de vie, moins de dégâts subis quand il est grièvement blessé, et le Lien de Sang, qui lui fait porter la douleur d'un allié et partager la sienne avec un ennemi. Dès le niveau 5, le Sacrifice : tu paies de ta vie pour soigner un allié, sans recharge. Si tu ne peux plus payer, tu peux donner ta vie pour lui.
+129 Martyr
+130 %s (en cours)
+131 %s (%s blocs)
+132 Arrêter de prier
+133 Prière : pour qui priez-vous ?
+134 Race
+135 Rang %s/%s
+136 Faites glisser pour vous déplacer · Molette : zoom · Survolez un nœud pour les détails
+137 Attributs
+138 Rang maximal atteint
+139 Rite accompli
+140 Rite en cours
+141 Accomplissez le rite précédent pour commencer celui-ci.
+142 Nouvelles capacités : %s
+143 Améliorations à ce Rang :
+144 Se débloque au Rang %s
+145 Taille de la tête (blocs)
+146 Corps en prière

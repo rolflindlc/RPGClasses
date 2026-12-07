@@ -38,6 +38,14 @@ public final class BarbarianPerks {
     public static final String CRUSHING_CHARGE = "crushing_charge";
     private static final String ENDURANCE_COOLDOWN = "rites_and_paths:endurance";
 
+    /** Sobremuerte (rama Brutalidad llena, 07-12-2026). */
+    public static final String OVERKILL = "overkill";
+    public static final net.minecraft.resources.ResourceKey<net.minecraft.world.damagesource.DamageType> OVERKILL_DAMAGE =
+            net.minecraft.resources.ResourceKey.create(net.minecraft.core.registries.Registries.DAMAGE_TYPE,
+                    io.github.rpgclasses.RpgClasses.id("overkill"));
+    /** Último crítico de cada Bárbaro con Sobremuerte: {id del objetivo, tick de servidor}. */
+    private static final Map<UUID, long[]> LAST_CRIT = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+
     /** Agotamiento (hambre) del tic anterior, para descontar una parte del que se acumula. */
     private static final Map<UUID, Float> LAST_EXHAUSTION = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
 
@@ -61,6 +69,41 @@ public final class BarbarianPerks {
 
     private static double missingPct(ServerPlayer player) {
         return Math.max(0, Math.min(1, 1 - player.getHealth() / player.getMaxHealth())) * 100;
+    }
+
+    /** Sobremuerte: DamagePipeline apunta cada crítico; si ese golpe mata, lo que sobra salta. */
+    public static void noteCrit(ServerPlayer attacker, net.minecraft.world.entity.LivingEntity target) {
+        if (MechanicService.findFull(attacker, OVERKILL) != null) {
+            LAST_CRIT.put(attacker.getUUID(), new long[] {target.getId(), attacker.server.getTickCount()});
+        }
+    }
+
+    /**
+     * Sobremuerte: el daño de un crítico que pasa de la vida que le quedaba al objetivo salta al enemigo más cercano a
+     * {@code radius} (4) bloques, como daño del Bárbaro que no vuelve a pasar por el pipeline (no encadena críticos).
+     */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public void onOverkill(LivingDamageEvent event) {
+        if (LAST_CRIT.isEmpty() || !(event.getSource().getEntity() instanceof ServerPlayer player)) return;
+        net.minecraft.world.entity.LivingEntity victim = event.getEntity();
+        long[] crit = LAST_CRIT.get(player.getUUID());
+        if (crit == null || crit[0] != victim.getId() || crit[1] != player.server.getTickCount()) return;
+        LAST_CRIT.remove(player.getUUID());
+        float overflow = event.getAmount() - victim.getHealth();
+        ActiveMechanic m = MechanicService.findFull(player, OVERKILL);
+        if (overflow <= 0 || m == null || !(victim.level() instanceof net.minecraft.server.level.ServerLevel level)) return;
+        double radius = m.number("radius", 4);
+        level.getEntitiesOfClass(net.minecraft.world.entity.LivingEntity.class, victim.getBoundingBox().inflate(radius),
+                        e -> e != victim && e.isAlive() && CombatAbilities.canHit(player, e) && e.distanceToSqr(victim) <= radius * radius)
+                .stream().min(java.util.Comparator.comparingDouble(e -> e.distanceToSqr(victim)))
+                .ifPresent(next -> {
+                    next.hurt(new DamageSource(level.registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.DAMAGE_TYPE)
+                            .getHolderOrThrow(OVERKILL_DAMAGE), player), overflow);
+                    level.sendParticles(net.minecraft.core.particles.ParticleTypes.DAMAGE_INDICATOR, next.getX(), next.getY() + next.getBbHeight() * 0.6,
+                            next.getZ(), 6, 0.3, 0.3, 0.3, 0.1);
+                    level.sendParticles(net.minecraft.core.particles.ParticleTypes.CRIT, victim.getX(), victim.getY() + victim.getBbHeight() * 0.5,
+                            victim.getZ(), 10, 0.3, 0.3, 0.3, 0.3);
+                });
     }
 
     /** Furia Templada: +0,5 % de curación por cada 1 % de vida perdida, de todas las fuentes. */

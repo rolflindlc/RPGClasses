@@ -84,3 +84,20 @@
 83 Vie manquante
 84 Vous restez invisible
 85 Discrétion sans dépenser de barre
+86 Vos coups critiques infligent beaucoup plus de dégâts. Branche pleine, les dégâts en trop d'un critique mortel sautent sur l'ennemi le plus proche.
+87 Ferveur
+88 Plus de mana maximal, et vous régénérez plus de mana pour chaque allié blessé près de vous (jusqu'à 4). La foi se nourrit du besoin.
+89 Frénésie : chaque élimination rapprochée ajoute une charge (jusqu'à 5) qui donne de la vitesse d'attaque et du vol de vie. Tant qu'elle dure, vous ne pouvez ni bloquer au bouclier ni manger.
+90 %1$s est tombé sous le surplus du coup de %2$s
+91 %1$s est tombé sous le surplus du coup de %2$s
+92 Frénésie
+93 Frénésie (Barbare) : chaque élimination ajoute une charge (jusqu'à 5) avec plus de vitesse d'attaque et de vol de vie. Vous ne pouvez ni bloquer au bouclier ni manger.
+94 Ferveur
+95 Frénésie
+96 Surmort
+97 Frénésie : vous ne pouvez ni bloquer ni manger
+98 Vitesse d'attaque par charge
+99 Blessé sous la vie
+100 Vol de vie par charge
+101 Alliés blessés au maximum
+102 Régénération de mana par allié blessé

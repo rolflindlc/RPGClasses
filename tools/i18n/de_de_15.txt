@@ -273,27 +273,26 @@
 272 Gigantismus (Elite-Mobs): die Kreatur ist größer; die Effektstufe zeigt ihre Größe.
 273 Goldene Drehung (Meister der Drehung): du bist mitten im Goldenen Rechteck. Du kannst dich nicht bewegen oder handeln, erleidest aber keinen Schaden.
 274 Jägermal (Waldläufer): das markierte Ziel erleidet mehr Schaden aus allen Quellen.
-275 Letzte Wut (Barbar): ein tödlicher Treffer hat dich für einige Sekunden unsterblich gemacht. Tötest du deinen Angreifer vorher, überlebst du.
-276 Eiserner Choral (Barde): du erleidest weniger Schaden.
-277 Manakadenz (Barde): du regenerierst schneller Mana (1 % pro Stufe).
-278 Marsch (Barde): du bewegst dich und greifst schneller an.
-279 Seuche (Barbar): Schaden über Zeit, der sogar Untote trifft. Milch entfernt sie.
-280 Eifer des Requiems (Barde): du verursachst nach dem Finalen Requiem einige Sekunden lang mehr Schaden.
-281 Ballade der Ruhe (Barde): du regenerierst jede Sekunde Leben.
-282 Rückzug (Waldläufer): +25 % Bewegungsgeschwindigkeit.
-283 Schuppen gegen Feuer (Barde): du erleidest 25 % weniger Feuerschaden.
-284 Schuppen gegen Eis (Barde): du erleidest 25 % weniger Eisschaden.
-285 Schuppen gegen Blitz (Barde): du erleidest 25 % weniger Blitzschaden.
-286 Geteilter Schritt (Barde): du bewegst dich schneller.
-287 Zum Schweigen gebracht (Barde): kann keine Zauber wirken.
-288 Spott: du erleidest weniger Schaden, während die verspotteten Mobs auf dich losgehen.
-289 Toxin (Schurke): langsamer Schaden über Zeit, der sich nicht stapelt. Milch entfernt es.
-290 Trank der Gelassenheit: die Zonenschwierigkeit rechnet dir pro Effektstufe 20 % weniger Klassenstufe an, daher sind Mobs in der Nähe schwächer. Milch entfernt ihn.
-291 Kriegshymne (Barde): du verursachst mehr Schaden.
-292 Kugel des Meisters der Drehung: wird aus dem Kugelbandelier geworfen. Kombiniere sie an einer Werkbank mit 4 Einheiten eines Materials (2 Enderperlen), um ihr eine Verbesserung zu geben: Schleim, Kupfer, Amethyst, Enderperle, Gold, Redstone, Tropfstein, Feuerstein (Bohrer) oder Obsidian (Hammerschlag). Eine neue Verbesserung ersetzt die vorige, und die Kugel behält Haltbarkeit und Verzauberungen.
-293 Fasst bis zu 9 Kugeln: Rechtsklick mit einer Kugel am Mauszeiger, um sie hineinzulegen, Rechtsklick auf einen leeren Platz, um eine herauszunehmen. Der Meister der Drehung hält es in der Hand, um die Kugeln zu werfen; die Taste zum Kugelwechsel wählt welche.
-294 Notenblatt des Barden. Wird an Iron's Schriftrollenschmiede mit einem Musikzauber hergestellt (wie eine Schriftrolle, mit einer Schallplatte, einem Notenblock oder einer Jukebox als Fokus). Es wird am Notenständer oder am Inschriftentisch in einem Instrument gespeichert und steigt an einer Werkbank mit der verlangten Tintenseltenheit eine Stufe auf.
-295 Legendäres Instrument des Barden: lassen Barako und Umvuthi (Mowzie's Mobs) fallen, wenn ein Spieler sie tötet.
-296 Lässt der Leviathan (L_Ender's Cataclysm) fallen, wenn ein Spieler ihn tötet. Damit wird an einem Schmiedetisch die Abgrundorgel hergestellt.
-297 Lässt die Netherit-Monstrosität (L_Ender's Cataclysm) fallen, wenn ein Spieler sie tötet. Damit wird an einem Schmiedetisch die Trommel des Kolosses hergestellt.
-298 Nur im Kreativmodus, zum Testen: solange es in deinem Inventar ist, sind alle Klassen- und Volks-Abklingzeiten 0.
+275 Eiserner Choral (Barde): du erleidest weniger Schaden.
+276 Manakadenz (Barde): du regenerierst schneller Mana (1 % pro Stufe).
+277 Marsch (Barde): du bewegst dich und greifst schneller an.
+278 Seuche (Barbar): Schaden über Zeit, der sogar Untote trifft. Milch entfernt sie.
+279 Eifer des Requiems (Barde): du verursachst nach dem Finalen Requiem einige Sekunden lang mehr Schaden.
+280 Ballade der Ruhe (Barde): du regenerierst jede Sekunde Leben.
+281 Rückzug (Waldläufer): +25 % Bewegungsgeschwindigkeit.
+282 Schuppen gegen Feuer (Barde): du erleidest 25 % weniger Feuerschaden.
+283 Schuppen gegen Eis (Barde): du erleidest 25 % weniger Eisschaden.
+284 Schuppen gegen Blitz (Barde): du erleidest 25 % weniger Blitzschaden.
+285 Geteilter Schritt (Barde): du bewegst dich schneller.
+286 Zum Schweigen gebracht (Barde): kann keine Zauber wirken.
+287 Spott: du erleidest weniger Schaden, während die verspotteten Mobs auf dich losgehen.
+288 Toxin (Schurke): langsamer Schaden über Zeit, der sich nicht stapelt. Milch entfernt es.
+289 Trank der Gelassenheit: die Zonenschwierigkeit rechnet dir pro Effektstufe 20 % weniger Klassenstufe an, daher sind Mobs in der Nähe schwächer. Milch entfernt ihn.
+290 Kriegshymne (Barde): du verursachst mehr Schaden.
+291 Kugel des Meisters der Drehung: wird aus dem Kugelbandelier geworfen. Kombiniere sie an einer Werkbank mit 4 Einheiten eines Materials (2 Enderperlen), um ihr eine Verbesserung zu geben: Schleim, Kupfer, Amethyst, Enderperle, Gold, Redstone, Tropfstein, Feuerstein (Bohrer) oder Obsidian (Hammerschlag). Eine neue Verbesserung ersetzt die vorige, und die Kugel behält Haltbarkeit und Verzauberungen.
+292 Fasst bis zu 9 Kugeln: Rechtsklick mit einer Kugel am Mauszeiger, um sie hineinzulegen, Rechtsklick auf einen leeren Platz, um eine herauszunehmen. Der Meister der Drehung hält es in der Hand, um die Kugeln zu werfen; die Taste zum Kugelwechsel wählt welche.
+293 Notenblatt des Barden. Wird an Iron's Schriftrollenschmiede mit einem Musikzauber hergestellt (wie eine Schriftrolle, mit einer Schallplatte, einem Notenblock oder einer Jukebox als Fokus). Es wird am Notenständer oder am Inschriftentisch in einem Instrument gespeichert und steigt an einer Werkbank mit der verlangten Tintenseltenheit eine Stufe auf.
+294 Legendäres Instrument des Barden: lassen Barako und Umvuthi (Mowzie's Mobs) fallen, wenn ein Spieler sie tötet.
+295 Lässt der Leviathan (L_Ender's Cataclysm) fallen, wenn ein Spieler ihn tötet. Damit wird an einem Schmiedetisch die Abgrundorgel hergestellt.
+296 Lässt die Netherit-Monstrosität (L_Ender's Cataclysm) fallen, wenn ein Spieler sie tötet. Damit wird an einem Schmiedetisch die Trommel des Kolosses hergestellt.
+297 Nur im Kreativmodus, zum Testen: solange es in deinem Inventar ist, sind alle Klassen- und Volks-Abklingzeiten 0.

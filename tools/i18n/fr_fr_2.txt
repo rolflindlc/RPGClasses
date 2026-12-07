@@ -185,92 +185,91 @@
 184 Sélectionnez d'abord un sort dans la roue d'Iron's
 185 Incantation libre (emplacement %s) : %s/%s charges restantes
 186 Fourneau portable : vous n'avez pas assez de combustible
-187 Dernière fureur ! Tuez %s avant la fin du temps
-188 Dernier Combat ! Vous survivez avec un demi-cœur
-189 Votre sous-race n'a pas de capacité active (ou vous n'avez pas encore le Rang)
-190 %s vous a volé un objet !
-191 Votre classe ne peut pas utiliser l'école %s
-192 Vous avez volé : %s
-193 Sens de la pierre : %s blocs mis en évidence
-194 %s : %s s
-195 %s n'est pas encore disponible dans cette version du mod.
-196 %s
-197 %s est maintenant votre allié.
-198 %s est déjà votre allié.
-199 Vous avez retiré vos %s alliés.
-200 Vous avez déjà le nombre maximal d'alliés (%s).
-201  Ses alliés : %s
-202  L'a pour allié : %s
-203 Alliés de %s (%s) :
-204  ★ = allié mutuel. /aliados agregar|quitar <joueur>, /aliados limpiar ou la touche J.
-205 [Marquer comme allié]
-206 %s vous a marqué comme allié.
-207 personne
-208 %s n'est pas votre allié.
-209 %s n'est plus votre allié : il compte comme un ennemi.
-210 Vous ne pouvez pas vous marquer vous-même : vous comptez déjà comme votre propre allié.
-211 %s ne vous a plus pour allié.
-212 Vous avez déjà le nombre maximal de liens (%s).
-213 Vous avez reçu le Livre des liens.
-214 Rapprochez-vous de l'animal (moins de %s blocs).
-215 Seul le Maître des bêtes peut utiliser ce livre.
-216 Point %s enregistré ici.
-217 Choisissez votre classe (cliquez sur l'une) :
-218 %s : +%s %% de dégâts
-219 Classe : %s | Base : %s/30 | Sous-classe : %s (%s/%s) | %s
-220 Écho martial : votre prochain sort coûte moins de mana
-221 Niveau maximal atteint
-222 Effet de posture prêt : votre prochain coup à mains nues dépense les charges
-223 Niveau suivant : %s XP
-224 aucun
-225 %s — Race : %s | Sous-race : %s | Rang %s%s
-226 %s n'a pas encore choisi de race.
-227 La classe de %s a été réinitialisée.
-228 Vous avez déjà une classe. Réinitialisez-la pour en choisir une autre.
-229 Vous avez déjà une race : elle est permanente.
-230 Vous avez déjà une sous-classe. Réinitialisez-la pour en choisir une autre.
-231 Cette branche a déjà 10 points.
-232 Vous utilisez déjà 3 branches : les autres sont verrouillées jusqu'à la réinitialisation de votre classe.
-233 Cette classe est désactivée sur ce serveur.
-234 Vous ne pouvez pas faire cela en combat.
-235 Vous n'avez pas encore choisi de classe.
-236 Vous devez choisir une race avant de choisir une classe.
-237 Vous n'avez pas encore choisi de sous-classe.
-238 Vous n'avez pas assez d'XP.
-239 Seuls les humains choisissent un mur.
-240 Fait.
-241 Vous avez déjà choisi le perk de cette branche. Il ne change qu'à la réinitialisation de votre classe.
-242 Remplissez la branche (10 points) pour choisir son perk.
-243 Il vous faut plus de points de classe de base pour monter la sous-classe de niveau.
-244 La sous-classe se débloque à 15 points de classe de base.
-245 Cette sous-race n'est pas encore disponible.
-246 Cette branche n'existe pas dans votre classe.
-247 Cette classe n'existe pas ou est désactivée.
-248 Ce perk n'existe pas dans cette branche.
-249 Cette race ou sous-race n'existe pas.
-250 Cette sous-classe n'appartient pas à votre classe.
-251 Cette sous-race n'appartient pas à cette race.
-252 Ce mur ne peut pas être choisi (votre classe ne l'a pas ou vous l'avez déjà choisi).
-253 Vous avez déjà choisi vos murs. Ils changent à la réinitialisation de votre classe.
-254 Le boss de votre rite est toujours en vie.
-255 Vous ne pouvez pas encore invoquer un autre boss de rite (%s s).
-256 Le boss du rite est tombé, mais la condition n'a pas été remplie : %s
-257 Le boss de votre rite a disparu.
-258 Accroupissez-vous et faites un clic droit sur l'autel pour invoquer le boss du rite.
-259 Boss du rite : %s
-260 Il n'y a pas de place libre à côté de l'autel pour le boss.
-261 Aucun boss de rite disponible.
-262 %s répond à votre appel ! Il ne compte que pour vous.
-263 Rite accompli : %s ! Vous êtes maintenant Rang %s.
-264 ✔
-265 Rite pour le Rang %s : %s
-266 Rites : faites un clic droit sur l'Autel de race pour voir le rite et remettre des offrandes ; accroupi + clic pour invoquer le boss.
-267 Il manque pour l'offrande : %s
-268 L'autel n'est pas à l'endroit exigé par le rite : %s
-269 Vous n'avez aucun rite en attente (pas de race ou Rang maximal).
-270 Ce rite n'a pas besoin de boss pour le moment.
-271  %s %s : %s/%s
-272 Rite : %s ✔
-273 Offrande acceptée : %s
-274 %s : %s/%s
-275 Structure acceptée : %s
+187 Dernier Combat ! Vous survivez avec un demi-cœur
+188 Votre sous-race n'a pas de capacité active (ou vous n'avez pas encore le Rang)
+189 %s vous a volé un objet !
+190 Votre classe ne peut pas utiliser l'école %s
+191 Vous avez volé : %s
+192 Sens de la pierre : %s blocs mis en évidence
+193 %s : %s s
+194 %s n'est pas encore disponible dans cette version du mod.
+195 %s
+196 %s est maintenant votre allié.
+197 %s est déjà votre allié.
+198 Vous avez retiré vos %s alliés.
+199 Vous avez déjà le nombre maximal d'alliés (%s).
+200  Ses alliés : %s
+201  L'a pour allié : %s
+202 Alliés de %s (%s) :
+203  ★ = allié mutuel. /aliados agregar|quitar <joueur>, /aliados limpiar ou la touche J.
+204 [Marquer comme allié]
+205 %s vous a marqué comme allié.
+206 personne
+207 %s n'est pas votre allié.
+208 %s n'est plus votre allié : il compte comme un ennemi.
+209 Vous ne pouvez pas vous marquer vous-même : vous comptez déjà comme votre propre allié.
+210 %s ne vous a plus pour allié.
+211 Vous avez déjà le nombre maximal de liens (%s).
+212 Vous avez reçu le Livre des liens.
+213 Rapprochez-vous de l'animal (moins de %s blocs).
+214 Seul le Maître des bêtes peut utiliser ce livre.
+215 Point %s enregistré ici.
+216 Choisissez votre classe (cliquez sur l'une) :
+217 %s : +%s %% de dégâts
+218 Classe : %s | Base : %s/30 | Sous-classe : %s (%s/%s) | %s
+219 Écho martial : votre prochain sort coûte moins de mana
+220 Niveau maximal atteint
+221 Effet de posture prêt : votre prochain coup à mains nues dépense les charges
+222 Niveau suivant : %s XP
+223 aucun
+224 %s — Race : %s | Sous-race : %s | Rang %s%s
+225 %s n'a pas encore choisi de race.
+226 La classe de %s a été réinitialisée.
+227 Vous avez déjà une classe. Réinitialisez-la pour en choisir une autre.
+228 Vous avez déjà une race : elle est permanente.
+229 Vous avez déjà une sous-classe. Réinitialisez-la pour en choisir une autre.
+230 Cette branche a déjà 10 points.
+231 Vous utilisez déjà 3 branches : les autres sont verrouillées jusqu'à la réinitialisation de votre classe.
+232 Cette classe est désactivée sur ce serveur.
+233 Vous ne pouvez pas faire cela en combat.
+234 Vous n'avez pas encore choisi de classe.
+235 Vous devez choisir une race avant de choisir une classe.
+236 Vous n'avez pas encore choisi de sous-classe.
+237 Vous n'avez pas assez d'XP.
+238 Seuls les humains choisissent un mur.
+239 Fait.
+240 Vous avez déjà choisi le perk de cette branche. Il ne change qu'à la réinitialisation de votre classe.
+241 Remplissez la branche (10 points) pour choisir son perk.
+242 Il vous faut plus de points de classe de base pour monter la sous-classe de niveau.
+243 La sous-classe se débloque à 15 points de classe de base.
+244 Cette sous-race n'est pas encore disponible.
+245 Cette branche n'existe pas dans votre classe.
+246 Cette classe n'existe pas ou est désactivée.
+247 Ce perk n'existe pas dans cette branche.
+248 Cette race ou sous-race n'existe pas.
+249 Cette sous-classe n'appartient pas à votre classe.
+250 Cette sous-race n'appartient pas à cette race.
+251 Ce mur ne peut pas être choisi (votre classe ne l'a pas ou vous l'avez déjà choisi).
+252 Vous avez déjà choisi vos murs. Ils changent à la réinitialisation de votre classe.
+253 Le boss de votre rite est toujours en vie.
+254 Vous ne pouvez pas encore invoquer un autre boss de rite (%s s).
+255 Le boss du rite est tombé, mais la condition n'a pas été remplie : %s
+256 Le boss de votre rite a disparu.
+257 Accroupissez-vous et faites un clic droit sur l'autel pour invoquer le boss du rite.
+258 Boss du rite : %s
+259 Il n'y a pas de place libre à côté de l'autel pour le boss.
+260 Aucun boss de rite disponible.
+261 %s répond à votre appel ! Il ne compte que pour vous.
+262 Rite accompli : %s ! Vous êtes maintenant Rang %s.
+263 ✔
+264 Rite pour le Rang %s : %s
+265 Rites : faites un clic droit sur l'Autel de race pour voir le rite et remettre des offrandes ; accroupi + clic pour invoquer le boss.
+266 Il manque pour l'offrande : %s
+267 L'autel n'est pas à l'endroit exigé par le rite : %s
+268 Vous n'avez aucun rite en attente (pas de race ou Rang maximal).
+269 Ce rite n'a pas besoin de boss pour le moment.
+270  %s %s : %s/%s
+271 Rite : %s ✔
+272 Offrande acceptée : %s
+273 %s : %s/%s
+274 Structure acceptée : %s

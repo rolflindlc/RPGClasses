@@ -84,3 +84,20 @@
 83 Vita mancante
 84 Resti invisibile
 85 Furtività senza consumare barra
+86 I tuoi colpi critici infliggono molto più danno. Con il ramo completo, il danno in eccesso di un critico che uccide salta sul nemico più vicino.
+87 Fervore
+88 Più mana massimo, e rigeneri più mana per ogni alleato ferito vicino a te (fino a 4). La fede si nutre del bisogno.
+89 Frenesia: ogni uccisione ravvicinata aggiunge una carica (fino a 5) che dà velocità d'attacco e furto di vita. Finché dura non puoi parare con lo scudo né mangiare.
+90 %1$s è caduto per il colpo in eccesso di %2$s
+91 %1$s è caduto per il colpo in eccesso di %2$s
+92 Frenesia
+93 Frenesia (Barbaro): ogni uccisione aggiunge una carica (fino a 5) con più velocità d'attacco e furto di vita. Non puoi parare con lo scudo né mangiare.
+94 Fervore
+95 Frenesia
+96 Oltremorte
+97 Frenesia: non puoi parare né mangiare
+98 Velocità d'attacco per carica
+99 Ferito sotto la vita
+100 Furto di vita per carica
+101 Alleati feriti al massimo
+102 Rigenerazione di mana per alleato ferito

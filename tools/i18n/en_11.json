@@ -16,8 +16,6 @@
   "branch.rites_and_paths.cleric.aegis.desc": "Part of the excess healing (above maximum health) turns into absorption for a few seconds.",
   "branch.rites_and_paths.cleric.blessing.desc": "The beneficial effects you give with your spells last longer. Does not affect class abilities.",
   "branch.rites_and_paths.cleric.blessing.name": "Blessing",
-  "branch.rites_and_paths.cleric.divine_reserve.desc": "More maximum mana and more mana regeneration.",
-  "branch.rites_and_paths.cleric.divine_reserve.name": "Divine Reserve",
   "branch.rites_and_paths.cleric.healing.desc": "Your spells heal more and give more absorption (also those you cast on yourself). Does not affect class abilities.",
   "branch.rites_and_paths.cleric.healing.name": "Healing",
   "branch.rites_and_paths.cleric.purification.desc": "Your heals shorten the negative effects on whoever you heal.",

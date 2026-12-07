@@ -267,17 +267,16 @@
 266 Marca do Caçador
 267 Lâmina Imbuída
 268 Julgamento
-269 Última Fúria Imortal
-270 Estandarte da Vida
-271 Pés Leves
-272 Rolamento Longo
-273 Eco Marcial
-274 Meditação
-275 Meditação (perk)
-276 Atirador Móvel
-277 Impacto
-278 Perfuração
-279 Flechas de Poção
-280 Contragolpe Rápido
-281 Debaixo d'água, imune a Fadiga de Mineração, Cegueira e Escuridão.
-282 Filho do Abismo
+269 Estandarte da Vida
+270 Pés Leves
+271 Rolamento Longo
+272 Eco Marcial
+273 Meditação
+274 Meditação (perk)
+275 Atirador Móvel
+276 Impacto
+277 Perfuração
+278 Flechas de Poção
+279 Contragolpe Rápido
+280 Debaixo d'água, imune a Fadiga de Mineração, Cegueira e Escuridão.
+281 Filho do Abismo

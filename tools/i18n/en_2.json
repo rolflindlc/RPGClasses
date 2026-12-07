@@ -186,7 +186,6 @@
   "message.rites_and_paths.free_cast_none": "First select a spell on Iron's wheel",
   "message.rites_and_paths.free_cast_used": "Free cast (slot %s): %s/%s charges left",
   "message.rites_and_paths.furnace_no_fuel": "Portable Furnace: you don't have enough fuel",
-  "message.rites_and_paths.last_fury": "Last Fury! Kill %s before it runs out",
   "message.rites_and_paths.last_stand": "Last Stand! You survive with half a heart",
   "message.rites_and_paths.no_race_ability": "Your subrace has no active ability (or you don't have the Rank yet)",
   "message.rites_and_paths.robbed": "%s has stolen an item from you!",

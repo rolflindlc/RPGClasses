@@ -84,3 +84,20 @@
 83 Vida que falta
 84 Continuas invisível
 85 Furtividade sem gastar barra
+86 Os teus acertos críticos causam muito mais dano. Com o ramo completo, o dano que sobra de um crítico que mata salta para o inimigo mais próximo.
+87 Fervor
+88 Mais mana máxima, e regeneras mais mana por cada aliado ferido perto de ti (até 4). A fé alimenta-se da necessidade.
+89 Frenesim: cada morte em pouco tempo soma uma carga (até 5) que dá velocidade de ataque e roubo de vida. Enquanto dura, não podes bloquear com escudo nem comer.
+90 %1$s caiu com o golpe que sobrou de %2$s
+91 %1$s caiu com o golpe que sobrou de %2$s
+92 Frenesim
+93 Frenesim (Bárbaro): cada morte soma uma carga (até 5) com mais velocidade de ataque e roubo de vida. Não podes bloquear com escudo nem comer.
+94 Fervor
+95 Frenesim
+96 Sobremorte
+97 Frenesim: não podes bloquear nem comer
+98 Velocidade de ataque por carga
+99 Ferido abaixo de vida
+100 Roubo de vida por carga
+101 Aliados feridos no máximo
+102 Regeneração de mana por aliado ferido

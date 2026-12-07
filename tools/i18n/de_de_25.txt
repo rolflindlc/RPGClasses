@@ -84,3 +84,20 @@
 83 Fehlende Gesundheit
 84 Du bleibst unsichtbar
 85 Tarnung ohne Leistenverbrauch
+86 Deine kritischen Treffer verursachen viel mehr Schaden. Bei vollem Zweig springt der überschüssige Schaden eines tödlichen kritischen Treffers auf den nächsten Gegner über.
+87 Inbrunst
+88 Mehr maximales Mana, und du regenerierst mehr Mana für jeden verletzten Verbündeten in deiner Nähe (bis zu 4). Der Glaube nährt sich von der Not.
+89 Raserei: Jeder Kill in kurzer Folge gibt eine Ladung (bis zu 5) mit Angriffsgeschwindigkeit und Lebensraub. Solange sie anhält, kannst du nicht mit dem Schild blocken oder essen.
+90 %1$s fiel dem überschüssigen Schlag von %2$s zum Opfer
+91 %1$s fiel dem überschüssigen Schlag von %2$s zum Opfer
+92 Raserei
+93 Raserei (Barbar): Jeder Kill gibt eine Ladung (bis zu 5) mit mehr Angriffsgeschwindigkeit und Lebensraub. Du kannst nicht mit dem Schild blocken oder essen.
+94 Inbrunst
+95 Raserei
+96 Overkill
+97 Raserei: du kannst weder blocken noch essen
+98 Angriffsgeschwindigkeit pro Ladung
+99 Verletzt unter Gesundheit
+100 Lebensraub pro Ladung
+101 Verletzte Verbündete höchstens
+102 Manaregeneration pro verletztem Verbündeten

@@ -15,135 +15,133 @@
 14 Parte delle cure in eccesso (oltre la salute massima) si trasforma in assorbimento per alcuni secondi.
 15 Gli effetti benefici che dai con i tuoi incantesimi durano di più. Non influisce sulle abilità di classe.
 16 Benedizione
-17 Più mana massimo e più rigenerazione di mana.
-18 Riserva divina
-19 I tuoi incantesimi curano di più e danno più assorbimento (anche quelli lanciati su te stesso). Non influisce sulle abilità di classe.
-20 Guarigione
-21 Le tue cure accorciano gli effetti negativi di chi viene curato.
-22 Purificazione
-23 Guaritore sacro: una sorta di mago della guarigione che condivide la scuola sacra con il Paladino. La sua magia sacra non ha muro e tutte le altre scuole perdono il 35%. Molto debole con armi, armature e scudi. Cura, prolunga i buff, purifica, protegge con scudi di luce e salva gli alleati dal colpo di grazia.
-24 Chierico
-25 Tratto di classe: salute massima leggermente superiore.
-26 %1$s ha dato la vita per i suoi alleati
-27 %1$s ha dato la vita per i suoi alleati combattendo contro %2$s
-28 Forma angelica
-29 Atterrato
-30 Atterrato: %s s
-31 Sacrificio finale
-32 Assoluzione
-33 Benedizione
-34 Fede cieca
-35 Ritorno della fede
-36 Voce lontana
-37 Benedizione superiore
-38 Aureola
-39 Guarigione
-40 Canale vitale
-41 Risolutezza
-42 Fede propria
-43 Penitenza
-44 Corpo in preghiera
-45 Purificazione
-46 Benedizione egoista
-47 Grazia alata
-48 %s è a terra! Curalo entro %s s.
-49 Sei a terra! Se un alleato ti cura entro %s s, ti rialzi.
-50 Sacrificio finale: premi di nuovo per dare la tua vita per %s.
-51 %s ha dato la vita per te.
-52 %s ha già la salute piena.
-53 Non hai abbastanza mana.
-54 Non stai guardando nessun alleato a portata.
-55 Smetti di pregare.
-56 La preghiera si è spezzata: %s non è più alla tua portata.
-57 Non ci sono alleati a portata per cui pregare.
-58 Preghi per %s.
-59 %s ti ha rialzato!
-60 Hai rialzato %s.
-61 Il Santuario si è rotto.
-62 Livello di Assorbimento
-63 Durata dell'assorbimento
-64 Ricarica per alleato
-65 Dura dopo il rilascio (del tempo canalizzato)
-66 Mana al secondo canalizzando
-67 Velocità canalizzando
-68 In combattimento per
-69 Tempo per confermare
-70 Eccesso convertito in assorbimento
-71 Conversione
-72 Salute massima che paghi
-73 Durata degli effetti negativi rimossa
-74 Tempo a terra
-75 Durata dei tuoi buff
-76 Durata dei tuoi buff
-77 Tempo di espansione
-78 Livelli extra dei tuoi buff
-79 Mana dei tuoi buff
-80 Riduzione del danno da caduta
-81 Cuori dorati (della salute che aveva)
-82 Invulnerabilità del Sacrificio finale
-83 Salute mancante recuperata (Sacrificio finale)
-84 Potenza piena fino a (blocchi)
-85 Distanza extra senza perdita (blocchi)
-86 Cura e assorbimento dei tuoi incantesimi
-87 Rigenerazione di mana in combattimento
-88 Brillano sotto
-89 Mana dell'incantesimo recuperato
-90 Livello massimo (0 = I)
-91 Canalizzazione massima
-92 Bersagli che contano per lancio
-93 Potenza minima a distanza
-94 Potenza minima da (blocchi)
-95 Distanza massima dall'alleato (blocchi)
-96 Cura sugli altri
-97 Rigenerazione di mana fuori dal combattimento
-98 Recuperi di quanto curi
-99 Riduzione del ramo x
-100 Livello di Rigenerazione
-101 Immunità al rialzarsi
-102 Salute minima al rialzarsi
-103 Cura su te stesso
-104 Salute dello scudo
-105 Rigenerazione dello scudo al secondo
-106 Caduta lenta dal livello
-107 Durata trasferita al nemico
-108 Converti molto meno eccesso in assorbimento, ma il limite sale a metà della salute massima.
-109 Converti più eccesso in assorbimento, ma il limite scende molto.
-110 I tuoi buff salgono di un livello (fino a III), ma costano più mana e durano un po' meno.
-111 Benedizione superiore
-112 I tuoi buff ad area influiscono solo su di te, ma durano molto di più.
-113 Benedizione egoista
-114 Rigeneri molto più mana fuori dal combattimento e un po' meno in combattimento.
-115 Fede cieca
-116 Meno mana massimo; curare davvero qualcun altro restituisce parte del mana dell'incantesimo.
-117 Ritorno della fede
-118 I tuoi incantesimi ti curano molto meno, ma recuperi metà di ciò che curi agli altri (fino a 3 per lancio).
-119 Canale vitale
-120 I tuoi incantesimi curano molto di più te, ma molto meno gli altri.
-121 Fede propria
-122 La prima cura su ogni alleato, ogni tanto, gli rimuove tutti gli effetti negativi, ma la riduzione del ramo si dimezza.
-123 Assoluzione
-124 Ciò che togli a un effetto negativo passa al nemico più vicino, con metà di quella durata.
-125 Penitenza
-126 Ali di luce: meno danni da caduta e caduta lenta, un'aureola che rigenera gli alleati vicini e, dal livello 5, la Forma angelica: voli per alcuni secondi mentre tu e i tuoi alleati vi rigenerate e venite purificati.
-127 Angelo
-128 Prega per un alleato anche senza vederlo: il tuo corpo resta inginocchiato e diventi una testa fluttuante che lo accompagna. Da lì lanci i tuoi incantesimi, più deboli quanto più lontano è il tuo corpo, e la tua preghiera annulla il primo colpo che lo ucciderebbe.
-129 Intercessore
-130 Cura con il proprio sangue: più vita, meno danno ricevuto quando è gravemente ferito e il Legame di Sangue, che gli fa portare il dolore di un alleato e condividere il proprio con un nemico. Dal livello 5, il Sacrificio: paghi vita per curare un alleato, senza ricarica. Se non puoi più pagare, puoi dare la vita per lui.
-131 Martire
-132 %s (ora)
-133 %s (%s blocchi)
-134 Smetti di pregare
-135 Preghiera: per chi preghi?
-136 Razza
-137 Rango %s/%s
-138 Trascina per muoverti · Rotella: zoom · Passa il mouse su un nodo per i dettagli
-139 Attributi
-140 Rango massimo raggiunto
-141 Rito completato
-142 Rito in corso
-143 Completa il rito precedente per iniziare questo.
-144 Nuove abilità: %s
-145 Miglioramenti a questo Rango:
-146 Si sblocca al Rango %s
-147 Dimensione della testa (blocchi)
-148 Corpo in preghiera
+17 I tuoi incantesimi curano di più e danno più assorbimento (anche quelli lanciati su te stesso). Non influisce sulle abilità di classe.
+18 Guarigione
+19 Le tue cure accorciano gli effetti negativi di chi viene curato.
+20 Purificazione
+21 Guaritore sacro: una sorta di mago della guarigione che condivide la scuola sacra con il Paladino. La sua magia sacra non ha muro e tutte le altre scuole perdono il 35%. Molto debole con armi, armature e scudi. Cura, prolunga i buff, purifica, protegge con scudi di luce e salva gli alleati dal colpo di grazia.
+22 Chierico
+23 Tratto di classe: salute massima leggermente superiore.
+24 %1$s ha dato la vita per i suoi alleati
+25 %1$s ha dato la vita per i suoi alleati combattendo contro %2$s
+26 Forma angelica
+27 Atterrato
+28 Atterrato: %s s
+29 Sacrificio finale
+30 Assoluzione
+31 Benedizione
+32 Fede cieca
+33 Ritorno della fede
+34 Voce lontana
+35 Benedizione superiore
+36 Aureola
+37 Guarigione
+38 Canale vitale
+39 Risolutezza
+40 Fede propria
+41 Penitenza
+42 Corpo in preghiera
+43 Purificazione
+44 Benedizione egoista
+45 Grazia alata
+46 %s è a terra! Curalo entro %s s.
+47 Sei a terra! Se un alleato ti cura entro %s s, ti rialzi.
+48 Sacrificio finale: premi di nuovo per dare la tua vita per %s.
+49 %s ha dato la vita per te.
+50 %s ha già la salute piena.
+51 Non hai abbastanza mana.
+52 Non stai guardando nessun alleato a portata.
+53 Smetti di pregare.
+54 La preghiera si è spezzata: %s non è più alla tua portata.
+55 Non ci sono alleati a portata per cui pregare.
+56 Preghi per %s.
+57 %s ti ha rialzato!
+58 Hai rialzato %s.
+59 Il Santuario si è rotto.
+60 Livello di Assorbimento
+61 Durata dell'assorbimento
+62 Ricarica per alleato
+63 Dura dopo il rilascio (del tempo canalizzato)
+64 Mana al secondo canalizzando
+65 Velocità canalizzando
+66 In combattimento per
+67 Tempo per confermare
+68 Eccesso convertito in assorbimento
+69 Conversione
+70 Salute massima che paghi
+71 Durata degli effetti negativi rimossa
+72 Tempo a terra
+73 Durata dei tuoi buff
+74 Durata dei tuoi buff
+75 Tempo di espansione
+76 Livelli extra dei tuoi buff
+77 Mana dei tuoi buff
+78 Riduzione del danno da caduta
+79 Cuori dorati (della salute che aveva)
+80 Invulnerabilità del Sacrificio finale
+81 Salute mancante recuperata (Sacrificio finale)
+82 Potenza piena fino a (blocchi)
+83 Distanza extra senza perdita (blocchi)
+84 Cura e assorbimento dei tuoi incantesimi
+85 Rigenerazione di mana in combattimento
+86 Brillano sotto
+87 Mana dell'incantesimo recuperato
+88 Livello massimo (0 = I)
+89 Canalizzazione massima
+90 Bersagli che contano per lancio
+91 Potenza minima a distanza
+92 Potenza minima da (blocchi)
+93 Distanza massima dall'alleato (blocchi)
+94 Cura sugli altri
+95 Rigenerazione di mana fuori dal combattimento
+96 Recuperi di quanto curi
+97 Riduzione del ramo x
+98 Livello di Rigenerazione
+99 Immunità al rialzarsi
+100 Salute minima al rialzarsi
+101 Cura su te stesso
+102 Salute dello scudo
+103 Rigenerazione dello scudo al secondo
+104 Caduta lenta dal livello
+105 Durata trasferita al nemico
+106 Converti molto meno eccesso in assorbimento, ma il limite sale a metà della salute massima.
+107 Converti più eccesso in assorbimento, ma il limite scende molto.
+108 I tuoi buff salgono di un livello (fino a III), ma costano più mana e durano un po' meno.
+109 Benedizione superiore
+110 I tuoi buff ad area influiscono solo su di te, ma durano molto di più.
+111 Benedizione egoista
+112 Rigeneri molto più mana fuori dal combattimento e un po' meno in combattimento.
+113 Fede cieca
+114 Meno mana massimo; curare davvero qualcun altro restituisce parte del mana dell'incantesimo.
+115 Ritorno della fede
+116 I tuoi incantesimi ti curano molto meno, ma recuperi metà di ciò che curi agli altri (fino a 3 per lancio).
+117 Canale vitale
+118 I tuoi incantesimi curano molto di più te, ma molto meno gli altri.
+119 Fede propria
+120 La prima cura su ogni alleato, ogni tanto, gli rimuove tutti gli effetti negativi, ma la riduzione del ramo si dimezza.
+121 Assoluzione
+122 Ciò che togli a un effetto negativo passa al nemico più vicino, con metà di quella durata.
+123 Penitenza
+124 Ali di luce: meno danni da caduta e caduta lenta, un'aureola che rigenera gli alleati vicini e, dal livello 5, la Forma angelica: voli per alcuni secondi mentre tu e i tuoi alleati vi rigenerate e venite purificati.
+125 Angelo
+126 Prega per un alleato anche senza vederlo: il tuo corpo resta inginocchiato e diventi una testa fluttuante che lo accompagna. Da lì lanci i tuoi incantesimi, più deboli quanto più lontano è il tuo corpo, e la tua preghiera annulla il primo colpo che lo ucciderebbe.
+127 Intercessore
+128 Cura con il proprio sangue: più vita, meno danno ricevuto quando è gravemente ferito e il Legame di Sangue, che gli fa portare il dolore di un alleato e condividere il proprio con un nemico. Dal livello 5, il Sacrificio: paghi vita per curare un alleato, senza ricarica. Se non puoi più pagare, puoi dare la vita per lui.
+129 Martire
+130 %s (ora)
+131 %s (%s blocchi)
+132 Smetti di pregare
+133 Preghiera: per chi preghi?
+134 Razza
+135 Rango %s/%s
+136 Trascina per muoverti · Rotella: zoom · Passa il mouse su un nodo per i dettagli
+137 Attributi
+138 Rango massimo raggiunto
+139 Rito completato
+140 Rito in corso
+141 Completa il rito precedente per iniziare questo.
+142 Nuove abilità: %s
+143 Miglioramenti a questo Rango:
+144 Si sblocca al Rango %s
+145 Dimensione della testa (blocchi)
+146 Corpo in preghiera

@@ -267,17 +267,16 @@
 266 Jägermal
 267 Durchdrungene Klinge
 268 Urteil
-269 Letzte unsterbliche Wut
-270 Banner des Lebens
-271 Leichte Füße
-272 Lange Rolle
-273 Kampfecho
-274 Meditation
-275 Meditation (Perk)
-276 Beweglicher Schütze
-277 Wucht
-278 Durchbohrung
-279 Trankpfeile
-280 Schneller Konter
-281 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
-282 Kind des Abgrunds
+269 Banner des Lebens
+270 Leichte Füße
+271 Lange Rolle
+272 Kampfecho
+273 Meditation
+274 Meditation (Perk)
+275 Beweglicher Schütze
+276 Wucht
+277 Durchbohrung
+278 Trankpfeile
+279 Schneller Konter
+280 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
+281 Kind des Abgrunds

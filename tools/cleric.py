@@ -16,8 +16,10 @@ def mech(i, **p): return {"type": R("mechanic"), "id": R(i), **p}
 def ms(level, grants, sub=False): return {("subclass_level" if sub else "total_level"): level, "grants": R(grants)}
 
 
-# Reserva Divina = Reserva del Mago: +300 de maná máximo y +40 % de regeneración real (ver RESERVE_REGEN en gen_data.py).
-RESERVE_REGEN = {"values": [round((1 + .04 * l) * 100 / (100 + 30 * l) - 1, 3) for l in range(1, 11)], "operation": "multiply_base"}
+# Fervor (revisión de balance del 07-12-2026, antes Reserva Divina, que era la Reserva del Mago): +100 de maná máximo
+# sin subir la regeneración base (Iron's regenera según el maná máximo: el atributo baja para compensar) y +8 % de
+# regeneración por cada aliado herido cerca (hasta 4).
+FERVOR_REGEN = {"values": [round(100 / (100 + 10 * l) - 1, 3) for l in range(1, 11)], "operation": "multiply_base"}
 
 # ------------------------------------------------------------------ clase
 CLASS = dict(icon="minecraft:beacon", roles=["apoyo", "curación"], kit="cleric", crit=0.0,
@@ -28,8 +30,9 @@ CLASS = dict(icon="minecraft:beacon", roles=["apoyo", "curación"], kit="cleric"
                  ("healing", [mech("healing_power", heal_bonus={"to": .50})]),
                  # Bendición: +5 % por punto a la duración de los efectos beneficiosos de tus conjuros.
                  ("blessing", [mech("blessing_duration", duration_bonus={"to": .50})]),
-                 # Reserva Divina: +300 de maná máximo y +40 % de regeneración de maná.
-                 ("divine_reserve", [attr([(IR + "max_mana", to(300)), (IR + "mana_regen", RESERVE_REGEN)])]),
+                 # Fervor (id divine_reserve): +100 de maná máximo y regeneración por aliado herido.
+                 ("divine_reserve", [attr([(IR + "max_mana", to(100)), (IR + "mana_regen", FERVOR_REGEN)]),
+                                     mech("fervor", regen_per_ally={"to": .08}, max_injured=4, injured_below=.75, radius=16)]),
              ],
              milestones=[ms(5, "healer_eye"), ms(5, "laying_on_hands"), ms(15, "sanctuary"), ms(30, "miracle")],
              subs=["angel", "martyr", "intercessor"])
@@ -109,12 +112,12 @@ CLASS_DESC = ("Sanador sagrado: una especie de mago de curación que comparte la
               "sagrada no tiene muro y el resto de escuelas pierde un 35 %. Es muy débil con armas, armaduras y escudos. "
               "Cura, alarga los buffs, purifica, protege con escudos de luz y salva del último golpe a sus aliados.")
 TRAIT_DESC = "Rasgo de clase: algo más de vida máxima."
-BRANCH_NAMES = {"healing": "Sanación", "blessing": "Bendición", "divine_reserve": "Reserva Divina",
+BRANCH_NAMES = {"healing": "Sanación", "blessing": "Bendición", "divine_reserve": "Fervor",
                 "purification": "Purificación", "aegis": "Gracia Desbordante"}
 BRANCH_DESC = {
     "healing": "Tus conjuros curan más y dan más absorción (también los que te lanzas a ti). No afecta a las habilidades de clase.",
     "blessing": "Los efectos beneficiosos que das con tus conjuros duran más. No afecta a las habilidades de clase.",
-    "divine_reserve": "Más maná máximo y más regeneración de maná.",
+    "divine_reserve": "Más maná máximo, y regeneras más maná por cada aliado herido que tengas cerca (hasta 4). La fe se alimenta de la necesidad.",
     "purification": "Tus curas acortan los efectos negativos que tenga el curado.",
     "aegis": "Parte de la curación que sobra (la que pasa de la vida máxima) se convierte en absorción durante unos segundos.",
 }
@@ -153,9 +156,11 @@ MECHANIC_NAMES = {
     "selfish_blessing": "Bendición Egoísta", "faith_return": "Retorno de Fe", "blind_faith": "Fe Ciega",
     "absolution": "Absolución", "penance": "Penitencia", "deep_aegis": "Gracia Profunda", "swift_aegis": "Gracia Fugaz",
     "winged_grace": "Gracia Alada", "halo": "Halo", "martyr_resolve": "Resolución", "far_voice": "Voz Lejana",
-    "prayer_body": "Cuerpo en Oración",
+    "prayer_body": "Cuerpo en Oración", "fervor": "Fervor",
 }
 PARAMS = {
+    "regen_per_ally": "Regeneración de maná por aliado herido|%", "max_injured": "Aliados heridos como máximo",
+    "injured_below": "Herido por debajo de vida|%",
     "heal_bonus": "Curación y absorción de tus conjuros|%", "duration_bonus": "Duración de tus buffs|%",
     "debuff_reduction": "Duración de los efectos negativos que quitas|%", "conversion": "Sobrante convertido en absorción|%",
     "absorption_seconds": "Duración de la absorción|s", "self_heal": "Curación sobre ti|%", "recovery": "Recuperas de lo que curas|%",

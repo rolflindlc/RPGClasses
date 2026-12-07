@@ -185,92 +185,91 @@
 184 Wähle zuerst einen Zauber im Iron's-Rad aus
 185 Freies Wirken (Platz %s): %s/%s Ladungen übrig
 186 Tragbarer Ofen: Du hast nicht genug Brennstoff
-187 Letzte Wut! Töte %s, bevor die Zeit abläuft
-188 Letztes Gefecht! Du überlebst mit einem halben Herzen
-189 Deine Unterrasse hat keine aktive Fähigkeit (oder du hast den Rang noch nicht)
-190 %s hat dir einen Gegenstand gestohlen!
-191 Deine Klasse kann die Schule %s nicht nutzen
-192 Du hast gestohlen: %s
-193 Steinsinn: %s Blöcke hervorgehoben
-194 %s: %s s
-195 %s ist in dieser Version der Mod noch nicht verfügbar.
-196 %s
-197 %s ist jetzt dein Verbündeter.
-198 %s ist bereits dein Verbündeter.
-199 Du hast deine %s Verbündeten entfernt.
-200 Du hast bereits die maximale Anzahl an Verbündeten (%s).
-201  Seine Verbündeten: %s
-202  Hat ihn als Verbündeten: %s
-203 Verbündete von %s (%s):
-204  ★ = gegenseitiger Verbündeter. /aliados agregar|quitar <Spieler>, /aliados limpiar oder die Taste J.
-205 [Als Verbündeten markieren]
-206 %s hat dich als Verbündeten markiert.
-207 niemand
-208 %s ist nicht dein Verbündeter.
-209 %s ist nicht mehr dein Verbündeter: Er zählt als Feind.
-210 Du kannst dich nicht selbst markieren: Du zählst bereits als dein eigener Verbündeter.
-211 %s hat dich nicht mehr als Verbündeten.
-212 Du hast bereits die maximale Anzahl an Bändern (%s).
-213 Du hast das Buch der Bande erhalten.
-214 Geh näher an das Tier heran (weniger als %s Blöcke).
-215 Nur der Tiermeister kann dieses Buch benutzen.
-216 Punkt %s hier gespeichert.
-217 Wähle deine Klasse (klicke eine an):
-218 %s: +%s %% Schaden
-219 Klasse: %s | Basis: %s/30 | Unterklasse: %s (%s/%s) | %s
-220 Kampfecho: Dein nächster Zauber kostet weniger Mana
-221 Maximale Stufe erreicht
-222 Haltungseffekt bereit: Dein nächster unbewaffneter Treffer verbraucht die Ladungen
-223 Nächste Stufe: %s EP
-224 keine
-225 %s — Rasse: %s | Unterrasse: %s | Rang %s%s
-226 %s hat noch keine Rasse gewählt.
-227 Die Klasse von %s wurde zurückgesetzt.
-228 Du hast bereits eine Klasse. Setze sie zurück, um eine andere zu wählen.
-229 Du hast bereits eine Rasse: Sie ist dauerhaft.
-230 Du hast bereits eine Unterklasse. Setze sie zurück, um eine andere zu wählen.
-231 Dieser Zweig hat bereits 10 Punkte.
-232 Du nutzt bereits 3 Zweige: Die anderen sind gesperrt, bis du deine Klasse zurücksetzt.
-233 Diese Klasse ist auf diesem Server deaktiviert.
-234 Das kannst du im Kampf nicht tun.
-235 Du hast noch keine Klasse gewählt.
-236 Du musst eine Rasse wählen, bevor du eine Klasse wählst.
-237 Du hast noch keine Unterklasse gewählt.
-238 Du hast nicht genug EP.
-239 Nur Menschen wählen eine Mauer.
-240 Erledigt.
-241 Du hast den Perk dieses Zweigs bereits gewählt. Er ändert sich erst beim Zurücksetzen deiner Klasse.
-242 Fülle den Zweig (10 Punkte), um seinen Perk zu wählen.
-243 Du brauchst mehr Basisklassenpunkte, um die Unterklasse aufzustufen.
-244 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet.
-245 Diese Unterrasse ist noch nicht verfügbar.
-246 Dieser Zweig existiert in deiner Klasse nicht.
-247 Diese Klasse existiert nicht oder ist deaktiviert.
-248 Dieser Perk existiert in diesem Zweig nicht.
-249 Diese Rasse oder Unterrasse existiert nicht.
-250 Diese Unterklasse gehört nicht zu deiner Klasse.
-251 Diese Unterrasse gehört nicht zu dieser Rasse.
-252 Diese Mauer kann nicht gewählt werden (deine Klasse hat sie nicht oder du hast sie schon gewählt).
-253 Du hast deine Mauern bereits gewählt. Sie ändern sich beim Zurücksetzen deiner Klasse.
-254 Dein Ritual-Boss lebt noch.
-255 Du kannst noch keinen weiteren Ritual-Boss beschwören (%s s).
-256 Der Ritual-Boss ist gefallen, aber die Bedingung wurde nicht erfüllt: %s
-257 Dein Ritual-Boss ist verschwunden.
-258 Dich ducken und den Altar rechtsklicken, um den Ritual-Boss zu beschwören.
-259 Ritual-Boss: %s
-260 Neben dem Altar ist kein freier Platz für den Boss.
-261 Kein Ritual-Boss verfügbar.
-262 %s folgt deinem Ruf! Er zählt nur für dich.
-263 Ritual abgeschlossen: %s! Du bist jetzt Rang %s.
-264 ✔
-265 Ritual für Rang %s: %s
-266 Rituale: Rechtsklicke den Rassenaltar, um das Ritual zu sehen und Opfergaben abzugeben; ducken + klicken, um den Boss zu beschwören.
-267 Für die Opfergabe fehlt: %s
-268 Der Altar steht nicht an dem Ort, den das Ritual verlangt: %s
-269 Du hast keine offenen Rituale (keine Rasse oder maximaler Rang).
-270 Dieses Ritual braucht gerade keinen Boss.
-271  %s %s: %s/%s
-272 Ritual: %s ✔
-273 Opfergabe angenommen: %s
-274 %s: %s/%s
-275 Struktur angenommen: %s
+187 Letztes Gefecht! Du überlebst mit einem halben Herzen
+188 Deine Unterrasse hat keine aktive Fähigkeit (oder du hast den Rang noch nicht)
+189 %s hat dir einen Gegenstand gestohlen!
+190 Deine Klasse kann die Schule %s nicht nutzen
+191 Du hast gestohlen: %s
+192 Steinsinn: %s Blöcke hervorgehoben
+193 %s: %s s
+194 %s ist in dieser Version der Mod noch nicht verfügbar.
+195 %s
+196 %s ist jetzt dein Verbündeter.
+197 %s ist bereits dein Verbündeter.
+198 Du hast deine %s Verbündeten entfernt.
+199 Du hast bereits die maximale Anzahl an Verbündeten (%s).
+200  Seine Verbündeten: %s
+201  Hat ihn als Verbündeten: %s
+202 Verbündete von %s (%s):
+203  ★ = gegenseitiger Verbündeter. /aliados agregar|quitar <Spieler>, /aliados limpiar oder die Taste J.
+204 [Als Verbündeten markieren]
+205 %s hat dich als Verbündeten markiert.
+206 niemand
+207 %s ist nicht dein Verbündeter.
+208 %s ist nicht mehr dein Verbündeter: Er zählt als Feind.
+209 Du kannst dich nicht selbst markieren: Du zählst bereits als dein eigener Verbündeter.
+210 %s hat dich nicht mehr als Verbündeten.
+211 Du hast bereits die maximale Anzahl an Bändern (%s).
+212 Du hast das Buch der Bande erhalten.
+213 Geh näher an das Tier heran (weniger als %s Blöcke).
+214 Nur der Tiermeister kann dieses Buch benutzen.
+215 Punkt %s hier gespeichert.
+216 Wähle deine Klasse (klicke eine an):
+217 %s: +%s %% Schaden
+218 Klasse: %s | Basis: %s/30 | Unterklasse: %s (%s/%s) | %s
+219 Kampfecho: Dein nächster Zauber kostet weniger Mana
+220 Maximale Stufe erreicht
+221 Haltungseffekt bereit: Dein nächster unbewaffneter Treffer verbraucht die Ladungen
+222 Nächste Stufe: %s EP
+223 keine
+224 %s — Rasse: %s | Unterrasse: %s | Rang %s%s
+225 %s hat noch keine Rasse gewählt.
+226 Die Klasse von %s wurde zurückgesetzt.
+227 Du hast bereits eine Klasse. Setze sie zurück, um eine andere zu wählen.
+228 Du hast bereits eine Rasse: Sie ist dauerhaft.
+229 Du hast bereits eine Unterklasse. Setze sie zurück, um eine andere zu wählen.
+230 Dieser Zweig hat bereits 10 Punkte.
+231 Du nutzt bereits 3 Zweige: Die anderen sind gesperrt, bis du deine Klasse zurücksetzt.
+232 Diese Klasse ist auf diesem Server deaktiviert.
+233 Das kannst du im Kampf nicht tun.
+234 Du hast noch keine Klasse gewählt.
+235 Du musst eine Rasse wählen, bevor du eine Klasse wählst.
+236 Du hast noch keine Unterklasse gewählt.
+237 Du hast nicht genug EP.
+238 Nur Menschen wählen eine Mauer.
+239 Erledigt.
+240 Du hast den Perk dieses Zweigs bereits gewählt. Er ändert sich erst beim Zurücksetzen deiner Klasse.
+241 Fülle den Zweig (10 Punkte), um seinen Perk zu wählen.
+242 Du brauchst mehr Basisklassenpunkte, um die Unterklasse aufzustufen.
+243 Die Unterklasse wird bei 15 Basisklassenpunkten freigeschaltet.
+244 Diese Unterrasse ist noch nicht verfügbar.
+245 Dieser Zweig existiert in deiner Klasse nicht.
+246 Diese Klasse existiert nicht oder ist deaktiviert.
+247 Dieser Perk existiert in diesem Zweig nicht.
+248 Diese Rasse oder Unterrasse existiert nicht.
+249 Diese Unterklasse gehört nicht zu deiner Klasse.
+250 Diese Unterrasse gehört nicht zu dieser Rasse.
+251 Diese Mauer kann nicht gewählt werden (deine Klasse hat sie nicht oder du hast sie schon gewählt).
+252 Du hast deine Mauern bereits gewählt. Sie ändern sich beim Zurücksetzen deiner Klasse.
+253 Dein Ritual-Boss lebt noch.
+254 Du kannst noch keinen weiteren Ritual-Boss beschwören (%s s).
+255 Der Ritual-Boss ist gefallen, aber die Bedingung wurde nicht erfüllt: %s
+256 Dein Ritual-Boss ist verschwunden.
+257 Dich ducken und den Altar rechtsklicken, um den Ritual-Boss zu beschwören.
+258 Ritual-Boss: %s
+259 Neben dem Altar ist kein freier Platz für den Boss.
+260 Kein Ritual-Boss verfügbar.
+261 %s folgt deinem Ruf! Er zählt nur für dich.
+262 Ritual abgeschlossen: %s! Du bist jetzt Rang %s.
+263 ✔
+264 Ritual für Rang %s: %s
+265 Rituale: Rechtsklicke den Rassenaltar, um das Ritual zu sehen und Opfergaben abzugeben; ducken + klicken, um den Boss zu beschwören.
+266 Für die Opfergabe fehlt: %s
+267 Der Altar steht nicht an dem Ort, den das Ritual verlangt: %s
+268 Du hast keine offenen Rituale (keine Rasse oder maximaler Rang).
+269 Dieses Ritual braucht gerade keinen Boss.
+270  %s %s: %s/%s
+271 Ritual: %s ✔
+272 Opfergabe angenommen: %s
+273 %s: %s/%s
+274 Struktur angenommen: %s

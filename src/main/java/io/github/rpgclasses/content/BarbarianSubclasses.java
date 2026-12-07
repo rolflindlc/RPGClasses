@@ -46,7 +46,7 @@ import java.util.UUID;
  * Subclases del Bárbaro (rev. 2.7d):
  * <ul>
  *   <li>Indestructible — Apuesta con la Muerte ({@code death_gamble}): moneda; 75 % la primera vez y luego 50 %; se restablece al morir.</li>
- *   <li>Berserker Suicida — Última Furia Inmortal ({@code last_immortal_fury}): 7–17 s inmortal para matar al agresor.</li>
+ *   <li>Berserker Suicida — Frenesí (07-12-2026, sustituye a la Última Furia Inmortal): {@code content.barbarian.Frenzy}.</li>
  *   <li>Huésped de la Plaga (id {@code plague_corruptor}) — Sangre Resistente (en EffectRules), Golpe Aflictivo
  *       ({@code afflicting_strike}, solo saciado) y el parásito ({@code content.barbarian.PlagueHost}).</li>
  * </ul>
@@ -54,21 +54,16 @@ import java.util.UUID;
  */
 public final class BarbarianSubclasses {
     public static final String DEATH_GAMBLE = "death_gamble";
-    public static final String LAST_FURY = "last_immortal_fury";
     public static final String AFFLICTING_STRIKE = "afflicting_strike";
     public static final String RESISTANT_BLOOD = "resistant_blood";
     private static final String GAMBLE_COUNTER = "death_gamble_uses";
+    /** Contador de las partidas con la antigua Última Furia (se limpia al entrar). */
     private static final String FURY_PENDING = "last_fury_pending";
-    private static final String FURY_COOLDOWN = "rites_and_paths:last_immortal_fury";
 
     public static final ResourceKey<DamageType> PLAGUE_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, RpgClasses.id("plague"));
     private static final TagKey<EntityType<?>> BOSSES = TagKey.create(Registries.ENTITY_TYPE,
             new net.minecraft.resources.ResourceLocation("forge", "bosses"));
     private static final String PLAGUE_TAG = "rites_and_paths.plague";
-
-    /** Última Furia en curso: agresor que hay que matar y tick en que termina. */
-    private record Fury(UUID target, long endTick) {}
-    private static final Map<UUID, Fury> FURY = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
 
     // --- Supervivencia ---
 
@@ -78,15 +73,6 @@ public final class BarbarianSubclasses {
         DamageSource source = event.getSource();
         if (source.is(DamageTypeTags.BYPASSES_INVULNERABILITY) || event.getAmount() < player.getHealth()) return;
         float survive = Math.max(0, player.getHealth() - 1);
-
-        if (FURY.containsKey(player.getUUID())) { // inmortal durante la Última Furia
-            event.setAmount(survive);
-            return;
-        }
-        if (tryFury(player, source)) {
-            event.setAmount(survive);
-            return;
-        }
         if (tryGamble(player, source)) event.setAmount(survive);
     }
 
@@ -99,43 +85,6 @@ public final class BarbarianSubclasses {
         return true;
     }
 
-    private static boolean tryFury(ServerPlayer player, DamageSource source) {
-        ActiveMechanic m = MechanicService.find(player, LAST_FURY);
-        if (m == null || AbilityService.remainingTicks(player, FURY_COOLDOWN) > 0) return false;
-        // Hace falta un agresor que se pueda matar (no el entorno, no uno ya muerto, no un inmune).
-        if (!(source.getEntity() instanceof LivingEntity aggressor) || aggressor == player || !aggressor.isAlive()
-                || aggressor.isInvulnerable() || (aggressor instanceof Player p && (p.isCreative() || p.isSpectator()))) return false;
-        double min = m.number("min_seconds", 7), max = m.number("max_seconds", 17);
-        int ticks = (int) Math.round((min + player.getRandom().nextDouble() * (max - min)) * 20);
-        FURY.put(player.getUUID(), new Fury(aggressor.getUUID(), player.level().getGameTime() + ticks));
-        player.addEffect(new MobEffectInstance(ModEffects.IMMORTAL_FURY.get(), ticks, 0));
-        player.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, ticks, 2));
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ticks, 2));
-        AbilityService.setCooldown(player, FURY_COOLDOWN, (int) Math.round(m.number("cooldown_seconds", 300) * 20));
-        player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.WITHER_SPAWN, SoundSource.PLAYERS, 0.6f, 1.4f);
-        player.displayClientMessage(Component.translatable("message.rites_and_paths.last_fury", aggressor.getDisplayName()), true);
-        if (aggressor instanceof net.minecraft.world.entity.Mob mob) mob.setGlowingTag(true);
-        return true;
-    }
-
-    /** Fin de la Última Furia sin haber matado al agresor: el Bárbaro muere. */
-    @SubscribeEvent
-    public void onPlayerTick(TickEvent.PlayerTickEvent event) {
-        if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer player)) return;
-        Fury fury = FURY.get(player.getUUID());
-        if (fury == null || player.level().getGameTime() < fury.endTick()) return;
-        endFury(player, fury);
-        if (player.isAlive()) player.hurt(player.damageSources().genericKill(), Float.MAX_VALUE);
-    }
-
-    private static void endFury(ServerPlayer player, Fury fury) {
-        FURY.remove(player.getUUID());
-        player.removeEffect(ModEffects.IMMORTAL_FURY.get());
-        if (player.level() instanceof ServerLevel level && level.getEntity(fury.target()) instanceof net.minecraft.world.entity.Mob mob) {
-            mob.setGlowingTag(false);
-        }
-    }
-
     @SubscribeEvent
     public void onDeath(LivingDeathEvent event) {
         LivingEntity dead = event.getEntity();
@@ -143,29 +92,8 @@ public final class BarbarianSubclasses {
 
         // Muerte real del jugador: la Apuesta con la Muerte vuelve al 75 %.
         if (dead instanceof ServerPlayer player) {
-            Fury fury = FURY.get(player.getUUID());
-            if (fury != null && !event.getSource().is(DamageTypeTags.BYPASSES_INVULNERABILITY)) {
-                event.setCanceled(true); // seguro: ninguna otra vía lo mata durante la Furia
-                player.setHealth(1);
-                return;
-            }
-            if (fury != null) endFury(player, fury);
             PlayerClassData data = PlayerClassDataProvider.get(player);
             if (data != null) data.counters.remove(GAMBLE_COUNTER);
-        }
-
-        // Última Furia: el Bárbaro ha matado a su agresor.
-        if (event.getSource().getEntity() instanceof ServerPlayer killer) {
-            Fury fury = FURY.get(killer.getUUID());
-            if (fury != null && fury.target().equals(dead.getUUID())) {
-                endFury(killer, fury);
-                killer.removeEffect(MobEffects.DAMAGE_BOOST);
-                killer.removeEffect(MobEffects.MOVEMENT_SPEED);
-                killer.setHealth(1);
-                ActiveMechanic m = MechanicService.find(killer, LAST_FURY);
-                int weakness = (int) Math.round((m == null ? 10 : m.number("weakness_seconds", 10)) * 20);
-                killer.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, weakness, 2));
-            }
         }
 
         // Plaga: contagio al enemigo más cercano con la duración restante.
@@ -258,20 +186,11 @@ public final class BarbarianSubclasses {
         return 0;
     }
 
-    /** Salir durante la Furia no sirve para huir: al volver, el Bárbaro muere. */
-    @SubscribeEvent
-    public void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
-        if (FURY.remove(event.getEntity().getUUID()) == null || !(event.getEntity() instanceof ServerPlayer player)) return;
-        PlayerClassData data = PlayerClassDataProvider.get(player);
-        if (data != null) data.counters.put(FURY_PENDING, 1);
-    }
-
+    /** Partidas de antes del 07-12-2026: se borra la marca de "salió durante la Última Furia" (ya no existe). */
     @SubscribeEvent
     public void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) return;
         PlayerClassData data = PlayerClassDataProvider.get(player);
-        if (data == null || data.counters.remove(FURY_PENDING) == null) return;
-        player.removeEffect(ModEffects.IMMORTAL_FURY.get());
-        if (player.isAlive()) player.hurt(player.damageSources().genericKill(), Float.MAX_VALUE);
+        if (data != null) data.counters.remove(FURY_PENDING);
     }
 }

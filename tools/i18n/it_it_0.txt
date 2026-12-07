@@ -55,166 +55,164 @@
 54 Contraccolpo a mani nude
 55 Zoom
 56 Altare della razza
-57 I tuoi colpi critici infliggono molto più danno.
-58 Brutalità
-59 Furia della ferita: infliggi più danno quanta più salute ti manca.
-60 Furia
-61 Subisci meno danno da cadute, fuoco ed esplosioni e perdi meno fame.
-62 Temprato
-63 Senza armatura, ottieni armatura, tenacia e velocità di movimento.
-64 Pelle di ferro
-65 La Carica arriva più lontano e si ricarica prima. Inattiva finché non hai la Carica.
-66 Fuga precipitosa
-67 Cadenza
-68 Ti muovi più veloce; con il ramo completo, lanciare incantesimi non ti rallenta.
-69 Fluidità
-70 Potere
-71 Riserva
-72 Le tue evocazioni hanno più salute e infliggono più danno.
-73 Evocazione
-74 Potenzia le cariche del Fuoco: più danno per carica e un'onda di scarica più forte.
-75 Accovacciato e fermo per alcuni secondi, guarisci lentamente fino a un limite di salute. Subire danno lo interrompe. Quando smetti di meditare ottieni 4 cariche della tua postura che non decadono per 10 s.
-76 Meditazione
-77 Potenzia le cariche della Pietra: più armatura e tenacia per carica e più assorbimento alla scarica.
-78 Le tue scariche al cambio di postura e gli effetti delle tue posture sono più forti: +20% a 5 punti e +40% a 10 (le cariche massime restano 10).
-79 Maestria delle posture
-80 Potenzia le cariche dell'Acqua: più velocità e salto per carica e una scarica più forte.
-81 Un'aura attorno a te: tu e i tuoi alleati ottenete armatura e gli effetti negativi su di te durano meno. Non si somma a quella di un altro Paladino.
-82 Stendardo
-83 Moltiplica l'armatura e la tenacia concesse dai pezzi che indossi.
-84 Corazza
-85 Vieni spinto meno e spingi di più i nemici.
-86 Spinta
-87 Più danno contro non morti e mob del Nether, e un po' più danno in generale se non porti uno scudo.
-88 Punizione
-89 Gli effetti negativi su di te durano meno.
-90 Volontà
-91 Mira
-92 Gittata
-93 Con il ramo completo, dopo aver subito un colpo in mischia corri più veloce per alcuni secondi.
-94 Ritirata
-95 Gli effetti delle tue frecce con pozione durano di più e sono più forti.
-96 Frecce speciali
-97 La schivata di Epic Fight consuma meno stamina e la sua invulnerabilità dura di più.
-98 Acrobazia
-99 Lama
-100 I mob ti individuano da più vicino e i tuoi colpi critici dall'invisibilità infliggono più danno.
-101 Ombra
-102 I tuoi colpi possono avvelenare con la Tossina, un danno lento che non si somma.
-103 Tossine
-104 Vento
-105 Un guerriero senza armatura con armi pesanti. Meno salute ha, più danno infligge, e i suoi colpi critici sono i più forti. Indossare qualsiasi pezzo di armatura disattiva la sua difesa naturale, tranne i finimenti da Barbaro (il suo equipaggiamento di classe).
-106 Barbaro
-107 Lanciatore di incantesimi che usa Iron's Spells. Molto danno a distanza e utilità in cambio di pochissima resistenza. I suoi rami aumentano potenza degli incantesimi, mana e velocità di ricarica.
-108 Mago
-109 Tratto di classe: salute massima inferiore.
-110 Un combattente a mani nude e senza armatura. Il suo livello dà una base di danno e difesa; il resto si guadagna in combattimento accumulando cariche di Fuoco, Pietra o Acqua. Indossare un'armatura disattiva le sue passive e azzera le cariche, tranne le vesti da Monaco (il suo equipaggiamento di classe). Nunchaku, sai, bo e tirapugni contano come mani nude.
-111 Monaco
-112 Corpo marziale: senza armatura (le vesti da Monaco non contano), danno a mani nude, armatura e tenacia che crescono con i tuoi punti di classe base (al massimo a 30). Il Fuoco sottrae il 25% a questa armatura e l'Acqua il 25% a questo danno.
-113 Il tank del gruppo. Resiste più di chiunque altro con armatura e scudo, attira i nemici e protegge gli alleati. Infligge poco danno da solo.
-114 Paladino
-115 Tratto di classe: più salute massima.
-116 Tiratore con l'arco. Danno a distanza costante, frecce veloci a lunga gittata e buona mobilità. Può indossare armature senza penalità.
-117 Ranger
-118 Un assassino agile con armi leggere. Diventa invisibile, colpisce di sorpresa con critici garantiti e si muove molto veloce. Molto fragile se preso.
-119 Ladro
-120 Tratto di classe: salute massima inferiore.
-121 Quando scendi sotto il 30% di salute, i proiettili entro 6 blocchi rallentano (60 s).
-122 Ogni 5° incantesimo dannoso si rifrange: il 30% salta su un altro nemico vicino.
-123 Quando esci dall'invisibilità, uno stormo di corvi acceca i nemici entro 3 blocchi per 1 s (15 s).
-124 Quando entri in combattimento il corno suona: i nemici entro 16 blocchi brillano per 8 s e i tuoi alleati ottengono Forza per 8 s (90 s).
-125 Ogni 11ª freccia è una freccia di osso di drago: +50% di danno e trapassa un nemico.
-126 Tra le foglie rigeneri salute e i mob a più di 8 blocchi non ti prendono di mira.
-127 Ogni mob ostile che uccidi aggiunge una zanna (max 10, perse alla morte): +1% di danno in mischia per zanna.
-128 Congeli l'acqua mentre ci cammini sopra.
-129 Fissare per 2 s un mob non boss lo pietrifica per 2 s (30 s).
-130 Quando passi a un'arma di un'altra disciplina, +10% di danno in mischia per 3 s (6 s).
-131 Attira oggetti e sfere di esperienza entro 6 blocchi.
-132 Tendere un arco a mezz'aria ti fa planare.
-133 Quando muori, una colonna di luce segna il luogo in cui sei caduto per 10 min.
-134 Ogni colpo critico tira un dado: con un 6 infligge un extra ×1,5; con un 1 diventa un colpo normale.
-135 Quando subisci un colpo in mischia, 15% di probabilità di dare fuoco all'aggressore. Lasci impronte luminose.
-136 Il sole ti infligge metà del danno.
-137 I minerali entro 4 blocchi brillano.
-138 Chi colpisce un mob che ti sta inseguendo (tu o i tuoi alleati) guarisce 1 PV (una volta al secondo).
-139 Un colpo letale ti fa rinascere tra le fiamme con il 30% di salute (20 min). Si risolve dopo le abilità di classe e razza.
-140 Accovacciandoti a mezz'aria, leviti per 3 s (ricarica di 10 s).
-141 Porti uno stendardo dorato sulla schiena.
-142 Comune
-143 Epico
-144 Raro
-145 Reliquia
-146 Puoi indossare una sola Reliquia alla volta.
-147 Solo %s
-148 Solo razza %s
-149 Nuoti più veloce e, uscendo dall'acqua, corri più veloce per 5 s.
-150 Cambiando postura con 8 o più cariche, le perline rimbalzano tra 3 nemici.
-151 Quando subisci un colpo in mischia, 10% di probabilità che un fulmine colpisca l'aggressore (8 s).
-152 Quando finisci di meditare, i tuoi alleati entro 8 blocchi perdono un effetto negativo.
-153 Sott'acqua, i tuoi alleati entro 5 blocchi recuperano aria. Sulla terraferma, se stai bruciando, spegne il fuoco (10 s).
-154 Sotto 6 cosce di fame mangi solo cibo del tuo inventario (senza effetti).
-155 5% di probabilità di duplicare un drop comune all'uccisione.
-156 Quando si attiva la tua Ultima resistenza, i mob entro 6 blocchi fuggono.
-157 Quando uccidi un boss, il teschio conserva il suo trofeo e ti concede un tratto di quel boss fino al successivo (immunità al fuoco, alla lentezza, al wither… o +10% di danno).
-158 Il teschio custodisce il trofeo di %s
-159 La Furia del berserker fa suonare i tamburi: i tuoi alleati entro 10 blocchi attaccano più veloci per 10 s.
-160 Ogni 30 s, un fuoco fatuo vola verso il forziere o lo spawner più vicino entro 24 blocchi.
+57 Brutalità
+58 Furia della ferita: infliggi più danno quanta più salute ti manca.
+59 Furia
+60 Subisci meno danno da cadute, fuoco ed esplosioni e perdi meno fame.
+61 Temprato
+62 Senza armatura, ottieni armatura, tenacia e velocità di movimento.
+63 Pelle di ferro
+64 La Carica arriva più lontano e si ricarica prima. Inattiva finché non hai la Carica.
+65 Fuga precipitosa
+66 Cadenza
+67 Ti muovi più veloce; con il ramo completo, lanciare incantesimi non ti rallenta.
+68 Fluidità
+69 Potere
+70 Riserva
+71 Le tue evocazioni hanno più salute e infliggono più danno.
+72 Evocazione
+73 Potenzia le cariche del Fuoco: più danno per carica e un'onda di scarica più forte.
+74 Accovacciato e fermo per alcuni secondi, guarisci lentamente fino a un limite di salute. Subire danno lo interrompe. Quando smetti di meditare ottieni 4 cariche della tua postura che non decadono per 10 s.
+75 Meditazione
+76 Potenzia le cariche della Pietra: più armatura e tenacia per carica e più assorbimento alla scarica.
+77 Le tue scariche al cambio di postura e gli effetti delle tue posture sono più forti: +20% a 5 punti e +40% a 10 (le cariche massime restano 10).
+78 Maestria delle posture
+79 Potenzia le cariche dell'Acqua: più velocità e salto per carica e una scarica più forte.
+80 Un'aura attorno a te: tu e i tuoi alleati ottenete armatura e gli effetti negativi su di te durano meno. Non si somma a quella di un altro Paladino.
+81 Stendardo
+82 Moltiplica l'armatura e la tenacia concesse dai pezzi che indossi.
+83 Corazza
+84 Vieni spinto meno e spingi di più i nemici.
+85 Spinta
+86 Più danno contro non morti e mob del Nether, e un po' più danno in generale se non porti uno scudo.
+87 Punizione
+88 Gli effetti negativi su di te durano meno.
+89 Volontà
+90 Mira
+91 Gittata
+92 Con il ramo completo, dopo aver subito un colpo in mischia corri più veloce per alcuni secondi.
+93 Ritirata
+94 Gli effetti delle tue frecce con pozione durano di più e sono più forti.
+95 Frecce speciali
+96 La schivata di Epic Fight consuma meno stamina e la sua invulnerabilità dura di più.
+97 Acrobazia
+98 Lama
+99 I mob ti individuano da più vicino e i tuoi colpi critici dall'invisibilità infliggono più danno.
+100 Ombra
+101 I tuoi colpi possono avvelenare con la Tossina, un danno lento che non si somma.
+102 Tossine
+103 Vento
+104 Un guerriero senza armatura con armi pesanti. Meno salute ha, più danno infligge, e i suoi colpi critici sono i più forti. Indossare qualsiasi pezzo di armatura disattiva la sua difesa naturale, tranne i finimenti da Barbaro (il suo equipaggiamento di classe).
+105 Barbaro
+106 Lanciatore di incantesimi che usa Iron's Spells. Molto danno a distanza e utilità in cambio di pochissima resistenza. I suoi rami aumentano potenza degli incantesimi, mana e velocità di ricarica.
+107 Mago
+108 Tratto di classe: salute massima inferiore.
+109 Un combattente a mani nude e senza armatura. Il suo livello dà una base di danno e difesa; il resto si guadagna in combattimento accumulando cariche di Fuoco, Pietra o Acqua. Indossare un'armatura disattiva le sue passive e azzera le cariche, tranne le vesti da Monaco (il suo equipaggiamento di classe). Nunchaku, sai, bo e tirapugni contano come mani nude.
+110 Monaco
+111 Corpo marziale: senza armatura (le vesti da Monaco non contano), danno a mani nude, armatura e tenacia che crescono con i tuoi punti di classe base (al massimo a 30). Il Fuoco sottrae il 25% a questa armatura e l'Acqua il 25% a questo danno.
+112 Il tank del gruppo. Resiste più di chiunque altro con armatura e scudo, attira i nemici e protegge gli alleati. Infligge poco danno da solo.
+113 Paladino
+114 Tratto di classe: più salute massima.
+115 Tiratore con l'arco. Danno a distanza costante, frecce veloci a lunga gittata e buona mobilità. Può indossare armature senza penalità.
+116 Ranger
+117 Un assassino agile con armi leggere. Diventa invisibile, colpisce di sorpresa con critici garantiti e si muove molto veloce. Molto fragile se preso.
+118 Ladro
+119 Tratto di classe: salute massima inferiore.
+120 Quando scendi sotto il 30% di salute, i proiettili entro 6 blocchi rallentano (60 s).
+121 Ogni 5° incantesimo dannoso si rifrange: il 30% salta su un altro nemico vicino.
+122 Quando esci dall'invisibilità, uno stormo di corvi acceca i nemici entro 3 blocchi per 1 s (15 s).
+123 Quando entri in combattimento il corno suona: i nemici entro 16 blocchi brillano per 8 s e i tuoi alleati ottengono Forza per 8 s (90 s).
+124 Ogni 11ª freccia è una freccia di osso di drago: +50% di danno e trapassa un nemico.
+125 Tra le foglie rigeneri salute e i mob a più di 8 blocchi non ti prendono di mira.
+126 Ogni mob ostile che uccidi aggiunge una zanna (max 10, perse alla morte): +1% di danno in mischia per zanna.
+127 Congeli l'acqua mentre ci cammini sopra.
+128 Fissare per 2 s un mob non boss lo pietrifica per 2 s (30 s).
+129 Quando passi a un'arma di un'altra disciplina, +10% di danno in mischia per 3 s (6 s).
+130 Attira oggetti e sfere di esperienza entro 6 blocchi.
+131 Tendere un arco a mezz'aria ti fa planare.
+132 Quando muori, una colonna di luce segna il luogo in cui sei caduto per 10 min.
+133 Ogni colpo critico tira un dado: con un 6 infligge un extra ×1,5; con un 1 diventa un colpo normale.
+134 Quando subisci un colpo in mischia, 15% di probabilità di dare fuoco all'aggressore. Lasci impronte luminose.
+135 Il sole ti infligge metà del danno.
+136 I minerali entro 4 blocchi brillano.
+137 Chi colpisce un mob che ti sta inseguendo (tu o i tuoi alleati) guarisce 1 PV (una volta al secondo).
+138 Un colpo letale ti fa rinascere tra le fiamme con il 30% di salute (20 min). Si risolve dopo le abilità di classe e razza.
+139 Accovacciandoti a mezz'aria, leviti per 3 s (ricarica di 10 s).
+140 Porti uno stendardo dorato sulla schiena.
+141 Comune
+142 Epico
+143 Raro
+144 Reliquia
+145 Puoi indossare una sola Reliquia alla volta.
+146 Solo %s
+147 Solo razza %s
+148 Nuoti più veloce e, uscendo dall'acqua, corri più veloce per 5 s.
+149 Cambiando postura con 8 o più cariche, le perline rimbalzano tra 3 nemici.
+150 Quando subisci un colpo in mischia, 10% di probabilità che un fulmine colpisca l'aggressore (8 s).
+151 Quando finisci di meditare, i tuoi alleati entro 8 blocchi perdono un effetto negativo.
+152 Sott'acqua, i tuoi alleati entro 5 blocchi recuperano aria. Sulla terraferma, se stai bruciando, spegne il fuoco (10 s).
+153 Sotto 6 cosce di fame mangi solo cibo del tuo inventario (senza effetti).
+154 5% di probabilità di duplicare un drop comune all'uccisione.
+155 Quando si attiva la tua Ultima resistenza, i mob entro 6 blocchi fuggono.
+156 Quando uccidi un boss, il teschio conserva il suo trofeo e ti concede un tratto di quel boss fino al successivo (immunità al fuoco, alla lentezza, al wither… o +10% di danno).
+157 Il teschio custodisce il trofeo di %s
+158 La Furia del berserker fa suonare i tamburi: i tuoi alleati entro 10 blocchi attaccano più veloci per 10 s.
+159 Ogni 30 s, un fuoco fatuo vola verso il forziere o lo spawner più vicino entro 24 blocchi.
+160 %1$s è stato scagliato in cielo da una freccia di %2$s
 161 %1$s è stato scagliato in cielo da una freccia di %2$s
-162 %1$s è stato scagliato in cielo da una freccia di %2$s
+162 %1$s è stato calpestato da %2$s
 163 %1$s è stato calpestato da %2$s
-164 %1$s è stato calpestato da %2$s
+164 %1$s è bruciato nel fuoco di drago di %2$s
 165 %1$s è bruciato nel fuoco di drago di %2$s
-166 %1$s è bruciato nel fuoco di drago di %2$s
+166 %1$s si è congelato nel gelo di drago di %2$s
 167 %1$s si è congelato nel gelo di drago di %2$s
-168 %1$s si è congelato nel gelo di drago di %2$s
+168 %1$s è stato abbattuto dal fulmine di drago di %2$s
 169 %1$s è stato abbattuto dal fulmine di drago di %2$s
-170 %1$s è stato abbattuto dal fulmine di drago di %2$s
+170 %1$s è stato giudicato da %2$s
 171 %1$s è stato giudicato da %2$s
-172 %1$s è stato giudicato da %2$s
+172 %1$s è caduto sotto le arti marziali di %2$s
 173 %1$s è caduto sotto le arti marziali di %2$s
-174 %1$s è caduto sotto le arti marziali di %2$s
-175 %1$s è soccombuto alla peste
-176 %1$s è soccombuto alla peste di %2$s
-177 %1$s è stato spento dall'acqua
+174 %1$s è soccombuto alla peste
+175 %1$s è soccombuto alla peste di %2$s
+176 %1$s è stato spento dall'acqua
+177 %1$s è stato abbattuto dall'onda d'urto di %2$s
 178 %1$s è stato abbattuto dall'onda d'urto di %2$s
-179 %1$s è stato abbattuto dall'onda d'urto di %2$s
-180 %1$s è appassito sotto il sole
-181 %1$s è morto avvelenato da una tossina
-182 %1$s è morto avvelenato da una tossina mentre fuggiva da %2$s
-183 Armatura
-184 Arco
-185 Armi pesanti
-186 Armi leggere
-187 Magia
-188 Scudi
-189 Passo arcano
-190 Stendardo
-191 Furia del berserker
-192 Baluardo
-193 Baluardo travolgente
-194 Resistenza
-195 Marchio del cacciatore
-196 Ultima furia
-197 Peste
-198 Ritirata
-199 Provocazione
-200 Tossina
-201 Acqua
-202 Sangue
-203 Sovrannaturale
-204 Ender
-205 Evocazione
-206 Fuoco
-207 Ghiaccio
-208 Fulmine
-209 Natura
-210 Esca
-211 Scaglie di fuoco: ogni pezzo riduce il danno da fuoco.
-212 Scaglie di ghiaccio: ogni pezzo riduce il danno da ghiaccio.
-213 Scaglie di fulmine: ogni pezzo riduce il danno da fulmine.
-214 Non disattiva le passive a mani nude del Barbaro.
-215 Non disattiva il Corpo marziale né azzera le cariche del Monaco.
-216 Fragore di guerra: il primo colpo dopo 2 s di corsa respinge più forte.
-217 Finimenti di maglia ad anelli
-218 Frantumazione: i tuoi colpi critici rallentano il bersaglio per 1 s (una volta ogni 3 s per bersaglio).
-219 Finimenti spezzaossa
+179 %1$s è appassito sotto il sole
+180 %1$s è morto avvelenato da una tossina
+181 %1$s è morto avvelenato da una tossina mentre fuggiva da %2$s
+182 Armatura
+183 Arco
+184 Armi pesanti
+185 Armi leggere
+186 Magia
+187 Scudi
+188 Passo arcano
+189 Stendardo
+190 Furia del berserker
+191 Baluardo
+192 Baluardo travolgente
+193 Resistenza
+194 Marchio del cacciatore
+195 Peste
+196 Ritirata
+197 Provocazione
+198 Tossina
+199 Acqua
+200 Sangue
+201 Sovrannaturale
+202 Ender
+203 Evocazione
+204 Fuoco
+205 Ghiaccio
+206 Fulmine
+207 Natura
+208 Esca
+209 Scaglie di fuoco: ogni pezzo riduce il danno da fuoco.
+210 Scaglie di ghiaccio: ogni pezzo riduce il danno da ghiaccio.
+211 Scaglie di fulmine: ogni pezzo riduce il danno da fulmine.
+212 Non disattiva le passive a mani nude del Barbaro.
+213 Non disattiva il Corpo marziale né azzera le cariche del Monaco.
+214 Fragore di guerra: il primo colpo dopo 2 s di corsa respinge più forte.
+215 Finimenti di maglia ad anelli
+216 Frantumazione: i tuoi colpi critici rallentano il bersaglio per 1 s (una volta ogni 3 s per bersaglio).
+217 Finimenti spezzaossa

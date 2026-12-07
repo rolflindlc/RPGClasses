@@ -97,6 +97,12 @@
               "operation": "add"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:overkill",
+          "radius": 4,
+          "min_points": 10
         }
       ],
       "perks": [

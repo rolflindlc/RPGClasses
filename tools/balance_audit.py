@@ -4,8 +4,8 @@
 Cada fila (clase, subclase, raza o subraza) se puntúa de 0 a 10 en cuatro ejes y el total es su media:
 
 * Movilidad y Utilidad: valoración de diseño (entrada a mano).
-* Resistencia: vida efectiva contra golpes de 15 con la curva de Improved Armor (K = 18, 1,5 puntos por EPF; la
-  penalización de golpes grandes solo sobre la armadura) o la vanilla (--vanilla), como media geométrica entre equipo
+* Resistencia: vida efectiva contra golpes de 15 con la fórmula de armadura vanilla (por defecto; Improved Armor ya
+  no está en el pack) o la curva de Improved Armor (--flat: K = 18, 1,5 puntos por EPF), como media geométrica entre equipo
   de hierro (15/0) y de diamante (20/8) con el muro de Armadura aplicado y Protección (--epf), por el factor de escudo
   1 + 0,5 / ((1 + 2w)(1 + w)). Puntuación = 2 * log2(HP / 10).
 * DPS: índice frente a un jugador sin clase (1,00). Puntuación = 3 + 4 * (índice - 1).
@@ -13,7 +13,7 @@ Cada fila (clase, subclase, raza o subraza) se puntúa de 0 a 10 en cuatro ejes 
 Las razas y subrazas no tienen DPS ni resistencia propios: se aplican sus modificadores a la clase media y se puntúa la
 diferencia. Tiers por diferencia con la media de su grupo: S >= +8 %, A >= +3 %, B dentro de +-3 %, C >= -8 %, D < -8 %.
 
-Uso: python3 tools/balance_audit.py [--markdown] [--vanilla] [--epf N]
+Uso: python3 tools/balance_audit.py [--markdown] [--flat] [--epf N]
 Todos los valores son estimaciones de diseño, no medidas en el juego. Cambia las tablas de abajo al medir.
 """
 import math
@@ -22,10 +22,10 @@ import sys
 # ---------------------------------------------------------------- fórmulas
 
 
-# Curva de armadura: Improved Armor (plana, por defecto) o vanilla (--vanilla). EPF general de las piezas: --epf N
+# Curva de armadura: vanilla (por defecto) o Improved Armor (--flat). EPF general de las piezas: --epf N
 # (16 = Protección IV ×4, por defecto; 0 = sin encantar). Bárbaro y Monje llevan su equipo de clase de diamante
 # encantado (no apaga sus pasivas desarmadas).
-MODE = "vanilla" if "--vanilla" in sys.argv else "flat"
+MODE = "flat" if "--flat" in sys.argv else "vanilla"  # 07-12-2026: Improved Armor fuera del pack
 EPF = float(sys.argv[sys.argv.index("--epf") + 1]) if "--epf" in sys.argv else 16.0
 def _van(armor, tough, dmg=15.0, epf=0.0):
     eff = max(armor / 5.0, armor - dmg / (2.0 + tough / 4.0))
@@ -80,15 +80,15 @@ def row(name, mob, ehp, idx, util, note=""):
 
 # ---------------------------------------------------------------- Monje (rev. 2.20-2.21)
 # Fuego +8 % por carga (+25 % con Puño) sobre un suelo del 72 % del DPS objetivo; objetivo = índice 1,17 (espada de
-# diamante en Epic Fight, como en la rev. 2.17). Piedra +1,4 / +0,8 por carga (+25 % con Piel) sobre 13/4. Agua +3 %.
+# diamante en Epic Fight, como en la rev. 2.17). Piedra +1,4 / +0,8 por carga (+25 % con Piel) sobre 8/2 (antes 13/4). Agua +3 %.
 
 MONK_TARGET = 1.17
 
 
 def monk(charges):
     fire = 0.72 * (1 + charges * 0.08 * 1.25) * MONK_TARGET
-    armor = 13 + charges * 1.4 * 1.25
-    tough = 4 + charges * 0.8 * 1.25
+    armor = 8 + charges * 1.4 * 1.25  # 07-12-2026: rasgo 8/2 (antes 13/4)
+    tough = 2 + charges * 0.8 * 1.25
     stone = 20 / reduction(min(30, armor + 1), min(20, tough), epf=EPF) * shield_factor(1.0)  # Escudos −100 %
     water = charges * 3 * 1.25
     return fire, stone, water
@@ -344,7 +344,7 @@ REV223_CLASS = {"Mago": (0, 1.0, 0.95, 0)}  # rama Reserva +300 -> +250 de maná
 # Revisión Improved Armor (26-11-2026): el Paladín ya aguanta ~2 veces lo que el Mago; se compensa con ataque y utilidad.
 # Sin −5 % de velocidad (+0,25 de movilidad); Castigo Divino cada 3 golpes y +50 % (antes 4 y +40 %): DPS ×1,061;
 # Provocación −30 % de daño durante 6 s (antes −20 % y 4 s): +1,5 de utilidad (protege al grupo).
-REVIA_CLASS = {"Paladín": (0.25, 1.0, (1 + 0.5 / 3) / (1 + 0.4 / 4), 1.5)}
+REVIA_CLASS = {"Paladín": (0.25, 1.0, (1 + 0.5 / 3) / (1 + 0.4 / 4), 0.0)}  # 07-12-2026: Provocación vuelve a −20 % y 4 s
 REV223_SUB = {"Elementalista": (0, 1.0, 0.96, 0),      # recarga −10 % -> −6 %
               "Cronomante": (0, 1.0, 0.97, 0.25),       # lanzamiento −15 % -> −10 %; Parada Temporal 2 s
               "Berserker Suicida": (0, 0.85, 0.92, 0)}  # +25 % -> +15 % de daño; Furia 5 s fijos

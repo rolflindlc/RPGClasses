@@ -92,7 +92,7 @@ TRAITS = {
  "paladin": [attr([(MC+"max_health", mb(.2))])],  # Revisión Improved Armor: sin −5 % de velocidad
  "rogue": [attr([(MC+"max_health", mb(-.15))])],
  # Cuerpo Marcial (rev. 2.9): suelo que crece con los puntos de clase base (máximo con 30).
- "monk": [dict(attr([(R("unarmed_damage"), to(4.0)), (MC+"armor", to(13)), (MC+"armor_toughness", to(4))], NOARM), scale="base_points")],
+ "monk": [dict(attr([(R("unarmed_damage"), to(4.0)), (MC+"armor", to(8)), (MC+"armor_toughness", to(2))], NOARM), scale="base_points")],  # 07-12-2026, armadura vanilla: antes 13/4
 }
 EXTRA_BRANCHES = {
  "mage": [("summoning",[mech("summon_bonus", summon_health={"to":.4}, summon_damage={"to":.4})]),

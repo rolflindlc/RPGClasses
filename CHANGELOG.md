@@ -27,6 +27,12 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Balance without Improved Armor (07-12-2026).** The pack goes back to vanilla armor maths, so the defensive part
+  of the 26-11 Paladin compensation is reverted: **Taunt** is back to −20% damage taken for 4 s (was −30% for 6 s). The
+  Paladin keeps no speed penalty and Divine Smite every 3 hits at +50%; without them vanilla puts him in tier C.
+  **Monk, Martial Body:** unarmored armor 8 and toughness 2 at full base (was 13/4); with vanilla armor 5 Stone
+  charges sat far above the average (tier A +7%), now 0 charges are below the average, 5 at it and 10 above. The
+  balance audit (`tools/balance_audit.py`) now uses vanilla armor by default (`--flat` for the old curve).
 - **Riders hidden in first person (07-12-2026).** A Centaur or Colossus Carrier no longer has the rider it carries
   drawn over its own camera in first person; in third person (F5) the rider is shown as before.
 - **Mitotic Slime diagnostics (07-12-2026).** Every lethal blow on a Mitotic Slime writes one line to `latest.log`

@@ -36,12 +36,12 @@
         },
         {
           "attribute": "minecraft:generic.armor",
-          "to": 13,
+          "to": 8,
           "operation": "add"
         },
         {
           "attribute": "minecraft:generic.armor_toughness",
-          "to": 4,
+          "to": 2,
           "operation": "add"
         }
       ],

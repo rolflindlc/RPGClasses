@@ -9,7 +9,7 @@ ABILITIES = {
     "free_cast_slot_3": dict(passive=True, charges=3, max_mana_cost=200, recharge_seconds=120, icd_seconds=3),
     # Paladín
     "divine_smite": dict(passive=True, every_hits=3, damage_bonus=.5, undead_nether_multiplier=2),
-    "taunt": dict(radius=20, cooldown_seconds=30, slow_seconds=3, damage_reduction=0.3, reduction_seconds=6),
+    "taunt": dict(radius=20, cooldown_seconds=30, slow_seconds=3, damage_reduction=0.2, reduction_seconds=4),
     "steady_guard": dict(passive=True, damage_bonus=0.15),
     "bulwark": dict(damage_reduction_min=0.4, damage_reduction_max=0.5, duration_min_seconds=6, duration_max_seconds=8, cooldown_seconds=60),
     # Huésped de la Plaga (adenda de subclases del 29-11-2026): soltar el parásito sobre lo que miras.

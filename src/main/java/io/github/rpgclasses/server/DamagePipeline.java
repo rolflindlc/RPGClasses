@@ -142,6 +142,17 @@ public final class DamagePipeline {
         tag.putBoolean(TAG_CAN_CRIT, canCrit);
     }
 
+    /** Una flecha creada por el mod (copias de la Volea) que vuela más rápido de lo que vanilla sincroniza. */
+    public static void trackFastArrow(AbstractArrow arrow) {
+        if (arrow.getDeltaMovement().lengthSqr() >= 3.9 * 3.9) FAST_ARROWS.add(arrow);
+    }
+
+    /** Multiplica el factor de daño ya grabado en un proyectil (Volea: cada flecha del abanico hace menos). */
+    public static void scaleProjectileFactor(Projectile projectile, double multiplier) {
+        CompoundTag tag = projectile.getPersistentData();
+        if (tag.contains(TAG_FACTOR)) tag.putDouble(TAG_FACTOR, tag.getDouble(TAG_FACTOR) * multiplier);
+    }
+
     @SubscribeEvent
     public void onProjectileSpawn(EntityJoinLevelEvent event) {
         if (event.getLevel().isClientSide() || !(event.getEntity() instanceof Projectile projectile)) return;
@@ -229,6 +240,12 @@ public final class DamagePipeline {
             damage *= tag.getDouble(TAG_FACTOR) * hit;
             log.add(" | proyectil (arco + muro + perks) x%.2f", tag.getDouble(TAG_FACTOR) * hit);
             canCrit = tag.getBoolean(TAG_CAN_CRIT);
+            // Tiro a la Cabeza (rama Puntería llena del Ranger, 07-12-2026).
+            double head = RangerPerks.headshotFactor(attacker, projectile, target);
+            if (head != 1) {
+                damage *= head;
+                log.add(" | tiro a la cabeza x%.2f", head);
+            }
         } else if (direct == attacker && io.github.rpgclasses.druid.WildShape.isBeastHit()) {
             // Druida transformado: el daño ya es el de la bestia (sin muros de armas ni bonus de desarmado).
             log.add(" | golpe de bestia");

@@ -125,6 +125,7 @@ public final class ClientHandlers {
         CoinFlipFx.reset();
         MonkChargeFx.reset();
         MarkIconClient.clear();
+        HiddenNameClient.clear();
         LOCAL_DATA.load(new net.minecraft.nbt.CompoundTag());
     }
 

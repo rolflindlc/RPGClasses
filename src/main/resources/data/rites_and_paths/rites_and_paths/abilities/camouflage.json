@@ -1,5 +1,7 @@
 {
   "schema_version": 1,
   "passive": true,
-  "still_seconds": 2
+  "still_seconds": 2,
+  "hidden_range": 12,
+  "first_shot_bonus": 0.2
 }

@@ -219,8 +219,9 @@ public class StatCalculatorTest {
     @Test
     public void sniperTotalsIncludeBase() {
         Map<Key, Double> t = totals(player("ranger", 10, "sniper", 10), ARMORED);
-        assertEquals(0.75, t.get(new Key("rites_and_paths:bow_damage", "add")), EPS);
-        assertEquals(3.0, t.get(new Key("rites_and_paths:projectile_velocity", "add")), EPS);
+        // 07-12-2026: Puntería +22 % (antes +30 %) y Alcance +75 % (antes +100 %), con su rasgo de rama llena.
+        assertEquals(0.67, t.get(new Key("rites_and_paths:bow_damage", "add")), EPS);
+        assertEquals(2.75, t.get(new Key("rites_and_paths:projectile_velocity", "add")), EPS);
     }
 
     @Test

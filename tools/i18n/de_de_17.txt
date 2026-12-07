@@ -35,43 +35,42 @@
 34 Fluchtunsichtbarkeit
 35 Göttliche Strafe
 36 Alle paar Nahkampftreffer entfesselt deine Waffe eine heilige Strafe, die dem Treffer Schaden hinzufügt; gegen Untote und Nether-Kreaturen doppelt so viel.
-37 Tarnung
-38 Zielmarke
-39 Zielen: %s%%
-40 %s ist markiert
-41 Fluchtzeit der Mobs
-42 Multiplikator gegen Untote und Nether
-43 Zurückgeworfener Schaden
-44 Blutbund
-45 Sieh einen Verbündeten oder Gegner in der Nähe an und drücke, um dich mit einem Blutband an ihn zu binden (höchstens je einen). Die Hälfte des Schadens deines Verbündeten trifft dich als wahrer Schaden; dein Gegner erleidet zudem einen Teil allen Schadens, den du erleidest, auch des Lebens, das du mit Opfer zahlst. Es reißt bei zu großer Entfernung; drücke mit Blick auf ein Gebundenes (oder ins Leere), um es zu lösen.
-46 Schutzengel
-47 Es gibt niemanden, an den du dich binden kannst.
-48 An %s gebunden: du teilst seinen Schmerz.
-49 An %s gebunden: er wird mit dir leiden.
-50 Der Blutbund ist gerissen.
-51 Ein Schutzengel hat dich gerettet!
-52 Dein Gebet hat %s gerettet.
-53 %1$s verblutete durch einen Bund
-54 %1$s verblutete durch einen Bund mit %2$s
-55 Bindungsreichweite (Blöcke)
-56 Max. Entfernung des Verbündeten (Blöcke)
-57 Max. Entfernung des Gegners (Blöcke)
-58 Schaden des Verbündeten, den du erleidest
-59 Schaden, den der Gegner erleidet
-60 Leben der Gestalt pro Gesamtstufe
-61 HUD bearbeiten
-62 HUD-Editor
-63 Ziehen zum Verschieben · Rechtsklick: aus- oder einblenden · Pfeile: feinjustieren (Umschalt ×10) · R: zurücksetzen
-64 Alles zurücksetzen
-65 %s (ausgeblendet)
-66 Fähigkeiten
-67 Schleichleiste
-68 Mönch-Ladungen
-69 Drehleiste
-70 Schleim-Verschmelzung
-71 Wolfssprung
-72 Zentaurensprung
-73 Druiden-Wirken
-74 Druiden-Gestalt
-75 Barden-Rhythmus
-76 Studiendauer (Mobs)
+37 Zielmarke
+38 Zielen: %s%%
+39 %s ist markiert
+40 Fluchtzeit der Mobs
+41 Multiplikator gegen Untote und Nether
+42 Zurückgeworfener Schaden
+43 Blutbund
+44 Sieh einen Verbündeten oder Gegner in der Nähe an und drücke, um dich mit einem Blutband an ihn zu binden (höchstens je einen). Die Hälfte des Schadens deines Verbündeten trifft dich als wahrer Schaden; dein Gegner erleidet zudem einen Teil allen Schadens, den du erleidest, auch des Lebens, das du mit Opfer zahlst. Es reißt bei zu großer Entfernung; drücke mit Blick auf ein Gebundenes (oder ins Leere), um es zu lösen.
+45 Schutzengel
+46 Es gibt niemanden, an den du dich binden kannst.
+47 An %s gebunden: du teilst seinen Schmerz.
+48 An %s gebunden: er wird mit dir leiden.
+49 Der Blutbund ist gerissen.
+50 Ein Schutzengel hat dich gerettet!
+51 Dein Gebet hat %s gerettet.
+52 %1$s verblutete durch einen Bund
+53 %1$s verblutete durch einen Bund mit %2$s
+54 Bindungsreichweite (Blöcke)
+55 Max. Entfernung des Verbündeten (Blöcke)
+56 Max. Entfernung des Gegners (Blöcke)
+57 Schaden des Verbündeten, den du erleidest
+58 Schaden, den der Gegner erleidet
+59 Leben der Gestalt pro Gesamtstufe
+60 HUD bearbeiten
+61 HUD-Editor
+62 Ziehen zum Verschieben · Rechtsklick: aus- oder einblenden · Pfeile: feinjustieren (Umschalt ×10) · R: zurücksetzen
+63 Alles zurücksetzen
+64 %s (ausgeblendet)
+65 Fähigkeiten
+66 Schleichleiste
+67 Mönch-Ladungen
+68 Drehleiste
+69 Schleim-Verschmelzung
+70 Wolfssprung
+71 Zentaurensprung
+72 Druiden-Wirken
+73 Druiden-Gestalt
+74 Barden-Rhythmus
+75 Studiendauer (Mobs)

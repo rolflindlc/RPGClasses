@@ -68,10 +68,12 @@ classes = {
    subs=["face_changer","shadow_illusionist","arcane_blade"]),
  "ranger": dict(icon="minecraft:bow", roles=["distancia","daño"], kit="ranger", crit=0.0,
    walls=dict(magic=.4, heavy=.45, light=.35, shield=.30),
-   branches=[("aim",[attr([(R("bow_damage"), to(.3)), (R("zoom"), to(.35))])]),
-             ("cadence",[attr([(R("draw_speed"), to(.3))])]),
-             ("range",[attr([(R("projectile_velocity"), to(1.0))])])],
-   milestones=[ms(5,"ammo_conservation"), ms(15,"double_jump"), ms(30,"heavy_shot")],
+   # Revisión de balance del 07-12-2026: las ramas guardan ~75 % de su número y ganan un rasgo de rama llena.
+   branches=[("aim",[attr([(R("bow_damage"), to(.22)), (R("zoom"), to(.35))]), mech("headshot", headshot_bonus=.25, min_points=10)]),
+             ("cadence",[attr([(R("draw_speed"), to(.22))]), mech("instinctive_draw", window_seconds=8, min_points=10)]),
+             ("range",[attr([(R("projectile_velocity"), to(.75))]), mech("straight_shot", straight_blocks=24, min_points=10)])],
+   # Volea (07-12-2026): la primera activa del Ranger.
+   milestones=[ms(5,"ammo_conservation"), ms(10,"volley"), ms(15,"double_jump"), ms(30,"heavy_shot")],
    subs=["beast_master","agile_scout","sniper"]),
  "monk": dict(icon="minecraft:leather", roles=["melee","movilidad"], kit=None, crit=0.0, armor_rule=True,
    walls=dict(magic=.7, bow=.3, heavy=.35, light=.4, shield=1.0),

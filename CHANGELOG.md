@@ -27,6 +27,20 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Ranger (07-12-2026).**
+  - **Volley (new active, level 10, 20 s):** for 8 s, your next bow or crossbow shot fires a fan of 5 arrows at 60%
+    damage each. It spends 3 arrows (2 from your inventory, the way your weapon looks for ammo; with fewer, the fan is
+    smaller) and the extra arrows can't be picked up. They copy the shot arrow: potion, fire, bow bonus and perks.
+    It is the Ranger's first active ability, on the first ability key.
+  - **Full-branch traits:** the three base branches keep about 75% of their numbers and gain a trait at 10 points.
+    **Aim:** +22% bow damage (was +30%); full, arrows that hit the head deal +25% (**Headshot**). **Tension:** +22%
+    draw speed (was +30%); full, after a kill the next arrow you draw within 8 s is fully drawn at once (**Instinctive
+    Draw**, no damage penalty). **Range:** +75% projectile speed (was +100%); full, your arrows don't drop for their
+    first 24 blocks (**Straight Shot**).
+- **Sniper: Camouflage → Hideout (07-12-2026).** It no longer makes you invisible. Crouched and still for 2 s, mobs
+  farther than 12 blocks can't detect you and the ones chasing you from farther away lose you; other players don't see
+  your name. Your first shot from hiding deals +20%. Moving, standing up or shooting breaks it. Network protocol bumped
+  to 29 (client and server must match).
 - **Paladin: one hit counter (07-12-2026).** Divine Smite is now the only hit counter of the class; Judgement and
   Shockwave fire with it instead of counting their own hits.
   - **Judgement:** each Divine Smite also deals 60% of its holy bonus to enemies within 2 blocks of the target. It no

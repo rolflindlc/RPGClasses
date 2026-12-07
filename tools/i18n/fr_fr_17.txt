@@ -35,43 +35,42 @@
 34 Invisibilité de fuite
 35 Châtiment Divin
 36 Tous les quelques coups au corps à corps, ton arme libère un châtiment sacré qui ajoute des dégâts au coup ; deux fois plus contre les morts-vivants et les créatures du Nether.
-37 Camouflage
-38 Marque de Visée
-39 Visée : %s%%
-40 %s est marqué
-41 Fuite des mobs
-42 Multiplicateur contre morts-vivants et Nether
-43 Dégâts renvoyés
-44 Lien de Sang
-45 Regarde un allié ou un ennemi proche et appuie pour t'unir à lui par un lien de sang (un de chaque au maximum). La moitié des dégâts que subit ton allié te revient en dégâts bruts ; ton ennemi subit aussi une partie de tous les dégâts que tu subis, y compris la vie payée avec le Sacrifice. Il se rompt si vous vous éloignez trop ; appuie en regardant une cible liée (ou rien) pour le rompre.
-46 Ange Gardien
-47 Il n'y a personne à qui te lier.
-48 Lié à %s : tu partages sa douleur.
-49 Lié à %s : il souffrira avec toi.
-50 Le Lien de Sang s'est rompu.
-51 Un ange gardien t'a sauvé !
-52 Ta prière a sauvé %s.
-53 %1$s s'est vidé de son sang par un lien
-54 %1$s s'est vidé de son sang par un lien avec %2$s
-55 Portée du lien (blocs)
-56 Distance max. de l'allié (blocs)
-57 Distance max. de l'ennemi (blocs)
-58 Dégâts de l'allié que tu subis
-59 Dégâts subis par l'ennemi
-60 Vie de la forme par Niveau total
-61 Modifier le HUD
-62 Éditeur du HUD
-63 Glisser pour déplacer · Clic droit : masquer ou afficher · Flèches : ajuster (Maj ×10) · R : réinitialiser
-64 Tout réinitialiser
-65 %s (masqué)
-66 Capacités
-67 Barre de furtivité
-68 Charges du Moine
-69 Barre de Rotation
-70 Fusion du Slime
-71 Saut du loup
-72 Saut du Centaure
-73 Incantation du Druide
-74 Forme du Druide
-75 Rythme du Barde
-76 Durée de l'étude (mobs)
+37 Marque de Visée
+38 Visée : %s%%
+39 %s est marqué
+40 Fuite des mobs
+41 Multiplicateur contre morts-vivants et Nether
+42 Dégâts renvoyés
+43 Lien de Sang
+44 Regarde un allié ou un ennemi proche et appuie pour t'unir à lui par un lien de sang (un de chaque au maximum). La moitié des dégâts que subit ton allié te revient en dégâts bruts ; ton ennemi subit aussi une partie de tous les dégâts que tu subis, y compris la vie payée avec le Sacrifice. Il se rompt si vous vous éloignez trop ; appuie en regardant une cible liée (ou rien) pour le rompre.
+45 Ange Gardien
+46 Il n'y a personne à qui te lier.
+47 Lié à %s : tu partages sa douleur.
+48 Lié à %s : il souffrira avec toi.
+49 Le Lien de Sang s'est rompu.
+50 Un ange gardien t'a sauvé !
+51 Ta prière a sauvé %s.
+52 %1$s s'est vidé de son sang par un lien
+53 %1$s s'est vidé de son sang par un lien avec %2$s
+54 Portée du lien (blocs)
+55 Distance max. de l'allié (blocs)
+56 Distance max. de l'ennemi (blocs)
+57 Dégâts de l'allié que tu subis
+58 Dégâts subis par l'ennemi
+59 Vie de la forme par Niveau total
+60 Modifier le HUD
+61 Éditeur du HUD
+62 Glisser pour déplacer · Clic droit : masquer ou afficher · Flèches : ajuster (Maj ×10) · R : réinitialiser
+63 Tout réinitialiser
+64 %s (masqué)
+65 Capacités
+66 Barre de furtivité
+67 Charges du Moine
+68 Barre de Rotation
+69 Fusion du Slime
+70 Saut du loup
+71 Saut du Centaure
+72 Incantation du Druide
+73 Forme du Druide
+74 Rythme du Barde
+75 Durée de l'étude (mobs)

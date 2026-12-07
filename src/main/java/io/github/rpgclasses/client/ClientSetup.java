@@ -136,6 +136,7 @@ public final class ClientSetup {
         io.github.rpgclasses.client.barbarian.PlagueHostClient.register(modBus);
         // Marca de objetivo (Marca de Mira del Francotirador, Ojo Muerto del Ingeniero): icono sobre la cabeza.
         MarkIconClient.register();
+        HiddenNameClient.register();
         modBus.addListener((EntityRenderersEvent.RegisterRenderers event) -> {
             event.registerEntityRenderer(ModEntities.DECOY.get(), DecoyRenderer::new);
             event.registerEntityRenderer(ModEntities.SWARM_SLIME.get(), SwarmSlimeRenderer::new);

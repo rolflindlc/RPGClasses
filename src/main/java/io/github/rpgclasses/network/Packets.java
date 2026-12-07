@@ -777,4 +777,23 @@ public final class Packets {
             DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> io.github.rpgclasses.client.MarkIconClient.onMark(this));
         }
     }
+
+    /**
+     * Escondite del Francotirador (revisión de balance del 07-12-2026): no dibujar el nombre del jugador {@code id}
+     * durante {@code ticks} (0: volver a dibujarlo). El servidor lo refresca cada segundo mientras dura.
+     */
+    public record HiddenName(int id, int ticks) {
+        public void encode(FriendlyByteBuf buf) {
+            buf.writeVarInt(id);
+            buf.writeVarInt(ticks);
+        }
+
+        public static HiddenName decode(FriendlyByteBuf buf) {
+            return new HiddenName(buf.readVarInt(), buf.readVarInt());
+        }
+
+        public void handle(Supplier<NetworkEvent.Context> ctx) {
+            DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () -> io.github.rpgclasses.client.HiddenNameClient.onPacket(this));
+        }
+    }
 }

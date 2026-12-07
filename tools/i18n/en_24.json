@@ -8,7 +8,6 @@
   "rite.rites_and_paths.centaur.unicorn.3.desc": "Defeat a rite boss with at least 2 allies (players or pets) inside your aura, dealing at least 40% of the damage with your ram.",
   "rite.rites_and_paths.centaur.warrior.1.desc": "Defeat 30 enemies with attacks (melee, arrows or spells) at no less than 40% of your top speed.",
   "rite.rites_and_paths.centaur.warrior.3.desc": "Defeat a rite boss chaining at least 10 hits (melee, arrows or spells) without dropping below 40% of your speed.",
-  "ability.rites_and_paths.camouflage.desc": "Crouch and stay still for a few seconds to become invisible to mobs and players until you move, stand up or shoot. Unlocks at subclass level 7.",
   "ability.rites_and_paths.sniper_mark.desc": "Look at an enemy through a spyglass for a few seconds in a row to mark it (one at a time). It glows for you and your next shot that hits it deals much more damage. Unlocks at subclass level 4.",
   "ability.rites_and_paths.guardian_angel.desc": "While you pray for an ally, the first hit that would kill them is negated. Each ally has its own cooldown. Unlocks at subclass level 5.",
   "ability.rites_and_paths.throw_mine.desc": "Mine key: you throw a mine that turns invisible to your enemies after a second and explodes when one steps on it. You can have three per charge; the oldest one disappears. Unlocks at subclass level 4.",

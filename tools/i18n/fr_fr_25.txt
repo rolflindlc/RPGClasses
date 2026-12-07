@@ -22,3 +22,26 @@
 21 Dégâts sacrés renvoyés
 22 Dégâts rendus en soins
 23 Délai du soin
+24 Plus de dégâts avec les arcs et les arbalètes, et zoom en vous accroupissant avec l'arc en main ou en le bandant. Branche pleine, vos flèches infligent plus de dégâts à la tête.
+25 Vous bandez l'arc plus vite. Branche pleine, après une élimination, la prochaine flèche que vous bandez dans les secondes qui suivent est instantanément bandée au maximum.
+26 Vos projectiles volent plus vite et vont plus loin. N'augmente pas les dégâts. Branche pleine, vos flèches ne retombent pas pendant les premiers blocs de vol.
+27 Cachette
+28 Accroupi et immobile quelques secondes, tu te caches : les mobs éloignés ne te détectent pas et cessent de te poursuivre, et les autres joueurs ne voient pas ton nom. Ton premier tir depuis la cachette inflige plus de dégâts. Bouger, te relever ou tirer la rompt. Ne te rend pas invisible. Se débloque au niveau 7 de la sous-classe.
+29 Des flèches ultrarapides et beaucoup plus de dégâts par tir, au prix d'une tension de l'arc plus lente. Tu te caches accroupi et immobile (les mobs éloignés te perdent et ton premier tir frappe plus fort), et tu marques ta proie à la longue-vue pour un tir dévastateur.
+30 Volée
+31 Pendant quelques secondes, votre prochain tir à l'arc ou à l'arbalète part en éventail de 5 flèches, chacune infligeant moins de dégâts. Consomme 3 flèches (avec moins, il en part moins) et les flèches en plus ne peuvent pas être ramassées. Se débloque au niveau 10.
+32 Tir à la tête
+33 Tension instinctive
+34 Tir rectiligne
+35 Caché : les mobs éloignés ne vous détectent pas
+36 Volée prête : votre prochain tir part en éventail
+37 Volée réduite : il vous manque des flèches
+38 Temps pour tirer
+39 Flèches consommées
+40 Dégâts par flèche
+41 Flèches par tir
+42 Dégâts du premier tir
+43 Dégâts à la tête
+44 Détecté à moins de (blocs)
+45 Écart entre les flèches (degrés)
+46 Distance sans chute (blocs)

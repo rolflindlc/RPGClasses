@@ -140,6 +140,9 @@ public class RpgClasses {
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ConsecratedGround());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ProjectedAegis());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.ranger.GrappleArrow());
+        // Volea (Ranger, nivel 10; revisión de balance del 07-12-2026).
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.ranger.Volley());
+        io.github.rpgclasses.content.ranger.Volley.register();
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.barbarian.PlagueHost());
         io.github.rpgclasses.content.barbarian.PlagueHost.register();
         MinecraftForge.EVENT_BUS.register(new BannerAura());

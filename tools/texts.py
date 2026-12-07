@@ -57,8 +57,10 @@ ABILITIES = {
     "triple_jump": dict(passive=True),
     "wall_climb": dict(passive=True),
     "lethal_shot": dict(passive=True, thresholds_seconds=[1, 2, 3, 6], damage_bonuses=[0.25, 0.5, 1.0, 1.5]),
-    # Francotirador (rev. 2.22).
-    "camouflage": dict(passive=True, still_seconds=2),
+    # Revisión de balance del 07-12-2026: Volea (activa, nivel 10).
+    "volley": dict(cooldown_seconds=20, armed_seconds=8, arrows=5, spread_degrees=8, arrow_damage=.6, arrow_cost=3),
+    # Francotirador (rev. 2.22). Escondite (07-12-2026, antes Camuflaje): ya no es invisibilidad.
+    "camouflage": dict(passive=True, still_seconds=2, hidden_range=12, first_shot_bonus=.2),
     "sniper_mark": dict(passive=True, study_seconds=5, mark_seconds=30, damage_bonus=.5, range=96),
     # Monje
     # Rev. 2.9: cargas de postura (MonkCharges). Las ramas Puño, Viento y Piel potencian cada postura.
@@ -100,12 +102,13 @@ ABILITY_TEXT = {
     "spy_glass": ("Catalejo de Espía", "Al mirar con un catalejo ves la vida del objetivo y, con más nivel de subclase, su armadura y sus efectos; además queda marcado y brilla solo para ti unos segundos. Mirar a un jugador o a un aldeano, illager, bruja, piglin o no-muerto humanoide acumula estudio (no hace falta que sea seguido): al completarlo aprendes su rostro. Los mobs se aprenden por tipo y los jugadores uno a uno. A alguien disfrazado no se le puede estudiar."),
     "disguise": ("Disfraz", "Abre la lista de rostros aprendidos y te pones uno. Con el de un mob, toda su facción te ignora. Con el de un jugador, los demás ven su skin, su tamaño y su nombre, desapareces del Tab y en los mensajes de muerte sale su nombre. Tus aliados te ven disfrazado, pero con tu nombre real. Atacar no lo rompe, pero te delata ante el golpeado y los de su facción cercanos; los mobs que ya te perseguían saben que eres un impostor hasta que pierden el agro. El agua, la lluvia, el fuego o entrar en sigilo rompen el disfraz y te dan una breve huida (Velocidad e invisibilidad). Vuelve a pulsar para quitártelo; la recarga empieza cuando termina el disfraz. Es solo visual: tu hitbox y tu alcance no cambian."),
     "divine_smite": ("Castigo Divino", "Cada pocos golpes cuerpo a cuerpo, tu arma descarga un castigo sagrado que añade daño al golpe; contra no-muertos y criaturas del Nether, el doble."),
-    "camouflage": ("Camuflaje", "Agachado y quieto unos segundos, te vuelves invisible para mobs y jugadores hasta que te mueves, te levantas o disparas. Se desbloquea en el nivel 7 de subclase."),
+    "camouflage": ("Escondite", "Agachado y quieto unos segundos, te escondes: los mobs lejanos no te detectan y dejan de perseguirte, y los demás jugadores no ven tu nombre. Tu primer disparo desde el escondite hace más daño. Moverte, levantarte o disparar lo rompe. No te vuelve invisible. Se desbloquea en el nivel 7 de subclase."),
     "sniper_mark": ("Marca de Mira", "Mira a un enemigo con un catalejo unos segundos seguidos para marcarlo (solo uno a la vez). Brilla para ti y tu siguiente disparo que lo alcance hace mucho más daño. Se desbloquea en el nivel 4 de subclase."),
     "decoy": ("Doble de Sombras", "Al hacerte invisible aparece tu doble, con tu nombre y tu equipo: sigue corriendo hacia donde ibas, repite tu último ataque y los mobs que iban a por ti van a por él. Dura unos segundos o hasta que lo rompan; al romperse ciega a los enemigos cercanos y pierdes parte de tu barra de Sigilo. Agachado, golpea al aire para cambiar el sitio con él (una vez por doble). Tu primer golpe a cada enemigo que persigue a tu doble es un crítico por la espalda."),
     "ammo_conservation": ("Conservación de Munición", "Cada disparo con arco o ballesta tiene una probabilidad de no gastar munición."),
     "double_jump": ("Doble Salto", "Pulsa saltar otra vez en el aire para dar un segundo salto."),
     "heavy_shot": ("Disparo Pesado", "Mantener el arco tensado al máximo aumenta el daño del disparo por tramos de tiempo."),
+    "volley": ("Volea", "Durante unos segundos, tu siguiente disparo con arco o ballesta sale en abanico de 5 flechas con menos daño cada una. Gasta 3 flechas (con menos, salen menos) y las de más no se pueden recoger. Se desbloquea en el nivel 10."),
     "triple_jump": ("Triple Salto", "Añade un tercer salto en el aire."),
     "wall_climb": ("Escalada de Paredes", "Agachado junto a una pared te adhieres a ella y puedes escalarla. Si tensas un arco, te sueltas."),
     "lethal_shot": ("Disparo Letal", "Mejora Disparo Pesado: los tramos llegan antes y el último es mucho más fuerte."),
@@ -137,9 +140,9 @@ BRANCH_DESC = {
     ("rogue", "shadow"): "Los mobs te detectan desde más cerca, y tus críticos desde invisibilidad hacen más daño.",
     ("rogue", "edge"): "Atacas más rápido y tus críticos hacen más daño.",
     ("rogue", "wind"): "Te mueves más rápido.",
-    ("ranger", "aim"): "Más daño con arcos y ballestas, y zoom al agacharte con el arco en la mano o al tensarlo.",
-    ("ranger", "cadence"): "Tensas el arco más rápido.",
-    ("ranger", "range"): "Tus proyectiles vuelan más rápido y llegan más lejos. No aumenta el daño.",
+    ("ranger", "aim"): "Más daño con arcos y ballestas, y zoom al agacharte con el arco en la mano o al tensarlo. Con la rama llena, tus flechas en la cabeza hacen más daño.",
+    ("ranger", "cadence"): "Tensas el arco más rápido. Con la rama llena, al matar, la siguiente flecha que tenses en unos segundos sale tensada al máximo al instante.",
+    ("ranger", "range"): "Tus proyectiles vuelan más rápido y llegan más lejos. No aumenta el daño. Con la rama llena, tus flechas no caen durante los primeros bloques de vuelo.",
     ("monk", "fist"): "Potencia las cargas de Fuego: más daño por carga y una onda de descarga más fuerte.",
     ("monk", "wind"): "Potencia las cargas de Agua: más velocidad y salto por carga y una descarga más fuerte.",
     ("monk", "skin"): "Potencia las cargas de Piedra: más armadura y dureza por carga y más absorción al descargar.",
@@ -252,7 +255,7 @@ SUBCLASS_DESC = {
     "arcane_blade": "Pícaro que también lanza hechizos: pierde el muro de Magia y gana maná y poder. Con un arma ligera en la mano, sus conjuros ofensivos se guardan en la hoja y se descargan sobre el enemigo al apuñalarlo (los de apoyo y los continuos se lanzan normal), con más poder (aún más desde invisibilidad). Mientras lleva un conjuro guardado pierde maná, y si le golpean le estalla encima.",
     "beast_master": "Tus mascotas vinculadas son más fuertes, rápidas y resistentes, y se salvan de la muerte volviendo a tu punto de aparición, donde pierden sus efectos de poción no permanentes, se apagan si ardían y son invulnerables 5 s. Los vínculos se hacen y se rompen solo con el Libro de Vínculos.",
     "agile_scout": "Arquero de cuerda: sus flechas de cuerda (un tirón cada pocos segundos) le llevan hasta donde se clavan o traen hacia él a los enemigos pequeños; a los jugadores, con menos fuerza, y nada si se cubren con el escudo. Tensar el arco en el aire le deja suspendido un momento y ese disparo pega más; en el suelo tensa algo más despacio. Conserva la velocidad y el triple salto.",
-    "sniper": "Flechas rapidísimas y mucho más daño por disparo, a cambio de tensar el arco más despacio. Te camuflas agachado y quieto, y marcas a tu presa con el catalejo para un disparo devastador.",
+    "sniper": "Flechas rapidísimas y mucho más daño por disparo, a cambio de tensar el arco más despacio. Te escondes agachado y quieto (los mobs lejanos te pierden y tu primer disparo pega más), y marcas a tu presa con el catalejo para un disparo devastador.",
     "breeze_master": "Pelea en el aire. En postura de Agua sus golpes levantan al enemigo; en el aire cada golpe le deja flotando un momento y pega cada vez más fuerte, y agachado estrella al enemigo contra el suelo con daño según la altura. Conserva el Impulso de Viento. En el suelo pega algo menos.",
     "heavy_palm": "Golpes que empujan y llegan más lejos. Agachado cargas la palma (más daño y empuje; a carga completa rompe la guardia). Si el enemigo lanzado choca contra un bloque u otro enemigo, recibe daño extra y queda aturdido e inhabilitado.",
     "triworld_guardian": "Mezcla dos posturas: al cambiar, la anterior se queda de secundaria con la mitad de sus cargas y se descarga cuando la sustituye otra. Mientras las dos tienen cargas, sus golpes combinan los elementos: Vapor (Fuego y Agua) ciega y quema, Magma (Fuego y Piedra) deja un rastro ardiente y quita armadura, y Barro (Agua y Piedra) enraíza y frena. Tiene menos cargas máximas y se le pierden más rápido.",
@@ -271,6 +274,7 @@ MECHANIC_NAMES = {
     "summon_bonus": "Invocaciones reforzadas", "cast_no_slow": "Sin ralentización al lanzar", "banner_aura": "Aura de Estandarte",
     "smite": "Castigo", "charge_upgrade": "Embestida mejorada", "hardened": "Curtido", "toxin": "Toxina",
     "acrobatics": "Esquiva de Epic Fight", "potion_arrows": "Flechas con poción", "retreat": "Retirada",
+    "headshot": "Tiro a la Cabeza", "instinctive_draw": "Tensado Instintivo", "straight_shot": "Tiro Recto",
     "stance_mastery": "Eficacia de descargas y efectos propios", "meditation": "Meditación", "distance_power": "Poder según la distancia",
     "blood_magic": "Magia de Sangre", "summon_count": "Invocaciones por conjuro", "cast_speed_burst": "Paso Arcano",
     "feather_fall": "Caída de Pluma", "effect_immunity": "Inmunidad a efectos", "shield_counter": "Contragolpe de Escudo",
@@ -298,6 +302,9 @@ PARAMS = {
     # Revisión de balance del 07-12-2026.
     "area_fraction": "Daño sagrado en área|%", "oath_fraction": "Daño sagrado devuelto|%", "store_fraction": "Daño devuelto como curación|%",
     "heal_delay_seconds": "Retraso de la curación|s",
+    "headshot_bonus": "Daño en la cabeza|%", "straight_blocks": "Distancia sin caer (bloques)", "armed_seconds": "Tiempo para disparar|s",
+    "arrows": "Flechas por disparo", "spread_degrees": "Apertura entre flechas (grados)", "arrow_damage": "Daño de cada flecha|%",
+    "arrow_cost": "Flechas gastadas", "hidden_range": "Te detectan a menos de (bloques)", "first_shot_bonus": "Daño del primer disparo|%",
     "pull_cooldown_seconds": "Tiempo entre tirones|s", "player_pull_factor": "Fuerza del tirón a jugadores|%",
     # Adenda de subclases del 29-11-2026 (Ranger y Bárbaro).
     "max_pull": "Fuerza máxima del tirón", "big_volume": "Tamaño desde el que el mob te arrastra a ti", "suspend_seconds": "Suspendido en el aire|s",
@@ -655,6 +662,10 @@ UI = {
     "ui.rites_and_paths.disguise.title": "Rostros",
     "msg.rites_and_paths.sniper_mark.aiming": "Apuntando: %s%%",
     "msg.rites_and_paths.sniper_mark.marked": "%s está marcado",
+    # Revisión de balance del 07-12-2026: Volea (Ranger) y Escondite (Francotirador).
+    "msg.rites_and_paths.volley.armed": "Volea preparada: tu siguiente disparo sale en abanico",
+    "msg.rites_and_paths.volley.short": "Volea con menos flechas: te falta munición",
+    "msg.rites_and_paths.hideout.hidden": "Escondido: los mobs lejanos no te detectan",
     "key.rites_and_paths.hud_editor": "Editar el HUD",
     "hud_editor.rites_and_paths.title": "Editor del HUD",
     "hud_editor.rites_and_paths.help": "Arrastra para mover · Clic derecho: ocultar o mostrar · Flechas: ajustar (Mayús ×10) · R: a su sitio",

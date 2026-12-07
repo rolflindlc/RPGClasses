@@ -22,3 +22,26 @@
 21 Dano sagrado devolvido
 22 Dano devolvido como cura
 23 Atraso da cura
+24 Mais dano com arcos e bestas, e zoom ao agachares-te com o arco na mão ou enquanto o esticas. Com o ramo completo, as tuas flechas causam mais dano na cabeça.
+25 Esticas o arco mais rápido. Com o ramo completo, depois de matar, a próxima flecha que esticares em alguns segundos fica logo esticada ao máximo.
+26 Os teus projéteis voam mais rápido e vão mais longe. Não aumenta o dano. Com o ramo completo, as tuas flechas não caem nos primeiros blocos de voo.
+27 Esconderijo
+28 Agachado e parado durante alguns segundos, escondes-te: os mobs distantes não te detetam e deixam de te perseguir, e os outros jogadores não veem o teu nome. O teu primeiro disparo a partir do esconderijo causa mais dano. Mexer-te, levantar-te ou disparar desfá-lo. Não te torna invisível. Desbloqueia no nível 7 da subclasse.
+29 Flechas rapidíssimas e muito mais dano por disparo, ao custo de tensionar o arco mais devagar. Escondes-te agachado e parado (os mobs distantes perdem-te e o teu primeiro disparo acerta com mais força), e marcas a tua presa com a luneta para um disparo devastador.
+30 Saraivada
+31 Durante alguns segundos, o teu próximo disparo com arco ou besta sai em leque de 5 flechas, cada uma com menos dano. Gasta 3 flechas (com menos, saem menos) e as flechas extra não podem ser apanhadas. Desbloqueia no nível 10.
+32 Tiro na Cabeça
+33 Puxada Instintiva
+34 Tiro Reto
+35 Escondido: os mobs distantes não te detetam
+36 Saraivada pronta: o teu próximo disparo sai em leque
+37 Saraivada menor: faltam flechas
+38 Tempo para disparar
+39 Flechas gastas
+40 Dano de cada flecha
+41 Flechas por disparo
+42 Dano do primeiro disparo
+43 Dano na cabeça
+44 Detetam-te a menos de (blocos)
+45 Abertura entre flechas (graus)
+46 Distância sem cair (blocos)

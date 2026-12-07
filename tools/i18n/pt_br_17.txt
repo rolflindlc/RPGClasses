@@ -35,43 +35,42 @@
 34 Invisibilidade de fuga
 35 Castigo Divino
 36 A cada poucos golpes corpo a corpo, sua arma libera um castigo sagrado que adiciona dano ao golpe; o dobro contra mortos-vivos e criaturas do Nether.
-37 Camuflagem
-38 Marca de Mira
-39 Mirando: %s%%
-40 %s está marcado
-41 Fuga dos mobs
-42 Multiplicador contra mortos-vivos e Nether
-43 Dano devolvido
-44 Vínculo de Sangue
-45 Olhe para um aliado ou inimigo próximo e pressione para se unir a ele com um laço de sangue (no máximo um de cada). Metade do dano que seu aliado recebe chega a você como dano verdadeiro; seu inimigo também sofre parte de todo o dano que você recebe, incluindo a vida paga com o Sacrifício. Rompe-se se vocês se afastarem demais; pressione olhando para um alvo vinculado (ou para o nada) para rompê-lo.
-46 Anjo da Guarda
-47 Não há ninguém a quem se vincular.
-48 Vinculado a %s: você compartilha a dor dele.
-49 Vinculado a %s: ele sofrerá com você.
-50 O Vínculo de Sangue se rompeu.
-51 Um anjo da guarda salvou você!
-52 Sua prece salvou %s.
-53 %1$s sangrou até a morte por um vínculo
-54 %1$s sangrou até a morte por um vínculo com %2$s
-55 Alcance do vínculo (blocos)
-56 Distância máx. do aliado (blocos)
-57 Distância máx. do inimigo (blocos)
-58 Dano do aliado que você recebe
-59 Dano que o inimigo sofre
-60 Vida da forma por Nível Total
-61 Editar HUD
-62 Editor do HUD
-63 Arraste para mover · Clique direito: ocultar ou mostrar · Setas: ajustar (Shift ×10) · R: redefinir
-64 Redefinir tudo
-65 %s (oculto)
-66 Habilidades
-67 Barra de furtividade
-68 Cargas do Monge
-69 Barra de Giro
-70 Fusão do Slime
-71 Salto do lobo
-72 Salto do Centauro
-73 Conjuração do Druida
-74 Forma do Druida
-75 Ritmo do Bardo
-76 Tempo de estudo (mobs)
+37 Marca de Mira
+38 Mirando: %s%%
+39 %s está marcado
+40 Fuga dos mobs
+41 Multiplicador contra mortos-vivos e Nether
+42 Dano devolvido
+43 Vínculo de Sangue
+44 Olhe para um aliado ou inimigo próximo e pressione para se unir a ele com um laço de sangue (no máximo um de cada). Metade do dano que seu aliado recebe chega a você como dano verdadeiro; seu inimigo também sofre parte de todo o dano que você recebe, incluindo a vida paga com o Sacrifício. Rompe-se se vocês se afastarem demais; pressione olhando para um alvo vinculado (ou para o nada) para rompê-lo.
+45 Anjo da Guarda
+46 Não há ninguém a quem se vincular.
+47 Vinculado a %s: você compartilha a dor dele.
+48 Vinculado a %s: ele sofrerá com você.
+49 O Vínculo de Sangue se rompeu.
+50 Um anjo da guarda salvou você!
+51 Sua prece salvou %s.
+52 %1$s sangrou até a morte por um vínculo
+53 %1$s sangrou até a morte por um vínculo com %2$s
+54 Alcance do vínculo (blocos)
+55 Distância máx. do aliado (blocos)
+56 Distância máx. do inimigo (blocos)
+57 Dano do aliado que você recebe
+58 Dano que o inimigo sofre
+59 Vida da forma por Nível Total
+60 Editar HUD
+61 Editor do HUD
+62 Arraste para mover · Clique direito: ocultar ou mostrar · Setas: ajustar (Shift ×10) · R: redefinir
+63 Redefinir tudo
+64 %s (oculto)
+65 Habilidades
+66 Barra de furtividade
+67 Cargas do Monge
+68 Barra de Giro
+69 Fusão do Slime
+70 Salto do lobo
+71 Salto do Centauro
+72 Conjuração do Druida
+73 Forma do Druida
+74 Ritmo do Bardo
+75 Tempo de estudo (mobs)

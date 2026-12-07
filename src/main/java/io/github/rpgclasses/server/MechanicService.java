@@ -52,6 +52,15 @@ public final class MechanicService {
         return find(player, id) != null;
     }
 
+    /**
+     * Rasgo de rama llena: la mecánica solo cuenta si la rama tiene {@code min_points} puntos (10 si no lo define).
+     * Revisión de balance del 07-12-2026 (Fluidez, Retirada y los rasgos de las ramas del Ranger, Mago y Pícaro).
+     */
+    public static ActiveMechanic findFull(ServerPlayer player, String id) {
+        ActiveMechanic m = find(player, id);
+        return m != null && m.level() >= m.number("min_points", 10) ? m : null;
+    }
+
     /** Valor de un parámetro de la mecánica, o {@code fallback} si no la tiene o no define ese parámetro. */
     public static double number(ServerPlayer player, String id, String key, double fallback) {
         ActiveMechanic m = find(player, id);

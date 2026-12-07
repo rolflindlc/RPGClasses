@@ -22,3 +22,26 @@
 21 Zurückgegebener heiliger Schaden
 22 Als Heilung zurückgegebener Schaden
 23 Heilungsverzögerung
+24 Mehr Schaden mit Bögen und Armbrüsten sowie Zoom, wenn du dich mit dem Bogen in der Hand duckst oder ihn spannst. Bei vollem Zweig verursachen deine Pfeile am Kopf mehr Schaden.
+25 Du spannst den Bogen schneller. Bei vollem Zweig ist nach einem Kill der nächste Pfeil, den du innerhalb weniger Sekunden spannst, sofort voll gespannt.
+26 Deine Projektile fliegen schneller und weiter. Erhöht den Schaden nicht. Bei vollem Zweig sinken deine Pfeile auf den ersten Blöcken ihres Flugs nicht ab.
+27 Versteck
+28 Schleich und bleib einige Sekunden still, um dich zu verstecken: Entfernte Mobs entdecken dich nicht und hören auf, dich zu verfolgen, und andere Spieler sehen deinen Namen nicht. Dein erster Schuss aus dem Versteck verursacht mehr Schaden. Bewegen, Aufstehen oder Schießen beendet es. Macht dich nicht unsichtbar. Wird auf Unterklassenstufe 7 freigeschaltet.
+29 Blitzschnelle Pfeile und viel mehr Schaden pro Schuss, dafür spannst du den Bogen langsamer. Du versteckst dich schleichend und reglos (entfernte Mobs verlieren dich und dein erster Schuss trifft härter) und markierst deine Beute mit dem Fernrohr für einen verheerenden Schuss.
+30 Salve
+31 Für einige Sekunden wird dein nächster Schuss mit Bogen oder Armbrust als Fächer aus 5 Pfeilen abgefeuert, jeder mit weniger Schaden. Verbraucht 3 Pfeile (mit weniger fliegen weniger) und die zusätzlichen Pfeile können nicht aufgesammelt werden. Wird auf Stufe 10 freigeschaltet.
+32 Kopfschuss
+33 Instinktives Spannen
+34 Gerader Schuss
+35 Versteckt: entfernte Mobs entdecken dich nicht
+36 Salve bereit: dein nächster Schuss fächert sich auf
+37 Kleinere Salve: dir fehlen Pfeile
+38 Zeit zum Schießen
+39 Verbrauchte Pfeile
+40 Schaden pro Pfeil
+41 Pfeile pro Schuss
+42 Schaden des ersten Schusses
+43 Kopfschaden
+44 Entdeckt innerhalb von (Blöcke)
+45 Streuung zwischen Pfeilen (Grad)
+46 Strecke ohne Absinken (Blöcke)

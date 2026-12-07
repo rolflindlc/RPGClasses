@@ -35,43 +35,42 @@
 34 Invisibilità di fuga
 35 Castigo Divino
 36 Ogni pochi colpi in mischia, la tua arma scatena un castigo sacro che aggiunge danno al colpo; il doppio contro non morti e creature del Nether.
-37 Mimetizzazione
-38 Marchio di Mira
-39 Mira: %s%%
-40 %s è marcato
-41 Fuga dei mob
-42 Moltiplicatore contro non morti e Nether
-43 Danno restituito
-44 Legame di Sangue
-45 Guarda un alleato o un nemico vicino e premi per legarti a lui con un vincolo di sangue (al massimo uno per tipo). Metà del danno che riceve il tuo alleato arriva a te come danno puro; il tuo nemico subisce anche una parte di tutto il danno che ricevi, compresa la vita che paghi con il Sacrificio. Si spezza se vi allontanate troppo; premi guardando un bersaglio legato (o il vuoto) per spezzarlo.
-46 Angelo Custode
-47 Non c'è nessuno a cui legarti.
-48 Legato a %s: condividi il suo dolore.
-49 Legato a %s: soffrirà con te.
-50 Il Legame di Sangue si è spezzato.
-51 Un angelo custode ti ha salvato!
-52 La tua preghiera ha salvato %s.
-53 %1$s si è dissanguato per un legame
-54 %1$s si è dissanguato per un legame con %2$s
-55 Portata del legame (blocchi)
-56 Distanza max. dell'alleato (blocchi)
-57 Distanza max. del nemico (blocchi)
-58 Danno dell'alleato che ricevi
-59 Danno subito dal nemico
-60 Vita della forma per Livello totale
-61 Modifica HUD
-62 Editor dell'HUD
-63 Trascina per spostare · Clic destro: nascondi o mostra · Frecce: ritocca (Maiusc ×10) · R: ripristina
-64 Ripristina tutto
-65 %s (nascosto)
-66 Abilità
-67 Barra della furtività
-68 Cariche del Monaco
-69 Barra della Rotazione
-70 Fusione dello Slime
-71 Salto del lupo
-72 Salto del Centauro
-73 Lancio del Druido
-74 Forma del Druido
-75 Ritmo del Bardo
-76 Tempo di studio (mob)
+37 Marchio di Mira
+38 Mira: %s%%
+39 %s è marcato
+40 Fuga dei mob
+41 Moltiplicatore contro non morti e Nether
+42 Danno restituito
+43 Legame di Sangue
+44 Guarda un alleato o un nemico vicino e premi per legarti a lui con un vincolo di sangue (al massimo uno per tipo). Metà del danno che riceve il tuo alleato arriva a te come danno puro; il tuo nemico subisce anche una parte di tutto il danno che ricevi, compresa la vita che paghi con il Sacrificio. Si spezza se vi allontanate troppo; premi guardando un bersaglio legato (o il vuoto) per spezzarlo.
+45 Angelo Custode
+46 Non c'è nessuno a cui legarti.
+47 Legato a %s: condividi il suo dolore.
+48 Legato a %s: soffrirà con te.
+49 Il Legame di Sangue si è spezzato.
+50 Un angelo custode ti ha salvato!
+51 La tua preghiera ha salvato %s.
+52 %1$s si è dissanguato per un legame
+53 %1$s si è dissanguato per un legame con %2$s
+54 Portata del legame (blocchi)
+55 Distanza max. dell'alleato (blocchi)
+56 Distanza max. del nemico (blocchi)
+57 Danno dell'alleato che ricevi
+58 Danno subito dal nemico
+59 Vita della forma per Livello totale
+60 Modifica HUD
+61 Editor dell'HUD
+62 Trascina per spostare · Clic destro: nascondi o mostra · Frecce: ritocca (Maiusc ×10) · R: ripristina
+63 Ripristina tutto
+64 %s (nascosto)
+65 Abilità
+66 Barra della furtività
+67 Cariche del Monaco
+68 Barra della Rotazione
+69 Fusione dello Slime
+70 Salto del lupo
+71 Salto del Centauro
+72 Lancio del Druido
+73 Forma del Druido
+74 Ritmo del Bardo
+75 Tempo di studio (mob)

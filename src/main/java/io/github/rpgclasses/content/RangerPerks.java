@@ -61,6 +61,10 @@ public final class RangerPerks {
     public static final String RETREAT = "retreat";
     public static final String EVASIVE_LEAP = "evasive_leap";
     public static final String HUNTER_TRAP = "hunter_trap";
+    /** Rasgos de rama llena (revisión de balance del 07-12-2026): Puntería, Tensión y Alcance. */
+    public static final String HEADSHOT = "headshot";
+    public static final String INSTINCTIVE_DRAW = "instinctive_draw";
+    public static final String STRAIGHT_SHOT = "straight_shot";
     public static final ResourceKey<DamageType> ARROW_BLAST = ResourceKey.create(Registries.DAMAGE_TYPE, RpgClasses.id("arrow_blast"));
 
     private static final String TAG_HITS = "rites_and_paths.hits";
@@ -71,6 +75,7 @@ public final class RangerPerks {
     private static final String CD_LEAP = "rites_and_paths:evasive_leap";
     private static final String CD_TRAP = "rites_and_paths:hunter_trap";
     private static final String CD_QUICK = "rites_and_paths:quick_counter";
+    private static final String TAG_STRAIGHT = "rites_and_paths.straight";
 
     /** Último tick de servidor en que el jugador se movió en horizontal, y su posición anterior. */
     private static final Map<UUID, Long> LAST_MOVED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
@@ -78,6 +83,10 @@ public final class RangerPerks {
     /** Contraataque Veloz: fin de la ventana tras el golpe, y si la próxima flecha sale de un tensado instantáneo. */
     private static final Map<UUID, Long> QUICK_WINDOW = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     private static final Map<UUID, Boolean> QUICK_ARMED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Tensado Instintivo: fin de la ventana tras matar (tick de servidor). */
+    private static final Map<UUID, Long> INSTINCT_WINDOW = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Tiro Recto: flechas sin gravedad y {origen x, y, z, última x, y, z} para devolvérsela a los 24 bloques. */
+    private static final Map<AbstractArrow, double[]> STRAIGHT = io.github.rpgclasses.server.SessionState.track(new java.util.WeakHashMap<>());
     /** Golpe de flecha en curso: los efectos que aplica vanilla justo después son los de la flecha (Flechas Especiales). */
     private static UUID arrowHitShooter;
     private static int arrowHitTarget = -1;
@@ -111,12 +120,88 @@ public final class RangerPerks {
             arrow.setPierceLevel((byte) (arrow.getPierceLevel() + (int) Math.round(piercing.number("extra_targets", 1))));
             arrow.getPersistentData().putBoolean(io.github.rpgclasses.cleric.Sanctuary.PIERCING_MARK, true); // atraviesa el Santuario
         }
+        ActiveMechanic straight = MechanicService.findFull(shooter, STRAIGHT_SHOT);
+        if (straight != null && !(arrow instanceof net.minecraft.world.entity.projectile.ThrownTrident) && !arrow.isNoGravity()) {
+            arrow.setNoGravity(true);
+            arrow.getPersistentData().putDouble(TAG_STRAIGHT, straight.number("straight_blocks", 24));
+            STRAIGHT.put(arrow, new double[] {arrow.getX(), arrow.getY(), arrow.getZ(), arrow.getX(), arrow.getY(), arrow.getZ()});
+        }
         ActiveMechanic explosive = MechanicService.find(shooter, EXPLOSIVE);
         if (explosive != null && isPlainArrow(arrow)) {
             factor *= 1 + explosive.number("direct_damage", -0.1);
             arrow.getPersistentData().putBoolean(TAG_EXPLOSIVE, true);
         }
         return factor;
+    }
+
+    /**
+     * Tiro a la Cabeza (rama Puntería llena): factor de daño si la flecha entra por la cabeza del objetivo. El punto de
+     * impacto se calcula con la posición de la flecha al empezar el tic y su velocidad (vanilla aún no la ha movido).
+     */
+    public static double headshotFactor(ServerPlayer shooter, Projectile projectile, LivingEntity target) {
+        if (!(projectile instanceof AbstractArrow) || projectile instanceof net.minecraft.world.entity.projectile.ThrownTrident) return 1;
+        ActiveMechanic m = MechanicService.findFull(shooter, HEADSHOT);
+        if (m == null || !isHeadshot(projectile, target)) return 1;
+        if (shooter.level() instanceof ServerLevel level) {
+            level.sendParticles(ParticleTypes.CRIT, target.getX(), target.getEyeY(), target.getZ(), 10, 0.2, 0.15, 0.2, 0.2);
+        }
+        shooter.playNotifySound(SoundEvents.AMETHYST_BLOCK_HIT, SoundSource.PLAYERS, 1.0f, 1.6f);
+        return 1 + m.number("headshot_bonus", 0.25);
+    }
+
+    /** ¿La flecha entra por la cabeza? Cabeza: desde un poco por debajo de los ojos hasta lo alto de la caja. */
+    static boolean isHeadshot(Projectile projectile, LivingEntity target) {
+        AABB box = target.getBoundingBox().inflate(0.3); // el mismo margen con el que vanilla busca a quién da la flecha
+        Vec3 from = projectile.position();
+        Vec3 to = from.add(projectile.getDeltaMovement());
+        double y = box.clip(from, to).map(v -> v.y).orElse(Math.max(box.minY, Math.min(from.y, box.maxY)));
+        double head = Math.min(0.3, target.getBbHeight() * 0.15);
+        return y >= target.getEyeY() - head;
+    }
+
+    /** Tiro Recto: la copia de una flecha (Volea) sigue la misma regla que la original. */
+    public static void copyStraight(AbstractArrow from, AbstractArrow to) {
+        double[] o = STRAIGHT.get(from);
+        if (o != null) STRAIGHT.put(to, o.clone());
+        else if (to.getPersistentData().contains(TAG_STRAIGHT)) {
+            to.setNoGravity(false);
+            to.getPersistentData().remove(TAG_STRAIGHT);
+        }
+    }
+
+    /** Tiro Recto: devuelve la gravedad pasados {@code straight_blocks}, al clavarse o si la flecha ya no está. */
+    private static void tickStraight() {
+        {
+            for (Iterator<Map.Entry<AbstractArrow, double[]>> it = STRAIGHT.entrySet().iterator(); it.hasNext(); ) {
+                Map.Entry<AbstractArrow, double[]> e = it.next();
+                AbstractArrow arrow = e.getKey();
+                if (arrow.isRemoved()) {
+                    it.remove();
+                    continue;
+                }
+                double[] o = e.getValue();
+                double blocks = arrow.getPersistentData().getDouble(TAG_STRAIGHT);
+                double dx = arrow.getX() - o[0], dy = arrow.getY() - o[1], dz = arrow.getZ() - o[2];
+                boolean stuck = arrow.tickCount > 1 && arrow.getX() == o[3] && arrow.getY() == o[4] && arrow.getZ() == o[5];
+                o[3] = arrow.getX();
+                o[4] = arrow.getY();
+                o[5] = arrow.getZ();
+                if (stuck || arrow.tickCount > 100 || dx * dx + dy * dy + dz * dz >= blocks * blocks) {
+                    arrow.setNoGravity(false);
+                    arrow.getPersistentData().remove(TAG_STRAIGHT);
+                    it.remove();
+                }
+            }
+        }
+    }
+
+    /** Una flecha de Tiro Recto que vuelve de disco (chunk recargado en pleno vuelo) recupera la gravedad. */
+    @SubscribeEvent
+    public void onArrowLoaded(net.minecraftforge.event.entity.EntityJoinLevelEvent event) {
+        if (!event.loadedFromDisk() || event.getLevel().isClientSide() || !(event.getEntity() instanceof AbstractArrow arrow)) return;
+        if (!arrow.getPersistentData().contains(TAG_STRAIGHT)) return;
+        arrow.getPersistentData().remove(TAG_STRAIGHT);
+        arrow.setNoGravity(false);
     }
 
     /** Perforante: el primer impacto hace menos daño y el segundo una fracción. Lleva la cuenta en la flecha. */
@@ -276,10 +361,31 @@ public final class RangerPerks {
         }
     }
 
-    /** Contraataque Veloz: el arco que se tensa dentro de la ventana queda tensado al instante. */
+    /** Tensado Instintivo (rama Tensión llena): matar abre una ventana en la que el próximo tensado es instantáneo. */
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public void onKill(net.minecraftforge.event.entity.living.LivingDeathEvent event) {
+        if (!(event.getSource().getEntity() instanceof ServerPlayer player) || player instanceof FakePlayer) return;
+        LivingEntity victim = event.getEntity();
+        if (victim == player || victim instanceof net.minecraft.world.entity.decoration.ArmorStand
+                || io.github.rpgclasses.server.Allies.isAlly(player, victim)) return;
+        ActiveMechanic m = MechanicService.findFull(player, INSTINCTIVE_DRAW);
+        if (m == null) return;
+        INSTINCT_WINDOW.put(player.getUUID(), (long) player.server.getTickCount() + Math.round(m.number("window_seconds", 8) * 20));
+    }
+
+    /**
+     * Contraataque Veloz y Tensado Instintivo: el arco que se tensa dentro de su ventana queda tensado al instante.
+     * El Instintivo va primero: no tiene la penalización de daño del Contraataque.
+     */
     @SubscribeEvent
     public void onUseStart(LivingEntityUseItemEvent.Start event) {
         if (!(event.getEntity() instanceof ServerPlayer player) || !(event.getItem().getItem() instanceof BowItem)) return;
+        Long instinct = INSTINCT_WINDOW.remove(player.getUUID());
+        if (instinct != null && player.server.getTickCount() <= instinct) {
+            event.setDuration(Math.max(1, event.getDuration() - 20));
+            player.playNotifySound(SoundEvents.CROSSBOW_LOADING_END, SoundSource.PLAYERS, 1.0f, 1.2f);
+            return;
+        }
         Long until = QUICK_WINDOW.get(player.getUUID());
         if (until == null) return;
         QUICK_WINDOW.remove(player.getUUID());
@@ -304,7 +410,9 @@ public final class RangerPerks {
 
     @SubscribeEvent
     public void onServerTick(TickEvent.ServerTickEvent event) {
-        if (event.phase != TickEvent.Phase.END || TRAPS.isEmpty()) return;
+        if (event.phase != TickEvent.Phase.END) return;
+        if (!STRAIGHT.isEmpty()) tickStraight();
+        if (TRAPS.isEmpty()) return;
         boolean particles = event.getServer().getTickCount() % 5 == 0;
         for (Iterator<Trap> it = TRAPS.iterator(); it.hasNext(); ) {
             Trap t = it.next();
@@ -329,5 +437,6 @@ public final class RangerPerks {
         LAST_POS.remove(id);
         QUICK_WINDOW.remove(id);
         QUICK_ARMED.remove(id);
+        INSTINCT_WINDOW.remove(id);
     }
 }

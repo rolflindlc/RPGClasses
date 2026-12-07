@@ -69,7 +69,7 @@
           "modifiers": [
             {
               "attribute": "rites_and_paths:bow_damage",
-              "to": 0.3,
+              "to": 0.22,
               "operation": "add"
             },
             {
@@ -78,6 +78,12 @@
               "operation": "add"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:headshot",
+          "headshot_bonus": 0.25,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -118,10 +124,16 @@
           "modifiers": [
             {
               "attribute": "rites_and_paths:draw_speed",
-              "to": 0.3,
+              "to": 0.22,
               "operation": "add"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:instinctive_draw",
+          "window_seconds": 8,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -170,10 +182,16 @@
           "modifiers": [
             {
               "attribute": "rites_and_paths:projectile_velocity",
-              "to": 1.0,
+              "to": 0.75,
               "operation": "add"
             }
           ]
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:straight_shot",
+          "straight_blocks": 24,
+          "min_points": 10
         }
       ],
       "perks": [
@@ -301,6 +319,10 @@
     {
       "total_level": 5,
       "grants": "rites_and_paths:ammo_conservation"
+    },
+    {
+      "total_level": 10,
+      "grants": "rites_and_paths:volley"
     },
     {
       "total_level": 15,

@@ -22,3 +22,26 @@
 21 Danno sacro restituito
 22 Danno restituito come cura
 23 Ritardo della cura
+24 Più danno con archi e balestre, e zoom quando ti accovacci con l'arco in mano o mentre lo tendi. Con il ramo completo, le tue frecce alla testa infliggono più danno.
+25 Tendi l'arco più in fretta. Con il ramo completo, dopo un'uccisione, la prossima freccia che tendi entro pochi secondi è subito tesa al massimo.
+26 I tuoi proiettili volano più veloci e arrivano più lontano. Non aumenta il danno. Con il ramo completo, le tue frecce non calano nei primi blocchi di volo.
+27 Nascondiglio
+28 Accovacciato e immobile per qualche secondo, ti nascondi: i mob lontani non ti individuano e smettono di inseguirti, e gli altri giocatori non vedono il tuo nome. Il tuo primo tiro dal nascondiglio infligge più danno. Muoverti, alzarti o sparare lo interrompe. Non ti rende invisibile. Si sblocca al livello 7 della sottoclasse.
+29 Frecce velocissime e molto più danno per tiro, al prezzo di tendere l'arco più lentamente. Ti nascondi accovacciato e immobile (i mob lontani ti perdono e il tuo primo tiro colpisce più forte), e marchi la preda con il cannocchiale per un tiro devastante.
+30 Salva
+31 Per qualche secondo, il tuo prossimo tiro con arco o balestra parte a ventaglio con 5 frecce, ognuna con meno danno. Consuma 3 frecce (con meno, ne partono meno) e quelle in più non si possono raccogliere. Si sblocca al livello 10.
+32 Colpo alla testa
+33 Tensione istintiva
+34 Tiro dritto
+35 Nascosto: i mob lontani non ti individuano
+36 Salva pronta: il tuo prossimo tiro parte a ventaglio
+37 Salva ridotta: ti mancano frecce
+38 Tempo per tirare
+39 Frecce consumate
+40 Danno di ogni freccia
+41 Frecce per tiro
+42 Danno del primo tiro
+43 Danno alla testa
+44 Ti individuano entro (blocchi)
+45 Apertura tra le frecce (gradi)
+46 Distanza senza cadere (blocchi)

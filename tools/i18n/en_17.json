@@ -36,7 +36,6 @@
   "param.rites_and_paths.escape_invisibility_seconds": "Escape invisibility",
   "ability.rites_and_paths.divine_smite.name": "Divine Smite",
   "ability.rites_and_paths.divine_smite.desc": "Every few melee hits, your weapon unleashes a holy smite that adds damage to the hit; twice as much against undead and Nether creatures.",
-  "ability.rites_and_paths.camouflage.name": "Camouflage",
   "ability.rites_and_paths.sniper_mark.name": "Aimed Mark",
   "msg.rites_and_paths.sniper_mark.aiming": "Aiming: %s%%",
   "msg.rites_and_paths.sniper_mark.marked": "%s is marked",

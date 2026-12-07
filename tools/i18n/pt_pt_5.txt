@@ -115,152 +115,151 @@
 114 Mais vida e a Aposta com a Morte: em um golpe fatal uma moeda é lançada; se cair no ankh sobrevive (75% da primeira vez, depois 50%).
 115 Indestrutível
 116 Ilusionista das Sombras
-117 Flechas rapidíssimas e muito mais dano por disparo, ao custo de tensionar o arco mais devagar. Você se camufla agachado e parado, e marca sua presa com a luneta para um disparo devastador.
-118 Atirador de Elite
-119 Mais dano e, quando recebe um golpe fatal, fica imortal por alguns segundos: se matar o atacante, vive.
-120 Berserker Suicida
-121 Enxerga no escuro no subsolo e é imune à Escuridão. O Sentido da Pedra (tecla racial 1, Rank 1) destaca minérios e lava próximos.
-122 das Profundezas
-123 Seu próprio TNT não o magoa e explode com um raio 25% maior. A partir do Rank 1, quebrar um minério também quebra os conectados (não agachado). No Rank 3, agachado, minera pedra em um túnel 3×3 (usa mais fome).
-124 Demolidor
-125 O que fabrica ou repara dura mais (+20%, +40% no Rank 2). A partir do Rank 1 a bigorna custa metade dos níveis para si. No Rank 3 o que fabrica sai com Inquebrável +1 (máximo III).
-126 Ferreiro
-127 A mesa de encantamento conta como se seu nível fosse maior e encantar (na mesa ou na bigorna) custa menos experiência. No Rank 3, funda na bigorna dois encantamentos idênticos de nível máximo para ultrapassar esse máximo em 1.
-128 Arcano
-129 Enxerga em qualquer escuridão. Nuvem de Fumaça (tecla racial 1, Rank 1): o jogador e seus aliados dentro ficam invisíveis e os monstros fora perdem de vista. Não é revelada por proximidade.
-130 Sombrio
-131 Suas plantações rendem mais; com os ranks, comida vegetal sacia mais e pode fazer plantações crescerem com a mão vazia.
-132 Silvestre
-133 Dedos Ágeis: ao acertar corpo a corpo, pode roubar um item do espólio de um monstro (sem matá-lo) ou do inventário de um jogador (nunca da hotbar nem do kit).
-134 Ladrão
-135 Armadilha (tecla racial 1): coloca uma armadilha que nunca expira, só o jogador a vê e o primeiro inimigo a pisar nela sofre dano e fica imobilizado.
-136 Caçador de Armadilhas
-137 Clique com o botão direito no seu lobo com a mão vazia para montá-lo (agachado: fazê-lo sentar, como de costume). Com os ranks: seus lobos têm mais vida, o lobo montado morde o que acertar e regenera enquanto o monta.
-138 Cavaleiro de Lobo
-139 Perde menos XP ao reiniciar sua classe ou subclasse: a perda é reduzida pela percentagem do seu Rank.
-140 Autodidata
-141 Escolha uma segunda muralha, que recebe metade da redução.
-142 Polivalente
-143 A redução da muralha escolhida é 50% maior (até −75% no Rank 3).
-144 Especialista
-145 Piglins, brutos e hoglins são neutros consigo, a menos que os ataque. Com os ranks: imune a Wither, melhores trocas com piglins e Bússola Infernal (tecla racial 1, Rank 3).
-146 Nativo
-147 Seu Disparo de Fogo racial perfura os inimigos. Com os ranks, sua Bomba de Magma racial deixa uma poça de chamas e, no Rank 3, lava que deixa lento. Requer Iron's Spells.
-148 Piromaníaco
-149 Anda sobre lava. Com os ranks, fornalhas próximas funcionam mais rápido, os minérios que minera saem fundidos e funde instantaneamente o que segura na mão (tecla racial 1, Rank 3).
-150 Fundidor
-151 Come carne e peixe crus sem efeitos negativos e eles saciam como se estivessem cozidos. Com os ranks, matar o alimenta e concede efeitos de combate.
-152 Devorador
-153 Pele Grossa: cada golpe que recebe causa menos dano por um valor fixo, sem mínimo.
-154 Pele de Pedra
-155 Voz do Senhor da Guerra (tecla racial 1): remove efeitos de controle de si e dos aliados próximos.
-156 Senhor da Guerra
-157 Afogados e guardiões são neutros consigo, a menos que os ataque. Com os ranks: imunidades debaixo d'água, camuflagem e escolta de guardiões.
-158 Abissal
-159 Os peixes mordem mais cedo e tem Sorte do Mar racial ao pescar; com os ranks, pescas extras, mais tesouros e mais experiência.
-160 Pescador
-161 Moldador
-162 Esqueletos são neutros consigo, a menos que os ataque, e recebe menos dano de projéteis. No Rank 3 sua regeneração é interrompida por menos tempo.
-163 Esqueleto
-164 Não sofre dano de queda e cai devagar (agachar impede). Forma Etérea (tecla racial 1, Rank 1): alguns segundos sem poder sofrer dano nem atacar; não protege do sol.
-165 Espectro
-166 Sede: matar o cura e, com os ranks, rouba vida do dano que causa (com um limite por segundo).
-167 Vampiro
-168 Forja Anã: +%s%% de durabilidade
-169 Habilidades
-170 Disciplinas afins (sem penalidade): %s
-171 Marcar aliado
-172  · tem como aliado
-173 Aliados
-174 Aliados: %s · página %s/%s
-175 Não há outros jogadores online.
-176 Seu apoio só alcança seus aliados e seus ataques não os afetam. Todos os outros contam como inimigos.
-177  · offline
-178 Remover aliado
-179 Aliado
-180 Inimigo
-181 Aliados
-182 Vestir qualquer peça de armadura desativa suas passivas de "sem armadura", exceto o equipamento da sua classe (arreios de Bárbaro ou túnicas de Monge).
-183 Vinculado (%s/%s)
-184 Romper
-185 Destino ao morrer
-186 Ponto de renascimento
-187 Vínculo
-188 Por perto, sem vínculo
-189 Não tem animais sem vínculo a até %s blocos.
-190 Ainda não tem animais vinculados.
-191 Ponto %s: vazio
-192 Ponto %s: %s, %s, %s (%s)
-193 Salvar aqui
-194 Vida %s/%s · Dano %s · Vel. %s
-195 Livro dos Vínculos
-196 Não carregado: aproxime-se para ver ou soltar
-197 Usar
-198 Bloqueado: já usa 3 ramos. Libera quando reiniciar sua classe.
-199 Ramos (10 pontos cada; cada ponto aumenta todas as suas passivas). Pode usar 3 dos 5: ao colocar pontos em três, os outros dois ficam bloqueados até reiniciar sua classe.
-200 Escolher %s
-201 Fechar
-202 Escolher o perk %s?
-203 É grátis, mas não poderá mudá-lo até reiniciar sua classe.
-204 Escolher %s?
-205 Só pode ter uma subclasse por vez. Pode reiniciá-la, mas cada reinício perde parte do XP gasto.
-206 Só pode ter uma classe. Pode reiniciá-la depois, mas cada reinício perde parte do XP gasto.
-207 Escolher %s?
-208 (somente sem armadura)
-209 Crítico: %s de chance, x%s de dano mais os bónus dos ramos
-210 %s: %s
-211 Sem valores numéricos.
-212 %s: %s por ponto, %s com 10
-213 (perk, valor fixo)
-214 %s: de %s (nível 1) a %s (nível 10)
-215 Passivas (nível de subclasse 1 a 10)
-216 %s por nível: %s
-217 Custo de XP
-218 Nível n: %s de XP. Total: %s até o nível 30 e %s para os 10 níveis de subclasse.
-219 Sua subclasse
-220 Equipamento inicial com durabilidade infinita.
-221 Precisa escolher uma classe para começar a jogar.
-222 Sem equipamento inicial.
-223 sem tecla
-224 Escolha um perk:
-225 %s: %s
-226 Perk quando completo (escolhe um, grátis, até reiniciar a classe):
-227 Nível total %s/40  |  XP: %s  |  %s
-228 Raça
-229 Traços da sub-raça. R0–R3 = valor em cada Rank (os Ranks 1–3 são conquistados com ritos).
-230 Raça e sub-raça são PERMANENTES. Não podem ser mudadas nem reiniciadas, nem mesmo ao reiniciar sua classe.
-231  (a partir do Rank %s)
-232 Sua raça · Rank %s
-233 Sub-raça
-234 Sua raça. Sub-raça: %s. Rank %s.
-235 Raça e sub-raça são permanentes: não podem ser mudadas.
-236 Escolha sua raça e sub-raça
-237 Raças
-238 Humano: escolha sua muralha
-239 Traços da raça (Rank 0)
-240 Ainda não disponível: seus traços estão em desenvolvimento.
-241 %s: −%s%% → −%s (com 30 pontos)
-242 Adaptável reduz a penalidade da muralha que escolher. Ela é escolhida ao escolher uma classe e só muda quando a reinicia.
-243 Polivalente: escolha uma segunda muralha, que recebe metade da redução.
-244 Reiniciar classe
-245 Reiniciar subclasse
-246 Perderá %s do XP gasto no que reiniciar; o resto é devolvido. Não pode ser feito em combate.
-247 Função: %s
-248 nível %s (limite atual %s, máximo 10)
-249 A subclasse é liberada com %s pontos de classe base (tem %s).
-250 A subclasse é liberada com 15 pontos de classe base. Ela tem 10 níveis.
-251 Escolha sua subclasse:
-252 Ramos e habilidades
-253 Dados exatos
-254 Árvore
-255 Subclasses
-256 Resumo
-257 Classes
-258 Escolha sua classe
-259 Traço da classe base (completo desde que escolhe a classe)
-260 Nível de subclasse %s
-261 Nível Total %s
-262 Aprimora %s: fica inativo até ter.
-263 %s: -%s no máximo
-264 Muralhas de disciplina
-265 A muralha cresce com seus pontos de classe base e chega ao máximo em 30. Com %s pontos teria %s.
+117 Atirador de Elite
+118 Mais dano e, quando recebe um golpe fatal, fica imortal por alguns segundos: se matar o atacante, vive.
+119 Berserker Suicida
+120 Enxerga no escuro no subsolo e é imune à Escuridão. O Sentido da Pedra (tecla racial 1, Rank 1) destaca minérios e lava próximos.
+121 das Profundezas
+122 Seu próprio TNT não o magoa e explode com um raio 25% maior. A partir do Rank 1, quebrar um minério também quebra os conectados (não agachado). No Rank 3, agachado, minera pedra em um túnel 3×3 (usa mais fome).
+123 Demolidor
+124 O que fabrica ou repara dura mais (+20%, +40% no Rank 2). A partir do Rank 1 a bigorna custa metade dos níveis para si. No Rank 3 o que fabrica sai com Inquebrável +1 (máximo III).
+125 Ferreiro
+126 A mesa de encantamento conta como se seu nível fosse maior e encantar (na mesa ou na bigorna) custa menos experiência. No Rank 3, funda na bigorna dois encantamentos idênticos de nível máximo para ultrapassar esse máximo em 1.
+127 Arcano
+128 Enxerga em qualquer escuridão. Nuvem de Fumaça (tecla racial 1, Rank 1): o jogador e seus aliados dentro ficam invisíveis e os monstros fora perdem de vista. Não é revelada por proximidade.
+129 Sombrio
+130 Suas plantações rendem mais; com os ranks, comida vegetal sacia mais e pode fazer plantações crescerem com a mão vazia.
+131 Silvestre
+132 Dedos Ágeis: ao acertar corpo a corpo, pode roubar um item do espólio de um monstro (sem matá-lo) ou do inventário de um jogador (nunca da hotbar nem do kit).
+133 Ladrão
+134 Armadilha (tecla racial 1): coloca uma armadilha que nunca expira, só o jogador a vê e o primeiro inimigo a pisar nela sofre dano e fica imobilizado.
+135 Caçador de Armadilhas
+136 Clique com o botão direito no seu lobo com a mão vazia para montá-lo (agachado: fazê-lo sentar, como de costume). Com os ranks: seus lobos têm mais vida, o lobo montado morde o que acertar e regenera enquanto o monta.
+137 Cavaleiro de Lobo
+138 Perde menos XP ao reiniciar sua classe ou subclasse: a perda é reduzida pela percentagem do seu Rank.
+139 Autodidata
+140 Escolha uma segunda muralha, que recebe metade da redução.
+141 Polivalente
+142 A redução da muralha escolhida é 50% maior (até −75% no Rank 3).
+143 Especialista
+144 Piglins, brutos e hoglins são neutros consigo, a menos que os ataque. Com os ranks: imune a Wither, melhores trocas com piglins e Bússola Infernal (tecla racial 1, Rank 3).
+145 Nativo
+146 Seu Disparo de Fogo racial perfura os inimigos. Com os ranks, sua Bomba de Magma racial deixa uma poça de chamas e, no Rank 3, lava que deixa lento. Requer Iron's Spells.
+147 Piromaníaco
+148 Anda sobre lava. Com os ranks, fornalhas próximas funcionam mais rápido, os minérios que minera saem fundidos e funde instantaneamente o que segura na mão (tecla racial 1, Rank 3).
+149 Fundidor
+150 Come carne e peixe crus sem efeitos negativos e eles saciam como se estivessem cozidos. Com os ranks, matar o alimenta e concede efeitos de combate.
+151 Devorador
+152 Pele Grossa: cada golpe que recebe causa menos dano por um valor fixo, sem mínimo.
+153 Pele de Pedra
+154 Voz do Senhor da Guerra (tecla racial 1): remove efeitos de controle de si e dos aliados próximos.
+155 Senhor da Guerra
+156 Afogados e guardiões são neutros consigo, a menos que os ataque. Com os ranks: imunidades debaixo d'água, camuflagem e escolta de guardiões.
+157 Abissal
+158 Os peixes mordem mais cedo e tem Sorte do Mar racial ao pescar; com os ranks, pescas extras, mais tesouros e mais experiência.
+159 Pescador
+160 Moldador
+161 Esqueletos são neutros consigo, a menos que os ataque, e recebe menos dano de projéteis. No Rank 3 sua regeneração é interrompida por menos tempo.
+162 Esqueleto
+163 Não sofre dano de queda e cai devagar (agachar impede). Forma Etérea (tecla racial 1, Rank 1): alguns segundos sem poder sofrer dano nem atacar; não protege do sol.
+164 Espectro
+165 Sede: matar o cura e, com os ranks, rouba vida do dano que causa (com um limite por segundo).
+166 Vampiro
+167 Forja Anã: +%s%% de durabilidade
+168 Habilidades
+169 Disciplinas afins (sem penalidade): %s
+170 Marcar aliado
+171  · tem como aliado
+172 Aliados
+173 Aliados: %s · página %s/%s
+174 Não há outros jogadores online.
+175 Seu apoio só alcança seus aliados e seus ataques não os afetam. Todos os outros contam como inimigos.
+176  · offline
+177 Remover aliado
+178 Aliado
+179 Inimigo
+180 Aliados
+181 Vestir qualquer peça de armadura desativa suas passivas de "sem armadura", exceto o equipamento da sua classe (arreios de Bárbaro ou túnicas de Monge).
+182 Vinculado (%s/%s)
+183 Romper
+184 Destino ao morrer
+185 Ponto de renascimento
+186 Vínculo
+187 Por perto, sem vínculo
+188 Não tem animais sem vínculo a até %s blocos.
+189 Ainda não tem animais vinculados.
+190 Ponto %s: vazio
+191 Ponto %s: %s, %s, %s (%s)
+192 Salvar aqui
+193 Vida %s/%s · Dano %s · Vel. %s
+194 Livro dos Vínculos
+195 Não carregado: aproxime-se para ver ou soltar
+196 Usar
+197 Bloqueado: já usa 3 ramos. Libera quando reiniciar sua classe.
+198 Ramos (10 pontos cada; cada ponto aumenta todas as suas passivas). Pode usar 3 dos 5: ao colocar pontos em três, os outros dois ficam bloqueados até reiniciar sua classe.
+199 Escolher %s
+200 Fechar
+201 Escolher o perk %s?
+202 É grátis, mas não poderá mudá-lo até reiniciar sua classe.
+203 Escolher %s?
+204 Só pode ter uma subclasse por vez. Pode reiniciá-la, mas cada reinício perde parte do XP gasto.
+205 Só pode ter uma classe. Pode reiniciá-la depois, mas cada reinício perde parte do XP gasto.
+206 Escolher %s?
+207 (somente sem armadura)
+208 Crítico: %s de chance, x%s de dano mais os bónus dos ramos
+209 %s: %s
+210 Sem valores numéricos.
+211 %s: %s por ponto, %s com 10
+212 (perk, valor fixo)
+213 %s: de %s (nível 1) a %s (nível 10)
+214 Passivas (nível de subclasse 1 a 10)
+215 %s por nível: %s
+216 Custo de XP
+217 Nível n: %s de XP. Total: %s até o nível 30 e %s para os 10 níveis de subclasse.
+218 Sua subclasse
+219 Equipamento inicial com durabilidade infinita.
+220 Precisa escolher uma classe para começar a jogar.
+221 Sem equipamento inicial.
+222 sem tecla
+223 Escolha um perk:
+224 %s: %s
+225 Perk quando completo (escolhe um, grátis, até reiniciar a classe):
+226 Nível total %s/40  |  XP: %s  |  %s
+227 Raça
+228 Traços da sub-raça. R0–R3 = valor em cada Rank (os Ranks 1–3 são conquistados com ritos).
+229 Raça e sub-raça são PERMANENTES. Não podem ser mudadas nem reiniciadas, nem mesmo ao reiniciar sua classe.
+230  (a partir do Rank %s)
+231 Sua raça · Rank %s
+232 Sub-raça
+233 Sua raça. Sub-raça: %s. Rank %s.
+234 Raça e sub-raça são permanentes: não podem ser mudadas.
+235 Escolha sua raça e sub-raça
+236 Raças
+237 Humano: escolha sua muralha
+238 Traços da raça (Rank 0)
+239 Ainda não disponível: seus traços estão em desenvolvimento.
+240 %s: −%s%% → −%s (com 30 pontos)
+241 Adaptável reduz a penalidade da muralha que escolher. Ela é escolhida ao escolher uma classe e só muda quando a reinicia.
+242 Polivalente: escolha uma segunda muralha, que recebe metade da redução.
+243 Reiniciar classe
+244 Reiniciar subclasse
+245 Perderá %s do XP gasto no que reiniciar; o resto é devolvido. Não pode ser feito em combate.
+246 Função: %s
+247 nível %s (limite atual %s, máximo 10)
+248 A subclasse é liberada com %s pontos de classe base (tem %s).
+249 A subclasse é liberada com 15 pontos de classe base. Ela tem 10 níveis.
+250 Escolha sua subclasse:
+251 Ramos e habilidades
+252 Dados exatos
+253 Árvore
+254 Subclasses
+255 Resumo
+256 Classes
+257 Escolha sua classe
+258 Traço da classe base (completo desde que escolhe a classe)
+259 Nível de subclasse %s
+260 Nível Total %s
+261 Aprimora %s: fica inativo até ter.
+262 %s: -%s no máximo
+263 Muralhas de disciplina
+264 A muralha cresce com seus pontos de classe base e chega ao máximo em 30. Com %s pontos teria %s.

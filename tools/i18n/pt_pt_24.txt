@@ -7,9 +7,8 @@
 6 Derrote um chefe de rito com pelo menos 2 aliados (jogadores ou animais de estimação) dentro da sua aura, causando pelo menos 40% do dano com a sua investida.
 7 Derrote 30 inimigos com ataques (corpo a corpo, flechas ou feitiços) a não menos de 40% da sua velocidade máxima.
 8 Derrote um chefe de rito encadeando pelo menos 10 golpes (corpo a corpo, flechas ou feitiços) sem descer abaixo de 40% da sua velocidade.
-9 Agachado e parado por alguns segundos, você fica invisível para mobs e jogadores até se mover, se levantar ou atirar. Desbloqueia no nível 7 da subclasse.
-10 Olhe para um inimigo com uma luneta por alguns segundos seguidos para marcá-lo (um de cada vez). Ele brilha para você e seu próximo disparo que o acertar causa muito mais dano. Desbloqueia no nível 4 da subclasse.
-11 Enquanto você reza por um aliado, o primeiro golpe que o mataria é anulado. Cada aliado tem sua própria recarga. Desbloqueia no nível 5 da subclasse.
-12 Tecla de mina: lança uma mina que, após um segundo, fica invisível para os seus inimigos e explode quando um deles a pisa. Pode ter três por carga; a mais antiga desaparece. Desbloqueia no nível 4 da subclasse.
-13 Tecla de trincheira: ergue um semicírculo de arame farpado à sua frente. Trava como teia e fere os inimigos que se movem dentro dele; o próprio e os aliados só ficam um pouco mais lentos. Só pode existir uma. Desbloqueia no nível 8 da subclasse.
-14 %s é desbloqueado no nível %s da subclasse.
+9 Olhe para um inimigo com uma luneta por alguns segundos seguidos para marcá-lo (um de cada vez). Ele brilha para você e seu próximo disparo que o acertar causa muito mais dano. Desbloqueia no nível 4 da subclasse.
+10 Enquanto você reza por um aliado, o primeiro golpe que o mataria é anulado. Cada aliado tem sua própria recarga. Desbloqueia no nível 5 da subclasse.
+11 Tecla de mina: lança uma mina que, após um segundo, fica invisível para os seus inimigos e explode quando um deles a pisa. Pode ter três por carga; a mais antiga desaparece. Desbloqueia no nível 4 da subclasse.
+12 Tecla de trincheira: ergue um semicírculo de arame farpado à sua frente. Trava como teia e fere os inimigos que se movem dentro dele; o próprio e os aliados só ficam um pouco mais lentos. Só pode existir uma. Desbloqueia no nível 8 da subclasse.
+13 %s é desbloqueado no nível %s da subclasse.

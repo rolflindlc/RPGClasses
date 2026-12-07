@@ -17,7 +17,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 
 public final class Net {
     /** Cliente y servidor con versiones de protocolo distintas no se conectan. Subir al cambiar cualquier paquete. */
-    private static final String PROTOCOL = "28";
+    private static final String PROTOCOL = "29";
 
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             RpgClasses.id("main"), () -> PROTOCOL, PROTOCOL::equals, PROTOCOL::equals);
@@ -146,6 +146,10 @@ public final class Net {
         CHANNEL.messageBuilder(Packets.MarkIcon.class, id++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(Packets.MarkIcon::encode).decoder(Packets.MarkIcon::decode)
                 .consumerMainThread(Packets.MarkIcon::handle).add();
+        // Escondite del Francotirador: nombre oculto (protocolo 29, revisión de balance del 07-12-2026).
+        CHANNEL.messageBuilder(Packets.HiddenName.class, id++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(Packets.HiddenName::encode).decoder(Packets.HiddenName::decode)
+                .consumerMainThread(Packets.HiddenName::handle).add();
     }
 
     public static void toPlayer(ServerPlayer player, Object message) {

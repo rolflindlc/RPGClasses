@@ -95,137 +95,134 @@
 94 Châtiment
 95 Les effets négatifs durent moins longtemps sur vous.
 96 Volonté
-97 Plus de dégâts avec les arcs et les arbalètes, et zoom en vous accroupissant avec l'arc en main ou en le bandant.
-98 Visée
-99 Vous bandez l'arc plus vite.
-100 Vos projectiles volent plus vite et vont plus loin. N'augmente pas les dégâts.
-101 Portée
-102 Branche pleine, après avoir subi un coup de mêlée, vous courez plus vite pendant quelques secondes.
-103 Retraite
-104 Les effets de vos flèches de potion durent plus longtemps et sont plus puissants.
-105 Flèches spéciales
-106 L'esquive d'Epic Fight consomme moins d'endurance et son invulnérabilité dure plus longtemps.
-107 Acrobatie
-108 Vous attaquez plus vite et vos coups critiques infligent plus de dégâts.
-109 Tranchant
-110 Les monstres vous détectent de plus près, et vos coups critiques depuis l'invisibilité infligent plus de dégâts.
-111 Ombre
-112 Vos coups peuvent empoisonner avec la Toxine, des dégâts lents qui ne se cumulent pas.
-113 Toxines
-114 Vous vous déplacez plus vite.
-115 Vent
-116 Un guerrier sans armure aux armes lourdes. Moins il a de santé, plus il inflige de dégâts, et ses coups critiques sont les plus puissants. Porter la moindre pièce d'armure désactive sa défense naturelle, sauf les harnais de Barbare (son équipement de classe).
-117 Barbare
-118 Lanceur de sorts utilisant Iron's Spells. Beaucoup de dégâts à distance et d'utilité en échange de très peu de robustesse. Ses branches augmentent la puissance des sorts, le mana et la vitesse de recharge.
-119 Mage
-120 Trait de classe : santé maximale réduite.
-121 Un combattant à mains nues et sans armure. Son niveau donne une base de dégâts et de défense ; le reste se gagne au combat en accumulant des charges de Feu, de Pierre ou d'Eau. Porter une armure désactive ses passifs et efface les charges, sauf les robes de Moine (son équipement de classe). Nunchaku, sai, bo et poings américains comptent comme à mains nues.
-122 Moine
-123 Corps martial : pas d'armure (les robes de Moine ne comptent pas), dégâts à mains nues, armure et robustesse qui croissent avec vos points de classe de base (au maximum à 30). Le Feu retranche 25 % de cette armure et l'Eau 25 % de ces dégâts.
-124 Le tank du groupe. Encaisse plus que quiconque avec armure et bouclier, attire les ennemis et protège les alliés. Inflige peu de dégâts seul.
-125 Paladin
-126 Trait de classe : plus de santé maximale.
-127 Tireur à l'arc. Dégâts à distance constants, flèches rapides à longue portée et bonne mobilité. Peut porter une armure sans pénalité.
-128 Rôdeur
-129 Un assassin agile aux armes légères. Devient invisible, frappe par surprise avec des coups critiques garantis et se déplace très vite. Très fragile s'il est pris.
-130 Voleur
-131 Trait de classe : santé maximale réduite.
-132 Quand votre santé tombe sous 30 %, les projectiles dans un rayon de 6 blocs ralentissent (60 s).
-133 Chaque 5e sort offensif se réfracte : 30 % de ses dégâts rebondissent sur un autre ennemi proche.
-134 Quand vous quittez l'invisibilité, une nuée de corbeaux aveugle les ennemis dans un rayon de 3 blocs pendant 1 s (15 s).
-135 Quand vous entrez en combat, le cor retentit : les ennemis dans un rayon de 16 blocs brillent 8 s et vos alliés gagnent Force pendant 8 s (90 s).
-136 Chaque 11e flèche est une flèche en os de dragon : +50 % de dégâts et perce un ennemi.
-137 Dans le feuillage, vous régénérez de la santé et les monstres à plus de 8 blocs ne vous ciblent pas.
-138 Chaque monstre hostile tué ajoute un croc (10 max, perdus à la mort) : +1 % de dégâts de mêlée par croc.
-139 Vous gelez l'eau en marchant dessus.
-140 Fixer un monstre non-boss pendant 2 s le pétrifie pendant 2 s (30 s).
-141 Quand vous passez à une arme d'une autre discipline, +10 % de dégâts de mêlée pendant 3 s (6 s).
-142 Attire les objets et les orbes d'expérience dans un rayon de 6 blocs.
-143 Bander un arc en l'air vous fait planer.
-144 Quand vous mourez, une colonne de lumière marque l'endroit de votre chute pendant 10 min.
-145 Chaque coup critique lance un dé : sur un 6, il inflige un ×1,5 supplémentaire ; sur un 1, il devient un coup normal.
-146 Quand vous subissez un coup de mêlée, 15 % de chances d'enflammer l'attaquant. Vous laissez des traces de pas lumineuses.
-147 Le soleil vous inflige moitié moins de dégâts.
-148 Les minerais dans un rayon de 4 blocs scintillent.
-149 Quiconque frappe un monstre qui vous poursuit (vous ou vos alliés) récupère 1 PV (une fois par seconde).
-150 Un coup mortel vous fait renaître dans les flammes avec 30 % de santé (20 min). Se résout après les capacités de classe et de race.
-151 Accroupi en l'air, vous flottez pendant 3 s (10 s de recharge).
-152 Vous portez un étendard doré dans le dos.
-153 Commun
-154 Épique
-155 Rare
-156 Relique
-157 Vous ne pouvez porter qu'une seule Relique à la fois.
-158 %s uniquement
-159 Race %s uniquement
-160 Vous nagez plus vite et, en sortant de l'eau, vous courez plus vite pendant 5 s.
-161 En changeant de posture avec 8 charges ou plus, les perles rebondissent entre 3 ennemis.
-162 Quand vous subissez un coup de mêlée, 10 % de chances que la foudre frappe l'attaquant (8 s).
-163 Quand vous finissez de méditer, vos alliés dans un rayon de 8 blocs perdent un effet négatif.
-164 Sous l'eau, vos alliés dans un rayon de 5 blocs récupèrent de l'air. Sur terre, si vous brûlez, il éteint le feu (10 s).
-165 Sous 6 cuisses de faim, vous ne mangez que la nourriture de votre inventaire (sans effets).
-166 5 % de chances de doubler un butin commun à la mort d'un monstre.
-167 Quand votre Dernier Combat s'active, les monstres dans un rayon de 6 blocs s'enfuient.
-168 Quand vous tuez un boss, le crâne garde son trophée et vous accorde un trait de ce boss jusqu'au suivant (immunité au feu, immunité à la lenteur, immunité au Wither… ou +10 % de dégâts).
-169 Le crâne garde le trophée de %s
-170 La Rage du berserker bat les tambours : vos alliés dans un rayon de 10 blocs attaquent plus vite pendant 10 s.
-171 Toutes les 30 s, un feu follet vole vers le coffre ou le générateur le plus proche dans un rayon de 24 blocs.
-172 %1$s a été propulsé dans les airs par une flèche de %2$s
-173 %1$s a été propulsé dans les airs par une flèche de %2$s
-174 %1$s a été piétiné par %2$s
-175 %1$s a été piétiné par %2$s
-176 %1$s a brûlé dans le feu de dragon de %2$s
-177 %1$s a brûlé dans le feu de dragon de %2$s
-178 %1$s a gelé dans le givre de dragon de %2$s
-179 %1$s a gelé dans le givre de dragon de %2$s
-180 %1$s a été foudroyé par l'éclair de dragon de %2$s
-181 %1$s a été foudroyé par l'éclair de dragon de %2$s
-182 %1$s a été jugé par %2$s
-183 %1$s a été jugé par %2$s
-184 %1$s a succombé aux arts martiaux de %2$s
-185 %1$s a succombé aux arts martiaux de %2$s
-186 %1$s a succombé à la peste
-187 %1$s a succombé à la peste de %2$s
-188 %1$s a été éteint par l'eau
-189 %1$s a été terrassé par l'onde de choc de %2$s
-190 %1$s a été terrassé par l'onde de choc de %2$s
-191 %1$s s'est desséché sous le soleil
-192 %1$s est mort empoisonné par une toxine
-193 %1$s est mort empoisonné par une toxine en fuyant %2$s
-194 Armure
-195 Arc
-196 Armes lourdes
-197 Armes légères
-198 Magie
-199 Boucliers
-200 Pas arcanique
-201 Étendard
-202 Rage du berserker
-203 Rempart
-204 Rempart de charge
-205 Endurance
-206 Marque du chasseur
-207 Dernière fureur
-208 Peste
-209 Retraite
-210 Provocation
-211 Toxine
-212 Eau
-213 Sang
-214 Surnaturel
-215 Ender
-216 Évocation
-217 Feu
-218 Glace
-219 Foudre
-220 Nature
-221 Leurre
-222 Écailles de feu : chaque pièce réduit les dégâts de feu.
-223 Écailles de glace : chaque pièce réduit les dégâts de glace.
-224 Écailles de foudre : chaque pièce réduit les dégâts de foudre.
-225 Ne désactive pas les passifs à mains nues du Barbare.
-226 Ne désactive pas le Corps martial et n'efface pas les charges du Moine.
-227 Cliquetis de guerre : le premier coup après 2 s de course repousse plus fort.
-228 Harnais de mailles
-229 Craquement : vos coups critiques ralentissent la cible pendant 1 s (une fois toutes les 3 s par cible).
-230 Harnais brise-os
+97 Visée
+98 Portée
+99 Branche pleine, après avoir subi un coup de mêlée, vous courez plus vite pendant quelques secondes.
+100 Retraite
+101 Les effets de vos flèches de potion durent plus longtemps et sont plus puissants.
+102 Flèches spéciales
+103 L'esquive d'Epic Fight consomme moins d'endurance et son invulnérabilité dure plus longtemps.
+104 Acrobatie
+105 Vous attaquez plus vite et vos coups critiques infligent plus de dégâts.
+106 Tranchant
+107 Les monstres vous détectent de plus près, et vos coups critiques depuis l'invisibilité infligent plus de dégâts.
+108 Ombre
+109 Vos coups peuvent empoisonner avec la Toxine, des dégâts lents qui ne se cumulent pas.
+110 Toxines
+111 Vous vous déplacez plus vite.
+112 Vent
+113 Un guerrier sans armure aux armes lourdes. Moins il a de santé, plus il inflige de dégâts, et ses coups critiques sont les plus puissants. Porter la moindre pièce d'armure désactive sa défense naturelle, sauf les harnais de Barbare (son équipement de classe).
+114 Barbare
+115 Lanceur de sorts utilisant Iron's Spells. Beaucoup de dégâts à distance et d'utilité en échange de très peu de robustesse. Ses branches augmentent la puissance des sorts, le mana et la vitesse de recharge.
+116 Mage
+117 Trait de classe : santé maximale réduite.
+118 Un combattant à mains nues et sans armure. Son niveau donne une base de dégâts et de défense ; le reste se gagne au combat en accumulant des charges de Feu, de Pierre ou d'Eau. Porter une armure désactive ses passifs et efface les charges, sauf les robes de Moine (son équipement de classe). Nunchaku, sai, bo et poings américains comptent comme à mains nues.
+119 Moine
+120 Corps martial : pas d'armure (les robes de Moine ne comptent pas), dégâts à mains nues, armure et robustesse qui croissent avec vos points de classe de base (au maximum à 30). Le Feu retranche 25 % de cette armure et l'Eau 25 % de ces dégâts.
+121 Le tank du groupe. Encaisse plus que quiconque avec armure et bouclier, attire les ennemis et protège les alliés. Inflige peu de dégâts seul.
+122 Paladin
+123 Trait de classe : plus de santé maximale.
+124 Tireur à l'arc. Dégâts à distance constants, flèches rapides à longue portée et bonne mobilité. Peut porter une armure sans pénalité.
+125 Rôdeur
+126 Un assassin agile aux armes légères. Devient invisible, frappe par surprise avec des coups critiques garantis et se déplace très vite. Très fragile s'il est pris.
+127 Voleur
+128 Trait de classe : santé maximale réduite.
+129 Quand votre santé tombe sous 30 %, les projectiles dans un rayon de 6 blocs ralentissent (60 s).
+130 Chaque 5e sort offensif se réfracte : 30 % de ses dégâts rebondissent sur un autre ennemi proche.
+131 Quand vous quittez l'invisibilité, une nuée de corbeaux aveugle les ennemis dans un rayon de 3 blocs pendant 1 s (15 s).
+132 Quand vous entrez en combat, le cor retentit : les ennemis dans un rayon de 16 blocs brillent 8 s et vos alliés gagnent Force pendant 8 s (90 s).
+133 Chaque 11e flèche est une flèche en os de dragon : +50 % de dégâts et perce un ennemi.
+134 Dans le feuillage, vous régénérez de la santé et les monstres à plus de 8 blocs ne vous ciblent pas.
+135 Chaque monstre hostile tué ajoute un croc (10 max, perdus à la mort) : +1 % de dégâts de mêlée par croc.
+136 Vous gelez l'eau en marchant dessus.
+137 Fixer un monstre non-boss pendant 2 s le pétrifie pendant 2 s (30 s).
+138 Quand vous passez à une arme d'une autre discipline, +10 % de dégâts de mêlée pendant 3 s (6 s).
+139 Attire les objets et les orbes d'expérience dans un rayon de 6 blocs.
+140 Bander un arc en l'air vous fait planer.
+141 Quand vous mourez, une colonne de lumière marque l'endroit de votre chute pendant 10 min.
+142 Chaque coup critique lance un dé : sur un 6, il inflige un ×1,5 supplémentaire ; sur un 1, il devient un coup normal.
+143 Quand vous subissez un coup de mêlée, 15 % de chances d'enflammer l'attaquant. Vous laissez des traces de pas lumineuses.
+144 Le soleil vous inflige moitié moins de dégâts.
+145 Les minerais dans un rayon de 4 blocs scintillent.
+146 Quiconque frappe un monstre qui vous poursuit (vous ou vos alliés) récupère 1 PV (une fois par seconde).
+147 Un coup mortel vous fait renaître dans les flammes avec 30 % de santé (20 min). Se résout après les capacités de classe et de race.
+148 Accroupi en l'air, vous flottez pendant 3 s (10 s de recharge).
+149 Vous portez un étendard doré dans le dos.
+150 Commun
+151 Épique
+152 Rare
+153 Relique
+154 Vous ne pouvez porter qu'une seule Relique à la fois.
+155 %s uniquement
+156 Race %s uniquement
+157 Vous nagez plus vite et, en sortant de l'eau, vous courez plus vite pendant 5 s.
+158 En changeant de posture avec 8 charges ou plus, les perles rebondissent entre 3 ennemis.
+159 Quand vous subissez un coup de mêlée, 10 % de chances que la foudre frappe l'attaquant (8 s).
+160 Quand vous finissez de méditer, vos alliés dans un rayon de 8 blocs perdent un effet négatif.
+161 Sous l'eau, vos alliés dans un rayon de 5 blocs récupèrent de l'air. Sur terre, si vous brûlez, il éteint le feu (10 s).
+162 Sous 6 cuisses de faim, vous ne mangez que la nourriture de votre inventaire (sans effets).
+163 5 % de chances de doubler un butin commun à la mort d'un monstre.
+164 Quand votre Dernier Combat s'active, les monstres dans un rayon de 6 blocs s'enfuient.
+165 Quand vous tuez un boss, le crâne garde son trophée et vous accorde un trait de ce boss jusqu'au suivant (immunité au feu, immunité à la lenteur, immunité au Wither… ou +10 % de dégâts).
+166 Le crâne garde le trophée de %s
+167 La Rage du berserker bat les tambours : vos alliés dans un rayon de 10 blocs attaquent plus vite pendant 10 s.
+168 Toutes les 30 s, un feu follet vole vers le coffre ou le générateur le plus proche dans un rayon de 24 blocs.
+169 %1$s a été propulsé dans les airs par une flèche de %2$s
+170 %1$s a été propulsé dans les airs par une flèche de %2$s
+171 %1$s a été piétiné par %2$s
+172 %1$s a été piétiné par %2$s
+173 %1$s a brûlé dans le feu de dragon de %2$s
+174 %1$s a brûlé dans le feu de dragon de %2$s
+175 %1$s a gelé dans le givre de dragon de %2$s
+176 %1$s a gelé dans le givre de dragon de %2$s
+177 %1$s a été foudroyé par l'éclair de dragon de %2$s
+178 %1$s a été foudroyé par l'éclair de dragon de %2$s
+179 %1$s a été jugé par %2$s
+180 %1$s a été jugé par %2$s
+181 %1$s a succombé aux arts martiaux de %2$s
+182 %1$s a succombé aux arts martiaux de %2$s
+183 %1$s a succombé à la peste
+184 %1$s a succombé à la peste de %2$s
+185 %1$s a été éteint par l'eau
+186 %1$s a été terrassé par l'onde de choc de %2$s
+187 %1$s a été terrassé par l'onde de choc de %2$s
+188 %1$s s'est desséché sous le soleil
+189 %1$s est mort empoisonné par une toxine
+190 %1$s est mort empoisonné par une toxine en fuyant %2$s
+191 Armure
+192 Arc
+193 Armes lourdes
+194 Armes légères
+195 Magie
+196 Boucliers
+197 Pas arcanique
+198 Étendard
+199 Rage du berserker
+200 Rempart
+201 Rempart de charge
+202 Endurance
+203 Marque du chasseur
+204 Dernière fureur
+205 Peste
+206 Retraite
+207 Provocation
+208 Toxine
+209 Eau
+210 Sang
+211 Surnaturel
+212 Ender
+213 Évocation
+214 Feu
+215 Glace
+216 Foudre
+217 Nature
+218 Leurre
+219 Écailles de feu : chaque pièce réduit les dégâts de feu.
+220 Écailles de glace : chaque pièce réduit les dégâts de glace.
+221 Écailles de foudre : chaque pièce réduit les dégâts de foudre.
+222 Ne désactive pas les passifs à mains nues du Barbare.
+223 Ne désactive pas le Corps martial et n'efface pas les charges du Moine.
+224 Cliquetis de guerre : le premier coup après 2 s de course repousse plus fort.
+225 Harnais de mailles
+226 Craquement : vos coups critiques ralentissent la cible pendant 1 s (une fois toutes les 3 s par cible).
+227 Harnais brise-os

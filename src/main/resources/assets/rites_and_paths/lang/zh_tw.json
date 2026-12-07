@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "%s 引爆!",
   "message.rites_and_paths.element_stack": "%s:%s/%s 層",
   "message.rites_and_paths.elf_no_meat": "精靈不吃肉或魚",
+  "message.rites_and_paths.engineer.locked": "%s 於子職業等級 %s 解鎖。",
   "message.rites_and_paths.free_cast_already": "欄位 %s 已繫結 %s(重置職業時才會改變)",
   "message.rites_and_paths.free_cast_bound": "%s 已繫結到欄位 %s(費用不超過 %s 法力時免費)",
   "message.rites_and_paths.free_cast_duplicate": "該法術已繫結到另一個欄位",

@@ -12,5 +12,6 @@
   "ability.rites_and_paths.sniper_mark.desc": "Look at an enemy through a spyglass for a few seconds in a row to mark it (one at a time). It glows for you and your next shot that hits it deals much more damage. Unlocks at subclass level 4.",
   "ability.rites_and_paths.guardian_angel.desc": "While you pray for an ally, the first hit that would kill them is negated. Each ally has its own cooldown. Unlocks at subclass level 5.",
   "ability.rites_and_paths.throw_mine.desc": "Mine key: you throw a mine that turns invisible to your enemies after a second and explodes when one steps on it. You can have three per charge; the oldest one disappears. Unlocks at subclass level 4.",
-  "ability.rites_and_paths.dig_trench.desc": "Trench key: you raise a half-circle of barbed wire in front of you. It slows like cobweb and hurts enemies that move inside it; you and your allies are only slowed a little. Only one can exist. Unlocks at subclass level 8."
+  "ability.rites_and_paths.dig_trench.desc": "Trench key: you raise a half-circle of barbed wire in front of you. It slows like cobweb and hurts enemies that move inside it; you and your allies are only slowed a little. Only one can exist. Unlocks at subclass level 8.",
+  "message.rites_and_paths.engineer.locked": "%s unlocks at subclass level %s."
 }

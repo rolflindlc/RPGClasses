@@ -1524,6 +1524,7 @@
   "message.rites_and_paths.elf_no_meat": "Los elfos no comen carne ni pescado",
   "message.rites_and_paths.engineer.cant_place": "No puedes colocar eso ahí.",
   "message.rites_and_paths.engineer.empty": "El arma no tiene balas.",
+  "message.rites_and_paths.engineer.locked": "%s se desbloquea en el nivel %s de subclase.",
   "message.rites_and_paths.engineer.no_charges": "No te quedan cargas.",
   "message.rites_and_paths.engineer.no_firearm": "Necesitas un arma de fuego en la mano.",
   "message.rites_and_paths.engineer.no_light_firearm": "Necesitas un arma de fuego ligera en la mano.",

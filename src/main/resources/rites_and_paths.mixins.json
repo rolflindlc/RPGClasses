@@ -46,7 +46,8 @@
     "client.HealerGlowMixin",
     "client.SpinCameraMixin",
     "client.TabHideMixin",
-    "client.DisguiseSkinMixin"
+    "client.DisguiseSkinMixin",
+    "client.OwnRiderPickMixin"
   ],
   "injectors": {
     "defaultRequire": 1

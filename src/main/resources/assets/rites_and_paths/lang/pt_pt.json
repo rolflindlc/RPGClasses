@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "Detonação de %s!",
   "message.rites_and_paths.element_stack": "%s: %s/%s cargas",
   "message.rites_and_paths.elf_no_meat": "Elfos não comem carne nem peixe",
+  "message.rites_and_paths.engineer.locked": "%s é desbloqueado no nível %s da subclasse.",
   "message.rites_and_paths.free_cast_already": "O espaço %s já tem %s vinculado (muda quando reinicia sua classe)",
   "message.rites_and_paths.free_cast_bound": "%s vinculado ao espaço %s (grátis se seu custo for no máximo %s de mana)",
   "message.rites_and_paths.free_cast_duplicate": "Esse feitiço já está vinculado a outro espaço",

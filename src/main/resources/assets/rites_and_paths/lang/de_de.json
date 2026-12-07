@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "%s-Detonation!",
   "message.rites_and_paths.element_stack": "%s: %s/%s Ladungen",
   "message.rites_and_paths.elf_no_meat": "Elfen essen weder Fleisch noch Fisch",
+  "message.rites_and_paths.engineer.locked": "%s wird auf Unterklassenstufe %s freigeschaltet.",
   "message.rites_and_paths.free_cast_already": "Platz %s hat bereits %s gebunden (ändert sich beim Zurücksetzen deiner Klasse)",
   "message.rites_and_paths.free_cast_bound": "%s an Platz %s gebunden (kostenlos, wenn die Kosten höchstens %s Mana betragen)",
   "message.rites_and_paths.free_cast_duplicate": "Dieser Zauber ist bereits an einen anderen Platz gebunden",

@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "Détonation de %s !",
   "message.rites_and_paths.element_stack": "%s : %s/%s charges",
   "message.rites_and_paths.elf_no_meat": "Les elfes ne mangent ni viande ni poisson",
+  "message.rites_and_paths.engineer.locked": "%s se débloque au niveau %s de sous-classe.",
   "message.rites_and_paths.free_cast_already": "L'emplacement %s a déjà %s lié (il change quand vous réinitialisez votre classe)",
   "message.rites_and_paths.free_cast_bound": "%s lié à l'emplacement %s (gratuit si son coût est d'au plus %s de mana)",
   "message.rites_and_paths.free_cast_duplicate": "Ce sort est déjà lié à un autre emplacement",

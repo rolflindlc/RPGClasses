@@ -12,3 +12,4 @@
 11 Tant que tu pries pour un allié, le premier coup qui le tuerait est annulé. Chaque allié a sa propre recharge. Se débloque au niveau 5 de la sous-classe.
 12 Touche de mine : vous lancez une mine qui devient invisible pour vos ennemis au bout d'une seconde et explose quand l'un d'eux marche dessus. Vous pouvez en avoir trois par charge ; la plus ancienne disparaît. Se débloque au niveau 4 de la sous-classe.
 13 Touche de tranchée : vous dressez devant vous un demi-cercle de barbelés. Il ralentit comme une toile d'araignée et blesse les ennemis qui s'y déplacent ; vous et vos alliés n'êtes que légèrement ralentis. Une seule peut exister. Se débloque au niveau 8 de la sous-classe.
+14 %s se débloque au niveau %s de sous-classe.

@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "%s 引爆!",
   "message.rites_and_paths.element_stack": "%s:%s/%s 层",
   "message.rites_and_paths.elf_no_meat": "精灵不吃肉或鱼",
+  "message.rites_and_paths.engineer.locked": "%s 在子职业等级 %s 解锁。",
   "message.rites_and_paths.free_cast_already": "栏位 %s 已绑定 %s(重置职业时才会改变)",
   "message.rites_and_paths.free_cast_bound": "%s 已绑定到栏位 %s(费用不超过 %s 法力时免费)",
   "message.rites_and_paths.free_cast_duplicate": "该法术已绑定到另一个栏位",

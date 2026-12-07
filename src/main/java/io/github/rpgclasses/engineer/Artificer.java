@@ -102,7 +102,15 @@ public final class Artificer {
     static void use(ServerPlayer p, int kind) {
         if (!Engineer.sub(p, Engineer.ARTIFICER) || !p.isAlive() || p.isSpectator()) return;
         String ability = kind == TURRET ? Engineer.TURRET : kind == MINE ? Engineer.MINE : Engineer.TRENCH;
-        if (!AbilityService.has(p, ability)) return;
+        if (!AbilityService.has(p, ability)) {
+            // Mina y Trinchera llegan más tarde (niveles 4 y 8): la tecla avisa en vez de no hacer nada.
+            int level = unlockLevel(ability);
+            if (level > 0) {
+                p.displayClientMessage(Component.translatable("message.rites_and_paths.engineer.locked",
+                        Component.translatable(io.github.rpgclasses.core.Ids.langKey("ability", ability, "name")), level), true);
+            }
+            return;
+        }
         Engineer.State s = Engineer.state(p);
         if (kind == TURRET) {
             // Mano vacía: recoger todas. Otra cosa que no sea un arma de fuego: aviso.
@@ -125,6 +133,14 @@ public final class Artificer {
             default -> digTrench(p);
         };
         if (used && kind != TURRET) spend(p, s);
+    }
+
+    /** Nivel de subclase del Artificiero en el que se desbloquea esa habilidad (0 si no figura). */
+    private static int unlockLevel(String ability) {
+        var sub = io.github.rpgclasses.core.definition.DefinitionStore.SERVER.subclassDef(Engineer.ARTIFICER);
+        if (sub == null) return 0;
+        for (var ms : sub.milestones()) if (ability.equals(ms.grants())) return ms.level();
+        return 0;
     }
 
     private static void fail(ServerPlayer p, String key) {

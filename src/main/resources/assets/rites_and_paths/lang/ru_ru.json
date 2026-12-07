@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "Детонация: %s!",
   "message.rites_and_paths.element_stack": "%s: %s/%s зарядов",
   "message.rites_and_paths.elf_no_meat": "Эльфы не едят мясо и рыбу",
+  "message.rites_and_paths.engineer.locked": "%s открывается на %s уровне подкласса.",
   "message.rites_and_paths.free_cast_already": "В слоте %s уже закреплено: %s (меняется при сбросе класса)",
   "message.rites_and_paths.free_cast_bound": "%s закреплено в слоте %s (бесплатно, если стоимость не более %s маны)",
   "message.rites_and_paths.free_cast_duplicate": "Это заклинание уже закреплено в другом слоте",

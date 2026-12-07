@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "%sの起爆!",
   "message.rites_and_paths.element_stack": "%s:チャージ%s/%s",
   "message.rites_and_paths.elf_no_meat": "エルフは肉も魚も食べません",
+  "message.rites_and_paths.engineer.locked": "%s はサブクラスレベル %s で解放されます。",
   "message.rites_and_paths.free_cast_already": "スロット%sにはすでに%sが固定されています(クラスをリセットすると変わります)",
   "message.rites_and_paths.free_cast_bound": "%sをスロット%sに固定しました(コストがマナ%s以下なら無料)",
   "message.rites_and_paths.free_cast_duplicate": "その呪文はすでに別のスロットに固定されています",

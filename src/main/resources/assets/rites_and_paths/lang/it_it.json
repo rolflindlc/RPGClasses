@@ -1300,6 +1300,7 @@
   "message.rites_and_paths.element_detonate": "Detonazione di %s!",
   "message.rites_and_paths.element_stack": "%s: %s/%s cariche",
   "message.rites_and_paths.elf_no_meat": "Gli elfi non mangiano carne né pesce",
+  "message.rites_and_paths.engineer.locked": "%s si sblocca al livello %s della sottoclasse.",
   "message.rites_and_paths.free_cast_already": "Lo slot %s ha già %s legato (cambia quando reimposti la classe)",
   "message.rites_and_paths.free_cast_bound": "%s legato allo slot %s (gratis se il suo costo è al massimo %s di mana)",
   "message.rites_and_paths.free_cast_duplicate": "Quell'incantesimo è già legato a un altro slot",

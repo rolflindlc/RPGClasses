@@ -248,6 +248,7 @@ UI = {
     f"message.{NS}.engineer.no_charges": "No te quedan cargas.",
     f"message.{NS}.engineer.no_powder": "Necesitas un cohete pequeño o pólvora.",
     f"message.{NS}.engineer.cant_place": "No puedes colocar eso ahí.",
+    f"message.{NS}.engineer.locked": "%s se desbloquea en el nivel %s de subclase.",
     f"message.{NS}.engineer.turrets_recalled": "Has recogido %s torretas.",
     f"hud_editor.{NS}.element.engineer_reload": "Recarga activa del Ingeniero",
     f"hud_editor.{NS}.element.engineer_ammo": "Bala especial y racha del Ingeniero",

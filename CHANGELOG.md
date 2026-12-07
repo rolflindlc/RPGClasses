@@ -27,6 +27,11 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Prayer without range limit (07-12-2026).** The Intercessor's Prayer lists every allied player and every loaded pet
+  of the same dimension, at any distance (before: the server view distance minus one chunk, measured from the body).
+  Moving away no longer breaks it; it still ends if the ally changes dimension or dies.
+- **Artificer keys (07-12-2026).** Pressing the Mine or Trench key before unlocking it now says at which subclass level
+  it unlocks (4 and 8) instead of doing nothing.
 - **Balance without Improved Armor (07-12-2026).** The pack goes back to vanilla armor maths, so the defensive part
   of the 26-11 Paladin compensation is reverted: **Taunt** is back to −20% damage taken for 4 s (was −30% for 6 s). The
   Paladin keeps no speed penalty and Divine Smite every 3 hits at +50%; without them vanilla puts him in tier C.
@@ -56,6 +61,8 @@
   *Guardian Angel* at level 5. Face Changer is unchanged (Disguise depends on Spyglass).
 
 ### Fixed
+- **Riders and the crosshair (07-12-2026).** A Colossus Carrier (or a Centaur) no longer aims at the ally it carries:
+  the rider's box contains the camera, so every click hit the rider and the Carrier could not mine or attack ahead.
 - **Mitotic Slime did not split on death.** The split logic is shared by the damage hook and a new death hook (safety
   net for damage applied outside `LivingDamageEvent`). Lethal damage without an attacker (fire, poison, a fall after a
   hit) now counts the last enemy that hit you in the previous 5 s. The debug log says why a split did not happen.

@@ -12,3 +12,4 @@
 11 Während du für einen Verbündeten betest, wird der erste Treffer, der ihn töten würde, aufgehoben. Jeder Verbündete hat eine eigene Abklingzeit. Wird auf Unterklassenstufe 5 freigeschaltet.
 12 Minentaste: Du wirfst eine Mine, die nach einer Sekunde für deine Feinde unsichtbar wird und explodiert, wenn einer auf sie tritt. Du kannst drei pro Ladung haben; die älteste verschwindet. Wird auf Unterklassenstufe 4 freigeschaltet.
 13 Grabentaste: Du errichtest vor dir einen Halbkreis aus Stacheldraht. Er bremst wie Spinnweben und verletzt Feinde, die sich darin bewegen; dich und deine Verbündeten verlangsamt er nur leicht. Es kann nur einen geben. Wird auf Unterklassenstufe 8 freigeschaltet.
+14 %s wird auf Unterklassenstufe %s freigeschaltet.

@@ -12,3 +12,4 @@
 11 Enquanto você reza por um aliado, o primeiro golpe que o mataria é anulado. Cada aliado tem sua própria recarga. Desbloqueia no nível 5 da subclasse.
 12 Tecla de mina: você lança uma mina que, após um segundo, fica invisível para seus inimigos e explode quando um deles pisa nela. Você pode ter três por carga; a mais antiga desaparece. Desbloqueia no nível 4 da subclasse.
 13 Tecla de trincheira: você ergue um semicírculo de arame farpado à sua frente. Ele freia como teia e fere os inimigos que se movem dentro dele; você e seus aliados só ficam um pouco mais lentos. Só pode existir uma. Desbloqueia no nível 8 da subclasse.
+14 %s é desbloqueado no nível %s da subclasse.

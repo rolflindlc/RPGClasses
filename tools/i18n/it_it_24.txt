@@ -12,3 +12,4 @@
 11 Mentre preghi per un alleato, il primo colpo che lo ucciderebbe viene annullato. Ogni alleato ha la sua ricarica. Si sblocca al livello 5 della sottoclasse.
 12 Tasto mina: lanci una mina che dopo un secondo diventa invisibile ai tuoi nemici ed esplode quando uno la calpesta. Puoi averne tre per carica; la più vecchia scompare. Si sblocca al livello 4 della sottoclasse.
 13 Tasto trincea: innalzi davanti a te un semicerchio di filo spinato. Rallenta come una ragnatela e ferisce i nemici che ci si muovono dentro; tu e i tuoi alleati venite solo un po' rallentati. Può esisterne solo una. Si sblocca al livello 8 della sottoclasse.
+14 %s si sblocca al livello %s della sottoclasse.

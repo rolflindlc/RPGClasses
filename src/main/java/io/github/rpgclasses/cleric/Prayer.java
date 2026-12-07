@@ -32,7 +32,6 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.ChunkPos;
 import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
@@ -65,7 +64,7 @@ import java.util.concurrent.ConcurrentHashMap;
 /**
  * Plegaria (Intercesor, desde el nivel 1 de subclase).
  * <ul>
- *   <li>La tecla abre una lista de aliados (jugadores y mascotas de la misma dimensión, dentro del alcance de carga del servidor),
+ *   <li>La tecla abre una lista de aliados (jugadores y mascotas cargadas de la misma dimensión, a cualquier distancia),
  *       aunque no se vean. Elegir uno empieza a rezar; con la Plegaria activa la lista permite cambiar de aliado o
  *       dejar de rezar.</li>
  *   <li><b>Cuerpo:</b> donde estaba el Clérigo queda una copia agachada ({@link PrayingBody}) con su aspecto y su equipo.
@@ -79,8 +78,8 @@ import java.util.concurrent.ConcurrentHashMap;
  *   <li>El aliado recibe Regeneración I mientras dura.</li>
  *   <li><b>Poder:</b> 100 % hasta 10 bloques entre la cabeza y el cuerpo (+1 por nivel con Voz Lejana) y baja en línea
  *       hasta el mínimo (33 %; 50 % al nivel 10) a 50 bloques. Va en el poder de hechizo (multiplicador total).</li>
- *   <li>Termina al pulsar «dejar de rezar», al morir o desconectarse, si el aliado cambia de dimensión o sale del alcance
- *       (medido desde el cuerpo) o si el cuerpo desaparece. Al terminar, el jugador vuelve al sitio del cuerpo.</li>
+ *   <li>Termina al pulsar «dejar de rezar», al morir o desconectarse, si el aliado cambia de dimensión o si el cuerpo
+ *       desaparece. Al terminar, el jugador vuelve al sitio del cuerpo.</li>
  *   <li>El tamaño se aplica en {@code mixin.PlayerSizeMixin} (todas las poses) y aquí (altura de los ojos). Los clientes lo
  *       saben por {@link Packets.PrayerState}; la cabeza la dibuja {@code client.cleric.ClericClient}.</li>
  * </ul>
@@ -160,26 +159,20 @@ public final class Prayer {
         return cleric.serverLevel().getEntity(id) instanceof LivingEntity l ? l : null;
     }
 
-    /** Alcance de la lista: lo que el servidor carga alrededor del jugador (distancia de visión), menos un chunk. */
-    private static double range(ServerPlayer player) {
-        MinecraftServer server = player.getServer();
-        int chunks = server == null ? 8 : Math.max(2, server.getPlayerList().getViewDistance());
-        return (chunks - 1) * 16.0;
-    }
-
     /** Desde dónde se mide el alcance: el cuerpo si ya reza, el jugador si no. */
     private static Vec3 origin(ServerPlayer player) {
         State s = PRAYING.get(player.getUUID());
         return s != null ? s.bodyPos : player.position();
     }
 
-    /** Jugadores aliados y mascotas (propias o de aliados) de la misma dimensión y dentro del alcance. */
+    /**
+     * Jugadores aliados y mascotas (propias o de aliados) de la misma dimensión, a cualquier distancia (07-12-2026: sin
+     * límite de alcance). Las mascotas solo salen si su chunk está cargado, porque si no no existen en el servidor.
+     */
     private static boolean eligible(ServerPlayer cleric, LivingEntity ally) {
         if (ally == null || ally == cleric || !ally.isAlive() || ally.isRemoved() || ally.level() != cleric.level()) return false;
         if (ally instanceof Player p ? p.isSpectator() : !io.github.rpgclasses.server.Allies.isPet(ally)) return false;
-        Vec3 o = origin(cleric);
-        double dx = o.x - ally.getX(), dz = o.z - ally.getZ();
-        return Cleric.ally(cleric, ally) && Math.sqrt(dx * dx + dz * dz) <= range(cleric);
+        return Cleric.ally(cleric, ally);
     }
 
     // ------------------------------------------------------------------ tecla y lista
@@ -188,11 +181,9 @@ public final class Prayer {
     static boolean open(ServerPlayer player, JsonObject p) {
         List<Packets.PrayerList.Entry> entries = new ArrayList<>();
         Vec3 o = origin(player);
-        double r = range(player);
         List<LivingEntity> candidates = new ArrayList<>(player.serverLevel().players());
-        for (LivingEntity e : player.serverLevel().getEntitiesOfClass(LivingEntity.class, new AABB(o, o).inflate(r),
-                e -> !(e instanceof Player) && io.github.rpgclasses.server.Allies.isPet(e))) {
-            candidates.add(e);
+        for (Entity e : player.serverLevel().getAllEntities()) {
+            if (e instanceof LivingEntity l && !(e instanceof Player) && io.github.rpgclasses.server.Allies.isPet(l)) candidates.add(l);
         }
         for (LivingEntity ally : candidates) {
             if (eligible(player, ally)) {

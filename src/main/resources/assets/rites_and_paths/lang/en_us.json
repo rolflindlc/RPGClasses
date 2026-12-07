@@ -1524,6 +1524,7 @@
   "message.rites_and_paths.elf_no_meat": "Elves do not eat meat or fish",
   "message.rites_and_paths.engineer.cant_place": "You cannot place that there.",
   "message.rites_and_paths.engineer.empty": "The gun has no bullets.",
+  "message.rites_and_paths.engineer.locked": "%s unlocks at subclass level %s.",
   "message.rites_and_paths.engineer.no_charges": "You have no charges left.",
   "message.rites_and_paths.engineer.no_firearm": "You need a firearm in hand.",
   "message.rites_and_paths.engineer.no_light_firearm": "You need a light firearm in hand.",

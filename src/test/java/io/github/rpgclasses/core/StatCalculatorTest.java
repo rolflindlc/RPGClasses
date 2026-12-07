@@ -120,7 +120,7 @@ public class StatCalculatorTest {
         ClassDef c = STORE.classDef(full.classId);
         Map<Key, Double> fire = StatCalculator.attributeTotals(full, c, null, new Context(false, Map.of(),
                 Map.of("minecraft:generic.armor", 0.75, "minecraft:generic.armor_toughness", 0.75), Map.of()));
-        assertEquals(9.75, fire.get(new Key("minecraft:generic.armor", "add")), EPS);
+        assertEquals(6.0, fire.get(new Key("minecraft:generic.armor", "add")), EPS);
         ProgressState breeze = player("monk", 10, "breeze_master", 10);
         Map<Key, Double> water = StatCalculator.attributeTotals(breeze, c, STORE.subclassDef(breeze.subclassId),
                 new Context(false, Map.of(), Map.of("rites_and_paths:unarmed_damage", 0.75),

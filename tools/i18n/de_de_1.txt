@@ -242,43 +242,42 @@
 241 Arkaner Schritt
 242 Verbesserter Sturmangriff
 243 Geladener Schlag
-244 Verdammung
-245 Stetiger Fluss
-246 Zermalmender Sturmangriff
-247 Spiel mit dem Tod
-248 Tiefe Tarnung
-249 Lähmende Faust
-250 Entfernungsabhängige Macht
-251 Gegenangriff
-252 Dominante Haltung
-253 Spannen ohne Verlangsamung
-254 Verringerte Spanngeschwindigkeit
-255 Frühzündung
-256 Effektimmunität
-257 Elementare Schwächungen
-258 Ausdauer
-259 Ausweichen
-260 Ausweichsprung
-261 Explosionspfeil
-262 Federfall
-263 Stärke der Feuerladungen
-264 Wut (Perk)
-265 Abgehärtet
-266 Jägerfalle
-267 Jägermal
-268 Durchdrungene Klinge
-269 Urteil
-270 Letzte unsterbliche Wut
-271 Banner des Lebens
-272 Leichte Füße
-273 Lange Rolle
-274 Kampfecho
-275 Meditation
-276 Meditation (Perk)
-277 Beweglicher Schütze
-278 Wucht
-279 Durchbohrung
-280 Trankpfeile
-281 Schneller Konter
-282 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
-283 Kind des Abgrunds
+244 Stetiger Fluss
+245 Zermalmender Sturmangriff
+246 Spiel mit dem Tod
+247 Tiefe Tarnung
+248 Lähmende Faust
+249 Entfernungsabhängige Macht
+250 Gegenangriff
+251 Dominante Haltung
+252 Spannen ohne Verlangsamung
+253 Verringerte Spanngeschwindigkeit
+254 Frühzündung
+255 Effektimmunität
+256 Elementare Schwächungen
+257 Ausdauer
+258 Ausweichen
+259 Ausweichsprung
+260 Explosionspfeil
+261 Federfall
+262 Stärke der Feuerladungen
+263 Wut (Perk)
+264 Abgehärtet
+265 Jägerfalle
+266 Jägermal
+267 Durchdrungene Klinge
+268 Urteil
+269 Letzte unsterbliche Wut
+270 Banner des Lebens
+271 Leichte Füße
+272 Lange Rolle
+273 Kampfecho
+274 Meditation
+275 Meditation (Perk)
+276 Beweglicher Schütze
+277 Wucht
+278 Durchbohrung
+279 Trankpfeile
+280 Schneller Konter
+281 Unter Wasser immun gegen Abbaumüdigkeit, Blindheit und Dunkelheit.
+282 Kind des Abgrunds

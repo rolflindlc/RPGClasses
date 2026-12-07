@@ -2,8 +2,6 @@ package io.github.rpgclasses.content;
 
 import io.github.rpgclasses.RpgClasses;
 import io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic;
-import io.github.rpgclasses.player.PlayerClassData;
-import io.github.rpgclasses.player.PlayerClassDataProvider;
 import io.github.rpgclasses.registry.ModEffects;
 import io.github.rpgclasses.server.AbilityService;
 import io.github.rpgclasses.server.MechanicService;
@@ -44,14 +42,14 @@ public final class PaladinPerks {
     public static final String SHOCKWAVE = "shockwave";
     public static final String SHIELD_COUNTER = "shield_counter";
     public static final ResourceKey<DamageType> SHOCKWAVE_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, RpgClasses.id("shockwave"));
-    private static final String SHOCKWAVE_COUNTER = "rites_and_paths:shockwave_hits";
     private static final String SHIELD_COUNTER_COOLDOWN = "rites_and_paths:shield_counter";
     public static final TagKey<EntityType<?>> NETHER_MOBS = TagKey.create(Registries.ENTITY_TYPE, RpgClasses.id("nether_mobs"));
     public static final ResourceKey<DamageType> HOLY_DAMAGE = ResourceKey.create(Registries.DAMAGE_TYPE, RpgClasses.id("holy"));
-    private static final String JUDGEMENT_COUNTER = "rites_and_paths:judgement_hits";
 
-    /** Paladín -> marca de Condena activa. */
+    /** Paladín -> marca de Juramento activa (antes Condena). */
     private record Mark(UUID target, long untilTick) {}
+    /** Hay un Juramento devolviendo daño ahora mismo (hilo del servidor). */
+    private static boolean inOath;
     private static final Map<UUID, Mark> MARKS = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
 
     /** Castigo: +daño contra no-muertos y mobs del Nether, y +daño general sin escudo en las manos. */
@@ -69,26 +67,14 @@ public final class PaladinPerks {
     }
 
     /**
-     * Juicio: cuenta los golpes cuerpo a cuerpo; el N-ésimo devuelve su bonus (+40 %) y reinicia la cuenta.
-     * Devuelve 0 en los demás golpes.
+     * Juicio (07-12-2026: ya no cuenta golpes): cada Castigo Divino alcanza también a los enemigos a {@code radius}
+     * bloques del objetivo con {@code area_fraction} de su daño sagrado ({@code smiteHoly}: lo que el Castigo añadió).
      */
-    public static double judgementBonus(ServerPlayer attacker) {
+    public static void judgementArea(ServerPlayer attacker, LivingEntity target, float smiteHoly) {
         ActiveMechanic m = MechanicService.find(attacker, JUDGEMENT);
-        PlayerClassData data = PlayerClassDataProvider.get(attacker);
-        if (m == null || data == null) return 0;
-        int every = Math.max(1, (int) Math.round(m.number("every_hits", 6)));
-        int hits = data.counters.getOrDefault(JUDGEMENT_COUNTER, 0) + 1;
-        if (hits < every) {
-            data.counters.put(JUDGEMENT_COUNTER, hits);
-            return 0;
-        }
-        data.counters.remove(JUDGEMENT_COUNTER);
-        return m.number("damage_bonus", 0.4);
-    }
-
-    /** Juicio: el daño sagrado extra alcanza también a los enemigos a {@code radius} bloques del objetivo. */
-    public static void judgementArea(ServerPlayer attacker, LivingEntity target, float holyDamage) {
-        double radius = MechanicService.number(attacker, JUDGEMENT, "radius", 2);
+        if (m == null || smiteHoly <= 0) return;
+        double radius = m.number("radius", 2);
+        float holyDamage = (float) (smiteHoly * m.number("area_fraction", 0.6));
         if (holyDamage <= 0) return;
         DamageSource source = new DamageSource(attacker.level().registryAccess().registryOrThrow(Registries.DAMAGE_TYPE)
                 .getHolderOrThrow(HOLY_DAMAGE), attacker);
@@ -105,46 +91,74 @@ public final class PaladinPerks {
     }
 
     /**
-     * Condena: bonus si el objetivo ya estaba marcado por este Paladín. Si no hay marca activa, marca a este.
-     * Solo una marca a la vez.
+     * Juramento (antes Condena, 07-12-2026): el golpe marca al objetivo si no hay otra marca activa (una a la vez).
+     * La marca ya no da daño: castiga al marcado cuando ataca a un aliado del Paladín ({@link #onOathHurt}).
      */
-    public static double condemnBonus(ServerPlayer attacker, LivingEntity target) {
+    public static void condemnMark(ServerPlayer attacker, LivingEntity target) {
         ActiveMechanic m = MechanicService.find(attacker, CONDEMN);
-        if (m == null) return 0;
+        if (m == null || !io.github.rpgclasses.server.Allies.isEnemy(attacker, target)) return;
         long now = attacker.level().getGameTime();
         Mark mark = MARKS.get(attacker.getUUID());
-        if (mark != null && mark.untilTick() > now) {
-            return mark.target().equals(target.getUUID()) ? m.number("damage_bonus", 0.15) : 0;
-        }
+        if (mark != null && mark.untilTick() > now) return;
         int ticks = (int) Math.round(m.number("duration_seconds", 6) * 20);
         MARKS.put(attacker.getUUID(), new Mark(target.getUUID(), now + ticks));
         target.addEffect(new MobEffectInstance(ModEffects.CONDEMNED.get(), ticks, 0), attacker);
-        return 0;
     }
 
     /**
-     * Onda de Choque: cada N golpes cuerpo a cuerpo, los enemigos a {@code radius} bloques del Paladín
-     * (salvo el objetivo, que ya recibió el golpe) reciben una fracción del daño y salen empujados.
+     * Juramento: si el marcado daña a un aliado del Paladín (no al Paladín), recibe {@code oath_fraction} de ese daño
+     * como daño sagrado del Paladín y {@code slow_seconds} de Lentitud I.
      */
-    public static void shockwave(ServerPlayer attacker, LivingEntity target, float hitDamage) {
-        ActiveMechanic m = MechanicService.find(attacker, SHOCKWAVE);
-        PlayerClassData data = PlayerClassDataProvider.get(attacker);
-        if (m == null || data == null) return;
-        int every = Math.max(1, (int) Math.round(m.number("every_hits", 5)));
-        int hits = data.counters.getOrDefault(SHOCKWAVE_COUNTER, 0) + 1;
-        if (hits < every) {
-            data.counters.put(SHOCKWAVE_COUNTER, hits);
+    @SubscribeEvent(priority = EventPriority.LOWEST)
+    public void onOathHurt(net.minecraftforge.event.entity.living.LivingDamageEvent event) {
+        if (MARKS.isEmpty() || event.getAmount() <= 0) return;
+        LivingEntity victim = event.getEntity();
+        if (victim.level().isClientSide || !(event.getSource().getEntity() instanceof LivingEntity marked) || marked == victim) return;
+        net.minecraft.server.MinecraftServer server = victim.getServer();
+        if (server == null) return;
+        long now = victim.level().getGameTime();
+        for (Map.Entry<UUID, Mark> e : MARKS.entrySet()) {
+            Mark mark = e.getValue();
+            if (mark.untilTick() <= now || !mark.target().equals(marked.getUUID())) continue;
+            ServerPlayer paladin = server.getPlayerList().getPlayer(e.getKey());
+            if (paladin == null || paladin == victim || paladin.level() != victim.level()) continue;
+            if (!io.github.rpgclasses.server.Allies.isAlly(paladin, victim)) continue;
+            ActiveMechanic m = MechanicService.find(paladin, CONDEMN);
+            if (m == null) continue;
+            float holy = (float) (event.getAmount() * m.number("oath_fraction", 0.2));
+            int slow = (int) Math.round(m.number("slow_seconds", 1) * 20);
+            DamageSource source = new DamageSource(paladin.level().registryAccess().registryOrThrow(Registries.DAMAGE_TYPE)
+                    .getHolderOrThrow(HOLY_DAMAGE), paladin);
+            // Como las Espinas: se devuelve en el acto. El guard evita cadenas si el daño sagrado dispara otro Juramento.
+            if (inOath) return;
+            inOath = true;
+            try {
+                if (holy > 0) marked.hurt(source, holy);
+                if (slow > 0 && marked.isAlive()) {
+                    marked.addEffect(new MobEffectInstance(net.minecraft.world.effect.MobEffects.MOVEMENT_SLOWDOWN, slow, 0), paladin);
+                }
+            } finally {
+                inOath = false;
+            }
+            if (marked.level() instanceof ServerLevel level) {
+                level.sendParticles(ParticleTypes.END_ROD, marked.getX(), marked.getY() + marked.getBbHeight() * 0.6, marked.getZ(), 8, 0.3, 0.4, 0.3, 0.02);
+            }
             return;
         }
-        data.counters.remove(SHOCKWAVE_COUNTER);
+    }
+
+    /**
+     * Onda de Choque (07-12-2026: ya no cuenta golpes): cada Castigo Divino empuja a los enemigos a {@code radius}
+     * bloques del Paladín, sin daño extra.
+     */
+    public static void smiteShockwave(ServerPlayer attacker) {
+        ActiveMechanic m = MechanicService.find(attacker, SHOCKWAVE);
+        if (m == null) return;
         double radius = m.number("radius", 3);
-        float damage = (float) (hitDamage * m.number("damage_fraction", 0.3));
-        DamageSource source = new DamageSource(attacker.level().registryAccess().registryOrThrow(Registries.DAMAGE_TYPE)
-                .getHolderOrThrow(SHOCKWAVE_DAMAGE), attacker);
+        double strength = m.number("knockback_strength", 0.8);
         for (LivingEntity e : attacker.level().getEntitiesOfClass(LivingEntity.class, attacker.getBoundingBox().inflate(radius),
                 e -> CombatAbilities.canHit(attacker, e) && e.distanceToSqr(attacker) <= radius * radius)) {
-            if (e != target && damage > 0) e.hurt(source, damage);
-            pushAway(attacker, e, 0.6);
+            pushAway(attacker, e, strength);
         }
         if (attacker.level() instanceof ServerLevel level) {
             level.sendParticles(ParticleTypes.SWEEP_ATTACK, attacker.getX(), attacker.getY() + 0.5, attacker.getZ(), 8, radius / 2, 0.1, radius / 2, 0);

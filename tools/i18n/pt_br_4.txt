@@ -66,220 +66,215 @@
 65 Pés Leves
 66 Depois de correr por um momento, seu próximo golpe desarmado causa mais dano e empurra mais.
 67 Impulso da Corrida
-68 Sua aura regenera a vida dos seus aliados (não a sua).
-69 Estandarte da Vida
-70 Sua aura também aumenta o dano dos seus aliados, mas você perde armadura.
-71 Estandarte de Guerra
-72 Mais vida máxima, mas você é um pouco mais lento.
-73 Corpo Colossal
-74 Suas peças de armadura protegem ainda mais, mas você é um pouco mais lento.
-75 Couraça Pesada
-76 Quando você bloqueia um golpe corpo a corpo com um escudo, você arremessa o atacante para trás.
-77 Contra-ataque com Escudo
-78 A cada poucos golpes você libera uma onda que empurra e fere os inimigos próximos.
-79 Onda de Choque
-80 Você marca seu alvo: ele recebe mais dano seu. Você não pode marcar outro enquanto durar.
-81 Condenação
-82 A cada poucos golpes você libera dano sagrado em área, em troca de menos dano base.
-83 Julgamento
-84 Imune a lentidão, fraqueza, cegueira, fadiga, náusea e escuridão. Outros efeitos negativos duram mais em você.
-85 Vontade contra Controle
-86 Imune a efeitos que causam dano (veneno, wither, queima). Outros efeitos negativos duram mais em você.
-87 Vontade contra Dano
-88 Mais dano em movimento; menos se você ficar parado.
-89 Atirador Móvel
-90 Mais dano se você ficou parado por um momento; menos se atirar correndo ou no ar.
-91 Atirador Constante
-92 Esticar o arco não te deixa lento, mas você estica um pouco mais devagar.
-93 Atirador Ágil
-94 Depois de receber um golpe corpo a corpo, sua próxima flecha sai com disparo instantâneo e um pouco menos de dano.
-95 Contragolpe Rápido
-96 O impacto marca o alvo: ele recebe mais dano de todas as fontes.
-97 Marca do Caçador
-98 A flecha perfura mais um inimigo, com um pouco menos de dano no primeiro.
-99 Perfuração
-100 De vez em quando, o primeiro golpe corpo a corpo faz você saltar para trás sem sofrer dano.
-101 Salto Evasivo
-102 Depois de receber um golpe corpo a corpo você deixa uma armadilha que deixa muito lento quem pisar nela.
-103 Armadilha do Caçador
-104 Flechas normais explodem no impacto sem quebrar blocos e empurram os inimigos próximos, com menos dano direto.
-105 Flecha Explosiva
-106 O impacto deixa o alvo lento, mas suas flechas voam um pouco mais devagar.
-107 Flecha Pegajosa
-108 Depois de uma esquiva bem-sucedida, seu próximo golpe causa mais dano.
-109 Contra-ataque
-110 A esquiva cobre mais distância, mas sua invulnerabilidade dura menos.
-111 Rolamento Longo
-112 Você ataca ainda mais rápido, com um pouco menos de dano.
-113 Rajada
-114 Você ignora parte da armadura do alvo, mas ataca mais devagar.
-115 Estocada
-116 A Furtividade dura bem mais, mas os monstros te detectam de mais longe.
-117 Furtividade Profunda
-118 Mais dano contra inimigos que não estão mirando em você. A Furtividade dura menos.
-119 Golpe Traiçoeiro
-120 A Toxina causa o mesmo dano, mas muito mais rápido.
-121 Dose Concentrada
-122 A Toxina causa o mesmo dano, mais devagar, e deixa o alvo lento enquanto durar.
-123 Dose Prolongada
-124 Chance de esquivar de golpes e projéteis saltando para trás. Menos vida máxima.
-125 Evasão
-126 Mais velocidade de movimento e ataque, mas a Furtividade acaba mais cedo.
-127 Leveza
-128 Baixo e lento, mas minerador nato: quebra pedra e minérios mais rápido e tem Fortuna racial em minérios (não soma ao encantamento: vale o maior).
-129 Anão
-130 Atravessa folhas e as escala como andaimes (pular sobe, agachar desce). Não pode comer carne nem peixe.
-131 Elfo
-132 Metade da altura: muito difícil de acertar e passa por vãos pequenos. Tem Sorte e Pilhagem raciais (vale o maior entre isto e o encantamento). Em troca, muito menos vida.
-133 Goblin
-134 Versátil: suaviza as desvantagens da sua classe. Depois de escolher uma classe, escolhe uma muralha, cuja penalidade é reduzida conforme o Rank; os traços base negativos da classe são reduzidos da mesma forma. Sem vantagens ambientais.
-135 Humano
-136 Infernal
-137 Maior e mais resistente. Uma vez por vida sobrevive a um golpe letal com meio coração. Em troca, gasta mais fome e é mais fácil de acertar.
-138 Orc
-139 Respira debaixo d'água, nada mais rápido, minera debaixo d'água em velocidade normal e enxerga no escuro debaixo d'água. O fogo machuca mais e no Nether tem Fraqueza.
-140 Tritão
-141 Respira debaixo d'água, sua fome é fixa e regenera vida constantemente (interrompida por alguns segundos ao receber dano). A luz solar direta o machuca mesmo com capacete, e nem poções nem feitiços de cura o curam.
-142 Morto-vivo
-143 Sob a Rocha
-144 Derrote 30 inimigos no subsolo (sem céu acima).
-145 Inimigos derrotados no subsolo
-146 Tributo dos Veios
-147 Ofereça 64 minérios de pelo menos 3 tipos.
-148 64 minérios (3 tipos)
-149 Rito do Abismo
-150 Derrote um chefe de rito invocado com o altar no subsolo.
-151 Chefe derrotado (altar no subsolo)
-152 Demolição
-153 Derrote 20 inimigos com suas próprias explosões.
-154 Inimigos derrotados com explosões
-155 Barril de Pólvora
-156 Fabrique e ofereça 16 TNT (fabricados durante este rito).
-157 16 TNT fabricados por você
-158 Cataclismo
-159 Derrote um chefe de rito que sofra pelo menos 4 das suas explosões.
-160 Chefe derrotado após 4 explosões
-161 Fio Próprio
-162 Derrote 30 inimigos com uma arma que você fabricou.
-163 Inimigos derrotados com sua arma
-164 Obra do Mestre
-165 Ofereça um conjunto de armadura de ferro e uma arma de ferro fabricados por você.
-166 Armadura e arma de ferro feitas por você
-167 Prova da Forja
-168 Derrote um chefe de rito vestindo as 4 peças de armadura de diamante (ou netherita) fabricadas por você.
-169 Chefe derrotado com sua armadura de diamante
-170 Fio Encantado
-171 Derrote 30 inimigos com uma arma que você encantou na mesa.
-172 Inimigos derrotados com sua arma encantada
-173 Três Encantamentos
-174 Encante 3 itens na mesa e ofereça-os.
-175 3 itens encantados por você
-176 Livros Gêmeos
-177 Ofereça 2 livros com o mesmo encantamento no nível máximo.
-178 2 livros gêmeos
-179 Caça Noturna
-180 Derrote 30 inimigos com nível de luz 7 ou menos.
-181 Inimigos derrotados no escuro
-182 Oferenda de Fumaça
-183 Ofereça 8 fogueiras e 16 carvões.
-184 Fogueiras e carvão
-185 Véu da Sombra
-186 Derrote um chefe de rito à noite, usando a Nuvem de Fumaça pelo menos 3 vezes durante a luta.
-187 Chefe derrotado à noite com 3 Nuvens
-188 Patrulheiro da Floresta
-189 Derrote 30 inimigos em biomas de floresta.
-190 Inimigos derrotados na floresta
-191 Colheita Ritual
-192 Ofereça 16 de cada uma de 4 plantações diferentes (64 no total).
-193 4 plantações × 16
-194 Coração da Floresta
-195 Derrote um chefe de rito invocado com o altar em um bioma de floresta.
-196 Chefe derrotado (altar na floresta)
-197 poucos usos da habilidade
-198 poucos aliados por perto
-199 poucos golpes recebidos do chefe
-200 você não estava com sua armadura de diamante
-201 você quase não causou dano a ele
-202 poucas explosões
-203 você desmontou do lobo ou ele morreu
-204 não era noite
-205 poucos projéteis recebidos
-206 pouco dano com feitiços raciais
-207 poucas Armadilhas
-208 pouca cura da Sede
-209 pouco dano com a disciplina da sua muralha
-210 Dedos Ágeis
-211 Roube com sucesso de 30 monstros.
-212 Roubos de monstros
-213 Espólios Variados
-214 Ofereça 64 itens de espólio de monstros de pelo menos 8 tipos.
-215 64 drops de monstros (8 tipos)
-216 Grande Roubo
-217 Ofereça 3 peças de equipamento de monstros (roubadas ou largadas por monstros que você matou) e derrote um chefe de rito.
-218 3 peças de equipamento de monstros
-219 Chefe de rito derrotado
-220 Caçador de Armadilhas
-221 Derrote 20 inimigos presos pela sua Armadilha.
-222 Inimigos presos derrotados
-223 Engenhocas
-224 Ofereça 4 dispensadores, 4 pistões e 16 fios.
-225 Dispensadores, pistões e fios
-226 Presa Encurralada
-227 Derrote um chefe de rito imobilizado pela sua Armadilha pelo menos 3 vezes.
-228 Chefe derrotado após 3 Armadilhas
-229 Cavalgada
-230 Derrote 30 inimigos montado.
-231 Inimigos derrotados montado
-232 Matilha
-233 Ofereça 32 ossos e 16 carnes cozidas.
-234 Ossos e carne
-235 Cavaleiro Inseparável
-236 Derrote um chefe de rito montado no seu lobo durante toda a luta sem que ele morra.
-237 Chefe derrotado sem desmontar
-238 Curiosidade
-239 Derrote 6 inimigos de cada um de 5 tipos diferentes de monstro.
-240 Tipos de inimigo com 6 derrotas
-241 Biblioteca
-242 Cerque o altar com 15 estantes (como uma mesa de encantamento: a 2 blocos, na altura dela ou um acima) e ofereça 10 livros.
-243 Estantes ao redor do altar
-244 10 livros
-245 Os Três Saberes
-246 Ofereça um livro com um encantamento no nível máximo, uma poção de nível II e um mapa explorado quase por completo (90%).
-247 Livro, poção e mapa
-248 Os Três Estilos
-249 Derrote 10 inimigos com cada um de 3 estilos de combate diferentes (magia, arco, armas pesadas, armas leves ou desarmado).
-250 Estilos com 10 derrotas
-251 Oferenda das Guildas
-252 Ofereça no altar um item de cada categoria: arma pesada, arma leve, arco ou besta, escudo, peça de armadura e um pergaminho ou livro de feitiço.
-253 Oferenda das 6 guildas
-254 Prova das Duas Muralhas
-255 Invoque um chefe de rito no altar e derrote-o usando as disciplinas das suas duas muralhas escolhidas, com pelo menos 25% do dano em cada uma (Armadura: vista 3+ peças; Escudos: bloqueie 10 golpes).
-256 Chefe derrotado com suas duas muralhas
-257 Dominando o Alheio
-258 Derrote 40 inimigos com a disciplina da muralha que você escolheu.
-259 Inimigos derrotados com sua muralha
-260 Obra-Prima
-261 Ofereça no altar um item de alta qualidade (diamante ou melhor, ou encantado se não tiver nível) da disciplina da sua muralha.
-262 Obra-prima da sua muralha
-263 Duelo de Maestria
-264 Invoque um chefe de rito e derrote-o causando pelo menos 90% do dano com a disciplina da sua muralha.
-265 Chefe derrotado com sua muralha (90%)
-266 Caça Infernal
-267 Derrote 30 monstros hostis do Nether (piglins e hoglins não contam).
-268 Monstros do Nether derrotados
-269 Acordo Infernal
-270 Troque 20 vezes com piglins e ofereça 16 quartzos do Nether.
-271 Trocas com piglins
-272 16 quartzos
-273 Rito do Nether
-274 Derrote um chefe de rito invocado com o altar no Nether.
-275 Chefe derrotado (altar no Nether)
-276 Fogo Cruzado
-277 Derrote 40 inimigos com seus feitiços raciais.
-278 Inimigos derrotados com feitiços raciais
-279 Combustível
-280 Ofereça 8 cargas de fogo, 4 blocos de magma e 8 varas de blaze.
-281 Cargas de fogo, magma e blaze
-282 Chama Ritual
-283 Derrote um chefe de rito causando pelo menos 50% do dano com feitiços raciais.
-284 Chefe derrotado com 50% de feitiços raciais
+68 Estandarte da Vida
+69 Sua aura também aumenta o dano dos seus aliados, mas você perde armadura.
+70 Estandarte de Guerra
+71 Mais vida máxima, mas você é um pouco mais lento.
+72 Corpo Colossal
+73 Suas peças de armadura protegem ainda mais, mas você é um pouco mais lento.
+74 Couraça Pesada
+75 Quando você bloqueia um golpe corpo a corpo com um escudo, você arremessa o atacante para trás.
+76 Contra-ataque com Escudo
+77 Onda de Choque
+78 Julgamento
+79 Imune a lentidão, fraqueza, cegueira, fadiga, náusea e escuridão. Outros efeitos negativos duram mais em você.
+80 Vontade contra Controle
+81 Imune a efeitos que causam dano (veneno, wither, queima). Outros efeitos negativos duram mais em você.
+82 Vontade contra Dano
+83 Mais dano em movimento; menos se você ficar parado.
+84 Atirador Móvel
+85 Mais dano se você ficou parado por um momento; menos se atirar correndo ou no ar.
+86 Atirador Constante
+87 Esticar o arco não te deixa lento, mas você estica um pouco mais devagar.
+88 Atirador Ágil
+89 Depois de receber um golpe corpo a corpo, sua próxima flecha sai com disparo instantâneo e um pouco menos de dano.
+90 Contragolpe Rápido
+91 O impacto marca o alvo: ele recebe mais dano de todas as fontes.
+92 Marca do Caçador
+93 A flecha perfura mais um inimigo, com um pouco menos de dano no primeiro.
+94 Perfuração
+95 De vez em quando, o primeiro golpe corpo a corpo faz você saltar para trás sem sofrer dano.
+96 Salto Evasivo
+97 Depois de receber um golpe corpo a corpo você deixa uma armadilha que deixa muito lento quem pisar nela.
+98 Armadilha do Caçador
+99 Flechas normais explodem no impacto sem quebrar blocos e empurram os inimigos próximos, com menos dano direto.
+100 Flecha Explosiva
+101 O impacto deixa o alvo lento, mas suas flechas voam um pouco mais devagar.
+102 Flecha Pegajosa
+103 Depois de uma esquiva bem-sucedida, seu próximo golpe causa mais dano.
+104 Contra-ataque
+105 A esquiva cobre mais distância, mas sua invulnerabilidade dura menos.
+106 Rolamento Longo
+107 Você ataca ainda mais rápido, com um pouco menos de dano.
+108 Rajada
+109 Você ignora parte da armadura do alvo, mas ataca mais devagar.
+110 Estocada
+111 A Furtividade dura bem mais, mas os monstros te detectam de mais longe.
+112 Furtividade Profunda
+113 Mais dano contra inimigos que não estão mirando em você. A Furtividade dura menos.
+114 Golpe Traiçoeiro
+115 A Toxina causa o mesmo dano, mas muito mais rápido.
+116 Dose Concentrada
+117 A Toxina causa o mesmo dano, mais devagar, e deixa o alvo lento enquanto durar.
+118 Dose Prolongada
+119 Chance de esquivar de golpes e projéteis saltando para trás. Menos vida máxima.
+120 Evasão
+121 Mais velocidade de movimento e ataque, mas a Furtividade acaba mais cedo.
+122 Leveza
+123 Baixo e lento, mas minerador nato: quebra pedra e minérios mais rápido e tem Fortuna racial em minérios (não soma ao encantamento: vale o maior).
+124 Anão
+125 Atravessa folhas e as escala como andaimes (pular sobe, agachar desce). Não pode comer carne nem peixe.
+126 Elfo
+127 Metade da altura: muito difícil de acertar e passa por vãos pequenos. Tem Sorte e Pilhagem raciais (vale o maior entre isto e o encantamento). Em troca, muito menos vida.
+128 Goblin
+129 Versátil: suaviza as desvantagens da sua classe. Depois de escolher uma classe, escolhe uma muralha, cuja penalidade é reduzida conforme o Rank; os traços base negativos da classe são reduzidos da mesma forma. Sem vantagens ambientais.
+130 Humano
+131 Infernal
+132 Maior e mais resistente. Uma vez por vida sobrevive a um golpe letal com meio coração. Em troca, gasta mais fome e é mais fácil de acertar.
+133 Orc
+134 Respira debaixo d'água, nada mais rápido, minera debaixo d'água em velocidade normal e enxerga no escuro debaixo d'água. O fogo machuca mais e no Nether tem Fraqueza.
+135 Tritão
+136 Respira debaixo d'água, sua fome é fixa e regenera vida constantemente (interrompida por alguns segundos ao receber dano). A luz solar direta o machuca mesmo com capacete, e nem poções nem feitiços de cura o curam.
+137 Morto-vivo
+138 Sob a Rocha
+139 Derrote 30 inimigos no subsolo (sem céu acima).
+140 Inimigos derrotados no subsolo
+141 Tributo dos Veios
+142 Ofereça 64 minérios de pelo menos 3 tipos.
+143 64 minérios (3 tipos)
+144 Rito do Abismo
+145 Derrote um chefe de rito invocado com o altar no subsolo.
+146 Chefe derrotado (altar no subsolo)
+147 Demolição
+148 Derrote 20 inimigos com suas próprias explosões.
+149 Inimigos derrotados com explosões
+150 Barril de Pólvora
+151 Fabrique e ofereça 16 TNT (fabricados durante este rito).
+152 16 TNT fabricados por você
+153 Cataclismo
+154 Derrote um chefe de rito que sofra pelo menos 4 das suas explosões.
+155 Chefe derrotado após 4 explosões
+156 Fio Próprio
+157 Derrote 30 inimigos com uma arma que você fabricou.
+158 Inimigos derrotados com sua arma
+159 Obra do Mestre
+160 Ofereça um conjunto de armadura de ferro e uma arma de ferro fabricados por você.
+161 Armadura e arma de ferro feitas por você
+162 Prova da Forja
+163 Derrote um chefe de rito vestindo as 4 peças de armadura de diamante (ou netherita) fabricadas por você.
+164 Chefe derrotado com sua armadura de diamante
+165 Fio Encantado
+166 Derrote 30 inimigos com uma arma que você encantou na mesa.
+167 Inimigos derrotados com sua arma encantada
+168 Três Encantamentos
+169 Encante 3 itens na mesa e ofereça-os.
+170 3 itens encantados por você
+171 Livros Gêmeos
+172 Ofereça 2 livros com o mesmo encantamento no nível máximo.
+173 2 livros gêmeos
+174 Caça Noturna
+175 Derrote 30 inimigos com nível de luz 7 ou menos.
+176 Inimigos derrotados no escuro
+177 Oferenda de Fumaça
+178 Ofereça 8 fogueiras e 16 carvões.
+179 Fogueiras e carvão
+180 Véu da Sombra
+181 Derrote um chefe de rito à noite, usando a Nuvem de Fumaça pelo menos 3 vezes durante a luta.
+182 Chefe derrotado à noite com 3 Nuvens
+183 Patrulheiro da Floresta
+184 Derrote 30 inimigos em biomas de floresta.
+185 Inimigos derrotados na floresta
+186 Colheita Ritual
+187 Ofereça 16 de cada uma de 4 plantações diferentes (64 no total).
+188 4 plantações × 16
+189 Coração da Floresta
+190 Derrote um chefe de rito invocado com o altar em um bioma de floresta.
+191 Chefe derrotado (altar na floresta)
+192 poucos usos da habilidade
+193 poucos aliados por perto
+194 poucos golpes recebidos do chefe
+195 você não estava com sua armadura de diamante
+196 você quase não causou dano a ele
+197 poucas explosões
+198 você desmontou do lobo ou ele morreu
+199 não era noite
+200 poucos projéteis recebidos
+201 pouco dano com feitiços raciais
+202 poucas Armadilhas
+203 pouca cura da Sede
+204 pouco dano com a disciplina da sua muralha
+205 Dedos Ágeis
+206 Roube com sucesso de 30 monstros.
+207 Roubos de monstros
+208 Espólios Variados
+209 Ofereça 64 itens de espólio de monstros de pelo menos 8 tipos.
+210 64 drops de monstros (8 tipos)
+211 Grande Roubo
+212 Ofereça 3 peças de equipamento de monstros (roubadas ou largadas por monstros que você matou) e derrote um chefe de rito.
+213 3 peças de equipamento de monstros
+214 Chefe de rito derrotado
+215 Caçador de Armadilhas
+216 Derrote 20 inimigos presos pela sua Armadilha.
+217 Inimigos presos derrotados
+218 Engenhocas
+219 Ofereça 4 dispensadores, 4 pistões e 16 fios.
+220 Dispensadores, pistões e fios
+221 Presa Encurralada
+222 Derrote um chefe de rito imobilizado pela sua Armadilha pelo menos 3 vezes.
+223 Chefe derrotado após 3 Armadilhas
+224 Cavalgada
+225 Derrote 30 inimigos montado.
+226 Inimigos derrotados montado
+227 Matilha
+228 Ofereça 32 ossos e 16 carnes cozidas.
+229 Ossos e carne
+230 Cavaleiro Inseparável
+231 Derrote um chefe de rito montado no seu lobo durante toda a luta sem que ele morra.
+232 Chefe derrotado sem desmontar
+233 Curiosidade
+234 Derrote 6 inimigos de cada um de 5 tipos diferentes de monstro.
+235 Tipos de inimigo com 6 derrotas
+236 Biblioteca
+237 Cerque o altar com 15 estantes (como uma mesa de encantamento: a 2 blocos, na altura dela ou um acima) e ofereça 10 livros.
+238 Estantes ao redor do altar
+239 10 livros
+240 Os Três Saberes
+241 Ofereça um livro com um encantamento no nível máximo, uma poção de nível II e um mapa explorado quase por completo (90%).
+242 Livro, poção e mapa
+243 Os Três Estilos
+244 Derrote 10 inimigos com cada um de 3 estilos de combate diferentes (magia, arco, armas pesadas, armas leves ou desarmado).
+245 Estilos com 10 derrotas
+246 Oferenda das Guildas
+247 Ofereça no altar um item de cada categoria: arma pesada, arma leve, arco ou besta, escudo, peça de armadura e um pergaminho ou livro de feitiço.
+248 Oferenda das 6 guildas
+249 Prova das Duas Muralhas
+250 Invoque um chefe de rito no altar e derrote-o usando as disciplinas das suas duas muralhas escolhidas, com pelo menos 25% do dano em cada uma (Armadura: vista 3+ peças; Escudos: bloqueie 10 golpes).
+251 Chefe derrotado com suas duas muralhas
+252 Dominando o Alheio
+253 Derrote 40 inimigos com a disciplina da muralha que você escolheu.
+254 Inimigos derrotados com sua muralha
+255 Obra-Prima
+256 Ofereça no altar um item de alta qualidade (diamante ou melhor, ou encantado se não tiver nível) da disciplina da sua muralha.
+257 Obra-prima da sua muralha
+258 Duelo de Maestria
+259 Invoque um chefe de rito e derrote-o causando pelo menos 90% do dano com a disciplina da sua muralha.
+260 Chefe derrotado com sua muralha (90%)
+261 Caça Infernal
+262 Derrote 30 monstros hostis do Nether (piglins e hoglins não contam).
+263 Monstros do Nether derrotados
+264 Acordo Infernal
+265 Troque 20 vezes com piglins e ofereça 16 quartzos do Nether.
+266 Trocas com piglins
+267 16 quartzos
+268 Rito do Nether
+269 Derrote um chefe de rito invocado com o altar no Nether.
+270 Chefe derrotado (altar no Nether)
+271 Fogo Cruzado
+272 Derrote 40 inimigos com seus feitiços raciais.
+273 Inimigos derrotados com feitiços raciais
+274 Combustível
+275 Ofereça 8 cargas de fogo, 4 blocos de magma e 8 varas de blaze.
+276 Cargas de fogo, magma e blaze
+277 Chama Ritual
+278 Derrote um chefe de rito causando pelo menos 50% do dano com feitiços raciais.
+279 Chefe derrotado com 50% de feitiços raciais

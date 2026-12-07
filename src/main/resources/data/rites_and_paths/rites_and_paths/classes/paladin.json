@@ -218,9 +218,8 @@
             {
               "type": "rites_and_paths:mechanic",
               "id": "rites_and_paths:shockwave",
-              "every_hits": 5,
               "radius": 3,
-              "damage_fraction": 0.3
+              "knockback_strength": 0.8
             }
           ]
         }
@@ -272,7 +271,8 @@
             {
               "type": "rites_and_paths:mechanic",
               "id": "rites_and_paths:life_banner",
-              "ally_heal_per_second": 0.5
+              "store_fraction": 0.15,
+              "heal_delay_seconds": 3
             }
           ]
         }
@@ -303,19 +303,8 @@
             {
               "type": "rites_and_paths:mechanic",
               "id": "rites_and_paths:judgement",
-              "every_hits": 6,
-              "damage_bonus": 0.4,
+              "area_fraction": 0.6,
               "radius": 2
-            },
-            {
-              "type": "rites_and_paths:attribute",
-              "modifiers": [
-                {
-                  "attribute": "minecraft:generic.attack_damage",
-                  "to": -0.1,
-                  "operation": "multiply_base"
-                }
-              ]
             }
           ]
         },
@@ -326,7 +315,8 @@
               "type": "rites_and_paths:mechanic",
               "id": "rites_and_paths:condemn",
               "duration_seconds": 6,
-              "damage_bonus": 0.15
+              "oath_fraction": 0.2,
+              "slow_seconds": 1
             }
           ]
         }

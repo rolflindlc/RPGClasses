@@ -110,7 +110,7 @@ CLASS_DESC = ("Sanador sagrado: una especie de mago de curación que comparte la
               "Cura, alarga los buffs, purifica, protege con escudos de luz y salva del último golpe a sus aliados.")
 TRAIT_DESC = "Rasgo de clase: algo más de vida máxima."
 BRANCH_NAMES = {"healing": "Sanación", "blessing": "Bendición", "divine_reserve": "Reserva Divina",
-                "purification": "Purificación", "aegis": "Égida"}
+                "purification": "Purificación", "aegis": "Gracia Desbordante"}
 BRANCH_DESC = {
     "healing": "Tus conjuros curan más y dan más absorción (también los que te lanzas a ti). No afecta a las habilidades de clase.",
     "blessing": "Los efectos beneficiosos que das con tus conjuros duran más. No afecta a las habilidades de clase.",
@@ -127,8 +127,8 @@ PERK_TEXT = {
     ("divine_reserve", "blind_faith"): ("Fe Ciega", "Regeneras mucho más maná fuera de combate y algo menos en combate."),
     ("purification", "absolution"): ("Absolución", "La primera cura a cada aliado cada cierto tiempo le quita todos sus efectos negativos, pero la reducción de la rama es la mitad."),
     ("purification", "penance"): ("Penitencia", "Lo que acortas de un efecto negativo se lo pasas al enemigo más cercano, con la mitad de esa duración."),
-    ("aegis", "deep_aegis"): ("Égida Profunda", "Conviertes mucho menos sobrante en absorción, pero el tope sube a la mitad de la vida máxima."),
-    ("aegis", "swift_aegis"): ("Égida Veloz", "Conviertes más sobrante en absorción, pero el tope baja mucho."),
+    ("aegis", "deep_aegis"): ("Gracia Profunda", "Conviertes mucho menos sobrante en absorción, pero el tope sube a la mitad de la vida máxima."),
+    ("aegis", "swift_aegis"): ("Gracia Fugaz", "Conviertes más sobrante en absorción, pero el tope baja mucho."),
 }
 SUB_NAMES = {"angel": "Ángel", "martyr": "Mártir", "intercessor": "Intercesor"}
 SUB_DESC = {
@@ -148,10 +148,10 @@ ABILITY_TEXT = {
     "guardian_angel": ("Ángel Guardián", "Mientras rezas por un aliado, el primer golpe que iba a matarlo se anula. Cada aliado tiene su propia recarga. Se desbloquea en el nivel 5 de subclase."),
 }
 MECHANIC_NAMES = {
-    "healing_power": "Sanación", "blessing_duration": "Bendición", "purification": "Purificación", "aegis": "Égida",
+    "healing_power": "Sanación", "blessing_duration": "Bendición", "purification": "Purificación", "aegis": "Gracia Desbordante",
     "life_channel": "Canal de Vida", "own_faith": "Fe Propia", "greater_blessing": "Bendición Mayor",
     "selfish_blessing": "Bendición Egoísta", "faith_return": "Retorno de Fe", "blind_faith": "Fe Ciega",
-    "absolution": "Absolución", "penance": "Penitencia", "deep_aegis": "Égida Profunda", "swift_aegis": "Égida Veloz",
+    "absolution": "Absolución", "penance": "Penitencia", "deep_aegis": "Gracia Profunda", "swift_aegis": "Gracia Fugaz",
     "winged_grace": "Gracia Alada", "halo": "Halo", "martyr_resolve": "Resolución", "far_voice": "Voz Lejana",
     "prayer_body": "Cuerpo en Oración",
 }

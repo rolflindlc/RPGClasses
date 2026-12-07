@@ -191,8 +191,8 @@ public final class ClericBuffs {
         ServerLevel level = angel.serverLevel();
         for (LivingEntity target : io.github.rpgclasses.server.Allies.alliesAround(angel, radius, false)) {
             if (Miracle.isDowned(target)) continue;
-            BannerAura.Aura banner = BannerAura.of(target);
-            double extra = perSecond - (banner == null ? 0 : banner.regen()); // no se suma al Estandarte de Vida
+            // El Estandarte de Vida ya no regenera (07-12-2026: curación diferida), así que el Halo se suma entero.
+            double extra = perSecond;
             if (extra > 0 && target.getHealth() < target.getMaxHealth()) {
                 target.heal((float) extra);
                 if (angel.tickCount % 40 < 20) level.sendParticles(ParticleTypes.END_ROD, target.getX(), target.getY() + 2.1, target.getZ(), 2, 0.2, 0.05, 0.2, 0.01);

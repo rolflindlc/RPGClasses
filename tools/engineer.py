@@ -150,7 +150,7 @@ CLASS_DESC = ("Armero de pólvora: dispara las armas de fuego de Create: Gunsmit
               "torpe con magia, arcos, escudos y armas pesadas.")
 TRAIT_DESC = "Rasgo de clase, Armero: al fabricar munición a mano obtienes la mitad más."
 BRANCH_NAMES = {"improvised_ammo": "Munición Improvisada", "moving_reload": "Recarga en Marcha",
-                "perfect_streak": "Racha Perfecta", "holster": "Cartuchera", "marksman": "Puntería"}
+                "perfect_streak": "Racha Perfecta", "holster": "Cartuchera", "marksman": "Mira Fija"}
 BRANCH_DESC = {
     "improvised_ammo": "Probabilidad de que la primera bala tras recargar sea especial (incendiaria, aturdidora o congelante); en armas automáticas, las cinco primeras. Un icono junto a la mira te dice cuál será la siguiente.",
     "moving_reload": "Vas más rápido mientras recargas, y una recarga perfecta te da un acelerón de unos segundos.",
@@ -192,7 +192,7 @@ ABILITY_TEXT = {
 }
 MECHANIC_NAMES = {
     "engineer_improvised": "Munición Improvisada", "engineer_moving_reload": "Recarga en Marcha",
-    "engineer_streak": "Racha Perfecta", "engineer_holster": "Cartuchera", "engineer_marksman": "Puntería",
+    "engineer_streak": "Racha Perfecta", "engineer_holster": "Cartuchera", "engineer_marksman": "Mira Fija",
     "engineer_rusted_ammo": "Munición Oxidada", "engineer_arcane_ammo": "Munición Arcana",
     "engineer_tactical_retreat": "Huida Táctica", "engineer_reload_dash": "Impulso de Recarga",
     "engineer_fragile_streak": "Racha Frágil", "engineer_steady_streak": "Racha Sostenida",

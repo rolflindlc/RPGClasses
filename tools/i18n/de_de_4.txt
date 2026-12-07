@@ -66,220 +66,215 @@
 65 Leichte Füße
 66 Nachdem du einen Moment gerannt bist, verursacht dein nächster unbewaffneter Treffer mehr Schaden und stößt stärker zurück.
 67 Laufschwung
-68 Deine Aura regeneriert die Gesundheit deiner Verbündeten (nicht deine).
-69 Banner des Lebens
-70 Deine Aura erhöht auch den Schaden deiner Verbündeten, aber du verlierst Rüstung.
-71 Kriegsbanner
-72 Mehr maximale Gesundheit, aber du bist etwas langsamer.
-73 Kolossaler Körper
-74 Deine Rüstungsteile schützen noch mehr, aber du bist etwas langsamer.
-75 Schwerer Kürass
-76 Wenn du einen Nahkampftreffer mit einem Schild blockst, schleuderst du den Angreifer zurück.
-77 Schildkonter
-78 Alle paar Treffer setzt du eine Welle frei, die Feinde in der Nähe zurückstößt und verletzt.
-79 Schockwelle
-80 Du markierst dein Ziel: Es erleidet mehr Schaden von dir. Solange das anhält, kannst du kein anderes markieren.
-81 Verdammung
-82 Alle paar Treffer entfesselst du heiligen Flächenschaden, im Tausch gegen weniger Grundschaden.
-83 Urteil
-84 Immun gegen Verlangsamung, Schwäche, Blindheit, Müdigkeit, Übelkeit und Dunkelheit. Andere negative Effekte halten bei dir länger.
-85 Wille gegen Kontrolle
-86 Immun gegen schadenverursachende Effekte (Gift, Wither, Brennen). Andere negative Effekte halten bei dir länger.
-87 Wille gegen Schaden
-88 Mehr Schaden in Bewegung; weniger, wenn du stillstehst.
-89 Beweglicher Schütze
-90 Mehr Schaden, wenn du einen Moment stillgestanden hast; weniger, wenn du im Rennen oder in der Luft schießt.
-91 Stetiger Schütze
-92 Das Spannen des Bogens bremst dich nicht, aber du spannst etwas langsamer.
-93 Agiler Schütze
-94 Nach einem Nahkampftreffer wird dein nächster Pfeil mit sofortigem Spannen und etwas weniger Schaden abgefeuert.
-95 Schneller Konter
-96 Der Einschlag markiert das Ziel: Es erleidet mehr Schaden aus allen Quellen.
-97 Jägermal
-98 Der Pfeil durchbohrt einen weiteren Feind, mit etwas weniger Schaden am ersten.
-99 Durchbohrung
-100 Ab und zu lässt dich der erste Nahkampftreffer rückwärts springen, ohne Schaden zu nehmen.
-101 Ausweichsprung
-102 Nach einem Nahkampftreffer hinterlässt du eine Falle, die jeden, der hineintritt, stark verlangsamt.
-103 Jägerfalle
-104 Normale Pfeile explodieren beim Einschlag, ohne Blöcke zu zerstören, und stoßen Feinde in der Nähe zurück, bei weniger direktem Schaden.
-105 Explosionspfeil
-106 Der Einschlag verlangsamt das Ziel, aber deine Pfeile fliegen etwas langsamer.
-107 Klebepfeil
-108 Nach einem erfolgreichen Ausweichen verursacht dein nächster Treffer mehr Schaden.
-109 Gegenangriff
-110 Das Ausweichen legt mehr Strecke zurück, aber seine Unverwundbarkeit hält kürzer.
-111 Lange Rolle
-112 Du greifst noch schneller an, mit etwas weniger Schaden.
-113 Hagel
-114 Du ignorierst einen Teil der Rüstung des Ziels, greifst aber langsamer an.
-115 Stoß
-116 Die Tarnung hält deutlich länger, aber Mobs entdecken dich aus größerer Entfernung.
-117 Tiefe Tarnung
-118 Mehr Schaden gegen Feinde, die dich nicht anvisieren. Die Tarnung hält kürzer.
-119 Heimtückischer Schlag
-120 Das Toxin verursacht denselben Schaden, aber viel schneller.
-121 Konzentrierte Dosis
-122 Das Toxin verursacht denselben Schaden, langsamer, und verlangsamt das Ziel, solange es anhält.
-123 Verlängerte Dosis
-124 Chance, Treffern und Projektilen durch einen Rückwärtssprung auszuweichen. Weniger maximale Gesundheit.
-125 Ausweichen
-126 Mehr Bewegungs- und Angriffsgeschwindigkeit, aber die Tarnung ist früher aufgebraucht.
-127 Leichtigkeit
-128 Klein und langsam, aber ein geborener Bergmann: baut Stein und Erze schneller ab und hat rassisches Glück auf Erze (es addiert sich nicht zur Verzauberung: Der höhere Wert zählt).
-129 Zwerg
-130 Geht durch Laub hindurch und klettert daran wie an einem Gerüst (Springen steigt auf, Ducken steigt ab). Kann weder Fleisch noch Fisch essen.
-131 Elf
-132 Halbe Größe: sehr schwer zu treffen und passt durch kleine Lücken. Hat rassisches Glück und rassische Plünderung (der höhere Wert aus diesem und der Verzauberung zählt). Dafür deutlich weniger Gesundheit.
-133 Goblin
-134 Vielseitig: mildert die Nachteile seiner Klasse. Nach der Klassenwahl wählt er eine Mauer, deren Malus je nach Rang verringert wird; die negativen Grundmerkmale der Klasse werden auf dieselbe Weise verringert. Keine Umweltvorteile.
-135 Mensch
-136 Infernal
-137 Größer und zäher. Einmal pro Leben überlebt er einen tödlichen Treffer mit einem halben Herzen. Dafür verbraucht er mehr Hunger und ist leichter zu treffen.
-138 Ork
-139 Atmet unter Wasser, schwimmt schneller, baut unter Wasser mit normaler Geschwindigkeit ab und sieht unter Wasser im Dunkeln. Feuer verletzt stärker, und im Nether hat er Schwäche.
-140 Triton
-141 Atmet unter Wasser, sein Hunger ist fest und er regeneriert ständig Gesundheit (bei Schaden einige Sekunden unterbrochen). Direktes Sonnenlicht schadet ihm auch mit Helm, und weder Heiltränke noch Heilzauber heilen ihn.
-142 Untoter
-143 Unter dem Fels
-144 Besiege 30 Feinde unter der Erde (kein Himmel darüber).
-145 Unter der Erde besiegte Feinde
-146 Tribut der Adern
-147 Opfere 64 Erze von mindestens 3 Arten.
-148 64 Erze (3 Arten)
-149 Ritual des Abgrunds
-150 Besiege einen Ritual-Boss, der mit dem Altar unter der Erde beschworen wurde.
-151 Boss besiegt (Altar unter der Erde)
-152 Abriss
-153 Besiege 20 Feinde mit deinen eigenen Explosionen.
-154 Mit Explosionen besiegte Feinde
-155 Pulverfass
-156 Stelle 16 TNT her und opfere sie (während dieses Rituals hergestellt).
-157 16 von dir hergestellte TNT
-158 Kataklysmus
-159 Besiege einen Ritual-Boss, der mindestens 4 deiner Explosionen abbekommt.
-160 Boss nach 4 Explosionen besiegt
-161 Eigene Klinge
-162 Besiege 30 Feinde mit einer Waffe, die du hergestellt hast.
-163 Mit deiner Waffe besiegte Feinde
-164 Meisterwerk
-165 Opfere ein Eisenrüstungsset und eine Eisenwaffe, die du hergestellt hast.
-166 Von dir gefertigte Eisenrüstung und -waffe
-167 Prüfung der Schmiede
-168 Besiege einen Ritual-Boss, während du alle 4 von dir hergestellten Diamant- (oder Netherit-)Rüstungsteile trägst.
-169 Boss in deiner Diamantrüstung besiegt
-170 Verzauberte Klinge
-171 Besiege 30 Feinde mit einer Waffe, die du am Tisch verzaubert hast.
-172 Mit deiner verzauberten Waffe besiegte Feinde
-173 Drei Verzauberungen
-174 Verzaubere 3 Gegenstände am Tisch und opfere sie.
-175 3 von dir verzauberte Gegenstände
-176 Zwillingsbücher
-177 Opfere 2 Bücher mit derselben Verzauberung auf Höchststufe.
-178 2 Zwillingsbücher
-179 Nachtjagd
-180 Besiege 30 Feinde bei Lichtstärke 7 oder weniger.
-181 Im Dunkeln besiegte Feinde
-182 Opfergabe des Rauchs
-183 Opfere 8 Lagerfeuer und 16 Holzkohle.
-184 Lagerfeuer und Holzkohle
-185 Schleier des Schattens
-186 Besiege nachts einen Ritual-Boss und nutze dabei mindestens 3-mal die Rauchwolke im Kampf.
-187 Boss nachts mit 3 Wolken besiegt
-188 Waldläufer
-189 Besiege 30 Feinde in Waldbiomen.
-190 Im Wald besiegte Feinde
-191 Rituelle Ernte
-192 Opfere je 16 von 4 verschiedenen Feldfrüchten (64 insgesamt).
-193 4 Feldfrüchte × 16
-194 Herz des Waldes
-195 Besiege einen Ritual-Boss, der mit dem Altar in einem Waldbiom beschworen wurde.
-196 Boss besiegt (Altar im Wald)
-197 zu wenige Nutzungen der Fähigkeit
-198 zu wenige Verbündete in der Nähe
-199 zu wenige Treffer vom Boss eingesteckt
-200 du trugst deine Diamantrüstung nicht
-201 du hast ihm kaum Schaden zugefügt
-202 zu wenige Explosionen
-203 du bist vom Wolf abgestiegen oder er ist gestorben
-204 es war nicht Nacht
-205 zu wenige Projektile eingesteckt
-206 zu wenig Schaden mit rassischen Zaubern
-207 zu wenige Schlingen
-208 zu wenig Heilung durch Durst
-209 zu wenig Schaden mit der Disziplin deiner Mauer
-210 Flinke Finger
-211 Stiehl erfolgreich von 30 Mobs.
-212 Diebstähle bei Mobs
-213 Gemischte Beute
-214 Opfere 64 Beutegegenstände von Mobs von mindestens 8 Arten.
-215 64 Mob-Drops (8 Arten)
-216 Großer Coup
-217 Opfere 3 Stücke Mob-Ausrüstung (gestohlen oder von getöteten Mobs fallen gelassen) und besiege einen Ritual-Boss.
-218 3 Stücke Mob-Ausrüstung
-219 Ritual-Boss besiegt
-220 Fallensteller
-221 Besiege 20 Feinde, die in deiner Schlinge gefangen waren.
-222 Gefangene Feinde besiegt
-223 Apparaturen
-224 Opfere 4 Werfer, 4 Kolben und 16 Fäden.
-225 Werfer, Kolben und Fäden
-226 Gefangene Beute
-227 Besiege einen Ritual-Boss, der mindestens 3-mal von deiner Schlinge festgesetzt wurde.
-228 Boss nach 3 Schlingen besiegt
-229 Kavalkade
-230 Besiege 30 Feinde im Sattel.
-231 Im Sattel besiegte Feinde
-232 Rudel
-233 Opfere 32 Knochen und 16 gegartes Fleisch.
-234 Knochen und Fleisch
-235 Unzertrennlicher Reiter
-236 Besiege einen Ritual-Boss, während du den ganzen Kampf über auf deinem Wolf reitest, ohne dass er stirbt.
-237 Boss ohne Absteigen besiegt
-238 Neugier
-239 Besiege je 6 Feinde von 5 verschiedenen Mob-Arten.
-240 Feindarten mit 6 Siegen
-241 Bibliothek
-242 Umgib den Altar mit 15 Bücherregalen (wie bei einem Verzauberungstisch: 2 Blöcke entfernt, auf seiner Höhe oder einen höher) und opfere 10 Bücher.
-243 Bücherregale um den Altar
-244 10 Bücher
-245 Die drei Lehren
-246 Opfere ein Buch mit einer Verzauberung auf Höchststufe, einen Trank der Stufe II und eine fast vollständig erkundete Karte (90 %).
-247 Buch, Trank und Karte
-248 Die drei Stile
-249 Besiege je 10 Feinde mit 3 verschiedenen Kampfstilen (Magie, Bogen, schwere Waffen, leichte Waffen oder unbewaffnet).
-250 Stile mit 10 Siegen
-251 Opfergabe der Gilden
-252 Opfere auf dem Altar je einen Gegenstand jeder Kategorie: schwere Waffe, leichte Waffe, Bogen oder Armbrust, Schild, Rüstungsteil und eine Zauberschriftrolle oder ein Zauberbuch.
-253 Opfergabe der 6 Gilden
-254 Prüfung der zwei Mauern
-255 Beschwöre am Altar einen Ritual-Boss und besiege ihn mit den Disziplinen deiner zwei gewählten Mauern, mit mindestens 25 % des Schadens in jeder (Rüstung: 3+ Teile tragen; Schilde: 10 Treffer blocken).
-256 Boss mit deinen beiden Mauern besiegt
-257 Das Fremde meistern
-258 Besiege 40 Feinde mit der Disziplin deiner gewählten Mauer.
-259 Mit deiner Mauer besiegte Feinde
-260 Meisterstück
-261 Opfere auf dem Altar einen hochwertigen Gegenstand (Diamant oder besser, oder verzaubert, falls er keine Stufe hat) der Disziplin deiner Mauer.
-262 Meisterstück deiner Mauer
-263 Duell der Meisterschaft
-264 Beschwöre einen Ritual-Boss und besiege ihn, wobei mindestens 90 % des Schadens mit der Disziplin deiner Mauer verursacht werden.
-265 Boss mit deiner Mauer besiegt (90 %)
-266 Höllenjagd
-267 Besiege 30 feindliche Nether-Mobs (Piglins und Hoglins zählen nicht).
-268 Besiegte Nether-Mobs
-269 Höllenhandel
-270 Tausche 20-mal mit Piglins und opfere 16 Nether-Quarz.
-271 Tauschgeschäfte mit Piglins
-272 16 Quarz
-273 Ritual des Nethers
-274 Besiege einen Ritual-Boss, der mit dem Altar im Nether beschworen wurde.
-275 Boss besiegt (Altar im Nether)
-276 Kreuzfeuer
-277 Besiege 40 Feinde mit deinen rassischen Zaubern.
-278 Mit rassischen Zaubern besiegte Feinde
-279 Brennstoff
-280 Opfere 8 Feuerkugeln, 4 Magmablöcke und 8 Lohenruten.
-281 Feuerkugeln, Magma und Lohen
-282 Rituelle Lohe
-283 Besiege einen Ritual-Boss und verursache dabei mindestens 50 % des Schadens mit rassischen Zaubern.
-284 Boss mit 50 % rassischen Zaubern besiegt
+68 Banner des Lebens
+69 Deine Aura erhöht auch den Schaden deiner Verbündeten, aber du verlierst Rüstung.
+70 Kriegsbanner
+71 Mehr maximale Gesundheit, aber du bist etwas langsamer.
+72 Kolossaler Körper
+73 Deine Rüstungsteile schützen noch mehr, aber du bist etwas langsamer.
+74 Schwerer Kürass
+75 Wenn du einen Nahkampftreffer mit einem Schild blockst, schleuderst du den Angreifer zurück.
+76 Schildkonter
+77 Schockwelle
+78 Urteil
+79 Immun gegen Verlangsamung, Schwäche, Blindheit, Müdigkeit, Übelkeit und Dunkelheit. Andere negative Effekte halten bei dir länger.
+80 Wille gegen Kontrolle
+81 Immun gegen schadenverursachende Effekte (Gift, Wither, Brennen). Andere negative Effekte halten bei dir länger.
+82 Wille gegen Schaden
+83 Mehr Schaden in Bewegung; weniger, wenn du stillstehst.
+84 Beweglicher Schütze
+85 Mehr Schaden, wenn du einen Moment stillgestanden hast; weniger, wenn du im Rennen oder in der Luft schießt.
+86 Stetiger Schütze
+87 Das Spannen des Bogens bremst dich nicht, aber du spannst etwas langsamer.
+88 Agiler Schütze
+89 Nach einem Nahkampftreffer wird dein nächster Pfeil mit sofortigem Spannen und etwas weniger Schaden abgefeuert.
+90 Schneller Konter
+91 Der Einschlag markiert das Ziel: Es erleidet mehr Schaden aus allen Quellen.
+92 Jägermal
+93 Der Pfeil durchbohrt einen weiteren Feind, mit etwas weniger Schaden am ersten.
+94 Durchbohrung
+95 Ab und zu lässt dich der erste Nahkampftreffer rückwärts springen, ohne Schaden zu nehmen.
+96 Ausweichsprung
+97 Nach einem Nahkampftreffer hinterlässt du eine Falle, die jeden, der hineintritt, stark verlangsamt.
+98 Jägerfalle
+99 Normale Pfeile explodieren beim Einschlag, ohne Blöcke zu zerstören, und stoßen Feinde in der Nähe zurück, bei weniger direktem Schaden.
+100 Explosionspfeil
+101 Der Einschlag verlangsamt das Ziel, aber deine Pfeile fliegen etwas langsamer.
+102 Klebepfeil
+103 Nach einem erfolgreichen Ausweichen verursacht dein nächster Treffer mehr Schaden.
+104 Gegenangriff
+105 Das Ausweichen legt mehr Strecke zurück, aber seine Unverwundbarkeit hält kürzer.
+106 Lange Rolle
+107 Du greifst noch schneller an, mit etwas weniger Schaden.
+108 Hagel
+109 Du ignorierst einen Teil der Rüstung des Ziels, greifst aber langsamer an.
+110 Stoß
+111 Die Tarnung hält deutlich länger, aber Mobs entdecken dich aus größerer Entfernung.
+112 Tiefe Tarnung
+113 Mehr Schaden gegen Feinde, die dich nicht anvisieren. Die Tarnung hält kürzer.
+114 Heimtückischer Schlag
+115 Das Toxin verursacht denselben Schaden, aber viel schneller.
+116 Konzentrierte Dosis
+117 Das Toxin verursacht denselben Schaden, langsamer, und verlangsamt das Ziel, solange es anhält.
+118 Verlängerte Dosis
+119 Chance, Treffern und Projektilen durch einen Rückwärtssprung auszuweichen. Weniger maximale Gesundheit.
+120 Ausweichen
+121 Mehr Bewegungs- und Angriffsgeschwindigkeit, aber die Tarnung ist früher aufgebraucht.
+122 Leichtigkeit
+123 Klein und langsam, aber ein geborener Bergmann: baut Stein und Erze schneller ab und hat rassisches Glück auf Erze (es addiert sich nicht zur Verzauberung: Der höhere Wert zählt).
+124 Zwerg
+125 Geht durch Laub hindurch und klettert daran wie an einem Gerüst (Springen steigt auf, Ducken steigt ab). Kann weder Fleisch noch Fisch essen.
+126 Elf
+127 Halbe Größe: sehr schwer zu treffen und passt durch kleine Lücken. Hat rassisches Glück und rassische Plünderung (der höhere Wert aus diesem und der Verzauberung zählt). Dafür deutlich weniger Gesundheit.
+128 Goblin
+129 Vielseitig: mildert die Nachteile seiner Klasse. Nach der Klassenwahl wählt er eine Mauer, deren Malus je nach Rang verringert wird; die negativen Grundmerkmale der Klasse werden auf dieselbe Weise verringert. Keine Umweltvorteile.
+130 Mensch
+131 Infernal
+132 Größer und zäher. Einmal pro Leben überlebt er einen tödlichen Treffer mit einem halben Herzen. Dafür verbraucht er mehr Hunger und ist leichter zu treffen.
+133 Ork
+134 Atmet unter Wasser, schwimmt schneller, baut unter Wasser mit normaler Geschwindigkeit ab und sieht unter Wasser im Dunkeln. Feuer verletzt stärker, und im Nether hat er Schwäche.
+135 Triton
+136 Atmet unter Wasser, sein Hunger ist fest und er regeneriert ständig Gesundheit (bei Schaden einige Sekunden unterbrochen). Direktes Sonnenlicht schadet ihm auch mit Helm, und weder Heiltränke noch Heilzauber heilen ihn.
+137 Untoter
+138 Unter dem Fels
+139 Besiege 30 Feinde unter der Erde (kein Himmel darüber).
+140 Unter der Erde besiegte Feinde
+141 Tribut der Adern
+142 Opfere 64 Erze von mindestens 3 Arten.
+143 64 Erze (3 Arten)
+144 Ritual des Abgrunds
+145 Besiege einen Ritual-Boss, der mit dem Altar unter der Erde beschworen wurde.
+146 Boss besiegt (Altar unter der Erde)
+147 Abriss
+148 Besiege 20 Feinde mit deinen eigenen Explosionen.
+149 Mit Explosionen besiegte Feinde
+150 Pulverfass
+151 Stelle 16 TNT her und opfere sie (während dieses Rituals hergestellt).
+152 16 von dir hergestellte TNT
+153 Kataklysmus
+154 Besiege einen Ritual-Boss, der mindestens 4 deiner Explosionen abbekommt.
+155 Boss nach 4 Explosionen besiegt
+156 Eigene Klinge
+157 Besiege 30 Feinde mit einer Waffe, die du hergestellt hast.
+158 Mit deiner Waffe besiegte Feinde
+159 Meisterwerk
+160 Opfere ein Eisenrüstungsset und eine Eisenwaffe, die du hergestellt hast.
+161 Von dir gefertigte Eisenrüstung und -waffe
+162 Prüfung der Schmiede
+163 Besiege einen Ritual-Boss, während du alle 4 von dir hergestellten Diamant- (oder Netherit-)Rüstungsteile trägst.
+164 Boss in deiner Diamantrüstung besiegt
+165 Verzauberte Klinge
+166 Besiege 30 Feinde mit einer Waffe, die du am Tisch verzaubert hast.
+167 Mit deiner verzauberten Waffe besiegte Feinde
+168 Drei Verzauberungen
+169 Verzaubere 3 Gegenstände am Tisch und opfere sie.
+170 3 von dir verzauberte Gegenstände
+171 Zwillingsbücher
+172 Opfere 2 Bücher mit derselben Verzauberung auf Höchststufe.
+173 2 Zwillingsbücher
+174 Nachtjagd
+175 Besiege 30 Feinde bei Lichtstärke 7 oder weniger.
+176 Im Dunkeln besiegte Feinde
+177 Opfergabe des Rauchs
+178 Opfere 8 Lagerfeuer und 16 Holzkohle.
+179 Lagerfeuer und Holzkohle
+180 Schleier des Schattens
+181 Besiege nachts einen Ritual-Boss und nutze dabei mindestens 3-mal die Rauchwolke im Kampf.
+182 Boss nachts mit 3 Wolken besiegt
+183 Waldläufer
+184 Besiege 30 Feinde in Waldbiomen.
+185 Im Wald besiegte Feinde
+186 Rituelle Ernte
+187 Opfere je 16 von 4 verschiedenen Feldfrüchten (64 insgesamt).
+188 4 Feldfrüchte × 16
+189 Herz des Waldes
+190 Besiege einen Ritual-Boss, der mit dem Altar in einem Waldbiom beschworen wurde.
+191 Boss besiegt (Altar im Wald)
+192 zu wenige Nutzungen der Fähigkeit
+193 zu wenige Verbündete in der Nähe
+194 zu wenige Treffer vom Boss eingesteckt
+195 du trugst deine Diamantrüstung nicht
+196 du hast ihm kaum Schaden zugefügt
+197 zu wenige Explosionen
+198 du bist vom Wolf abgestiegen oder er ist gestorben
+199 es war nicht Nacht
+200 zu wenige Projektile eingesteckt
+201 zu wenig Schaden mit rassischen Zaubern
+202 zu wenige Schlingen
+203 zu wenig Heilung durch Durst
+204 zu wenig Schaden mit der Disziplin deiner Mauer
+205 Flinke Finger
+206 Stiehl erfolgreich von 30 Mobs.
+207 Diebstähle bei Mobs
+208 Gemischte Beute
+209 Opfere 64 Beutegegenstände von Mobs von mindestens 8 Arten.
+210 64 Mob-Drops (8 Arten)
+211 Großer Coup
+212 Opfere 3 Stücke Mob-Ausrüstung (gestohlen oder von getöteten Mobs fallen gelassen) und besiege einen Ritual-Boss.
+213 3 Stücke Mob-Ausrüstung
+214 Ritual-Boss besiegt
+215 Fallensteller
+216 Besiege 20 Feinde, die in deiner Schlinge gefangen waren.
+217 Gefangene Feinde besiegt
+218 Apparaturen
+219 Opfere 4 Werfer, 4 Kolben und 16 Fäden.
+220 Werfer, Kolben und Fäden
+221 Gefangene Beute
+222 Besiege einen Ritual-Boss, der mindestens 3-mal von deiner Schlinge festgesetzt wurde.
+223 Boss nach 3 Schlingen besiegt
+224 Kavalkade
+225 Besiege 30 Feinde im Sattel.
+226 Im Sattel besiegte Feinde
+227 Rudel
+228 Opfere 32 Knochen und 16 gegartes Fleisch.
+229 Knochen und Fleisch
+230 Unzertrennlicher Reiter
+231 Besiege einen Ritual-Boss, während du den ganzen Kampf über auf deinem Wolf reitest, ohne dass er stirbt.
+232 Boss ohne Absteigen besiegt
+233 Neugier
+234 Besiege je 6 Feinde von 5 verschiedenen Mob-Arten.
+235 Feindarten mit 6 Siegen
+236 Bibliothek
+237 Umgib den Altar mit 15 Bücherregalen (wie bei einem Verzauberungstisch: 2 Blöcke entfernt, auf seiner Höhe oder einen höher) und opfere 10 Bücher.
+238 Bücherregale um den Altar
+239 10 Bücher
+240 Die drei Lehren
+241 Opfere ein Buch mit einer Verzauberung auf Höchststufe, einen Trank der Stufe II und eine fast vollständig erkundete Karte (90 %).
+242 Buch, Trank und Karte
+243 Die drei Stile
+244 Besiege je 10 Feinde mit 3 verschiedenen Kampfstilen (Magie, Bogen, schwere Waffen, leichte Waffen oder unbewaffnet).
+245 Stile mit 10 Siegen
+246 Opfergabe der Gilden
+247 Opfere auf dem Altar je einen Gegenstand jeder Kategorie: schwere Waffe, leichte Waffe, Bogen oder Armbrust, Schild, Rüstungsteil und eine Zauberschriftrolle oder ein Zauberbuch.
+248 Opfergabe der 6 Gilden
+249 Prüfung der zwei Mauern
+250 Beschwöre am Altar einen Ritual-Boss und besiege ihn mit den Disziplinen deiner zwei gewählten Mauern, mit mindestens 25 % des Schadens in jeder (Rüstung: 3+ Teile tragen; Schilde: 10 Treffer blocken).
+251 Boss mit deinen beiden Mauern besiegt
+252 Das Fremde meistern
+253 Besiege 40 Feinde mit der Disziplin deiner gewählten Mauer.
+254 Mit deiner Mauer besiegte Feinde
+255 Meisterstück
+256 Opfere auf dem Altar einen hochwertigen Gegenstand (Diamant oder besser, oder verzaubert, falls er keine Stufe hat) der Disziplin deiner Mauer.
+257 Meisterstück deiner Mauer
+258 Duell der Meisterschaft
+259 Beschwöre einen Ritual-Boss und besiege ihn, wobei mindestens 90 % des Schadens mit der Disziplin deiner Mauer verursacht werden.
+260 Boss mit deiner Mauer besiegt (90 %)
+261 Höllenjagd
+262 Besiege 30 feindliche Nether-Mobs (Piglins und Hoglins zählen nicht).
+263 Besiegte Nether-Mobs
+264 Höllenhandel
+265 Tausche 20-mal mit Piglins und opfere 16 Nether-Quarz.
+266 Tauschgeschäfte mit Piglins
+267 16 Quarz
+268 Ritual des Nethers
+269 Besiege einen Ritual-Boss, der mit dem Altar im Nether beschworen wurde.
+270 Boss besiegt (Altar im Nether)
+271 Kreuzfeuer
+272 Besiege 40 Feinde mit deinen rassischen Zaubern.
+273 Mit rassischen Zaubern besiegte Feinde
+274 Brennstoff
+275 Opfere 8 Feuerkugeln, 4 Magmablöcke und 8 Lohenruten.
+276 Feuerkugeln, Magma und Lohen
+277 Rituelle Lohe
+278 Besiege einen Ritual-Boss und verursache dabei mindestens 50 % des Schadens mit rassischen Zaubern.
+279 Boss mit 50 % rassischen Zaubern besiegt

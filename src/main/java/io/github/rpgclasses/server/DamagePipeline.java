@@ -315,20 +315,13 @@ public final class DamagePipeline {
             damage *= 1 + counter;
             log.add(" | contraataque x%.2f", 1 + counter);
         }
-        double condemn = PaladinPerks.condemnBonus(attacker, target);
-        if (condemn != 0) {
-            damage *= 1 + condemn;
-            log.add(" | condena x%.2f", 1 + condemn);
-        }
+        // Juramento (antes Condena): el golpe solo marca; ya no da daño (ver PaladinPerks.onOathHurt).
+        PaladinPerks.condemnMark(attacker, target);
         boolean melee = direct == attacker;
-        double judgement = melee ? PaladinPerks.judgementBonus(attacker) : 0;
-        double holyDamage = damage * judgement;
-        if (judgement > 0) {
-            damage += holyDamage;
-            log.add(" | juicio +%.2f sagrado", holyDamage);
-        }
 
+        // Castigo Divino: el único contador de golpes del Paladín. Juicio y Onda de Choque salen con él (07-12-2026).
         double divineSmite = melee ? CombatAbilities.divineSmiteBonus(attacker, target) : 0;
+        double smiteHoly = damage * divineSmite;
         if (divineSmite > 0) {
             damage *= 1 + divineSmite;
             log.add(" | castigo divino x%.2f", 1 + divineSmite);
@@ -401,14 +394,16 @@ public final class DamagePipeline {
         }
         event.setAmount(result);
 
-        if (judgement > 0) DebugLog.guard(attacker, "Juicio (área)", () -> PaladinPerks.judgementArea(attacker, target, (float) holyDamage));
+        if (divineSmite > 0) {
+            DebugLog.guard(attacker, "Juicio (área)", () -> PaladinPerks.judgementArea(attacker, target, (float) smiteHoly));
+            DebugLog.guard(attacker, "Onda de choque", () -> PaladinPerks.smiteShockwave(attacker));
+        }
         if (direct instanceof Projectile projectile) {
             DebugLog.guard(attacker, "perks de flecha al impactar", () -> RangerPerks.onArrowHit(attacker, projectile, target, result));
         }
         if (melee) {
             DebugLog.guard(attacker, "Toxinas", () -> Toxins.onMeleeHit(attacker, target));
             DebugLog.guard(attacker, "subclase Bárbaro al golpear (Plaga...)", () -> BarbarianSubclasses.onMeleeHit(attacker, target));
-            DebugLog.guard(attacker, "Onda de choque", () -> PaladinPerks.shockwave(attacker, target, result));
             DebugLog.guard(attacker, "Golpe Resonante", () -> io.github.rpgclasses.bard.BardCombat.afterMelee(attacker, target, result));
         }
     }

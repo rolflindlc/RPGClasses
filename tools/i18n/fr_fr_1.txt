@@ -242,43 +242,42 @@
 241 Pas arcanique
 242 Charge améliorée
 243 Frappe chargée
-244 Condamnation
-245 Flux continu
-246 Charge écrasante
-247 Pari avec la mort
-248 Discrétion profonde
-249 Poing paralysant
-250 Puissance selon la distance
-251 Contre-attaque
-252 Posture dominante
-253 Tension sans ralentissement
-254 Réduction de la vitesse de tension
-255 Allumage précoce
-256 Immunité aux effets
-257 Affaiblissements élémentaires
-258 Endurance
-259 Esquive
-260 Saut d'esquive
-261 Flèche explosive
-262 Chute de plume
-263 Puissance des charges de Feu
-264 Fureur (perk)
-265 Endurci
-266 Piège du chasseur
-267 Marque du chasseur
-268 Lame imprégnée
-269 Jugement
-270 Dernière fureur immortelle
-271 Étendard de vie
-272 Pieds légers
-273 Longue roulade
-274 Écho martial
-275 Méditation
-276 Méditation (perk)
-277 Tireur mobile
-278 Impact
-279 Perforation
-280 Flèches de potion
-281 Contre rapide
-282 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
-283 Enfant de l'abîme
+244 Flux continu
+245 Charge écrasante
+246 Pari avec la mort
+247 Discrétion profonde
+248 Poing paralysant
+249 Puissance selon la distance
+250 Contre-attaque
+251 Posture dominante
+252 Tension sans ralentissement
+253 Réduction de la vitesse de tension
+254 Allumage précoce
+255 Immunité aux effets
+256 Affaiblissements élémentaires
+257 Endurance
+258 Esquive
+259 Saut d'esquive
+260 Flèche explosive
+261 Chute de plume
+262 Puissance des charges de Feu
+263 Fureur (perk)
+264 Endurci
+265 Piège du chasseur
+266 Marque du chasseur
+267 Lame imprégnée
+268 Jugement
+269 Dernière fureur immortelle
+270 Étendard de vie
+271 Pieds légers
+272 Longue roulade
+273 Écho martial
+274 Méditation
+275 Méditation (perk)
+276 Tireur mobile
+277 Impact
+278 Perforation
+279 Flèches de potion
+280 Contre rapide
+281 Sous l'eau, immunisé contre la Fatigue de minage, la Cécité et les Ténèbres.
+282 Enfant de l'abîme

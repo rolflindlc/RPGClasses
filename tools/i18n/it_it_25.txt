@@ -1,0 +1,24 @@
+0 Tensione
+1 Fiamma
+2 Marea
+3 Roccia
+4 Grazia traboccante
+5 Grazia traboccante
+6 Grazia profonda
+7 Grazia profonda
+8 Grazia fugace
+9 Grazia fugace
+10 Mira ferma
+11 Mira ferma
+12 Sotto giuramento
+13 Giuramento
+14 Sotto giuramento (Paladino): se attacca un alleato del Paladino che l'ha marchiato, subisce danno sacro e viene rallentato.
+15 Ogni Castigo Divino rilascia anche un'onda che respinge i nemici vicini.
+16 Il tuo Castigo Divino colpisce anche un'area: i nemici vicini al bersaglio subiscono parte del suo danno sacro.
+17 Giuramento
+18 Il tuo colpo marchia il bersaglio per qualche secondo (uno alla volta). Se attacca un tuo alleato invece di te, subisce danno sacro in base a quanto ha inflitto e viene rallentato.
+19 Parte del danno che i tuoi alleati subiscono dentro l'aura (tu no) torna loro come cura qualche secondo dopo, se sono ancora vivi.
+20 Danno sacro ad area
+21 Danno sacro restituito
+22 Danno restituito come cura
+23 Ritardo della cura

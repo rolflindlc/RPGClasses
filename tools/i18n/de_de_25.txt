@@ -1,0 +1,24 @@
+0 Spannung
+1 Flamme
+2 Gezeiten
+3 Fels
+4 Überfließende Gnade
+5 Überfließende Gnade
+6 Tiefe Gnade
+7 Tiefe Gnade
+8 Flüchtige Gnade
+9 Flüchtige Gnade
+10 Ruhiges Visier
+11 Ruhiges Visier
+12 Unter Eid
+13 Eid
+14 Unter Eid (Paladin): Greift es einen Verbündeten des Paladins an, der es markiert hat, erleidet es heiligen Schaden und wird verlangsamt.
+15 Jede Göttliche Strafe entfesselt zusätzlich eine Welle, die nahe Gegner zurückstößt.
+16 Deine Göttliche Strafe trifft auch ein Gebiet: Gegner nahe dem Ziel erleiden einen Teil ihres heiligen Schadens.
+17 Eid
+18 Dein Treffer markiert das Ziel einige Sekunden lang (immer nur eines). Greift es statt dich einen Verbündeten an, erleidet es heiligen Schaden je nach angerichtetem Schaden und wird verlangsamt.
+19 Ein Teil des Schadens, den deine Verbündeten in der Aura erleiden (du nicht), wird ihnen einige Sekunden später als Heilung zurückgegeben, wenn sie noch leben.
+20 Heiliger Flächenschaden
+21 Zurückgegebener heiliger Schaden
+22 Als Heilung zurückgegebener Schaden
+23 Heilungsverzögerung

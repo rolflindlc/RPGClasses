@@ -266,35 +266,34 @@
 265 Baluarte (Paladino): recebes muito menos dano de todas as fontes.
 266 Poção de Desafio: a dificuldade por zona conta-te mais 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fortes. O leite remove-a.
 267 Enfeitiçado (Bardo): não ataca o Bardo nem os seus aliados e luta contra outros mobs.
-268 Condenado (Paladino): recebe mais dano do Paladino que o marcou.
-269 Corrosão (Draconato Ácido): −5 % de armadura e de resistência de armadura por nível.
-270 Caído (Milagre do Clérigo): um golpe mortal deixou-te no chão com meio coração. Não podes fazer nada, mas não recebes dano; se um aliado te curar com um feitiço ou uma habilidade do Clérigo, levantas-te. Se acabar, morres.
-271 Resistência (Bárbaro): recebes menos dano.
-272 Dança Forçada (Bardo): dança no lugar e não pode atacar, lançar feitiços nem usar itens.
-273 Gigantismo (mobs de elite): a criatura é maior; o nível do efeito indica o tamanho.
-274 Giro Dourado (Mestre do Giro): estás em pleno Retângulo Dourado. Não te podes mexer nem agir, mas não recebes dano.
-275 Marca do Caçador (Patrulheiro): o alvo marcado recebe mais dano de todas as fontes.
-276 Última Fúria (Bárbaro): um golpe mortal tornou-te imortal durante alguns segundos. Se matares o teu agressor antes do fim, sobrevives.
-277 Coral de Ferro (Bardo): recebes menos dano.
-278 Cadência de Mana (Bardo): regeneras mana mais depressa (1 % por nível).
-279 Marcha (Bardo): mexes-te e atacas mais depressa.
-280 Praga (Bárbaro): dano ao longo do tempo que afeta até os mortos-vivos. O leite remove-a.
-281 Fervor do Réquiem (Bardo): causas mais dano durante alguns segundos depois do Réquiem Final.
-282 Balada do Descanso (Bardo): regeneras vida a cada segundo.
-283 Retirada (Patrulheiro): +25 % de velocidade de movimento.
-284 Escamas contra Fogo (Bardo): recebes menos 25 % de dano de fogo.
-285 Escamas contra Gelo (Bardo): recebes menos 25 % de dano de gelo.
-286 Escamas contra Raio (Bardo): recebes menos 25 % de dano de raio.
-287 Passo Compartilhado (Bardo): mexes-te mais depressa.
-288 Silenciado (Bardo): não pode lançar feitiços.
-289 Provocação: recebes menos dano enquanto os mobs provocados vão atrás de ti.
-290 Toxina (Ladino): dano lento ao longo do tempo que não se acumula. O leite remove-a.
-291 Poção de Tranquilidade: a dificuldade por zona conta-te menos 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fracos. O leite remove-a.
-292 Hino de Guerra (Bardo): causas mais dano.
-293 Bola do Mestre do Giro: lança-se a partir da Bandoleira de Esferas. Na bancada de trabalho, junta-a com 4 unidades de um material (2 pérolas do Ender) para lhe dar uma melhoria: slime, cobre, ametista, pérola do Ender, ouro, redstone, espeleotema, sílex (Broca) ou obsidiana (Marretada). Uma melhoria nova substitui a anterior e a bola mantém a durabilidade e os encantamentos.
-294 Guarda até 9 bolas: clique direito com uma bola no cursor para a guardar, clique direito num espaço vazio para tirar uma. O Mestre do Giro segura-a na mão para lançar as bolas; a tecla de trocar de bola escolhe qual.
-295 Partitura do Bardo. Faz-se na forja de pergaminhos do Iron's com um feitiço musical (como um pergaminho, com um disco de música, um bloco musical ou uma jukebox como foco). Guarda-se num instrumento no atril ou na mesa de inscrição e sobe um nível na bancada de trabalho com a raridade de tinta que pedir.
-296 Instrumento lendário do Bardo: largado por Barako e Umvuthi (Mowzie's Mobs) quando um jogador os mata.
-297 Largada pelo Leviatã (L_Ender's Cataclysm) quando um jogador o mata. Serve para fazer o Órgão Abissal na mesa de ferraria.
-298 Largado pela Monstruosidade de Netherite (L_Ender's Cataclysm) quando um jogador a mata. Serve para fazer o Tambor do Colosso na mesa de ferraria.
-299 Só no modo criativo, para testes: enquanto estiver no teu inventário, todas as recargas de classe e de raça são 0.
+268 Corrosão (Draconato Ácido): −5 % de armadura e de resistência de armadura por nível.
+269 Caído (Milagre do Clérigo): um golpe mortal deixou-te no chão com meio coração. Não podes fazer nada, mas não recebes dano; se um aliado te curar com um feitiço ou uma habilidade do Clérigo, levantas-te. Se acabar, morres.
+270 Resistência (Bárbaro): recebes menos dano.
+271 Dança Forçada (Bardo): dança no lugar e não pode atacar, lançar feitiços nem usar itens.
+272 Gigantismo (mobs de elite): a criatura é maior; o nível do efeito indica o tamanho.
+273 Giro Dourado (Mestre do Giro): estás em pleno Retângulo Dourado. Não te podes mexer nem agir, mas não recebes dano.
+274 Marca do Caçador (Patrulheiro): o alvo marcado recebe mais dano de todas as fontes.
+275 Última Fúria (Bárbaro): um golpe mortal tornou-te imortal durante alguns segundos. Se matares o teu agressor antes do fim, sobrevives.
+276 Coral de Ferro (Bardo): recebes menos dano.
+277 Cadência de Mana (Bardo): regeneras mana mais depressa (1 % por nível).
+278 Marcha (Bardo): mexes-te e atacas mais depressa.
+279 Praga (Bárbaro): dano ao longo do tempo que afeta até os mortos-vivos. O leite remove-a.
+280 Fervor do Réquiem (Bardo): causas mais dano durante alguns segundos depois do Réquiem Final.
+281 Balada do Descanso (Bardo): regeneras vida a cada segundo.
+282 Retirada (Patrulheiro): +25 % de velocidade de movimento.
+283 Escamas contra Fogo (Bardo): recebes menos 25 % de dano de fogo.
+284 Escamas contra Gelo (Bardo): recebes menos 25 % de dano de gelo.
+285 Escamas contra Raio (Bardo): recebes menos 25 % de dano de raio.
+286 Passo Compartilhado (Bardo): mexes-te mais depressa.
+287 Silenciado (Bardo): não pode lançar feitiços.
+288 Provocação: recebes menos dano enquanto os mobs provocados vão atrás de ti.
+289 Toxina (Ladino): dano lento ao longo do tempo que não se acumula. O leite remove-a.
+290 Poção de Tranquilidade: a dificuldade por zona conta-te menos 20 % de nível de classe por nível do efeito, por isso os mobs que surgem por perto são mais fracos. O leite remove-a.
+291 Hino de Guerra (Bardo): causas mais dano.
+292 Bola do Mestre do Giro: lança-se a partir da Bandoleira de Esferas. Na bancada de trabalho, junta-a com 4 unidades de um material (2 pérolas do Ender) para lhe dar uma melhoria: slime, cobre, ametista, pérola do Ender, ouro, redstone, espeleotema, sílex (Broca) ou obsidiana (Marretada). Uma melhoria nova substitui a anterior e a bola mantém a durabilidade e os encantamentos.
+293 Guarda até 9 bolas: clique direito com uma bola no cursor para a guardar, clique direito num espaço vazio para tirar uma. O Mestre do Giro segura-a na mão para lançar as bolas; a tecla de trocar de bola escolhe qual.
+294 Partitura do Bardo. Faz-se na forja de pergaminhos do Iron's com um feitiço musical (como um pergaminho, com um disco de música, um bloco musical ou uma jukebox como foco). Guarda-se num instrumento no atril ou na mesa de inscrição e sobe um nível na bancada de trabalho com a raridade de tinta que pedir.
+295 Instrumento lendário do Bardo: largado por Barako e Umvuthi (Mowzie's Mobs) quando um jogador os mata.
+296 Largada pelo Leviatã (L_Ender's Cataclysm) quando um jogador o mata. Serve para fazer o Órgão Abissal na mesa de ferraria.
+297 Largado pela Monstruosidade de Netherite (L_Ender's Cataclysm) quando um jogador a mata. Serve para fazer o Tambor do Colosso na mesa de ferraria.
+298 Só no modo criativo, para testes: enquanto estiver no teu inventário, todas as recargas de classe e de raça são 0.

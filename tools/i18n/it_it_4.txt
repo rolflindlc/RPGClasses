@@ -66,220 +66,215 @@
 65 Piedi leggeri
 66 Dopo aver corso per un momento, il tuo prossimo colpo a mani nude infligge più danno e respinge di più.
 67 Slancio di corsa
-68 La tua aura rigenera la salute dei tuoi alleati (non la tua).
-69 Stendardo della vita
-70 La tua aura aumenta anche il danno dei tuoi alleati, ma perdi armatura.
-71 Stendardo di guerra
-72 Più salute massima, ma sei un po' più lento.
-73 Corpo colossale
-74 I tuoi pezzi di armatura proteggono ancora di più, ma sei un po' più lento.
-75 Corazza pesante
-76 Quando pari un colpo in mischia con lo scudo, scagli indietro l'attaccante.
-77 Contrattacco con lo scudo
-78 Ogni pochi colpi rilasci un'onda che spinge e danneggia i nemici vicini.
-79 Onda d'urto
-80 Marchi il bersaglio: subisce più danno da te. Non puoi marcarne un altro finché dura.
-81 Condanna
-82 Ogni pochi colpi scateni danno sacro ad area, in cambio di meno danno base.
-83 Giudizio
-84 Immune a lentezza, debolezza, cecità, fatica, nausea e oscurità. Gli altri effetti negativi durano di più su di te.
-85 Volontà contro il controllo
-86 Immune agli effetti che infliggono danno (veleno, Wither, bruciatura). Gli altri effetti negativi durano di più su di te.
-87 Volontà contro il danno
-88 Più danno mentre ti muovi; meno se stai fermo.
-89 Tiratore mobile
-90 Più danno se sei rimasto fermo per un momento; meno se tiri correndo o in aria.
-91 Tiratore costante
-92 Tendere l'arco non ti rallenta, ma lo tendi un po' più lentamente.
-93 Tiratore agile
-94 Dopo aver subito un colpo in mischia, la tua prossima freccia parte con tensione istantanea e un po' meno danno.
-95 Contrattacco rapido
-96 L'impatto marchia il bersaglio: subisce più danno da ogni fonte.
-97 Marchio del cacciatore
-98 La freccia trapassa un nemico in più, con un po' meno danno al primo.
-99 Perforazione
-100 Ogni tanto, il primo colpo in mischia ti fa balzare all'indietro senza subire danno.
-101 Balzo evasivo
-102 Dopo aver subito un colpo in mischia lasci una trappola che rallenta molto chi la calpesta.
-103 Trappola del cacciatore
-104 Le frecce normali esplodono all'impatto senza rompere blocchi e respingono i nemici vicini, con meno danno diretto.
-105 Freccia esplosiva
-106 L'impatto rallenta il bersaglio, ma le tue frecce volano un po' più lentamente.
-107 Freccia appiccicosa
-108 Dopo una schivata riuscita, il tuo prossimo colpo infligge più danno.
-109 Contrattacco
-110 La schivata copre più distanza, ma la sua invulnerabilità dura meno.
-111 Rotolata lunga
-112 Attacchi ancora più in fretta, con un po' meno danno.
-113 Raffica
-114 Ignori parte dell'armatura del bersaglio, ma attacchi più lentamente.
-115 Affondo
-116 La Furtività dura molto di più, ma i mob ti individuano da più lontano.
-117 Furtività profonda
-118 Più danno contro i nemici che non ti stanno prendendo di mira. La Furtività dura meno.
-119 Colpo a tradimento
-120 La tossina infligge lo stesso danno, ma molto più in fretta.
-121 Dose concentrata
-122 La tossina infligge lo stesso danno, più lentamente, e rallenta il bersaglio finché dura.
-123 Dose prolungata
-124 Probabilità di schivare colpi e proiettili balzando all'indietro. Meno salute massima.
-125 Evasione
-126 Più velocità di movimento e d'attacco, ma la Furtività si esaurisce prima.
-127 Leggerezza
-128 Basso e lento, ma minatore nato: rompe pietra e minerali più in fretta e ha Fortuna razziale sui minerali (non si somma all'incantesimo: conta quella più alta).
-129 Nano
-130 Attraversa le foglie e ci si arrampica come su un'impalcatura (saltare sale, accovacciarsi scende). Non può mangiare carne né pesce.
-131 Elfo
-132 Metà altezza: molto difficile da colpire e passa per i piccoli varchi. Ha Fortuna e Saccheggio razziali (conta il più alto tra questi e l'incantesimo). In cambio, molta meno salute.
-133 Goblin
-134 Versatile: attenua gli svantaggi della sua classe. Dopo aver scelto una classe sceglie un muro, la cui penalità si riduce in base al Rango; anche i tratti base negativi della classe si riducono allo stesso modo. Nessun vantaggio ambientale.
-135 Umano
-136 Infernale
-137 Più grosso e robusto. Una volta per vita sopravvive a un colpo mortale con mezzo cuore. In cambio consuma più fame ed è più facile da colpire.
-138 Orco
-139 Respira sott'acqua, nuota più in fretta, scava sott'acqua a velocità normale e vede al buio sott'acqua. Il fuoco lo ferisce di più e nel Nether ha Debolezza.
-140 Tritone
-141 Respira sott'acqua, la sua fame è fissa e rigenera salute costantemente (interrotta per qualche secondo quando subisce danno). La luce solare diretta lo danneggia anche con l'elmo, e né le pozioni né gli incantesimi di guarigione lo curano.
-142 Non morto
-143 Sotto la roccia
-144 Sconfiggi 30 nemici sottoterra (senza cielo sopra la testa).
-145 Nemici sconfitti sottoterra
-146 Tributo delle vene
-147 Offri 64 minerali di almeno 3 tipi.
-148 64 minerali (3 tipi)
-149 Rito dell'abisso
-150 Sconfiggi un boss del rito evocato con l'altare sottoterra.
-151 Boss sconfitto (altare sottoterra)
-152 Demolizione
-153 Sconfiggi 20 nemici con le tue esplosioni.
-154 Nemici sconfitti con esplosioni
-155 Barile di polvere
-156 Fabbrica e offri 16 TNT (fabbricati mentre fai questo rito).
-157 16 TNT fabbricati da te
-158 Cataclisma
-159 Sconfiggi un boss del rito che subisce almeno 4 delle tue esplosioni.
-160 Boss sconfitto dopo 4 esplosioni
-161 Lama propria
-162 Sconfiggi 30 nemici con un'arma che hai fabbricato.
-163 Nemici sconfitti con la tua arma
-164 Opera del maestro
-165 Offri un set di armatura di ferro e un'arma di ferro fabbricati da te.
-166 Armatura e arma di ferro fatte da te
-167 Prova della forgia
-168 Sconfiggi un boss del rito indossando tutti e 4 i pezzi di armatura di diamante (o netherite) fabbricati da te.
-169 Boss sconfitto con la tua armatura di diamante
-170 Lama incantata
-171 Sconfiggi 30 nemici con un'arma che hai incantato al tavolo.
-172 Nemici sconfitti con la tua arma incantata
-173 Tre incantamenti
-174 Incanta 3 oggetti al tavolo e offrili.
-175 3 oggetti incantati da te
-176 Libri gemelli
-177 Offri 2 libri con lo stesso incantamento al massimo livello.
-178 2 libri gemelli
-179 Caccia notturna
-180 Sconfiggi 30 nemici con livello di luce 7 o inferiore.
-181 Nemici sconfitti al buio
-182 Offerta di fumo
-183 Offri 8 falò e 16 carbone di legna.
-184 Falò e carbone di legna
-185 Velo d'ombra
-186 Sconfiggi un boss del rito di notte, usando Nube di fumo almeno 3 volte durante lo scontro.
-187 Boss sconfitto di notte con 3 nubi
-188 Ranger della foresta
-189 Sconfiggi 30 nemici nei biomi di foresta.
-190 Nemici sconfitti nella foresta
-191 Raccolto rituale
-192 Offri 16 unità ciascuna di 4 colture diverse (64 in totale).
-193 4 colture × 16
-194 Cuore della foresta
-195 Sconfiggi un boss del rito evocato con l'altare in un bioma di foresta.
-196 Boss sconfitto (altare nella foresta)
-197 troppi pochi usi dell'abilità
-198 troppi pochi alleati vicini
-199 troppi pochi colpi subiti dal boss
-200 non indossavi la tua armatura di diamante
-201 gli hai inflitto a malapena danno
-202 troppe poche esplosioni
-203 sei sceso dal lupo o è morto
-204 non era notte
-205 troppi pochi proiettili subiti
-206 troppo poco danno con gli incantesimi razziali
-207 troppe poche Tagliole
-208 troppa poca cura dalla Sete
-209 troppo poco danno con la disciplina del tuo muro
-210 Dita leggere
-211 Deruba con successo 30 mob.
-212 Furti ai mob
-213 Bottino assortito
-214 Offri 64 oggetti di bottino dei mob di almeno 8 tipi.
-215 64 drop di mob (8 tipi)
-216 Gran colpo
-217 Offri 3 pezzi di equipaggiamento dei mob (rubati o lasciati da mob che hai ucciso) e sconfiggi un boss del rito.
-218 3 pezzi di equipaggiamento dei mob
-219 Boss del rito sconfitto
-220 Cacciatore di trappole
-221 Sconfiggi 20 nemici presi dalla tua Tagliola.
-222 Nemici intrappolati sconfitti
-223 Congegni
-224 Offri 4 distributori, 4 pistoni e 16 fili.
-225 Distributori, pistoni e fili
-226 Preda in trappola
-227 Sconfiggi un boss del rito immobilizzato dalla tua Tagliola almeno 3 volte.
-228 Boss sconfitto dopo 3 Tagliole
-229 Cavalcata
-230 Sconfiggi 30 nemici in sella.
-231 Nemici sconfitti in sella
-232 Branco
-233 Offri 32 ossa e 16 carni cotte.
-234 Ossa e carne
-235 Cavaliere inseparabile
-236 Sconfiggi un boss del rito in sella al tuo lupo per tutto lo scontro senza che muoia.
-237 Boss sconfitto senza scendere
-238 Curiosità
-239 Sconfiggi 6 nemici di ciascuno di 5 tipi di mob diversi.
-240 Tipi di nemico con 6 sconfitte
-241 Biblioteca
-242 Circonda l'altare con 15 librerie (come un tavolo degli incantesimi: a 2 blocchi di distanza, alla sua altezza o una più in alto) e offri 10 libri.
-243 Librerie intorno all'altare
-244 10 libri
-245 I tre saperi
-246 Offri un libro con un incantamento al massimo livello, una pozione di livello II e una mappa esplorata quasi per intero (90%).
-247 Libro, pozione e mappa
-248 I tre stili
-249 Sconfiggi 10 nemici con ciascuno di 3 stili di combattimento diversi (magia, arco, armi pesanti, armi leggere o mani nude).
-250 Stili con 10 sconfitte
-251 Offerta delle gilde
-252 Offri sull'altare un oggetto per ogni categoria: arma pesante, arma leggera, arco o balestra, scudo, pezzo di armatura e una pergamena o un libro di incantesimi.
-253 Offerta delle 6 gilde
-254 Prova dei due muri
-255 Evoca un boss del rito all'altare e sconfiggilo usando le discipline dei tuoi due muri scelti, con almeno il 25% del danno in ciascuna (Armatura: indossa 3+ pezzi; Scudi: para 10 colpi).
-256 Boss sconfitto con i tuoi due muri
-257 Padroneggiare l'estraneo
-258 Sconfiggi 40 nemici con la disciplina del tuo muro scelto.
-259 Nemici sconfitti con il tuo muro
-260 Capolavoro
-261 Offri sull'altare un oggetto di alta qualità (diamante o superiore, oppure incantato se non ha livello) della disciplina del tuo muro.
-262 Capolavoro del tuo muro
-263 Duello di maestria
-264 Evoca un boss del rito e sconfiggilo infliggendo almeno il 90% del danno con la disciplina del tuo muro.
-265 Boss sconfitto con il tuo muro (90%)
-266 Caccia infernale
-267 Sconfiggi 30 mob ostili del Nether (piglin e hoglin non contano).
-268 Mob del Nether sconfitti
-269 Commercio infernale
-270 Baratta 20 volte con i piglin e offri 16 quarzi del Nether.
-271 Baratti con i piglin
-272 16 quarzi
-273 Rito del Nether
-274 Sconfiggi un boss del rito evocato con l'altare nel Nether.
-275 Boss sconfitto (altare nel Nether)
-276 Fuoco incrociato
-277 Sconfiggi 40 nemici con i tuoi incantesimi razziali.
-278 Nemici sconfitti con incantesimi razziali
-279 Combustibile
-280 Offri 8 cariche di fuoco, 4 blocchi di magma e 8 verghe di blaze.
-281 Cariche di fuoco, magma e blaze
-282 Fiamma rituale
-283 Sconfiggi un boss del rito infliggendo almeno il 50% del danno con incantesimi razziali.
-284 Boss sconfitto con 50% di incantesimi razziali
+68 Stendardo della vita
+69 La tua aura aumenta anche il danno dei tuoi alleati, ma perdi armatura.
+70 Stendardo di guerra
+71 Più salute massima, ma sei un po' più lento.
+72 Corpo colossale
+73 I tuoi pezzi di armatura proteggono ancora di più, ma sei un po' più lento.
+74 Corazza pesante
+75 Quando pari un colpo in mischia con lo scudo, scagli indietro l'attaccante.
+76 Contrattacco con lo scudo
+77 Onda d'urto
+78 Giudizio
+79 Immune a lentezza, debolezza, cecità, fatica, nausea e oscurità. Gli altri effetti negativi durano di più su di te.
+80 Volontà contro il controllo
+81 Immune agli effetti che infliggono danno (veleno, Wither, bruciatura). Gli altri effetti negativi durano di più su di te.
+82 Volontà contro il danno
+83 Più danno mentre ti muovi; meno se stai fermo.
+84 Tiratore mobile
+85 Più danno se sei rimasto fermo per un momento; meno se tiri correndo o in aria.
+86 Tiratore costante
+87 Tendere l'arco non ti rallenta, ma lo tendi un po' più lentamente.
+88 Tiratore agile
+89 Dopo aver subito un colpo in mischia, la tua prossima freccia parte con tensione istantanea e un po' meno danno.
+90 Contrattacco rapido
+91 L'impatto marchia il bersaglio: subisce più danno da ogni fonte.
+92 Marchio del cacciatore
+93 La freccia trapassa un nemico in più, con un po' meno danno al primo.
+94 Perforazione
+95 Ogni tanto, il primo colpo in mischia ti fa balzare all'indietro senza subire danno.
+96 Balzo evasivo
+97 Dopo aver subito un colpo in mischia lasci una trappola che rallenta molto chi la calpesta.
+98 Trappola del cacciatore
+99 Le frecce normali esplodono all'impatto senza rompere blocchi e respingono i nemici vicini, con meno danno diretto.
+100 Freccia esplosiva
+101 L'impatto rallenta il bersaglio, ma le tue frecce volano un po' più lentamente.
+102 Freccia appiccicosa
+103 Dopo una schivata riuscita, il tuo prossimo colpo infligge più danno.
+104 Contrattacco
+105 La schivata copre più distanza, ma la sua invulnerabilità dura meno.
+106 Rotolata lunga
+107 Attacchi ancora più in fretta, con un po' meno danno.
+108 Raffica
+109 Ignori parte dell'armatura del bersaglio, ma attacchi più lentamente.
+110 Affondo
+111 La Furtività dura molto di più, ma i mob ti individuano da più lontano.
+112 Furtività profonda
+113 Più danno contro i nemici che non ti stanno prendendo di mira. La Furtività dura meno.
+114 Colpo a tradimento
+115 La tossina infligge lo stesso danno, ma molto più in fretta.
+116 Dose concentrata
+117 La tossina infligge lo stesso danno, più lentamente, e rallenta il bersaglio finché dura.
+118 Dose prolungata
+119 Probabilità di schivare colpi e proiettili balzando all'indietro. Meno salute massima.
+120 Evasione
+121 Più velocità di movimento e d'attacco, ma la Furtività si esaurisce prima.
+122 Leggerezza
+123 Basso e lento, ma minatore nato: rompe pietra e minerali più in fretta e ha Fortuna razziale sui minerali (non si somma all'incantesimo: conta quella più alta).
+124 Nano
+125 Attraversa le foglie e ci si arrampica come su un'impalcatura (saltare sale, accovacciarsi scende). Non può mangiare carne né pesce.
+126 Elfo
+127 Metà altezza: molto difficile da colpire e passa per i piccoli varchi. Ha Fortuna e Saccheggio razziali (conta il più alto tra questi e l'incantesimo). In cambio, molta meno salute.
+128 Goblin
+129 Versatile: attenua gli svantaggi della sua classe. Dopo aver scelto una classe sceglie un muro, la cui penalità si riduce in base al Rango; anche i tratti base negativi della classe si riducono allo stesso modo. Nessun vantaggio ambientale.
+130 Umano
+131 Infernale
+132 Più grosso e robusto. Una volta per vita sopravvive a un colpo mortale con mezzo cuore. In cambio consuma più fame ed è più facile da colpire.
+133 Orco
+134 Respira sott'acqua, nuota più in fretta, scava sott'acqua a velocità normale e vede al buio sott'acqua. Il fuoco lo ferisce di più e nel Nether ha Debolezza.
+135 Tritone
+136 Respira sott'acqua, la sua fame è fissa e rigenera salute costantemente (interrotta per qualche secondo quando subisce danno). La luce solare diretta lo danneggia anche con l'elmo, e né le pozioni né gli incantesimi di guarigione lo curano.
+137 Non morto
+138 Sotto la roccia
+139 Sconfiggi 30 nemici sottoterra (senza cielo sopra la testa).
+140 Nemici sconfitti sottoterra
+141 Tributo delle vene
+142 Offri 64 minerali di almeno 3 tipi.
+143 64 minerali (3 tipi)
+144 Rito dell'abisso
+145 Sconfiggi un boss del rito evocato con l'altare sottoterra.
+146 Boss sconfitto (altare sottoterra)
+147 Demolizione
+148 Sconfiggi 20 nemici con le tue esplosioni.
+149 Nemici sconfitti con esplosioni
+150 Barile di polvere
+151 Fabbrica e offri 16 TNT (fabbricati mentre fai questo rito).
+152 16 TNT fabbricati da te
+153 Cataclisma
+154 Sconfiggi un boss del rito che subisce almeno 4 delle tue esplosioni.
+155 Boss sconfitto dopo 4 esplosioni
+156 Lama propria
+157 Sconfiggi 30 nemici con un'arma che hai fabbricato.
+158 Nemici sconfitti con la tua arma
+159 Opera del maestro
+160 Offri un set di armatura di ferro e un'arma di ferro fabbricati da te.
+161 Armatura e arma di ferro fatte da te
+162 Prova della forgia
+163 Sconfiggi un boss del rito indossando tutti e 4 i pezzi di armatura di diamante (o netherite) fabbricati da te.
+164 Boss sconfitto con la tua armatura di diamante
+165 Lama incantata
+166 Sconfiggi 30 nemici con un'arma che hai incantato al tavolo.
+167 Nemici sconfitti con la tua arma incantata
+168 Tre incantamenti
+169 Incanta 3 oggetti al tavolo e offrili.
+170 3 oggetti incantati da te
+171 Libri gemelli
+172 Offri 2 libri con lo stesso incantamento al massimo livello.
+173 2 libri gemelli
+174 Caccia notturna
+175 Sconfiggi 30 nemici con livello di luce 7 o inferiore.
+176 Nemici sconfitti al buio
+177 Offerta di fumo
+178 Offri 8 falò e 16 carbone di legna.
+179 Falò e carbone di legna
+180 Velo d'ombra
+181 Sconfiggi un boss del rito di notte, usando Nube di fumo almeno 3 volte durante lo scontro.
+182 Boss sconfitto di notte con 3 nubi
+183 Ranger della foresta
+184 Sconfiggi 30 nemici nei biomi di foresta.
+185 Nemici sconfitti nella foresta
+186 Raccolto rituale
+187 Offri 16 unità ciascuna di 4 colture diverse (64 in totale).
+188 4 colture × 16
+189 Cuore della foresta
+190 Sconfiggi un boss del rito evocato con l'altare in un bioma di foresta.
+191 Boss sconfitto (altare nella foresta)
+192 troppi pochi usi dell'abilità
+193 troppi pochi alleati vicini
+194 troppi pochi colpi subiti dal boss
+195 non indossavi la tua armatura di diamante
+196 gli hai inflitto a malapena danno
+197 troppe poche esplosioni
+198 sei sceso dal lupo o è morto
+199 non era notte
+200 troppi pochi proiettili subiti
+201 troppo poco danno con gli incantesimi razziali
+202 troppe poche Tagliole
+203 troppa poca cura dalla Sete
+204 troppo poco danno con la disciplina del tuo muro
+205 Dita leggere
+206 Deruba con successo 30 mob.
+207 Furti ai mob
+208 Bottino assortito
+209 Offri 64 oggetti di bottino dei mob di almeno 8 tipi.
+210 64 drop di mob (8 tipi)
+211 Gran colpo
+212 Offri 3 pezzi di equipaggiamento dei mob (rubati o lasciati da mob che hai ucciso) e sconfiggi un boss del rito.
+213 3 pezzi di equipaggiamento dei mob
+214 Boss del rito sconfitto
+215 Cacciatore di trappole
+216 Sconfiggi 20 nemici presi dalla tua Tagliola.
+217 Nemici intrappolati sconfitti
+218 Congegni
+219 Offri 4 distributori, 4 pistoni e 16 fili.
+220 Distributori, pistoni e fili
+221 Preda in trappola
+222 Sconfiggi un boss del rito immobilizzato dalla tua Tagliola almeno 3 volte.
+223 Boss sconfitto dopo 3 Tagliole
+224 Cavalcata
+225 Sconfiggi 30 nemici in sella.
+226 Nemici sconfitti in sella
+227 Branco
+228 Offri 32 ossa e 16 carni cotte.
+229 Ossa e carne
+230 Cavaliere inseparabile
+231 Sconfiggi un boss del rito in sella al tuo lupo per tutto lo scontro senza che muoia.
+232 Boss sconfitto senza scendere
+233 Curiosità
+234 Sconfiggi 6 nemici di ciascuno di 5 tipi di mob diversi.
+235 Tipi di nemico con 6 sconfitte
+236 Biblioteca
+237 Circonda l'altare con 15 librerie (come un tavolo degli incantesimi: a 2 blocchi di distanza, alla sua altezza o una più in alto) e offri 10 libri.
+238 Librerie intorno all'altare
+239 10 libri
+240 I tre saperi
+241 Offri un libro con un incantamento al massimo livello, una pozione di livello II e una mappa esplorata quasi per intero (90%).
+242 Libro, pozione e mappa
+243 I tre stili
+244 Sconfiggi 10 nemici con ciascuno di 3 stili di combattimento diversi (magia, arco, armi pesanti, armi leggere o mani nude).
+245 Stili con 10 sconfitte
+246 Offerta delle gilde
+247 Offri sull'altare un oggetto per ogni categoria: arma pesante, arma leggera, arco o balestra, scudo, pezzo di armatura e una pergamena o un libro di incantesimi.
+248 Offerta delle 6 gilde
+249 Prova dei due muri
+250 Evoca un boss del rito all'altare e sconfiggilo usando le discipline dei tuoi due muri scelti, con almeno il 25% del danno in ciascuna (Armatura: indossa 3+ pezzi; Scudi: para 10 colpi).
+251 Boss sconfitto con i tuoi due muri
+252 Padroneggiare l'estraneo
+253 Sconfiggi 40 nemici con la disciplina del tuo muro scelto.
+254 Nemici sconfitti con il tuo muro
+255 Capolavoro
+256 Offri sull'altare un oggetto di alta qualità (diamante o superiore, oppure incantato se non ha livello) della disciplina del tuo muro.
+257 Capolavoro del tuo muro
+258 Duello di maestria
+259 Evoca un boss del rito e sconfiggilo infliggendo almeno il 90% del danno con la disciplina del tuo muro.
+260 Boss sconfitto con il tuo muro (90%)
+261 Caccia infernale
+262 Sconfiggi 30 mob ostili del Nether (piglin e hoglin non contano).
+263 Mob del Nether sconfitti
+264 Commercio infernale
+265 Baratta 20 volte con i piglin e offri 16 quarzi del Nether.
+266 Baratti con i piglin
+267 16 quarzi
+268 Rito del Nether
+269 Sconfiggi un boss del rito evocato con l'altare nel Nether.
+270 Boss sconfitto (altare nel Nether)
+271 Fuoco incrociato
+272 Sconfiggi 40 nemici con i tuoi incantesimi razziali.
+273 Nemici sconfitti con incantesimi razziali
+274 Combustibile
+275 Offri 8 cariche di fuoco, 4 blocchi di magma e 8 verghe di blaze.
+276 Cariche di fuoco, magma e blaze
+277 Fiamma rituale
+278 Sconfiggi un boss del rito infliggendo almeno il 50% del danno con incantesimi razziali.
+279 Boss sconfitto con 50% di incantesimi razziali

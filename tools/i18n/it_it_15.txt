@@ -266,35 +266,34 @@
 265 Baluardo (Paladino): subisci molto meno danno da ogni fonte.
 266 Pozione della Sfida: la difficoltà di zona ti conta il 20 % di livello di classe in più per livello dell'effetto, quindi i mob che compaiono vicino sono più forti. Il latte la rimuove.
 267 Ammaliato (Bardo): non attacca il Bardo né i suoi alleati e combatte contro altri mob.
-268 Condannato (Paladino): subisce più danno dal Paladino che lo ha marchiato.
-269 Corrosione (Draconide acido): −5 % di armatura e di robustezza dell'armatura per livello.
-270 Atterrato (Miracolo del Chierico): un colpo mortale ti ha lasciato a terra con mezzo cuore. Non puoi fare nulla, ma non subisci danni; se un alleato ti cura con un incantesimo o un'abilità del Chierico, ti rialzi. Se finisce, muori.
-271 Resistenza (Barbaro): subisci meno danno.
-272 Danza forzata (Bardo): balla sul posto e non può attaccare, lanciare incantesimi né usare oggetti.
-273 Gigantismo (mob d'élite): la creatura è più grande; il livello dell'effetto indica la sua taglia.
-274 Rotazione Dorata (Maestro della Rotazione): sei nel pieno del Rettangolo Aureo. Non puoi muoverti né agire, ma non subisci danni.
-275 Marchio del cacciatore (Ranger): il bersaglio marchiato subisce più danno da ogni fonte.
-276 Ultima furia (Barbaro): un colpo mortale ti ha reso immortale per qualche secondo. Se uccidi il tuo aggressore prima che finisca, sopravvivi.
-277 Corale di ferro (Bardo): subisci meno danno.
-278 Cadenza di mana (Bardo): rigeneri il mana più in fretta (1 % per livello).
-279 Marcia (Bardo): ti muovi e attacchi più in fretta.
-280 Peste (Barbaro): danno nel tempo che colpisce anche i non morti. Il latte la rimuove.
-281 Fervore del requiem (Bardo): infliggi più danno per qualche secondo dopo il Requiem finale.
-282 Ballata del riposo (Bardo): rigeneri vita ogni secondo.
-283 Ritirata (Ranger): +25 % di velocità di movimento.
-284 Scaglie contro il fuoco (Bardo): subisci il 25 % di danno da fuoco in meno.
-285 Scaglie contro il ghiaccio (Bardo): subisci il 25 % di danno da ghiaccio in meno.
-286 Scaglie contro i fulmini (Bardo): subisci il 25 % di danno da fulmine in meno.
-287 Passo condiviso (Bardo): ti muovi più in fretta.
-288 Silenziato (Bardo): non può lanciare incantesimi.
-289 Provocazione: subisci meno danno mentre i mob provocati vengono contro di te.
-290 Tossina (Ladro): danno lento nel tempo che non si accumula. Il latte la rimuove.
-291 Pozione della Tranquillità: la difficoltà di zona ti conta il 20 % di livello di classe in meno per livello dell'effetto, quindi i mob che compaiono vicino sono più deboli. Il latte la rimuove.
-292 Inno di guerra (Bardo): infliggi più danno.
-293 Sfera del Maestro della Rotazione: si lancia dalla Bandoliera di sfere. Al banco da lavoro, combinala con 4 unità di un materiale (2 perle dell'Ender) per darle un miglioramento: slime, rame, ametista, perla dell'Ender, oro, redstone, speleotema, selce (Trivella) o ossidiana (Mazzata). Un nuovo miglioramento sostituisce il precedente e la sfera conserva durabilità e incantesimi.
-294 Contiene fino a 9 sfere: clic destro con una sfera sul cursore per metterla dentro, clic destro su uno spazio vuoto per tirarne fuori una. Il Maestro della Rotazione la tiene in mano per lanciare le sfere; il tasto per cambiare sfera sceglie quale.
-295 Spartito del Bardo. Si crea alla forgia di pergamene di Iron's con un incantesimo musicale (come una pergamena, con un disco musicale, un blocco sonoro o un jukebox come focus). Si conserva in uno strumento sul leggio o sul tavolo d'iscrizione e sale di un livello al banco da lavoro con la rarità di inchiostro richiesta.
-296 Strumento leggendario del Bardo: lo lasciano Barako e Umvuthi (Mowzie's Mobs) quando un giocatore li uccide.
-297 La lascia il Leviatano (L_Ender's Cataclysm) quando un giocatore lo uccide. Serve a creare l'Organo abissale al tavolo da forgiatura.
-298 La lascia la Mostruosità di netherite (L_Ender's Cataclysm) quando un giocatore la uccide. Serve a creare il Tamburo del colosso al tavolo da forgiatura.
-299 Solo in creativa, per i test: finché è nel tuo inventario, tutte le ricariche di classe e di razza sono 0.
+268 Corrosione (Draconide acido): −5 % di armatura e di robustezza dell'armatura per livello.
+269 Atterrato (Miracolo del Chierico): un colpo mortale ti ha lasciato a terra con mezzo cuore. Non puoi fare nulla, ma non subisci danni; se un alleato ti cura con un incantesimo o un'abilità del Chierico, ti rialzi. Se finisce, muori.
+270 Resistenza (Barbaro): subisci meno danno.
+271 Danza forzata (Bardo): balla sul posto e non può attaccare, lanciare incantesimi né usare oggetti.
+272 Gigantismo (mob d'élite): la creatura è più grande; il livello dell'effetto indica la sua taglia.
+273 Rotazione Dorata (Maestro della Rotazione): sei nel pieno del Rettangolo Aureo. Non puoi muoverti né agire, ma non subisci danni.
+274 Marchio del cacciatore (Ranger): il bersaglio marchiato subisce più danno da ogni fonte.
+275 Ultima furia (Barbaro): un colpo mortale ti ha reso immortale per qualche secondo. Se uccidi il tuo aggressore prima che finisca, sopravvivi.
+276 Corale di ferro (Bardo): subisci meno danno.
+277 Cadenza di mana (Bardo): rigeneri il mana più in fretta (1 % per livello).
+278 Marcia (Bardo): ti muovi e attacchi più in fretta.
+279 Peste (Barbaro): danno nel tempo che colpisce anche i non morti. Il latte la rimuove.
+280 Fervore del requiem (Bardo): infliggi più danno per qualche secondo dopo il Requiem finale.
+281 Ballata del riposo (Bardo): rigeneri vita ogni secondo.
+282 Ritirata (Ranger): +25 % di velocità di movimento.
+283 Scaglie contro il fuoco (Bardo): subisci il 25 % di danno da fuoco in meno.
+284 Scaglie contro il ghiaccio (Bardo): subisci il 25 % di danno da ghiaccio in meno.
+285 Scaglie contro i fulmini (Bardo): subisci il 25 % di danno da fulmine in meno.
+286 Passo condiviso (Bardo): ti muovi più in fretta.
+287 Silenziato (Bardo): non può lanciare incantesimi.
+288 Provocazione: subisci meno danno mentre i mob provocati vengono contro di te.
+289 Tossina (Ladro): danno lento nel tempo che non si accumula. Il latte la rimuove.
+290 Pozione della Tranquillità: la difficoltà di zona ti conta il 20 % di livello di classe in meno per livello dell'effetto, quindi i mob che compaiono vicino sono più deboli. Il latte la rimuove.
+291 Inno di guerra (Bardo): infliggi più danno.
+292 Sfera del Maestro della Rotazione: si lancia dalla Bandoliera di sfere. Al banco da lavoro, combinala con 4 unità di un materiale (2 perle dell'Ender) per darle un miglioramento: slime, rame, ametista, perla dell'Ender, oro, redstone, speleotema, selce (Trivella) o ossidiana (Mazzata). Un nuovo miglioramento sostituisce il precedente e la sfera conserva durabilità e incantesimi.
+293 Contiene fino a 9 sfere: clic destro con una sfera sul cursore per metterla dentro, clic destro su uno spazio vuoto per tirarne fuori una. Il Maestro della Rotazione la tiene in mano per lanciare le sfere; il tasto per cambiare sfera sceglie quale.
+294 Spartito del Bardo. Si crea alla forgia di pergamene di Iron's con un incantesimo musicale (come una pergamena, con un disco musicale, un blocco sonoro o un jukebox come focus). Si conserva in uno strumento sul leggio o sul tavolo d'iscrizione e sale di un livello al banco da lavoro con la rarità di inchiostro richiesta.
+295 Strumento leggendario del Bardo: lo lasciano Barako e Umvuthi (Mowzie's Mobs) quando un giocatore li uccide.
+296 La lascia il Leviatano (L_Ender's Cataclysm) quando un giocatore lo uccide. Serve a creare l'Organo abissale al tavolo da forgiatura.
+297 La lascia la Mostruosità di netherite (L_Ender's Cataclysm) quando un giocatore la uccide. Serve a creare il Tamburo del colosso al tavolo da forgiatura.
+298 Solo in creativa, per i test: finché è nel tuo inventario, tutte le ricariche di classe e di razza sono 0.

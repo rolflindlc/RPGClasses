@@ -27,6 +27,20 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Paladin: one hit counter (07-12-2026).** Divine Smite is now the only hit counter of the class; Judgement and
+  Shockwave fire with it instead of counting their own hits.
+  - **Judgement:** each Divine Smite also deals 60% of its holy bonus to enemies within 2 blocks of the target. It no
+    longer lowers attack damage (the −10% is gone).
+  - **Shockwave:** each Divine Smite pushes enemies within 3 blocks away. It no longer deals damage.
+  - **Condemnation → Oath:** the hit still marks one target at a time for 6 s, but the mark no longer gives +15% damage.
+    If the marked enemy hurts one of your allies (not you), it takes 20% of that damage as holy damage and is slowed
+    for 1 s. The effect is now called Under Oath.
+  - **Life Banner:** no longer regenerates. 15% of the damage your allies take inside the aura (not you) comes back to
+    them as healing 3 s later, if they are still alive and not downed. The Angel's Halo now adds its full healing on
+    top of it.
+- **Branch names (07-12-2026)** no longer repeat between classes: Ranger Cadence → Tension; Monk Fist, Wind and Skin →
+  Flame, Tide and Rock; Engineer Marksman → Steady Sights; Cleric Aegis → Overflowing Grace, with its perks Deep Grace
+  and Fleeting Grace (were Deep Aegis and Swift Aegis). Only the names change.
 - **Prayer without range limit (07-12-2026).** The Intercessor's Prayer lists every allied player and every loaded pet
   of the same dimension, at any distance (before: the server view distance minus one chunk, measured from the body).
   Moving away no longer breaks it; it still ends if the ally changes dimension or dies.

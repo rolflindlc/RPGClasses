@@ -15,7 +15,7 @@ EFFECT_DESC = {
     "charging_bulwark": "Baluarte de Embestida (Paladín): corres sin parar a gran velocidad y arrastras a quien arrolles hasta estamparlo contra una pared; rompes bloques débiles a tu paso.",
     "consecrated": "Tierra Consagrada (Paladín): estás dentro del círculo de un Paladín y recibes menos daño.",
     "charmed": "Hechizado (Bardo): no ataca al Bardo ni a sus aliados y pelea contra otros mobs.",
-    "condemned": "Condenado (Paladín): recibe más daño del Paladín que lo marcó.",
+    "condemned": "Bajo Juramento (Paladín): si ataca a un aliado del Paladín que lo marcó, recibe daño sagrado y se frena.",
     "corrosion": "Corrosión (Dracónido Ácido): −5 % de armadura y de dureza de armadura por nivel.",
     "downed": "Tumbado (Milagro del Clérigo): un golpe mortal te ha dejado en el suelo con medio corazón. No puedes hacer nada, pero no recibes daño; si un aliado te cura con un conjuro o una habilidad del Clérigo, te levantas. Si se acaba, mueres.",
     "endurance": "Aguante (Bárbaro): recibes menos daño.",

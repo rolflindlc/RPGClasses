@@ -190,11 +190,11 @@ PERK_TEXT = {
     ("paladin", "will", "will_vs_damage"): ("Voluntad contra el Daño", "Inmune a los efectos que hacen daño (veneno, wither, quemaduras). Los demás efectos negativos te duran más."),
     ("paladin", "will", "will_vs_control"): ("Voluntad contra el Control", "Inmune a lentitud, debilidad, ceguera, fatiga, náusea y oscuridad. Los demás efectos negativos te duran más."),
     ("paladin", "push", "shield_counter"): ("Contragolpe de Escudo", "Al bloquear con escudo un golpe cuerpo a cuerpo, despides al atacante."),
-    ("paladin", "push", "shockwave"): ("Onda de Choque", "Cada pocos golpes lanzas una onda que empuja y daña a los enemigos cercanos."),
+    ("paladin", "push", "shockwave"): ("Onda de Choque", "Cada Castigo Divino suelta además una onda que empuja a los enemigos que tienes cerca."),
     ("paladin", "banner", "war_banner"): ("Estandarte de Guerra", "Tu aura también aumenta el daño de tus aliados, pero tú pierdes armadura."),
-    ("paladin", "banner", "life_banner"): ("Estandarte de Vida", "Tu aura regenera vida a tus aliados (no a ti)."),
-    ("paladin", "smite", "judgement"): ("Juicio", "Cada pocos golpes descargas daño sagrado en área, a cambio de menos daño base."),
-    ("paladin", "smite", "condemn"): ("Condena", "Marcas a tu objetivo: recibe más daño tuyo. No puedes marcar a otro mientras dure."),
+    ("paladin", "banner", "life_banner"): ("Estandarte de Vida", "Parte del daño que reciben tus aliados dentro del aura (no tú) se les devuelve como curación unos segundos después, si siguen vivos."),
+    ("paladin", "smite", "judgement"): ("Juicio", "Tu Castigo Divino también golpea en área: los enemigos cerca del objetivo reciben parte de su daño sagrado."),
+    ("paladin", "smite", "condemn"): ("Juramento", "Tu golpe marca al objetivo unos segundos (uno a la vez). Si ataca a uno de tus aliados en vez de a ti, recibe daño sagrado según lo que ha hecho y se frena."),
     ("barbarian", "fury", "unleashed_fury"): ("Furia Desatada", "Aún más daño cuanta menos vida tienes, sin tope, pero te curas mucho menos de todas las fuentes."),
     ("barbarian", "fury", "tempered_fury"): ("Furia Templada", "Algo menos de daño por la vida perdida, pero te curas más cuanto más herido estás."),
     ("barbarian", "brutality", "crushing_blow"): ("Golpe Demoledor", "Críticos mucho más fuertes pero menos frecuentes."),
@@ -275,7 +275,7 @@ MECHANIC_NAMES = {
     "blood_magic": "Magia de Sangre", "summon_count": "Invocaciones por conjuro", "cast_speed_burst": "Paso Arcano",
     "feather_fall": "Caída de Pluma", "effect_immunity": "Inmunidad a efectos", "shield_counter": "Contragolpe de Escudo",
     "shockwave": "Onda de Choque", "war_banner": "Estandarte de Guerra", "life_banner": "Estandarte de Vida",
-    "judgement": "Juicio", "condemn": "Condena", "fury_perk": "Furia (perk)", "unstoppable_charge": "Carga Imparable",
+    "judgement": "Juicio", "condemn": "Juramento", "fury_perk": "Furia (perk)", "unstoppable_charge": "Carga Imparable",
     "crushing_charge": "Carga Demoledora", "carnivore": "Carnívoro", "endurance": "Aguante",
     "treacherous_strike": "Golpe a Traición", "deep_stealth": "Sigilo Profundo", "armor_pierce": "Perforar armadura",
     "evasion": "Esquiva", "stealth_drain": "Drenaje de Sigilo", "toxin_variant": "Dosis de Toxina",
@@ -295,6 +295,9 @@ DISCIPLINE_NAMES = {"magic": "Magia", "bow": "Arco", "heavy": "Armas pesadas", "
 
 # Nombre legible de cada parámetro numérico. "%": se muestra como porcentaje. "s": segundos.
 PARAMS = {
+    # Revisión de balance del 07-12-2026.
+    "area_fraction": "Daño sagrado en área|%", "oath_fraction": "Daño sagrado devuelto|%", "store_fraction": "Daño devuelto como curación|%",
+    "heal_delay_seconds": "Retraso de la curación|s",
     "pull_cooldown_seconds": "Tiempo entre tirones|s", "player_pull_factor": "Fuerza del tirón a jugadores|%",
     # Adenda de subclases del 29-11-2026 (Ranger y Bárbaro).
     "max_pull": "Fuerza máxima del tirón", "big_volume": "Tamaño desde el que el mob te arrastra a ti", "suspend_seconds": "Suspendido en el aire|s",
@@ -551,7 +554,7 @@ UI = {
     "effect.rites_and_paths.berserker_rage": "Furia Berserker",
     "effect.rites_and_paths.toxin": "Toxina",
     "effect.rites_and_paths.endurance": "Aguante",
-    "effect.rites_and_paths.condemned": "Condenado",
+    "effect.rites_and_paths.condemned": "Bajo Juramento",
     "effect.rites_and_paths.banner": "Estandarte",
     "effect.rites_and_paths.hunters_mark": "Marca de Cazador",
     "effect.rites_and_paths.retreat": "Retirada",

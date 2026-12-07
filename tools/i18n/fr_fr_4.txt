@@ -66,220 +66,215 @@
 65 Pieds légers
 66 Après avoir couru un instant, votre prochain coup à mains nues inflige plus de dégâts et repousse davantage.
 67 Élan de course
-68 Votre aura régénère la santé de vos alliés (pas la vôtre).
-69 Étendard de vie
-70 Votre aura augmente aussi les dégâts de vos alliés, mais vous perdez de l'armure.
-71 Étendard de guerre
-72 Plus de santé maximale, mais vous êtes un peu plus lent.
-73 Corps colossal
-74 Vos pièces d'armure protègent encore plus, mais vous êtes un peu plus lent.
-75 Cuirasse lourde
-76 Quand vous bloquez un coup de mêlée avec un bouclier, vous projetez l'attaquant en arrière.
-77 Contre au bouclier
-78 Tous les quelques coups, vous libérez une onde qui repousse et blesse les ennemis proches.
-79 Onde de choc
-80 Vous marquez votre cible : elle subit plus de dégâts de votre part. Vous ne pouvez pas en marquer une autre tant que cela dure.
-81 Condamnation
-82 Tous les quelques coups, vous déchaînez des dégâts sacrés de zone, en échange de moins de dégâts de base.
-83 Jugement
-84 Immunisé contre la lenteur, la faiblesse, la cécité, la fatigue, la nausée et les ténèbres. Les autres effets négatifs durent plus longtemps sur vous.
-85 Volonté contre le contrôle
-86 Immunisé contre les effets qui infligent des dégâts (poison, wither, brûlure). Les autres effets négatifs durent plus longtemps sur vous.
-87 Volonté contre les dégâts
-88 Plus de dégâts en mouvement ; moins si vous restez immobile.
-89 Tireur mobile
-90 Plus de dégâts si vous êtes resté immobile un instant ; moins si vous tirez en courant ou en l'air.
-91 Tireur constant
-92 Bander l'arc ne vous ralentit pas, mais vous bandez un peu plus lentement.
-93 Tireur agile
-94 Après un coup de mêlée subi, votre prochaine flèche part avec une tension instantanée et un peu moins de dégâts.
-95 Contre rapide
-96 L'impact marque la cible : elle subit plus de dégâts de toutes les sources.
-97 Marque du chasseur
-98 La flèche transperce un ennemi de plus, avec un peu moins de dégâts sur le premier.
-99 Perforation
-100 De temps en temps, le premier coup de mêlée vous fait bondir en arrière sans subir de dégâts.
-101 Saut d'esquive
-102 Après un coup de mêlée subi, vous laissez un piège qui ralentit fortement quiconque marche dessus.
-103 Piège du chasseur
-104 Les flèches normales explosent à l'impact sans casser de blocs et repoussent les ennemis proches, avec moins de dégâts directs.
-105 Flèche explosive
-106 L'impact ralentit la cible, mais vos flèches volent un peu plus lentement.
-107 Flèche collante
-108 Après une esquive réussie, votre prochain coup inflige plus de dégâts.
-109 Contre-attaque
-110 L'esquive couvre plus de distance, mais son invulnérabilité dure moins longtemps.
-111 Longue roulade
-112 Vous attaquez encore plus vite, avec un peu moins de dégâts.
-113 Rafale
-114 Vous ignorez une partie de l'armure de la cible, mais attaquez plus lentement.
-115 Estoc
-116 La Discrétion dure considérablement plus longtemps, mais les monstres vous détectent de plus loin.
-117 Discrétion profonde
-118 Plus de dégâts contre les ennemis qui ne vous ciblent pas. La Discrétion dure moins longtemps.
-119 Frappe perfide
-120 La Toxine inflige les mêmes dégâts, mais bien plus vite.
-121 Dose concentrée
-122 La Toxine inflige les mêmes dégâts, plus lentement, et ralentit la cible tant qu'elle dure.
-123 Dose prolongée
-124 Chance d'esquiver coups et projectiles en bondissant en arrière. Moins de santé maximale.
-125 Esquive
-126 Plus de vitesse de déplacement et d'attaque, mais la Discrétion s'épuise plus vite.
-127 Légèreté
-128 Petit et lent, mais mineur né : casse la pierre et les minerais plus vite et possède une Fortune raciale sur les minerais (elle ne s'ajoute pas à l'enchantement : le plus élevé compte).
-129 Nain
-130 Traverse le feuillage et l'escalade comme un échafaudage (sauter monte, s'accroupir descend). Ne peut pas manger de viande ni de poisson.
-131 Elfe
-132 Moitié moins grand : très difficile à toucher et passe par les petits interstices. A la Chance et le Butin raciaux (le plus élevé entre ceci et l'enchantement compte). En contrepartie, bien moins de santé.
-133 Gobelin
-134 Polyvalent : atténue les inconvénients de sa classe. Après avoir choisi une classe, il choisit un mur, dont la pénalité est réduite selon le Rang ; les traits de base négatifs de la classe sont réduits de la même façon. Aucun avantage environnemental.
-135 Humain
-136 Infernal
-137 Plus grand et plus robuste. Une fois par vie, il survit à un coup mortel avec un demi-cœur. En contrepartie, il consomme plus de faim et est plus facile à toucher.
-138 Orc
-139 Respire sous l'eau, nage plus vite, mine sous l'eau à vitesse normale et voit dans le noir sous l'eau. Le feu blesse davantage et dans le Nether il a Faiblesse.
-140 Triton
-141 Respire sous l'eau, sa faim est fixe et il régénère constamment de la santé (interrompue quelques secondes en cas de dégâts). La lumière directe du soleil le blesse même avec un casque, et ni les potions de soin ni les sorts ne le soignent.
-142 Mort-vivant
-143 Sous la roche
-144 Vainquez 30 ennemis sous terre (sans ciel au-dessus).
-145 Ennemis vaincus sous terre
-146 Tribut des filons
-147 Offrez 64 minerais d'au moins 3 types.
-148 64 minerais (3 types)
-149 Rite de l'abîme
-150 Vainquez un boss de rite invoqué avec l'autel sous terre.
-151 Boss vaincu (autel sous terre)
-152 Démolition
-153 Vainquez 20 ennemis avec vos propres explosions.
-154 Ennemis vaincus par des explosions
-155 Baril de poudre
-156 Fabriquez et offrez 16 TNT (fabriqués pendant ce rite).
-157 16 TNT fabriqués par vous
-158 Cataclysme
-159 Vainquez un boss de rite qui subit au moins 4 de vos explosions.
-160 Boss vaincu après 4 explosions
-161 Lame personnelle
-162 Vainquez 30 ennemis avec une arme que vous avez fabriquée.
-163 Ennemis vaincus avec votre arme
-164 Chef-d'œuvre du maître
-165 Offrez une armure en fer complète et une arme en fer fabriquées par vous.
-166 Armure et arme en fer fabriquées par vous
-167 Épreuve de la forge
-168 Vainquez un boss de rite en portant les 4 pièces d'armure en diamant (ou en netherite) fabriquées par vous.
-169 Boss vaincu dans votre armure en diamant
-170 Lame enchantée
-171 Vainquez 30 ennemis avec une arme que vous avez enchantée à la table.
-172 Ennemis vaincus avec votre arme enchantée
-173 Trois enchantements
-174 Enchantez 3 objets à la table et offrez-les.
-175 3 objets enchantés par vous
-176 Livres jumeaux
-177 Offrez 2 livres avec le même enchantement à son niveau maximal.
-178 2 livres jumeaux
-179 Chasse nocturne
-180 Vainquez 30 ennemis à un niveau de lumière de 7 ou moins.
-181 Ennemis vaincus dans le noir
-182 Offrande de fumée
-183 Offrez 8 feux de camp et 16 charbons de bois.
-184 Feux de camp et charbon
-185 Voile d'ombre
-186 Vainquez un boss de rite la nuit, en utilisant le Nuage de fumée au moins 3 fois pendant le combat.
-187 Boss vaincu la nuit avec 3 Nuages
-188 Rôdeur sylvestre
-189 Vainquez 30 ennemis dans les biomes forestiers.
-190 Ennemis vaincus en forêt
-191 Récolte rituelle
-192 Offrez 16 de chacune de 4 cultures différentes (64 au total).
-193 4 cultures × 16
-194 Cœur de la forêt
-195 Vainquez un boss de rite invoqué avec l'autel dans un biome forestier.
-196 Boss vaincu (autel en forêt)
-197 trop peu d'utilisations de la capacité
-198 trop peu d'alliés à proximité
-199 trop peu de coups subis du boss
-200 vous ne portiez pas votre armure en diamant
-201 vous lui avez à peine infligé de dégâts
-202 trop peu d'explosions
-203 vous êtes descendu du loup ou il est mort
-204 ce n'était pas la nuit
-205 trop peu de projectiles subis
-206 trop peu de dégâts avec les sorts raciaux
-207 trop peu de Collets
-208 trop peu de soins de la Soif
-209 trop peu de dégâts avec la discipline de votre mur
-210 Doigts agiles
-211 Volez avec succès 30 monstres.
-212 Vols sur des monstres
-213 Butin varié
-214 Offrez 64 objets de butin de monstres d'au moins 8 types.
-215 64 butins de monstres (8 types)
-216 Grand casse
-217 Offrez 3 pièces d'équipement de monstres (volées ou lâchées par des monstres que vous avez tués) et vainquez un boss de rite.
-218 3 pièces d'équipement de monstres
-219 Boss de rite vaincu
-220 Chasseur de pièges
-221 Vainquez 20 ennemis pris dans votre Collet.
-222 Ennemis piégés vaincus
-223 Mécanismes
-224 Offrez 4 distributeurs, 4 pistons et 16 ficelles.
-225 Distributeurs, pistons et ficelle
-226 Proie piégée
-227 Vainquez un boss de rite immobilisé par votre Collet au moins 3 fois.
-228 Boss vaincu après 3 Collets
-229 Cavalcade
-230 Vainquez 30 ennemis en selle.
-231 Ennemis vaincus en selle
-232 Meute
-233 Offrez 32 os et 16 viandes cuites.
-234 Os et viande
-235 Cavalier inséparable
-236 Vainquez un boss de rite monté sur votre loup durant tout le combat sans qu'il meure.
-237 Boss vaincu sans descendre de selle
-238 Curiosité
-239 Vainquez 6 ennemis de chacun de 5 types de monstres différents.
-240 Types d'ennemis avec 6 victoires
-241 Bibliothèque
-242 Entourez l'autel de 15 bibliothèques (comme une table d'enchantement : à 2 blocs, à sa hauteur ou un bloc au-dessus) et offrez 10 livres.
-243 Bibliothèques autour de l'autel
-244 10 livres
-245 Les trois savoirs
-246 Offrez un livre avec un enchantement à son niveau maximal, une potion de niveau II et une carte explorée presque entièrement (90 %).
-247 Livre, potion et carte
-248 Les trois styles
-249 Vainquez 10 ennemis avec chacun de 3 styles de combat différents (magie, arc, armes lourdes, armes légères ou à mains nues).
-250 Styles avec 10 victoires
-251 Offrande des guildes
-252 Offrez sur l'autel un objet de chaque catégorie : arme lourde, arme légère, arc ou arbalète, bouclier, pièce d'armure et un parchemin ou livre de sort.
-253 Offrande des 6 guildes
-254 Épreuve des deux murs
-255 Invoquez un boss de rite à l'autel et vainquez-le avec les disciplines de vos deux murs choisis, avec au moins 25 % des dégâts pour chacun (Armure : portez 3+ pièces ; Boucliers : bloquez 10 coups).
-256 Boss vaincu avec vos deux murs
-257 Maîtriser l'étranger
-258 Vainquez 40 ennemis avec la discipline de votre mur choisi.
-259 Ennemis vaincus avec votre mur
-260 Chef-d'œuvre
-261 Offrez sur l'autel un objet de haute qualité (diamant ou mieux, ou enchanté s'il n'a pas de palier) de la discipline de votre mur.
-262 Chef-d'œuvre de votre mur
-263 Duel de maîtrise
-264 Invoquez un boss de rite et vainquez-le en infligeant au moins 90 % des dégâts avec la discipline de votre mur.
-265 Boss vaincu avec votre mur (90 %)
-266 Chasse infernale
-267 Vainquez 30 monstres hostiles du Nether (piglins et hoglins ne comptent pas).
-268 Monstres du Nether vaincus
-269 Marché infernal
-270 Troquez 20 fois avec des piglins et offrez 16 quartz du Nether.
-271 Trocs avec des piglins
-272 16 quartz
-273 Rite du Nether
-274 Vainquez un boss de rite invoqué avec l'autel dans le Nether.
-275 Boss vaincu (autel dans le Nether)
-276 Tirs croisés
-277 Vainquez 40 ennemis avec vos sorts raciaux.
-278 Ennemis vaincus avec des sorts raciaux
-279 Combustible
-280 Offrez 8 boules de feu, 4 blocs de magma et 8 bâtons de blaze.
-281 Boules de feu, magma et blaze
-282 Blaze rituel
-283 Vainquez un boss de rite en infligeant au moins 50 % des dégâts avec des sorts raciaux.
-284 Boss vaincu avec 50 % de sorts raciaux
+68 Étendard de vie
+69 Votre aura augmente aussi les dégâts de vos alliés, mais vous perdez de l'armure.
+70 Étendard de guerre
+71 Plus de santé maximale, mais vous êtes un peu plus lent.
+72 Corps colossal
+73 Vos pièces d'armure protègent encore plus, mais vous êtes un peu plus lent.
+74 Cuirasse lourde
+75 Quand vous bloquez un coup de mêlée avec un bouclier, vous projetez l'attaquant en arrière.
+76 Contre au bouclier
+77 Onde de choc
+78 Jugement
+79 Immunisé contre la lenteur, la faiblesse, la cécité, la fatigue, la nausée et les ténèbres. Les autres effets négatifs durent plus longtemps sur vous.
+80 Volonté contre le contrôle
+81 Immunisé contre les effets qui infligent des dégâts (poison, wither, brûlure). Les autres effets négatifs durent plus longtemps sur vous.
+82 Volonté contre les dégâts
+83 Plus de dégâts en mouvement ; moins si vous restez immobile.
+84 Tireur mobile
+85 Plus de dégâts si vous êtes resté immobile un instant ; moins si vous tirez en courant ou en l'air.
+86 Tireur constant
+87 Bander l'arc ne vous ralentit pas, mais vous bandez un peu plus lentement.
+88 Tireur agile
+89 Après un coup de mêlée subi, votre prochaine flèche part avec une tension instantanée et un peu moins de dégâts.
+90 Contre rapide
+91 L'impact marque la cible : elle subit plus de dégâts de toutes les sources.
+92 Marque du chasseur
+93 La flèche transperce un ennemi de plus, avec un peu moins de dégâts sur le premier.
+94 Perforation
+95 De temps en temps, le premier coup de mêlée vous fait bondir en arrière sans subir de dégâts.
+96 Saut d'esquive
+97 Après un coup de mêlée subi, vous laissez un piège qui ralentit fortement quiconque marche dessus.
+98 Piège du chasseur
+99 Les flèches normales explosent à l'impact sans casser de blocs et repoussent les ennemis proches, avec moins de dégâts directs.
+100 Flèche explosive
+101 L'impact ralentit la cible, mais vos flèches volent un peu plus lentement.
+102 Flèche collante
+103 Après une esquive réussie, votre prochain coup inflige plus de dégâts.
+104 Contre-attaque
+105 L'esquive couvre plus de distance, mais son invulnérabilité dure moins longtemps.
+106 Longue roulade
+107 Vous attaquez encore plus vite, avec un peu moins de dégâts.
+108 Rafale
+109 Vous ignorez une partie de l'armure de la cible, mais attaquez plus lentement.
+110 Estoc
+111 La Discrétion dure considérablement plus longtemps, mais les monstres vous détectent de plus loin.
+112 Discrétion profonde
+113 Plus de dégâts contre les ennemis qui ne vous ciblent pas. La Discrétion dure moins longtemps.
+114 Frappe perfide
+115 La Toxine inflige les mêmes dégâts, mais bien plus vite.
+116 Dose concentrée
+117 La Toxine inflige les mêmes dégâts, plus lentement, et ralentit la cible tant qu'elle dure.
+118 Dose prolongée
+119 Chance d'esquiver coups et projectiles en bondissant en arrière. Moins de santé maximale.
+120 Esquive
+121 Plus de vitesse de déplacement et d'attaque, mais la Discrétion s'épuise plus vite.
+122 Légèreté
+123 Petit et lent, mais mineur né : casse la pierre et les minerais plus vite et possède une Fortune raciale sur les minerais (elle ne s'ajoute pas à l'enchantement : le plus élevé compte).
+124 Nain
+125 Traverse le feuillage et l'escalade comme un échafaudage (sauter monte, s'accroupir descend). Ne peut pas manger de viande ni de poisson.
+126 Elfe
+127 Moitié moins grand : très difficile à toucher et passe par les petits interstices. A la Chance et le Butin raciaux (le plus élevé entre ceci et l'enchantement compte). En contrepartie, bien moins de santé.
+128 Gobelin
+129 Polyvalent : atténue les inconvénients de sa classe. Après avoir choisi une classe, il choisit un mur, dont la pénalité est réduite selon le Rang ; les traits de base négatifs de la classe sont réduits de la même façon. Aucun avantage environnemental.
+130 Humain
+131 Infernal
+132 Plus grand et plus robuste. Une fois par vie, il survit à un coup mortel avec un demi-cœur. En contrepartie, il consomme plus de faim et est plus facile à toucher.
+133 Orc
+134 Respire sous l'eau, nage plus vite, mine sous l'eau à vitesse normale et voit dans le noir sous l'eau. Le feu blesse davantage et dans le Nether il a Faiblesse.
+135 Triton
+136 Respire sous l'eau, sa faim est fixe et il régénère constamment de la santé (interrompue quelques secondes en cas de dégâts). La lumière directe du soleil le blesse même avec un casque, et ni les potions de soin ni les sorts ne le soignent.
+137 Mort-vivant
+138 Sous la roche
+139 Vainquez 30 ennemis sous terre (sans ciel au-dessus).
+140 Ennemis vaincus sous terre
+141 Tribut des filons
+142 Offrez 64 minerais d'au moins 3 types.
+143 64 minerais (3 types)
+144 Rite de l'abîme
+145 Vainquez un boss de rite invoqué avec l'autel sous terre.
+146 Boss vaincu (autel sous terre)
+147 Démolition
+148 Vainquez 20 ennemis avec vos propres explosions.
+149 Ennemis vaincus par des explosions
+150 Baril de poudre
+151 Fabriquez et offrez 16 TNT (fabriqués pendant ce rite).
+152 16 TNT fabriqués par vous
+153 Cataclysme
+154 Vainquez un boss de rite qui subit au moins 4 de vos explosions.
+155 Boss vaincu après 4 explosions
+156 Lame personnelle
+157 Vainquez 30 ennemis avec une arme que vous avez fabriquée.
+158 Ennemis vaincus avec votre arme
+159 Chef-d'œuvre du maître
+160 Offrez une armure en fer complète et une arme en fer fabriquées par vous.
+161 Armure et arme en fer fabriquées par vous
+162 Épreuve de la forge
+163 Vainquez un boss de rite en portant les 4 pièces d'armure en diamant (ou en netherite) fabriquées par vous.
+164 Boss vaincu dans votre armure en diamant
+165 Lame enchantée
+166 Vainquez 30 ennemis avec une arme que vous avez enchantée à la table.
+167 Ennemis vaincus avec votre arme enchantée
+168 Trois enchantements
+169 Enchantez 3 objets à la table et offrez-les.
+170 3 objets enchantés par vous
+171 Livres jumeaux
+172 Offrez 2 livres avec le même enchantement à son niveau maximal.
+173 2 livres jumeaux
+174 Chasse nocturne
+175 Vainquez 30 ennemis à un niveau de lumière de 7 ou moins.
+176 Ennemis vaincus dans le noir
+177 Offrande de fumée
+178 Offrez 8 feux de camp et 16 charbons de bois.
+179 Feux de camp et charbon
+180 Voile d'ombre
+181 Vainquez un boss de rite la nuit, en utilisant le Nuage de fumée au moins 3 fois pendant le combat.
+182 Boss vaincu la nuit avec 3 Nuages
+183 Rôdeur sylvestre
+184 Vainquez 30 ennemis dans les biomes forestiers.
+185 Ennemis vaincus en forêt
+186 Récolte rituelle
+187 Offrez 16 de chacune de 4 cultures différentes (64 au total).
+188 4 cultures × 16
+189 Cœur de la forêt
+190 Vainquez un boss de rite invoqué avec l'autel dans un biome forestier.
+191 Boss vaincu (autel en forêt)
+192 trop peu d'utilisations de la capacité
+193 trop peu d'alliés à proximité
+194 trop peu de coups subis du boss
+195 vous ne portiez pas votre armure en diamant
+196 vous lui avez à peine infligé de dégâts
+197 trop peu d'explosions
+198 vous êtes descendu du loup ou il est mort
+199 ce n'était pas la nuit
+200 trop peu de projectiles subis
+201 trop peu de dégâts avec les sorts raciaux
+202 trop peu de Collets
+203 trop peu de soins de la Soif
+204 trop peu de dégâts avec la discipline de votre mur
+205 Doigts agiles
+206 Volez avec succès 30 monstres.
+207 Vols sur des monstres
+208 Butin varié
+209 Offrez 64 objets de butin de monstres d'au moins 8 types.
+210 64 butins de monstres (8 types)
+211 Grand casse
+212 Offrez 3 pièces d'équipement de monstres (volées ou lâchées par des monstres que vous avez tués) et vainquez un boss de rite.
+213 3 pièces d'équipement de monstres
+214 Boss de rite vaincu
+215 Chasseur de pièges
+216 Vainquez 20 ennemis pris dans votre Collet.
+217 Ennemis piégés vaincus
+218 Mécanismes
+219 Offrez 4 distributeurs, 4 pistons et 16 ficelles.
+220 Distributeurs, pistons et ficelle
+221 Proie piégée
+222 Vainquez un boss de rite immobilisé par votre Collet au moins 3 fois.
+223 Boss vaincu après 3 Collets
+224 Cavalcade
+225 Vainquez 30 ennemis en selle.
+226 Ennemis vaincus en selle
+227 Meute
+228 Offrez 32 os et 16 viandes cuites.
+229 Os et viande
+230 Cavalier inséparable
+231 Vainquez un boss de rite monté sur votre loup durant tout le combat sans qu'il meure.
+232 Boss vaincu sans descendre de selle
+233 Curiosité
+234 Vainquez 6 ennemis de chacun de 5 types de monstres différents.
+235 Types d'ennemis avec 6 victoires
+236 Bibliothèque
+237 Entourez l'autel de 15 bibliothèques (comme une table d'enchantement : à 2 blocs, à sa hauteur ou un bloc au-dessus) et offrez 10 livres.
+238 Bibliothèques autour de l'autel
+239 10 livres
+240 Les trois savoirs
+241 Offrez un livre avec un enchantement à son niveau maximal, une potion de niveau II et une carte explorée presque entièrement (90 %).
+242 Livre, potion et carte
+243 Les trois styles
+244 Vainquez 10 ennemis avec chacun de 3 styles de combat différents (magie, arc, armes lourdes, armes légères ou à mains nues).
+245 Styles avec 10 victoires
+246 Offrande des guildes
+247 Offrez sur l'autel un objet de chaque catégorie : arme lourde, arme légère, arc ou arbalète, bouclier, pièce d'armure et un parchemin ou livre de sort.
+248 Offrande des 6 guildes
+249 Épreuve des deux murs
+250 Invoquez un boss de rite à l'autel et vainquez-le avec les disciplines de vos deux murs choisis, avec au moins 25 % des dégâts pour chacun (Armure : portez 3+ pièces ; Boucliers : bloquez 10 coups).
+251 Boss vaincu avec vos deux murs
+252 Maîtriser l'étranger
+253 Vainquez 40 ennemis avec la discipline de votre mur choisi.
+254 Ennemis vaincus avec votre mur
+255 Chef-d'œuvre
+256 Offrez sur l'autel un objet de haute qualité (diamant ou mieux, ou enchanté s'il n'a pas de palier) de la discipline de votre mur.
+257 Chef-d'œuvre de votre mur
+258 Duel de maîtrise
+259 Invoquez un boss de rite et vainquez-le en infligeant au moins 90 % des dégâts avec la discipline de votre mur.
+260 Boss vaincu avec votre mur (90 %)
+261 Chasse infernale
+262 Vainquez 30 monstres hostiles du Nether (piglins et hoglins ne comptent pas).
+263 Monstres du Nether vaincus
+264 Marché infernal
+265 Troquez 20 fois avec des piglins et offrez 16 quartz du Nether.
+266 Trocs avec des piglins
+267 16 quartz
+268 Rite du Nether
+269 Vainquez un boss de rite invoqué avec l'autel dans le Nether.
+270 Boss vaincu (autel dans le Nether)
+271 Tirs croisés
+272 Vainquez 40 ennemis avec vos sorts raciaux.
+273 Ennemis vaincus avec des sorts raciaux
+274 Combustible
+275 Offrez 8 boules de feu, 4 blocs de magma et 8 bâtons de blaze.
+276 Boules de feu, magma et blaze
+277 Blaze rituel
+278 Vainquez un boss de rite en infligeant au moins 50 % des dégâts avec des sorts raciaux.
+279 Boss vaincu avec 50 % de sorts raciaux

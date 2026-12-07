@@ -1,0 +1,24 @@
+0 Tension
+1 Flamme
+2 Marée
+3 Roc
+4 Grâce débordante
+5 Grâce débordante
+6 Grâce profonde
+7 Grâce profonde
+8 Grâce fugace
+9 Grâce fugace
+10 Visée stable
+11 Visée stable
+12 Sous serment
+13 Serment
+14 Sous serment (Paladin) : s'il attaque un allié du Paladin qui l'a marqué, il subit des dégâts sacrés et est ralenti.
+15 Chaque Châtiment divin libère aussi une onde qui repousse les ennemis proches.
+16 Votre Châtiment divin frappe aussi une zone : les ennemis proches de la cible subissent une partie de ses dégâts sacrés.
+17 Serment
+18 Votre coup marque la cible quelques secondes (une à la fois). Si elle attaque un de vos alliés au lieu de vous, elle subit des dégâts sacrés selon ce qu'elle a infligé et est ralentie.
+19 Une partie des dégâts que vos alliés subissent dans l'aura (pas vous) leur est rendue en soins quelques secondes plus tard, s'ils sont encore en vie.
+20 Dégâts sacrés de zone
+21 Dégâts sacrés renvoyés
+22 Dégâts rendus en soins
+23 Délai du soin

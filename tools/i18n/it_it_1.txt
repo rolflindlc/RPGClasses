@@ -242,43 +242,42 @@
 241 Passo arcano
 242 Carica potenziata
 243 Colpo caricato
-244 Condanna
-245 Flusso continuo
-246 Carica schiacciante
-247 Scommessa con la morte
-248 Furtività profonda
-249 Pugno invalidante
-250 Potenza in base alla distanza
-251 Contrattacco
-252 Postura dominante
-253 Tensione senza rallentamento
-254 Riduzione della velocità di tensione
-255 Accensione anticipata
-256 Immunità agli effetti
-257 Indebolimenti elementali
-258 Resistenza
-259 Evasione
-260 Balzo evasivo
-261 Freccia esplosiva
-262 Caduta morbida
-263 Potenza delle cariche di Fuoco
-264 Furia (perk)
-265 Temprato
-266 Trappola del cacciatore
-267 Marchio del cacciatore
-268 Lama infusa
-269 Giudizio
-270 Ultima furia immortale
-271 Stendardo della vita
-272 Piedi leggeri
-273 Rotolata lunga
-274 Eco marziale
-275 Meditazione
-276 Meditazione (perk)
-277 Tiratore mobile
-278 Impatto
-279 Perforazione
-280 Frecce con pozione
-281 Contrattacco rapido
-282 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
-283 Figlio dell'abisso
+244 Flusso continuo
+245 Carica schiacciante
+246 Scommessa con la morte
+247 Furtività profonda
+248 Pugno invalidante
+249 Potenza in base alla distanza
+250 Contrattacco
+251 Postura dominante
+252 Tensione senza rallentamento
+253 Riduzione della velocità di tensione
+254 Accensione anticipata
+255 Immunità agli effetti
+256 Indebolimenti elementali
+257 Resistenza
+258 Evasione
+259 Balzo evasivo
+260 Freccia esplosiva
+261 Caduta morbida
+262 Potenza delle cariche di Fuoco
+263 Furia (perk)
+264 Temprato
+265 Trappola del cacciatore
+266 Marchio del cacciatore
+267 Lama infusa
+268 Giudizio
+269 Ultima furia immortale
+270 Stendardo della vita
+271 Piedi leggeri
+272 Rotolata lunga
+273 Eco marziale
+274 Meditazione
+275 Meditazione (perk)
+276 Tiratore mobile
+277 Impatto
+278 Perforazione
+279 Frecce con pozione
+280 Contrattacco rapido
+281 Sott'acqua, immune a Fatica da scavo, Cecità e Oscurità.
+282 Figlio dell'abisso

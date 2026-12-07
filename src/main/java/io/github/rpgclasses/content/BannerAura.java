@@ -25,7 +25,8 @@ import java.util.UUID;
  * <ul>
  *   <li>Rama: +armadura y −duración de efectos negativos (la duración la aplica EffectRules).</li>
  *   <li>Estandarte de Guerra: +daño a los aliados (no al Paladín; lo aplica DamagePipeline).</li>
- *   <li>Estandarte de Vida: regenera a los aliados (no al Paladín).</li>
+ *   <li>Estandarte de Vida (07-12-2026): guarda una parte del daño que reciben los aliados (no el Paladín) y se la
+ *   devuelve como curación unos segundos después, si siguen vivos. Antes regeneraba como el Halo del Ángel.</li>
  * </ul>
  * Aliados = los jugadores que el Paladín tiene como aliados (sistema de aliados, /aliados) y las mascotas e
  * invocaciones suyas y de esos aliados.
@@ -40,12 +41,16 @@ public final class BannerAura {
     private static final int PERIOD_TICKS = 20;
 
     /** Lo que recibe un jugador del aura más fuerte que le alcanza. */
-    public record Aura(double armor, double debuffDuration, double damage, double regen) {
+    public record Aura(double armor, double debuffDuration, double damage, double store, int delayTicks) {
         Aura max(Aura o) {
             return new Aura(Math.max(armor, o.armor), Math.min(debuffDuration, o.debuffDuration),
-                    Math.max(damage, o.damage), Math.max(regen, o.regen));
+                    Math.max(damage, o.damage), Math.max(store, o.store), store >= o.store ? delayTicks : o.delayTicks);
         }
     }
+
+    /** Curación diferida del Estandarte de Vida: a quién, cuánto y en qué tick. */
+    private record Pending(LivingEntity target, float amount, long dueTick) {}
+    private static final java.util.List<Pending> PENDING = io.github.rpgclasses.server.SessionState.track(new java.util.ArrayList<>());
 
     private static final Map<UUID, Aura> ACTIVE = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     /** Entidades que reciben el aura (jugadores y mascotas), para quitársela al salir. */
@@ -68,10 +73,23 @@ public final class BannerAura {
         return a == null ? 0 : a.damage();
     }
 
+    /** Estandarte de Vida: guarda la parte del daño recibido que se devolverá como curación. */
+    @SubscribeEvent(priority = net.minecraftforge.eventbus.api.EventPriority.LOWEST)
+    public void onAllyDamaged(net.minecraftforge.event.entity.living.LivingDamageEvent event) {
+        if (ACTIVE.isEmpty() || event.getAmount() <= 0) return;
+        LivingEntity victim = event.getEntity();
+        if (victim.level().isClientSide) return;
+        Aura a = ACTIVE.get(victim.getUUID());
+        if (a == null || a.store() <= 0) return;
+        float amount = (float) (Math.min(event.getAmount(), victim.getHealth()) * a.store());
+        if (amount > 0) PENDING.add(new Pending(victim, amount, victim.level().getGameTime() + Math.max(1, a.delayTicks())));
+    }
+
     @SubscribeEvent
     public void onServerTick(TickEvent.ServerTickEvent event) {
         if (event.phase != TickEvent.Phase.END) return;
         MinecraftServer server = event.getServer();
+        if (!PENDING.isEmpty()) deliverPending();
         if (server.getTickCount() % PERIOD_TICKS != 0) return;
 
         Map<UUID, Aura> next = new HashMap<>();
@@ -84,10 +102,12 @@ public final class BannerAura {
             double armor = aura.number("aura_armor", 0);
             double debuff = aura.number("aura_debuff_duration", 0);
             double allyDamage = MechanicService.number(paladin, WAR, "ally_damage", 0);
-            double allyRegen = MechanicService.number(paladin, LIFE, "ally_heal_per_second", 0);
+            ActiveMechanic life = MechanicService.find(paladin, LIFE);
+            double store = life == null ? 0 : life.number("store_fraction", 0.15);
+            int delay = life == null ? 0 : (int) Math.round(life.number("heal_delay_seconds", 3) * 20);
             for (LivingEntity target : io.github.rpgclasses.server.Allies.alliesAround(paladin, radius, true)) {
                 boolean self = target == paladin;
-                Aura given = new Aura(armor, debuff, self ? 0 : allyDamage, self ? 0 : allyRegen);
+                Aura given = new Aura(armor, debuff, self ? 0 : allyDamage, self ? 0 : store, delay);
                 next.merge(target.getUUID(), given, Aura::max);
                 holders.put(target.getUUID(), target);
             }
@@ -106,8 +126,30 @@ public final class BannerAura {
             if (p == null || !p.isAlive()) continue;
             Aura a = e.getValue();
             setArmor(p, a.armor());
-            if (a.regen() > 0 && p.getHealth() < p.getMaxHealth()) p.heal((float) (a.regen() * PERIOD_TICKS / 20.0));
             p.addEffect(new MobEffectInstance(ModEffects.BANNER.get(), PERIOD_TICKS + 15, 0, true, false, true));
+        }
+    }
+
+    /** Entrega las curaciones diferidas que ya tocan (si el aliado sigue vivo). */
+    private static void deliverPending() {
+        java.util.Iterator<Pending> it = PENDING.iterator();
+        while (it.hasNext()) {
+            Pending p = it.next();
+            LivingEntity t = p.target();
+            if (t.isRemoved() || !t.isAlive()) {
+                it.remove();
+                continue;
+            }
+            if (t.level().getGameTime() < p.dueTick()) continue;
+            it.remove();
+            // Un aliado caído (Milagro del Clérigo) no se cura con esto: lo levanta el Clérigo.
+            if (io.github.rpgclasses.cleric.Miracle.isDowned(t)) continue;
+            if (t.getHealth() < t.getMaxHealth()) {
+                t.heal(p.amount());
+                if (t.level() instanceof net.minecraft.server.level.ServerLevel level) {
+                    level.sendParticles(net.minecraft.core.particles.ParticleTypes.HEART, t.getX(), t.getY() + t.getBbHeight() + 0.3, t.getZ(), 1, 0.2, 0.1, 0.2, 0);
+                }
+            }
         }
     }
 

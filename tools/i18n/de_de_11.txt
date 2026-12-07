@@ -13,143 +13,137 @@
 12 Halte die Taste: Eine heilige Kugel umgibt dich, drängt Feinde hinaus und hält ihre Geschosse ab (außer durchschlagenden). Sie blockt Flächenschaden (Explosionen, Zauber und Wolken) für alle darin, den nur der Schild abbekommt, und fängt die Schläge von Feinden ab, die sie berühren; je schwächer sie wird, desto mehr Risse bekommt sie, bis sie zerbricht. Kostet jede Sekunde Mana; nach dem Loslassen hält sie halb so lange, wie du sie gehalten hast. Während du sie hältst, bist du langsamer und kannst nicht zaubern.
 13 Heiligtum
 14 Ein Teil der überschüssigen Heilung (über der maximalen Gesundheit) wird für einige Sekunden zu Absorption.
-15 Ägide
-16 Positive Effekte, die du mit deinen Zaubern verleihst, halten länger. Wirkt nicht auf Klassenfähigkeiten.
-17 Segen
-18 Mehr maximales Mana und mehr Mana-Regeneration.
-19 Göttliche Reserve
-20 Deine Zauber heilen mehr und geben mehr Absorption (auch die auf dich selbst). Wirkt nicht auf Klassenfähigkeiten.
-21 Heilung
-22 Deine Heilungen verkürzen die negativen Effekte des Geheilten.
-23 Läuterung
-24 Heiliger Heiler: eine Art Heilmagier, der die heilige Schule mit dem Paladin teilt. Seine heilige Magie hat keine Mauer, alle anderen Schulen verlieren 35 %. Sehr schwach mit Waffen, Rüstungen und Schilden. Heilt, verlängert Buffs, läutert, schützt mit Schilden aus Licht und rettet Verbündete vor dem letzten Schlag.
-25 Kleriker
-26 Klassenmerkmal: etwas höhere maximale Gesundheit.
-27 %1$s gab sein Leben für seine Verbündeten
-28 %1$s gab im Kampf gegen %2$s sein Leben für seine Verbündeten
-29 Engelsgestalt
-30 Niedergestreckt
-31 Niedergestreckt: %s s
-32 Letztes Opfer
-33 Absolution
-34 Ägide
-35 Segen
-36 Blinder Glaube
-37 Tiefe Ägide
-38 Rückkehr des Glaubens
-39 Ferne Stimme
-40 Großer Segen
-41 Heiligenschein
-42 Heilung
-43 Lebenskanal
-44 Entschlossenheit
-45 Eigener Glaube
-46 Buße
-47 Betender Körper
-48 Läuterung
-49 Selbstsüchtiger Segen
-50 Schnelle Ägide
-51 Geflügelte Gnade
-52 %s ist gefallen! Heile ihn innerhalb von %s s.
-53 Du bist gefallen! Heilt dich ein Verbündeter innerhalb von %s s, stehst du wieder auf.
-54 Letztes Opfer: Drücke erneut, um dein Leben für %s zu geben.
-55 %s hat sein Leben für dich gegeben.
-56 %s hat bereits volle Gesundheit.
-57 Du hast nicht genug Mana.
-58 Du siehst keinen Verbündeten in Reichweite an.
-59 Du hörst auf zu beten.
-60 Das Gebet ist gebrochen: %s ist nicht mehr in deiner Reichweite.
-61 Es gibt keine Verbündeten in Reichweite, für die du beten kannst.
-62 Du betest für %s.
-63 %s hat dich aufgerichtet!
-64 Du hast %s aufgerichtet.
-65 Das Heiligtum ist zerbrochen.
-66 Absorptionsstufe
-67 Dauer der Absorption
-68 Abklingzeit pro Verbündetem
-69 Hält nach dem Loslassen (von der Kanalisierzeit)
-70 Mana pro Sekunde beim Kanalisieren
-71 Tempo beim Kanalisieren
-72 Im Kampf für
-73 Zeit zum Bestätigen
-74 Überschuss, der zu Absorption wird
-75 Umwandlung
-76 Maximale Gesundheit, die du zahlst
-77 Entfernte Dauer negativer Effekte
-78 Zeit am Boden
-79 Dauer deiner Buffs
-80 Dauer deiner Buffs
-81 Ausdehnungszeit
-82 Zusätzliche Stufen deiner Buffs
-83 Mana deiner Buffs
-84 Fallschadenverringerung
-85 Goldene Herzen (von der vorhandenen Gesundheit)
-86 Unverwundbarkeit des Letzten Opfers
-87 Wiederhergestellte fehlende Gesundheit (Letztes Opfer)
-88 Volle Macht bis (Blöcke)
-89 Zusätzliche Distanz ohne Verlust (Blöcke)
-90 Heilung und Absorption deiner Zauber
-91 Mana-Regeneration im Kampf
-92 Leuchten unter
-93 Zurückgewonnenes Zaubermana
-94 Höchststufe (0 = I)
-95 Maximale Kanalisierung
-96 Zählende Ziele pro Wirken
-97 Mindestmacht auf Distanz
-98 Mindestmacht ab (Blöcke)
-99 Maximaler Abstand zum Verbündeten (Blöcke)
-100 Heilung bei anderen
-101 Mana-Regeneration außerhalb des Kampfes
-102 Du erhältst vom Geheilten zurück
-103 Astverringerung x
-104 Regenerationsstufe
-105 Immunität beim Aufstehen
-106 Mindestgesundheit beim Aufstehen
-107 Heilung bei dir
-108 Schildgesundheit
-109 Schildregeneration pro Sekunde
-110 Langsamer Fall ab Stufe
-111 An den Feind weitergegebene Dauer
-112 Du wandelst viel weniger Überschuss in Absorption um, aber die Obergrenze steigt auf die Hälfte der maximalen Gesundheit.
-113 Tiefe Ägide
-114 Du wandelst mehr Überschuss in Absorption um, aber die Obergrenze sinkt stark.
-115 Schnelle Ägide
-116 Deine Buffs steigen um eine Stufe (bis III), kosten aber mehr Mana und halten etwas kürzer.
-117 Großer Segen
-118 Deine Flächen-Buffs wirken nur auf dich, halten aber viel länger.
-119 Selbstsüchtiger Segen
-120 Außerhalb des Kampfes regenerierst du viel mehr Mana, im Kampf etwas weniger.
-121 Blinder Glaube
-122 Weniger maximales Mana; heilst du wirklich jemand anderen, erhältst du einen Teil des Zaubermanas zurück.
-123 Rückkehr des Glaubens
-124 Deine Zauber heilen dich viel weniger, aber du erhältst die Hälfte dessen zurück, was du anderen heilst (bis zu 3 pro Wirken).
-125 Lebenskanal
-126 Deine Zauber heilen dich viel mehr, andere aber viel weniger.
-127 Eigener Glaube
-128 Deine erste Heilung jedes Verbündeten entfernt von Zeit zu Zeit all seine negativen Effekte, aber die Verringerung des Astes wird halbiert.
-129 Absolution
-130 Was du von einem negativen Effekt abziehst, geht mit halber Dauer auf den nächsten Feind über.
-131 Buße
-132 Flügel aus Licht: weniger Fallschaden und langsamer Fall, ein Heiligenschein, der Verbündete in der Nähe regeneriert, und ab Stufe 5 die Engelsgestalt: Du fliegst einige Sekunden, während du und deine Verbündeten regeneriert und geläutert werdet.
-133 Engel
-134 Bete für einen Verbündeten, auch ohne ihn zu sehen: Dein Körper bleibt kniend und du wirst zu einem schwebenden Kopf, der ihn begleitet. Von dort wirkst du deine Zauber, schwächer je weiter dein Körper entfernt ist, und dein Gebet hebt den ersten Treffer auf, der ihn töten würde.
-135 Fürsprecher
-136 Heilt mit eigenem Blut: mehr Leben, weniger Schaden, wenn schwer verwundet, und der Blutbund, mit dem er den Schmerz eines Verbündeten trägt und seinen eigenen mit einem Gegner teilt. Ab Stufe 5 Opfer: Du zahlst Leben, um einen Verbündeten zu heilen, ohne Abklingzeit. Kannst du nicht mehr zahlen, kannst du dein Leben für ihn geben.
-137 Märtyrer
-138 %s (jetzt)
-139 %s (%s Blöcke)
-140 Aufhören zu beten
-141 Gebet: Für wen betest du?
-142 Rasse
-143 Rang %s/%s
-144 Ziehen zum Bewegen · Mausrad: Zoom · Mauszeiger über einen Knoten: Details
-145 Attribute
-146 Höchster Rang erreicht
-147 Ritual abgeschlossen
-148 Ritual läuft
-149 Schließe das vorherige Ritual ab, um dieses zu beginnen.
-150 Neue Fähigkeiten: %s
-151 Verbesserungen auf diesem Rang:
-152 Wird auf Rang %s freigeschaltet
-153 Größe des Kopfes (Blöcke)
-154 Betender Körper
+15 Positive Effekte, die du mit deinen Zaubern verleihst, halten länger. Wirkt nicht auf Klassenfähigkeiten.
+16 Segen
+17 Mehr maximales Mana und mehr Mana-Regeneration.
+18 Göttliche Reserve
+19 Deine Zauber heilen mehr und geben mehr Absorption (auch die auf dich selbst). Wirkt nicht auf Klassenfähigkeiten.
+20 Heilung
+21 Deine Heilungen verkürzen die negativen Effekte des Geheilten.
+22 Läuterung
+23 Heiliger Heiler: eine Art Heilmagier, der die heilige Schule mit dem Paladin teilt. Seine heilige Magie hat keine Mauer, alle anderen Schulen verlieren 35 %. Sehr schwach mit Waffen, Rüstungen und Schilden. Heilt, verlängert Buffs, läutert, schützt mit Schilden aus Licht und rettet Verbündete vor dem letzten Schlag.
+24 Kleriker
+25 Klassenmerkmal: etwas höhere maximale Gesundheit.
+26 %1$s gab sein Leben für seine Verbündeten
+27 %1$s gab im Kampf gegen %2$s sein Leben für seine Verbündeten
+28 Engelsgestalt
+29 Niedergestreckt
+30 Niedergestreckt: %s s
+31 Letztes Opfer
+32 Absolution
+33 Segen
+34 Blinder Glaube
+35 Rückkehr des Glaubens
+36 Ferne Stimme
+37 Großer Segen
+38 Heiligenschein
+39 Heilung
+40 Lebenskanal
+41 Entschlossenheit
+42 Eigener Glaube
+43 Buße
+44 Betender Körper
+45 Läuterung
+46 Selbstsüchtiger Segen
+47 Geflügelte Gnade
+48 %s ist gefallen! Heile ihn innerhalb von %s s.
+49 Du bist gefallen! Heilt dich ein Verbündeter innerhalb von %s s, stehst du wieder auf.
+50 Letztes Opfer: Drücke erneut, um dein Leben für %s zu geben.
+51 %s hat sein Leben für dich gegeben.
+52 %s hat bereits volle Gesundheit.
+53 Du hast nicht genug Mana.
+54 Du siehst keinen Verbündeten in Reichweite an.
+55 Du hörst auf zu beten.
+56 Das Gebet ist gebrochen: %s ist nicht mehr in deiner Reichweite.
+57 Es gibt keine Verbündeten in Reichweite, für die du beten kannst.
+58 Du betest für %s.
+59 %s hat dich aufgerichtet!
+60 Du hast %s aufgerichtet.
+61 Das Heiligtum ist zerbrochen.
+62 Absorptionsstufe
+63 Dauer der Absorption
+64 Abklingzeit pro Verbündetem
+65 Hält nach dem Loslassen (von der Kanalisierzeit)
+66 Mana pro Sekunde beim Kanalisieren
+67 Tempo beim Kanalisieren
+68 Im Kampf für
+69 Zeit zum Bestätigen
+70 Überschuss, der zu Absorption wird
+71 Umwandlung
+72 Maximale Gesundheit, die du zahlst
+73 Entfernte Dauer negativer Effekte
+74 Zeit am Boden
+75 Dauer deiner Buffs
+76 Dauer deiner Buffs
+77 Ausdehnungszeit
+78 Zusätzliche Stufen deiner Buffs
+79 Mana deiner Buffs
+80 Fallschadenverringerung
+81 Goldene Herzen (von der vorhandenen Gesundheit)
+82 Unverwundbarkeit des Letzten Opfers
+83 Wiederhergestellte fehlende Gesundheit (Letztes Opfer)
+84 Volle Macht bis (Blöcke)
+85 Zusätzliche Distanz ohne Verlust (Blöcke)
+86 Heilung und Absorption deiner Zauber
+87 Mana-Regeneration im Kampf
+88 Leuchten unter
+89 Zurückgewonnenes Zaubermana
+90 Höchststufe (0 = I)
+91 Maximale Kanalisierung
+92 Zählende Ziele pro Wirken
+93 Mindestmacht auf Distanz
+94 Mindestmacht ab (Blöcke)
+95 Maximaler Abstand zum Verbündeten (Blöcke)
+96 Heilung bei anderen
+97 Mana-Regeneration außerhalb des Kampfes
+98 Du erhältst vom Geheilten zurück
+99 Astverringerung x
+100 Regenerationsstufe
+101 Immunität beim Aufstehen
+102 Mindestgesundheit beim Aufstehen
+103 Heilung bei dir
+104 Schildgesundheit
+105 Schildregeneration pro Sekunde
+106 Langsamer Fall ab Stufe
+107 An den Feind weitergegebene Dauer
+108 Du wandelst viel weniger Überschuss in Absorption um, aber die Obergrenze steigt auf die Hälfte der maximalen Gesundheit.
+109 Du wandelst mehr Überschuss in Absorption um, aber die Obergrenze sinkt stark.
+110 Deine Buffs steigen um eine Stufe (bis III), kosten aber mehr Mana und halten etwas kürzer.
+111 Großer Segen
+112 Deine Flächen-Buffs wirken nur auf dich, halten aber viel länger.
+113 Selbstsüchtiger Segen
+114 Außerhalb des Kampfes regenerierst du viel mehr Mana, im Kampf etwas weniger.
+115 Blinder Glaube
+116 Weniger maximales Mana; heilst du wirklich jemand anderen, erhältst du einen Teil des Zaubermanas zurück.
+117 Rückkehr des Glaubens
+118 Deine Zauber heilen dich viel weniger, aber du erhältst die Hälfte dessen zurück, was du anderen heilst (bis zu 3 pro Wirken).
+119 Lebenskanal
+120 Deine Zauber heilen dich viel mehr, andere aber viel weniger.
+121 Eigener Glaube
+122 Deine erste Heilung jedes Verbündeten entfernt von Zeit zu Zeit all seine negativen Effekte, aber die Verringerung des Astes wird halbiert.
+123 Absolution
+124 Was du von einem negativen Effekt abziehst, geht mit halber Dauer auf den nächsten Feind über.
+125 Buße
+126 Flügel aus Licht: weniger Fallschaden und langsamer Fall, ein Heiligenschein, der Verbündete in der Nähe regeneriert, und ab Stufe 5 die Engelsgestalt: Du fliegst einige Sekunden, während du und deine Verbündeten regeneriert und geläutert werdet.
+127 Engel
+128 Bete für einen Verbündeten, auch ohne ihn zu sehen: Dein Körper bleibt kniend und du wirst zu einem schwebenden Kopf, der ihn begleitet. Von dort wirkst du deine Zauber, schwächer je weiter dein Körper entfernt ist, und dein Gebet hebt den ersten Treffer auf, der ihn töten würde.
+129 Fürsprecher
+130 Heilt mit eigenem Blut: mehr Leben, weniger Schaden, wenn schwer verwundet, und der Blutbund, mit dem er den Schmerz eines Verbündeten trägt und seinen eigenen mit einem Gegner teilt. Ab Stufe 5 Opfer: Du zahlst Leben, um einen Verbündeten zu heilen, ohne Abklingzeit. Kannst du nicht mehr zahlen, kannst du dein Leben für ihn geben.
+131 Märtyrer
+132 %s (jetzt)
+133 %s (%s Blöcke)
+134 Aufhören zu beten
+135 Gebet: Für wen betest du?
+136 Rasse
+137 Rang %s/%s
+138 Ziehen zum Bewegen · Mausrad: Zoom · Mauszeiger über einen Knoten: Details
+139 Attribute
+140 Höchster Rang erreicht
+141 Ritual abgeschlossen
+142 Ritual läuft
+143 Schließe das vorherige Ritual ab, um dieses zu beginnen.
+144 Neue Fähigkeiten: %s
+145 Verbesserungen auf diesem Rang:
+146 Wird auf Rang %s freigeschaltet
+147 Größe des Kopfes (Blöcke)
+148 Betender Körper

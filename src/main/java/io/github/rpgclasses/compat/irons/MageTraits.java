@@ -71,7 +71,7 @@ public final class MageTraits {
 
     static void init() {
         AbilityService.register(OVERLOAD, MageTraits::arm);
-        MinecraftForge.EVENT_BUS.register(new Events());
+        MinecraftForge.EVENT_BUS.register(new MageEvents());
     }
 
     private static boolean arm(ServerPlayer player, JsonObject params) {
@@ -127,7 +127,7 @@ public final class MageTraits {
         DebugLog.event(player, "rasgo", "Segundo Aliento Arcano: maná {} / {}", magic.getMana(), max);
     }
 
-    public static final class Events {
+    public static final class MageEvents {
         /** Sobrecarga: todo cálculo de nivel del servidor sube mientras está preparada; cuenta el del lanzamiento. */
         @SubscribeEvent
         public void onSpellLevel(ModifySpellLevelEvent event) {

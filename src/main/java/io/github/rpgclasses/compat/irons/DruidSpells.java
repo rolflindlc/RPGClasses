@@ -56,10 +56,10 @@ public final class DruidSpells {
 
     public static void init(IEventBus modBus) {
         SPELLS.register(modBus);
-        MinecraftForge.EVENT_BUS.register(new Events());
+        MinecraftForge.EVENT_BUS.register(new DruidEvents());
     }
 
-    public static final class Events {
+    public static final class DruidEvents {
         /** El Ritual está siempre en la rueda del Druida (no ocupa ranura de libro). */
         @SubscribeEvent
         public void onSpellSelection(SpellSelectionManager.SpellSelectionEvent event) {

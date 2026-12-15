@@ -88,6 +88,7 @@ public class RpgClasses {
         // Estado en memoria de la partida: se vacía al cerrar el mundo (en un jugador no se arrastra al siguiente).
         MinecraftForge.EVENT_BUS.addListener(io.github.rpgclasses.server.SessionState::onStopped);
         MinecraftForge.EVENT_BUS.register(new ServerEvents());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.server.ItemTagNormalizer());
         MinecraftForge.EVENT_BUS.register(new CombatTracker());
         MinecraftForge.EVENT_BUS.register(new DamagePipeline());
         MinecraftForge.EVENT_BUS.register(new AttributeHandlers());

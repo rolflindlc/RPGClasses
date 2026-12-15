@@ -233,6 +233,18 @@ public final class RaceBodyClient {
             }
             // En una entidad la barra se gasta siempre; en una pared, solo mientras se actúa.
             if (stuckEntity >= 0 || gripActionTicks > 0) grip--;
+            // Pegado a una pared: si ya no hay pared al lado (se llegó a su borde) se suelta. Sin esto, mantener
+            // saltar seguía subiendo en el aire (vuelo vertical infinito) y, con avance, "trepaba" sin límite.
+            if (stuckEntity < 0) {
+                if (hasWallContact(p)) {
+                    noWallTicks = 0;
+                } else if (++noWallTicks > NO_WALL_GRACE_TICKS) {
+                    noWallTicks = 0;
+                    gripActionTicks = 0;
+                    setStuck(false, -1);
+                    return;
+                }
+            }
             if (target != null) {
                 Vec3 at = target.position().add(stuckOffset);
                 p.setDeltaMovement(at.subtract(p.position()));
@@ -254,6 +266,15 @@ public final class RaceBodyClient {
             setStuck(true, e.getId());
             return;
         }
+    }
+
+    private static int noWallTicks;
+    /** Ticks sin pared al lado que se toleran antes de soltarse (evita parpadeos en juntas de bloques). */
+    private static final int NO_WALL_GRACE_TICKS = 3;
+
+    /** ¿Hay un bloque sólido pegado al cuerpo (a los lados, sin contar suelo ni techo)? */
+    private static boolean hasWallContact(LocalPlayer p) {
+        return !p.level().noCollision(p, p.getBoundingBox().inflate(0.12, 0, 0.12));
     }
 
     /** true si el jugador ataca, usa algo de la mano o lanza un conjuro de Iron's en este tick. */

@@ -3,6 +3,13 @@
 ## Unreleased
 
 ### Added
+- **Ambient race particles**, subtle and off on "Minimal" particles: slimes splash jelly when they land (like vanilla
+  slimes, tinted if you changed the colour) and drip while moving, tritons drip water for a few seconds after leaving
+  water and blow bubbles while swimming, infernals steam in rain, undead shed flecks of ash, arcane elves draw
+  enchanting runes and sylvan elves leave sprouts as they walk, colossi kick up dust from the block on each stride,
+  draconids puff their element from the nose, unicorn horns and Aasimar halos glint, pegasi leave little clouds while
+  gliding, Aasimar wings shed feathers of their colour, and the dwarf soot beard smokes now and then. They follow the
+  same hiding rules as the traits, and nothing appears in front of your own face in first person.
 - **Light animations for race traits:** tails sway side to side and up and down (livelier while walking), elf and
   goblin ears twitch every few seconds, triton fins ripple, centaur manes and ponytails swing when walking and slime
   jelly wobbles. Each player has their own phase so two players of the same race do not move in sync.

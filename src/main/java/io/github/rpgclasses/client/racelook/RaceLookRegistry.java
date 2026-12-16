@@ -185,7 +185,7 @@ public final class RaceLookRegistry {
         return new RaceEntry("dwarf")
                 .slot(slot("beard", ColorSource.HAIR, v("braided", braided, sideburns), v("long", longB, sideburns),
                         v("forked", forked, sideburns), v("short", shortB), none()))
-                .slot(slot("beard_deco", ColorSource.FIXED, none(), v("beads", beads), v("rings", rings), v("soot", soot)))
+                .slot(slot("beard_deco", ColorSource.FIXED, none(), v("beads", beads), v("rings", rings), fx("soot", Fx.SOOT, soot)))
                 .base("beard", "braided", 0x6B4A2B).base("beard_deco", NONE, IRON)
                 .sub("deep", "beard_deco", "beads", 0x7FE7FF)
                 .sub("smith", "beard_deco", "rings", IRON)

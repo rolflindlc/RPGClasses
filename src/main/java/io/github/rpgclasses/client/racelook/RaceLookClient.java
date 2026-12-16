@@ -150,7 +150,33 @@ public final class RaceLookClient {
                 if (v == null || v.fx() == Fx.NONE) continue;
                 particles(p, v.fx(), color(p, race, slot, e.subrace(), adj));
             }
+            LookAmbient.tick(p, e.race(), e.subrace());
         }
+        LookAmbient.cleanup(mc.level);
+    }
+
+    /** Si la ranura se ve con alguna forma: su color final (RGB); si no, −1. */
+    public static int slotColor(AbstractClientPlayer p, String slotId) {
+        Entry e = ENTRIES.get(p.getUUID());
+        RaceLookRegistry.RaceEntry race = e == null ? null : RaceLookRegistry.race(e.race());
+        if (race == null) return -1;
+        RaceLook look = lookOf(p, e);
+        for (SlotDef slot : race.slots) {
+            if (!slot.id().equals(slotId) || !shown(p, slot)) continue;
+            RaceLook.Slot adj = look.slot(slot.id());
+            Variant v = variant(race, slot, e.subrace(), adj);
+            if (v == null || (v.pieces().isEmpty() && v.fx() == Fx.NONE)) return -1;
+            return color(p, race, slot, e.subrace(), adj);
+        }
+        return -1;
+    }
+
+    /** Si la ranura usa el modo de color por defecto (para elegir partículas vanilla o teñidas). */
+    public static boolean defaultColor(AbstractClientPlayer p, String slotId) {
+        Entry e = ENTRIES.get(p.getUUID());
+        if (e == null) return true;
+        RaceLook.Slot adj = lookOf(p, e).slot(slotId);
+        return adj == null || adj.colorMode == RaceLook.ColorMode.DEFAULT;
     }
 
     private static void particles(AbstractClientPlayer p, Fx fx, int rgb) {
@@ -172,6 +198,11 @@ public final class RaceLookClient {
             double r = 0.5 * s;
             level.addParticle(ParticleTypes.SOUL_FIRE_FLAME, p.getX() + Math.cos(a) * r, p.getY() + (0.6 + rnd.nextDouble() * 0.9) * s,
                     p.getZ() + Math.sin(a) * r, 0, 0.015, 0);
+        } else if (fx == Fx.SOOT) {
+            // Hollín de la barba: alguna voluta de humo muy de vez en cuando.
+            if (rnd.nextInt(45) != 0 || LookAmbient.firstPerson(p)) return;
+            var pos = LookAmbient.mouth(p, 0.25);
+            level.addParticle(ParticleTypes.SMOKE, pos.x, pos.y - 0.2 * s, pos.z, 0, 0.02, 0);
         } else if (fx == Fx.MIST) {
             if (p.tickCount % 2 != 0) return;
             Vector3f c = new Vector3f((rgb >> 16 & 255) / 255f, (rgb >> 8 & 255) / 255f, (rgb & 255) / 255f);

@@ -48,6 +48,7 @@ public final class StatEngine {
     public static void refresh(ServerPlayer player) {
         recompute(player);
         Net.syncPlayer(player);
+        ClassLevelNotifier.check(player);
     }
 
     public static void recompute(ServerPlayer player) {

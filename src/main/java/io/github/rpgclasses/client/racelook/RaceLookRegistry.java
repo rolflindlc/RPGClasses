@@ -197,11 +197,11 @@ public final class RaceLookRegistry {
     /** Oreja en punta: nace en el lateral de la cabeza y crece hacia fuera (−x), girada hacia atrás y arriba. */
     private static Piece ear(float back, float up, float len, float height) {
         float seg = len / 3f;
-        return piece(Bone.HEAD, Side.PAIR, -4f, -4f, 0.5f, r -> {
+        return anim(piece(Bone.HEAD, Side.PAIR, -4f, -4f, 0.5f, r -> {
             var base = add(r, -4f, -4f, 0.5f, 0, back, up, -seg, -height / 2f, -0.5f, seg, height, 1);
             add(base, 0, 0, 0, 0, 0, 0, -2 * seg, -height / 3f, -0.5f, seg, height * 2f / 3f, 1);
             add(base, 0, 0, 0, 0, 0, 0, -3 * seg, -height / 6f, -0.5f, seg, height / 3f, 1);
-        });
+        }), LookParts.Anim.EAR_TWITCH);
     }
 
     private static RaceEntry elf() {
@@ -228,12 +228,12 @@ public final class RaceLookRegistry {
     // ------------------------------------------------------------------ Goblin
 
     private static Piece goblinEar(float back, float up, float height, boolean notch) {
-        return piece(Bone.HEAD, Side.PAIR, -4f, -4f, 0.5f, r -> {
+        return anim(piece(Bone.HEAD, Side.PAIR, -4f, -4f, 0.5f, r -> {
             var base = add(r, -4f, -4f, 0.5f, 0, back, up, -2f, -height / 2f, -0.5f, 2f, height, 1);
             if (notch) add(base, 0, 0, 0, 0, 0, 0, -5f, -height / 2.5f, -0.5f, 3f, height / 2.5f, 1);
             else add(base, 0, 0, 0, 0, 0, 0, -5f, -height / 2.5f, -0.5f, 3f, height * 0.8f, 1);
             add(base, 0, 0, 0, 0, 0, 0, -7f, -height / 5f, -0.5f, 2f, height * 0.4f, 1);
-        });
+        }), LookParts.Anim.EAR_TWITCH);
     }
 
     private static RaceEntry goblin() {
@@ -300,6 +300,13 @@ public final class RaceLookRegistry {
         Piece freckles = glow(Bone.HEAD, Side.PAIR, -2f, -3f, -4f, r ->
                 add(r, 0, 0, 0, 0, 0, 0, -3.2f, -3.3f, -4.1f, 0.35f, 0.35f, 0.3f, -2.4f, -2.8f, -4.1f, 0.35f, 0.35f, 0.3f,
                         -3f, -2.4f, -4.1f, 0.35f, 0.35f, 0.3f, -1.8f, -3.5f, -4.1f, 0.35f, 0.35f, 0.3f));
+        // Las aletas ondean un poco.
+        fan = anim(fan, LookParts.Anim.FIN_FLUTTER);
+        spiky = anim(spiky, LookParts.Anim.FIN_FLUTTER);
+        crest = anim(crest, LookParts.Anim.FIN_FLUTTER);
+        armFin = anim(armFin, LookParts.Anim.FIN_FLUTTER);
+        longFin = anim(longFin, LookParts.Anim.FIN_FLUTTER);
+        frills = anim(frills, LookParts.Anim.FIN_FLUTTER);
         return new RaceEntry("triton")
                 .slot(slot("head_fins", ColorSource.FIXED, v("fan", fan), v("spiky", spiky), v("crest", crest), none()))
                 .slot(slot("arm_fins", ColorSource.FIXED, v("fins", armFin), v("long", longFin), v("frills", frills), none()))
@@ -402,6 +409,16 @@ public final class RaceLookRegistry {
         });
         Piece shoulderDrips = shell(Bone.R_ARM, Side.PAIR, r ->
                 add(r, 0, 0, 0, 0, 0, 0, -3.3f, -2.3f, -2.3f, 4.6f, 1.2f, 4.6f, -3.4f, -1.2f, -1f, 0.8f, 2f, 1f));
+        // La gelatina tiembla.
+        head = anim(head, LookParts.Anim.JELLY);
+        chest = anim(chest, LookParts.Anim.JELLY);
+        belly = anim(belly, LookParts.Anim.JELLY);
+        arm = anim(arm, LookParts.Anim.JELLY);
+        forearm = anim(forearm, LookParts.Anim.JELLY);
+        thigh = anim(thigh, LookParts.Anim.JELLY);
+        shin = anim(shin, LookParts.Anim.JELLY);
+        drips = anim(drips, LookParts.Anim.JELLY);
+        shoulderDrips = anim(shoulderDrips, LookParts.Anim.JELLY);
         return new RaceEntry("slime")
                 .slot(slot("shell", ColorSource.FIXED, v("full", head, chest, belly, arm, forearm, thigh, shin),
                         v("upper", head, chest, belly, arm, forearm), v("head", head), v("drips", drips, shoulderDrips)))
@@ -512,7 +529,7 @@ public final class RaceLookRegistry {
         Piece ponytail = anim(piece(Bone.HEAD, Side.CENTER, 0f, -6f, 4f, r -> {
             var b = add(r, 0f, -6.5f, 4.2f, 40, 0, 0, -1.5f, 0f, -1f, 3f, 3f, 2f);
             add(add(b, 0f, 3f, 0f, -30, 0, 0, -1.2f, 0f, -0.8f, 2.4f, 4f, 1.6f), 0f, 4f, 0f, -10, 0, 0, -0.8f, 0f, -0.6f, 1.6f, 3f, 1.2f);
-        }), LookParts.Anim.TAIL_SWAY);
+        }), LookParts.Anim.HAIR_SWAY);
         Piece longMane = piece(Bone.HEAD, Side.CENTER, 0f, -4f, 4f, r ->
                 add(r, 0, 0, 0, 0, 0, 0, -4.2f, -8.2f, 3.8f, 8.4f, 11f, 0.8f, -3.5f, 2.8f, 3.8f, 7f, 2f, 0.8f));
         Piece horn = piece(Bone.HEAD, Side.CENTER, 0f, -7f, -4f, r ->
@@ -523,6 +540,9 @@ public final class RaceLookRegistry {
             var d = add(c, 0f, 2.5f, 0f, -5, 0, 0, -0.8f, 0f, -0.6f, 1.6f, 2.5f, 1.2f);
             add(d, 0f, 2.5f, 0f, 0, 0, 0, -0.6f, 0f, -0.5f, 1.2f, 2f, 1f);
         });
+        // El pelo se balancea al andar.
+        longMane = anim(longMane, LookParts.Anim.HAIR_SWAY);
+        braid = anim(braid, LookParts.Anim.HAIR_SWAY);
         return new RaceEntry("centaur")
                 .slot(slot("wings", ColorSource.FIXED, none(), v("folded", wings), v("half_open", halfOpen), v("small", smallWings)))
                 .slot(slot("horn", ColorSource.FIXED, none(), v("spiral", horn), v("short", shortHorn), v("curved", curvedHorn)))

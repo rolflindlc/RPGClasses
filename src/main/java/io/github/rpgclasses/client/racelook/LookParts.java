@@ -31,8 +31,12 @@ public final class LookParts {
     /** Lado: las piezas pares se dibujan en su hueso y reflejadas en el del otro lado. */
     public enum Side { CENTER, PAIR, RIGHT_ONLY, LEFT_ONLY }
 
-    /** Animación sencilla, calculada al dibujar. */
-    public enum Anim { NONE, TAIL_SWAY, BOB, FLAP }
+    /**
+     * Animación ligera, calculada al dibujar alrededor del ancla de la pieza: colas que se mecen a los lados y arriba y
+     * abajo (más al andar), vaivén del halo, aleteo, tirón de orejas de vez en cuando, aletas que ondean, pelo que se
+     * balancea al andar y gelatina que tiembla.
+     */
+    public enum Anim { NONE, TAIL_SWAY, BOB, FLAP, EAR_TWITCH, FIN_FLUTTER, HAIR_SWAY, JELLY }
 
     /**
      * Una pieza: geometría pegada a un hueso. {@code anchor} es el punto (en píxeles del hueso) alrededor del cual se

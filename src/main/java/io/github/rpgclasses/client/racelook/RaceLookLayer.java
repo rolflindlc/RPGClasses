@@ -15,7 +15,6 @@ import net.minecraft.client.renderer.entity.LivingEntityRenderer;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ArmorItem;
 
@@ -119,12 +118,7 @@ public class RaceLookLayer extends RenderLayer<AbstractClientPlayer, PlayerModel
             if (adj.splay != 0) ps.mulPose(Axis.ZP.rotationDegrees(-adj.splay));
             if (adj.scale != 1f) ps.scale(adj.scale, adj.scale, adj.scale);
         }
-        switch (pc.anim()) {
-            case TAIL_SWAY -> ps.mulPose(Axis.YP.rotation(RaceLookClient.sway(p, pt)));
-            case BOB -> ps.translate(0f, Mth.sin((p.tickCount + pt) * 0.08f) * 0.03f, 0f);
-            case FLAP -> ps.mulPose(Axis.YP.rotation(Mth.sin((p.tickCount + pt) * 0.25f) * 0.3f));
-            default -> {}
-        }
+        LookAnims.apply(pc.anim(), p, ps, pt);
         ps.translate(-ax, -ay, -az);
         float r = (a.color() >> 16 & 255) / 255f, g = (a.color() >> 8 & 255) / 255f, b = (a.color() & 255) / 255f;
         switch (pc.role()) {

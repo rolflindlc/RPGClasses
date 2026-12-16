@@ -10,7 +10,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.AbstractClientPlayer;
 import net.minecraft.core.particles.DustParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.util.Mth;
 import net.minecraft.world.entity.player.Player;
 import net.minecraftforge.event.TickEvent;
 import org.joml.Vector3f;
@@ -183,9 +182,4 @@ public final class RaceLookClient {
         }
     }
 
-    static float sway(AbstractClientPlayer p, float pt) {
-        float t = p.tickCount + pt;
-        float speed = Math.min(1f, p.walkAnimation.speed(pt));
-        return Mth.sin(t * 0.1f) * 0.15f + Mth.sin(p.walkAnimation.position(pt) * 0.6662f) * 0.25f * speed;
-    }
 }

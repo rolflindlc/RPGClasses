@@ -3,6 +3,9 @@
 ## Unreleased
 
 ### Added
+- **Light animations for race traits:** tails sway side to side and up and down (livelier while walking), elf and
+  goblin ears twitch every few seconds, triton fins ripple, centaur manes and ponytails swing when walking and slime
+  jelly wobbles. Each player has their own phase so two players of the same race do not move in sync.
 - **Aasimar wings with a model** during the Celestial Transformation (feathered, of light, small or tattered; colour
   and position customizable on the Appearance screen), synced to everyone who sees the Aasimar. More shapes for the
   thinner trait slots: infernal tails (whip, forked, curled), draconid tails (spiked, short), triton arm fins (long,

@@ -134,7 +134,8 @@ public class StatCalculatorTest {
     @Test
     public void wallsAndMitigation() {
         assertEquals(0.45, wall(player("rogue", 10, null, 0), "magic"), EPS);
-        assertEquals(0.225, wall(player("rogue", 5, null, 0), "magic"), EPS);
+        assertEquals(0.45, wall(player("rogue", 5, null, 0), "magic"), EPS); // completo con pocos puntos
+        assertEquals(0.45, wall(player("rogue", 0, null, 0), "magic"), EPS); // y desde el nivel 0
         assertEquals(0.0, wall(player("rogue", 10, null, 0), "light"), EPS); // afín
         // Armonía Arcana: -10% del muro de Magia por nivel de subclase.
         assertEquals(0.225, wall(player("rogue", 10, "arcane_blade", 5), "magic"), EPS);

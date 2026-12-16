@@ -2,22 +2,185 @@
   "schema_version": 1,
   "passive": true,
   "beasts": {
-    "minecraft:wolf": {
-      "health": 20,
-      "damage": 4,
-      "speed": 1.35,
-      "ability": "pounce"
-    },
-    "minecraft:fox": {
-      "health": 10,
-      "damage": 3,
+    "minecraft:rabbit": {
+      "tier": 1,
+      "role": "mobility",
+      "health": 3,
+      "damage": 1,
       "speed": 1.3,
-      "ability": "leap",
+      "jump": 1.0,
+      "ability": "super_jump"
+    },
+    "minecraft:chicken": {
+      "tier": 1,
+      "role": "scout",
+      "health": 4,
+      "damage": 1,
+      "speed": 0.9,
+      "passives": [
+        "slow_fall"
+      ]
+    },
+    "minecraft:cod": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 3,
+      "damage": 1,
+      "aquatic": true,
+      "passives": [
+        "fast_swim"
+      ]
+    },
+    "minecraft:salmon": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 3,
+      "damage": 1,
+      "aquatic": true,
+      "passives": [
+        "fast_swim"
+      ]
+    },
+    "minecraft:tropical_fish": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 3,
+      "damage": 1,
+      "aquatic": true,
+      "passives": [
+        "fast_swim"
+      ]
+    },
+    "minecraft:pufferfish": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 3,
+      "damage": 1,
+      "ability": "inflate",
+      "aquatic": true,
+      "hit_effects": [],
+      "aura_effects": []
+    },
+    "minecraft:bat": {
+      "tier": 1,
+      "role": "flying",
+      "health": 6,
+      "damage": 1,
+      "speed": 1.0,
+      "ability": "echolocation",
+      "flying": true,
       "passives": [
         "night_vision"
       ]
     },
+    "minecraft:parrot": {
+      "tier": 1,
+      "role": "flying",
+      "health": 6,
+      "damage": 1,
+      "speed": 1.0,
+      "flying": true,
+      "passives": [
+        "dodge"
+      ]
+    },
+    "minecraft:pig": {
+      "tier": 1,
+      "role": "support",
+      "health": 10,
+      "damage": 1,
+      "speed": 1.0,
+      "passives": [
+        "graze"
+      ]
+    },
+    "minecraft:sheep": {
+      "tier": 1,
+      "role": "support",
+      "health": 8,
+      "damage": 1,
+      "speed": 0.9,
+      "passives": [
+        "graze"
+      ]
+    },
+    "minecraft:cow": {
+      "tier": 1,
+      "role": "support",
+      "health": 10,
+      "damage": 1,
+      "speed": 0.8,
+      "passives": [
+        "graze"
+      ]
+    },
+    "minecraft:mooshroom": {
+      "tier": 1,
+      "role": "support",
+      "health": 10,
+      "damage": 1,
+      "speed": 0.8,
+      "passives": [
+        "graze"
+      ]
+    },
+    "minecraft:frog": {
+      "tier": 1,
+      "role": "mobility",
+      "health": 10,
+      "damage": 2,
+      "speed": 1.0,
+      "jump": 0.8,
+      "ability": "tongue",
+      "amphibious": true
+    },
+    "minecraft:axolotl": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 14,
+      "damage": 2,
+      "speed": 0.8,
+      "ability": "play_dead",
+      "amphibious": true
+    },
+    "minecraft:squid": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 10,
+      "damage": 1,
+      "ability": "ink",
+      "aquatic": true
+    },
+    "minecraft:glow_squid": {
+      "tier": 1,
+      "role": "aquatic",
+      "health": 10,
+      "damage": 1,
+      "ability": "ink",
+      "aquatic": true,
+      "passives": [
+        "night_vision"
+      ]
+    },
+    "minecraft:silverfish": {
+      "tier": 1,
+      "role": "scout",
+      "health": 8,
+      "damage": 1,
+      "speed": 1.2,
+      "ability": "burrow"
+    },
+    "minecraft:endermite": {
+      "tier": 1,
+      "role": "mobility",
+      "health": 8,
+      "damage": 2,
+      "speed": 1.2,
+      "ability": "ender_blink"
+    },
     "minecraft:cat": {
+      "tier": 1,
+      "role": "scout",
       "health": 10,
       "damage": 3,
       "speed": 1.3,
@@ -28,6 +191,8 @@
       ]
     },
     "minecraft:ocelot": {
+      "tier": 1,
+      "role": "scout",
       "health": 10,
       "damage": 3,
       "speed": 1.35,
@@ -37,14 +202,44 @@
         "scare_creepers"
       ]
     },
-    "minecraft:rabbit": {
-      "health": 3,
-      "damage": 1,
+    "minecraft:fox": {
+      "tier": 1,
+      "role": "scout",
+      "health": 10,
+      "damage": 3,
       "speed": 1.3,
-      "jump": 1.0,
-      "ability": "super_jump"
+      "ability": "leap",
+      "passives": [
+        "night_vision"
+      ]
+    },
+    "minecraft:bee": {
+      "tier": 1,
+      "role": "flying",
+      "health": 10,
+      "damage": 2,
+      "speed": 1.1,
+      "ability": "sting",
+      "flying": true,
+      "hit_effects": [
+        {
+          "effect": "minecraft:poison",
+          "seconds": 10,
+          "level": 1
+        }
+      ]
+    },
+    "minecraft:wolf": {
+      "tier": 2,
+      "role": "damage",
+      "health": 20,
+      "damage": 4,
+      "speed": 1.35,
+      "ability": "pounce"
     },
     "minecraft:spider": {
+      "tier": 2,
+      "role": "control",
       "health": 16,
       "damage": 3,
       "speed": 1.35,
@@ -55,6 +250,8 @@
       ]
     },
     "minecraft:cave_spider": {
+      "tier": 2,
+      "role": "damage",
       "health": 12,
       "damage": 2,
       "speed": 1.35,
@@ -69,114 +266,91 @@
         }
       ]
     },
-    "minecraft:polar_bear": {
-      "health": 30,
-      "damage": 6,
-      "speed": 1.15,
-      "attack_speed": 1.2,
-      "ability": "roar"
-    },
     "minecraft:goat": {
+      "tier": 2,
+      "role": "mobility",
       "health": 10,
       "damage": 2,
       "speed": 1.1,
       "jump": 0.8,
       "ability": "ram"
     },
-    "minecraft:hoglin": {
-      "health": 40,
-      "damage": 6,
-      "speed": 1.0,
-      "attack_speed": 1.0,
-      "knockback_resistance": 0.6,
-      "ability": "toss"
-    },
-    "minecraft:ravager": {
-      "health": 100,
-      "damage": 12,
-      "speed": 1.2,
-      "attack_speed": 0.8,
-      "knockback_resistance": 0.75,
-      "ability": "stun_roar",
-      "passives": [
-        "leaf_breaker"
-      ]
-    },
     "minecraft:horse": {
+      "tier": 2,
+      "role": "mobility",
       "health": 22,
       "damage": 2,
       "speed": 1.6,
-      "jump": 1.0
+      "jump": 1.0,
+      "passives": [
+        "step_up"
+      ]
     },
     "minecraft:donkey": {
+      "tier": 2,
+      "role": "mobility",
       "health": 22,
       "damage": 2,
       "speed": 1.4,
-      "jump": 0.8
+      "jump": 0.8,
+      "passives": [
+        "step_up"
+      ]
     },
     "minecraft:mule": {
+      "tier": 2,
+      "role": "mobility",
       "health": 22,
       "damage": 2,
       "speed": 1.4,
-      "jump": 0.8
+      "jump": 0.8,
+      "passives": [
+        "step_up"
+      ]
     },
     "minecraft:skeleton_horse": {
+      "tier": 2,
+      "role": "mobility",
       "health": 15,
       "damage": 2,
       "speed": 1.6,
       "jump": 1.0,
-      "amphibious": true
+      "amphibious": true,
+      "passives": [
+        "step_up"
+      ]
     },
     "minecraft:camel": {
+      "tier": 2,
+      "role": "mobility",
       "health": 32,
       "damage": 2,
       "speed": 1.2,
       "jump": 0.6,
-      "ability": "dash"
+      "ability": "dash",
+      "passives": [
+        "step_up"
+      ]
     },
     "minecraft:llama": {
+      "tier": 2,
+      "role": "control",
       "health": 22,
       "damage": 1,
       "speed": 1.0,
       "ability": "spit"
     },
     "minecraft:trader_llama": {
+      "tier": 2,
+      "role": "control",
       "health": 22,
       "damage": 1,
       "speed": 1.0,
       "ability": "spit"
     },
-    "minecraft:bee": {
-      "health": 10,
-      "damage": 2,
-      "speed": 1.1,
-      "ability": "sting",
-      "flying": true,
-      "hit_effects": [
-        {
-          "effect": "minecraft:poison",
-          "seconds": 10,
-          "level": 1
-        }
-      ]
-    },
-    "minecraft:parrot": {
-      "health": 6,
-      "damage": 1,
-      "speed": 1.0,
-      "flying": true
-    },
-    "minecraft:bat": {
-      "health": 6,
-      "damage": 1,
-      "speed": 1.0,
-      "ability": "echolocation",
-      "flying": true,
-      "passives": [
-        "night_vision"
-      ]
-    },
     "minecraft:dolphin": {
+      "tier": 2,
+      "role": "aquatic",
       "health": 10,
       "damage": 3,
       "speed": 1.0,
@@ -187,66 +361,17 @@
       ]
     },
     "minecraft:turtle": {
+      "tier": 2,
+      "role": "tank",
       "health": 30,
       "damage": 1,
       "speed": 0.5,
       "ability": "shell",
       "amphibious": true
     },
-    "minecraft:axolotl": {
-      "health": 14,
-      "damage": 2,
-      "speed": 0.8,
-      "ability": "play_dead",
-      "amphibious": true
-    },
-    "minecraft:frog": {
-      "health": 10,
-      "damage": 2,
-      "speed": 1.0,
-      "jump": 0.8,
-      "ability": "tongue",
-      "amphibious": true
-    },
-    "minecraft:squid": {
-      "health": 10,
-      "damage": 1,
-      "ability": "ink",
-      "aquatic": true
-    },
-    "minecraft:glow_squid": {
-      "health": 10,
-      "damage": 1,
-      "ability": "ink",
-      "aquatic": true,
-      "passives": [
-        "night_vision"
-      ]
-    },
-    "minecraft:pufferfish": {
-      "health": 3,
-      "damage": 1,
-      "ability": "inflate",
-      "aquatic": true,
-      "hit_effects": [],
-      "aura_effects": []
-    },
-    "minecraft:cod": {
-      "health": 3,
-      "damage": 1,
-      "aquatic": true
-    },
-    "minecraft:salmon": {
-      "health": 3,
-      "damage": 1,
-      "aquatic": true
-    },
-    "minecraft:tropical_fish": {
-      "health": 3,
-      "damage": 1,
-      "aquatic": true
-    },
     "minecraft:strider": {
+      "tier": 2,
+      "role": "scout",
       "health": 20,
       "damage": 1,
       "speed": 1.0,
@@ -255,590 +380,427 @@
         "fire_immune"
       ]
     },
-    "minecraft:chicken": {
-      "health": 4,
+    "minecraft:sniffer": {
+      "tier": 2,
+      "role": "scout",
+      "health": 14,
       "damage": 1,
-      "speed": 0.9,
-      "passives": [
-        "slow_fall"
-      ]
+      "speed": 0.6,
+      "ability": "sniff"
     },
     "minecraft:panda": {
+      "tier": 2,
+      "role": "tank",
       "health": 20,
       "damage": 6,
       "speed": 0.7,
-      "attack_speed": 1.0
+      "attack_speed": 1.0,
+      "ability": "roll"
     },
-    "minecraft:sniffer": {
-      "health": 14,
-      "damage": 1,
-      "speed": 0.6
-    },
-    "minecraft:cow": {
-      "damage": 1,
-      "speed": 0.8
-    },
-    "minecraft:mooshroom": {
-      "damage": 1,
-      "speed": 0.8
-    },
-    "minecraft:pig": {
-      "damage": 1,
-      "speed": 1.0
-    },
-    "minecraft:sheep": {
-      "damage": 1,
-      "speed": 0.9
-    },
-    "alexsmobs:alligator_snapping_turtle": {
-      "ability": "jaw_lock",
-      "amphibious": true
-    },
-    "alexsmobs:anteater": {
-      "ability": "tongue"
-    },
-    "alexsmobs:bald_eagle": {
+    "minecraft:phantom": {
+      "tier": 2,
+      "role": "flying",
+      "health": 20,
+      "damage": 4,
+      "speed": 1.0,
       "ability": "dive",
-      "flying": true
-    },
-    "alexsmobs:banana_slug": {
-      "passives": [
-        "climb"
-      ]
-    },
-    "alexsmobs:bison": {
-      "ability": "ram"
-    },
-    "alexsmobs:blobfish": {
-      "aquatic": true
-    },
-    "alexsmobs:blue_jay": {
-      "flying": true
-    },
-    "alexsmobs:bunfungus": {
-      "ability": "super_jump"
-    },
-    "alexsmobs:cachalot_whale": {
-      "ability": "whale_echo",
-      "aquatic": true
-    },
-    "alexsmobs:caiman": {
-      "ability": "death_roll",
-      "amphibious": true
-    },
-    "alexsmobs:capuchin_monkey": {
-      "ability": "dart"
-    },
-    "alexsmobs:catfish": {
-      "aquatic": true
-    },
-    "alexsmobs:cockroach": {},
-    "alexsmobs:comb_jelly": {
+      "flying": true,
       "passives": [
         "night_vision"
-      ],
-      "aquatic": true
+      ]
     },
-    "alexsmobs:cosmaw": {
-      "ability": "ender_blink",
-      "flying": true
+    "minecraft:polar_bear": {
+      "tier": 3,
+      "role": "damage",
+      "health": 30,
+      "damage": 6,
+      "speed": 1.15,
+      "attack_speed": 1.2,
+      "ability": "roar"
     },
-    "alexsmobs:cosmic_cod": {
-      "flying": true
+    "minecraft:hoglin": {
+      "tier": 3,
+      "role": "tank",
+      "health": 40,
+      "damage": 6,
+      "speed": 1.0,
+      "attack_speed": 1.0,
+      "knockback_resistance": 0.6,
+      "ability": "toss"
     },
-    "alexsmobs:crocodile": {
-      "ability": "death_roll",
-      "amphibious": true
+    "minecraft:zoglin": {
+      "tier": 3,
+      "role": "damage",
+      "health": 40,
+      "damage": 6,
+      "speed": 1.05,
+      "attack_speed": 1.0,
+      "knockback_resistance": 0.6,
+      "ability": "toss"
     },
-    "alexsmobs:crow": {
-      "flying": true
-    },
-    "alexsmobs:devils_hole_pupfish": {
-      "aquatic": true
-    },
-    "alexsmobs:dropbear": {
-      "ability": "tree_drop",
+    "minecraft:guardian": {
+      "tier": 3,
+      "role": "aquatic",
+      "health": 30,
+      "damage": 6,
+      "speed": 1.0,
+      "ability": "guardian_beam",
+      "aquatic": true,
       "passives": [
+        "thorns"
+      ]
+    },
+    "minecraft:ravager": {
+      "tier": 4,
+      "role": "tank",
+      "health": 100,
+      "damage": 12,
+      "speed": 1.2,
+      "attack_speed": 0.8,
+      "knockback_resistance": 0.75,
+      "ability": "stun_roar",
+      "passives": [
+        "leaf_breaker"
+      ]
+    },
+    "alexsmobs:raccoon": {
+      "tier": 1,
+      "role": "scout",
+      "health": 10,
+      "damage": 2,
+      "speed": 1.25,
+      "passives": [
+        "night_vision",
         "climb"
       ]
     },
-    "alexsmobs:elephant": {
-      "ability": "stomp"
-    },
-    "alexsmobs:emu": {
-      "ability": "dash",
+    "alexsmobs:crow": {
+      "tier": 1,
+      "role": "flying",
+      "health": 8,
+      "damage": 2,
+      "speed": 1.0,
+      "flying": true,
       "passives": [
         "dodge"
       ]
     },
-    "alexsmobs:endergrade": {
-      "passives": [
-        "slow_fall"
-      ],
-      "flying": true
-    },
-    "alexsmobs:enderiophage": {
-      "ability": "ender_blink",
-      "passives": [
-        "climb"
+    "alexsmobs:rattlesnake": {
+      "tier": 2,
+      "role": "control",
+      "health": 8,
+      "damage": 3,
+      "speed": 1.0,
+      "ability": "rattle",
+      "hit_effects": [
+        {
+          "effect": "minecraft:poison",
+          "seconds": 5,
+          "level": 1
+        }
       ]
-    },
-    "alexsmobs:flutter": {
-      "flying": true
-    },
-    "alexsmobs:fly": {
-      "flying": true
-    },
-    "alexsmobs:flying_fish": {
-      "ability": "water_dash",
-      "passives": [
-        "glide"
-      ],
-      "aquatic": true
-    },
-    "alexsmobs:frilled_shark": {
-      "ability": "water_dash",
-      "aquatic": true
-    },
-    "alexsmobs:froststalker": {
-      "ability": "pounce",
-      "passives": [
-        "snow_walk"
-      ]
-    },
-    "alexsmobs:gazelle": {
-      "ability": "dash"
-    },
-    "alexsmobs:gelada_monkey": {
-      "ability": "troop_call"
-    },
-    "alexsmobs:giant_squid": {
-      "ability": "tentacles",
-      "aquatic": true
-    },
-    "alexsmobs:gorilla": {
-      "ability": "ground_pound"
-    },
-    "alexsmobs:grizzly_bear": {
-      "ability": "roar"
-    },
-    "alexsmobs:hammerhead_shark": {
-      "ability": "water_dash",
-      "aquatic": true
-    },
-    "alexsmobs:hummingbird": {
-      "flying": true
-    },
-    "alexsmobs:jerboa": {
-      "ability": "super_jump"
     },
     "alexsmobs:kangaroo": {
+      "tier": 2,
+      "role": "mobility",
+      "health": 22,
+      "damage": 4,
+      "speed": 1.35,
+      "jump": 0.8,
       "ability": "kick"
     },
-    "alexsmobs:komodo_dragon": {},
-    "alexsmobs:laviathan": {
+    "alexsmobs:komodo_dragon": {
+      "tier": 2,
+      "role": "damage",
+      "health": 30,
+      "damage": 5,
+      "speed": 1.0,
+      "hit_effects": [
+        {
+          "effect": "minecraft:poison",
+          "seconds": 8,
+          "level": 1
+        }
+      ],
       "passives": [
-        "lava_swim"
+        "thorns"
       ]
     },
-    "alexsmobs:leafcutter_ant": {},
-    "alexsmobs:lobster": {
-      "ability": "pinch",
-      "amphibious": true
-    },
-    "alexsmobs:maned_wolf": {
-      "ability": "pounce"
-    },
-    "alexsmobs:mantis_shrimp": {
-      "ability": "punch",
-      "aquatic": true
-    },
-    "alexsmobs:mimic_octopus": {
-      "ability": "camouflage",
-      "aquatic": true
-    },
-    "alexsmobs:moose": {
-      "ability": "ram"
-    },
-    "alexsmobs:mudskipper": {
-      "ability": "mud_ball",
-      "amphibious": true
-    },
-    "alexsmobs:mungus": {},
-    "alexsmobs:orca": {
-      "ability": "water_dash",
-      "aquatic": true
-    },
-    "alexsmobs:platypus": {
-      "ability": "electroreception",
-      "amphibious": true
-    },
-    "alexsmobs:potoo": {
-      "ability": "camouflage",
+    "alexsmobs:bald_eagle": {
+      "tier": 2,
+      "role": "flying",
+      "health": 20,
+      "damage": 5,
+      "speed": 1.0,
+      "ability": "dive",
       "flying": true
     },
-    "alexsmobs:raccoon": {},
-    "alexsmobs:rain_frog": {},
-    "alexsmobs:rattlesnake": {
-      "ability": "rattle"
-    },
-    "alexsmobs:rhinoceros": {
-      "ability": "rhino_charge"
-    },
-    "alexsmobs:roadrunner": {
-      "ability": "sprint"
-    },
-    "alexsmobs:rocky_roller": {
-      "ability": "roll"
-    },
-    "alexsmobs:seagull": {
-      "flying": true
-    },
-    "alexsmobs:seal": {
-      "ability": "water_dash",
-      "amphibious": true
-    },
-    "alexsmobs:sea_bear": {
-      "ability": "roar",
-      "aquatic": true
-    },
-    "alexsmobs:shoebill": {
-      "ability": "peck"
-    },
-    "alexsmobs:skelewag": {
+    "alexsmobs:hammerhead_shark": {
+      "tier": 2,
+      "role": "aquatic",
+      "health": 30,
+      "damage": 6,
       "ability": "water_dash",
       "aquatic": true
-    },
-    "alexsmobs:skreecher": {
-      "ability": "skreech",
-      "passives": [
-        "climb"
-      ]
-    },
-    "alexsmobs:skunk": {
-      "ability": "spray"
     },
     "alexsmobs:snow_leopard": {
+      "tier": 2,
+      "role": "damage",
+      "health": 30,
+      "damage": 6,
+      "speed": 1.4,
       "ability": "leap",
       "passives": [
         "snow_walk",
         "no_fall"
       ]
     },
-    "alexsmobs:soul_vulture": {
-      "flying": true
-    },
-    "alexsmobs:spectre": {
-      "flying": true
-    },
-    "alexsmobs:stradpole": {
-      "passives": [
-        "lava_swim"
-      ]
-    },
-    "alexsmobs:straddler": {
-      "ability": "harpoon",
-      "passives": [
-        "fire_immune",
-        "lava_walk"
-      ]
-    },
-    "alexsmobs:sugar_glider": {
-      "passives": [
-        "glide",
-        "climb"
-      ]
-    },
-    "alexsmobs:sunbird": {
-      "ability": "sun_blessing",
-      "passives": [
-        "fire_immune"
-      ],
-      "flying": true
-    },
-    "alexsmobs:tarantula_hawk": {
-      "ability": "paralysis",
-      "flying": true
-    },
-    "alexsmobs:tasmanian_devil": {
-      "ability": "devil_screech"
-    },
-    "alexsmobs:terrapin": {
-      "ability": "shell",
+    "alexsmobs:crocodile": {
+      "tier": 3,
+      "role": "tank",
+      "health": 30,
+      "damage": 8,
+      "armor": 4,
+      "speed": 1.0,
+      "ability": "death_roll",
       "amphibious": true
     },
+    "alexsmobs:bison": {
+      "tier": 3,
+      "role": "tank",
+      "health": 40,
+      "damage": 6,
+      "speed": 1.15,
+      "knockback_resistance": 0.5,
+      "ability": "ram"
+    },
+    "alexsmobs:moose": {
+      "tier": 3,
+      "role": "mobility",
+      "health": 45,
+      "damage": 7,
+      "speed": 1.3,
+      "knockback_resistance": 0.4,
+      "ability": "ram"
+    },
     "alexsmobs:tiger": {
+      "tier": 3,
+      "role": "damage",
+      "health": 50,
+      "damage": 8,
+      "speed": 1.4,
       "ability": "pounce"
     },
-    "alexsmobs:toucan": {
-      "flying": true
+    "alexsmobs:grizzly_bear": {
+      "tier": 3,
+      "role": "tank",
+      "health": 50,
+      "damage": 8,
+      "speed": 1.15,
+      "attack_speed": 1.0,
+      "knockback_resistance": 0.5,
+      "ability": "roar"
     },
-    "alexsmobs:triops": {
+    "alexsmobs:gorilla": {
+      "tier": 3,
+      "role": "damage",
+      "health": 50,
+      "damage": 7,
+      "speed": 1.1,
+      "knockback_resistance": 0.5,
+      "ability": "ground_pound"
+    },
+    "alexsmobs:orca": {
+      "tier": 3,
+      "role": "aquatic",
+      "health": 50,
+      "damage": 8,
+      "ability": "water_dash",
       "aquatic": true
     },
-    "alexsmobs:tusklin": {
-      "ability": "toss"
+    "alexsmobs:rhinoceros": {
+      "tier": 4,
+      "role": "tank",
+      "health": 70,
+      "damage": 9,
+      "armor": 6,
+      "speed": 1.2,
+      "attack_speed": 0.9,
+      "knockback_resistance": 0.8,
+      "ability": "rhino_charge"
     },
-    "alexsmobs:crimson_mosquito": {
-      "ability": "blood_drain",
-      "flying": true
-    },
-    "alexsmobs:warped_mosco": {
-      "ability": "blood_drain",
-      "flying": true
-    },
-    "alexsmobs:warped_toad": {
-      "ability": "tongue",
+    "alexsmobs:elephant": {
+      "tier": 4,
+      "role": "tank",
+      "health": 82,
+      "damage": 10,
+      "armor": 4,
+      "speed": 1.0,
+      "attack_speed": 0.8,
+      "knockback_resistance": 0.9,
+      "ability": "stomp",
       "passives": [
-        "fire_immune"
+        "leaf_breaker"
       ]
     },
-    "alexscaves:subterranodon": {
+    "alexscaves:gummy_bear": {
+      "tier": 2,
+      "role": "tank",
+      "health": 30,
+      "damage": 5,
+      "speed": 1.0,
       "passives": [
         "no_fall"
-      ],
-      "flying": true
+      ]
     },
     "alexscaves:vallumraptor": {
+      "tier": 2,
+      "role": "damage",
+      "health": 20,
+      "damage": 4,
+      "speed": 1.45,
       "ability": "leap"
     },
+    "alexscaves:subterranodon": {
+      "tier": 2,
+      "role": "flying",
+      "health": 20,
+      "damage": 4,
+      "flying": true,
+      "passives": [
+        "no_fall"
+      ]
+    },
+    "alexscaves:candicorn": {
+      "tier": 3,
+      "role": "mobility",
+      "health": 40,
+      "damage": 6,
+      "speed": 1.4,
+      "ability": "ram"
+    },
     "alexscaves:grottoceratops": {
+      "tier": 4,
+      "role": "tank",
+      "health": 70,
+      "damage": 8,
+      "armor": 4,
+      "speed": 1.1,
+      "attack_speed": 0.9,
+      "knockback_resistance": 0.7,
       "ability": "ram"
     },
     "alexscaves:relicheirus": {
-      "ability": "claw_slash"
-    },
-    "alexscaves:tremorsaurus": {
-      "ability": "stun_roar"
-    },
-    "alexscaves:atlatitan": {
-      "ability": "big_stomp"
-    },
-    "alexscaves:raycat": {
+      "tier": 4,
+      "role": "damage",
+      "health": 60,
+      "damage": 9,
+      "speed": 1.1,
+      "attack_speed": 0.9,
+      "knockback_resistance": 0.5,
+      "ability": "claw_slash",
       "passives": [
-        "night_vision"
+        "leaf_breaker"
       ]
     },
-    "alexscaves:gammaroach": {},
-    "alexscaves:brainiac": {
-      "ability": "toxic_barrel"
-    },
-    "alexscaves:lanternfish": {
-      "aquatic": true
-    },
-    "alexscaves:radgill": {
-      "aquatic": true
-    },
-    "alexscaves:trilocaris": {
-      "aquatic": true
-    },
-    "alexscaves:tripodfish": {
-      "aquatic": true
-    },
-    "alexscaves:sea_pig": {
-      "aquatic": true
-    },
-    "alexscaves:sweetish_fish": {
-      "aquatic": true
-    },
-    "alexscaves:hullbreaker": {
-      "ability": "abyssal_charge",
-      "aquatic": true
-    },
-    "alexscaves:gossamer_worm": {
-      "aquatic": true
-    },
-    "alexscaves:gloomoth": {
-      "flying": true
-    },
-    "alexscaves:corrodent": {
-      "ability": "burrow"
-    },
-    "alexscaves:vesper": {
-      "ability": "echolocation",
+    "mowziesmobs:foliaath": {
+      "tier": 2,
+      "role": "control",
+      "health": 20,
+      "damage": 8,
+      "attack_speed": 0.8,
+      "ability": "camouflage",
       "passives": [
-        "night_vision"
-      ],
-      "flying": true
-    },
-    "alexscaves:forsaken": {
-      "ability": "sonic_scream"
-    },
-    "alexscaves:candicorn": {
-      "ability": "ram"
-    },
-    "alexscaves:gummy_bear": {},
-    "alexscaves:caramel_cube": {},
-    "mowziesmobs:frostmaw": {
-      "ability": "ice_breath",
-      "passives": [
-        "snow_walk"
+        "rooted"
       ]
     },
     "mowziesmobs:grottol": {
+      "tier": 2,
+      "role": "scout",
+      "health": 20,
+      "damage": 2,
+      "armor": 10,
+      "speed": 1.1,
       "ability": "burrow"
     },
-    "mowziesmobs:lantern": {
-      "flying": true
-    },
     "mowziesmobs:naga": {
+      "tier": 3,
+      "role": "flying",
+      "health": 30,
+      "damage": 6,
       "ability": "naga_spit",
       "flying": true
     },
-    "mowziesmobs:foliaath": {
-      "ability": "camouflage",
-      "passives": [
-        "rooted"
-      ]
-    },
-    "mowziesmobs:baby_foliaath": {
-      "ability": "camouflage",
-      "passives": [
-        "rooted"
-      ]
-    },
-    "mowziesmobs:elokosa_howler": {
-      "ability": "howl",
-      "passives": [
-        "climb"
-      ]
-    },
-    "cataclysm:amethyst_crab": {
-      "ability": "big_stomp"
-    },
-    "cataclysm:clawdian": {
-      "ability": "big_pinch",
-      "amphibious": true
-    },
-    "cataclysm:lionfish": {
-      "ability": "spine",
-      "aquatic": true
-    },
     "cataclysm:urchinkin": {
+      "tier": 1,
+      "role": "tank",
+      "health": 10,
+      "damage": 3,
+      "armor": 2,
+      "speed": 1.0,
       "passives": [
         "thorns"
       ]
     },
+    "cataclysm:lionfish": {
+      "tier": 2,
+      "role": "aquatic",
+      "health": 14,
+      "damage": 4,
+      "ability": "spine",
+      "aquatic": true
+    },
     "cataclysm:symbiocto": {
+      "tier": 2,
+      "role": "aquatic",
+      "health": 20,
+      "damage": 3,
       "ability": "ink",
       "aquatic": true
     },
     "cataclysm:endermaptera": {
+      "tier": 2,
+      "role": "mobility",
+      "health": 24,
+      "damage": 4,
+      "speed": 1.25,
       "ability": "ender_blink",
       "passives": [
         "climb"
       ]
     },
-    "cataclysm:modern_remnant": {
-      "ability": "roar"
-    },
-    "cataclysm:the_baby_leviathan": {
-      "ability": "water_dash",
-      "aquatic": true
-    },
-    "cataclysm:hippocamtus": {
-      "ability": "spear_charge",
-      "aquatic": true
-    },
-    "cataclysm:cindaria": {
-      "ability": "jelly_shock",
-      "aquatic": true
-    },
-    "skarrier_mobs:bowlder": {
-      "ability": "spin"
-    },
-    "skarrier_mobs:colossadon": {
-      "ability": "big_stomp"
-    },
-    "skarrier_mobs:dangle": {
-      "ability": "lasso"
-    },
-    "skarrier_mobs:gadlisk": {
-      "flying": true
-    },
-    "skarrier_mobs:glowin": {
+    "traveloptics:snow_fox": {
+      "tier": 1,
+      "role": "scout",
+      "health": 15,
+      "damage": 4,
+      "speed": 1.35,
+      "ability": "leap",
       "passives": [
+        "snow_walk",
         "night_vision"
       ]
     },
-    "skarrier_mobs:hellamander": {
-      "ability": "fire_breath",
-      "passives": [
-        "fire_immune"
-      ],
-      "amphibious": true
-    },
-    "skarrier_mobs:krill": {
-      "aquatic": true
-    },
-    "skarrier_mobs:quake": {
-      "ability": "stomp"
-    },
-    "skarrier_mobs:roe": {
-      "flying": true
-    },
-    "skarrier_mobs:serene": {
-      "ability": "tranquility",
-      "flying": true
-    },
-    "skarrier_mobs:slither": {},
-    "skarrier_mobs:slither_matriarch": {
-      "ability": "constrict"
-    },
-    "skarrier_mobs:trawler": {
-      "ability": "ram"
-    },
-    "skarrier_mobs:vicemaw": {
-      "ability": "bite_hold",
-      "aquatic": true
-    },
-    "skarrier_mobs:viruleon": {
-      "ability": "tail_strike"
-    },
-    "skarrier_mobs:voidrake": {
-      "ability": "void_breath",
-      "flying": true
-    },
-    "skarrier_mobs:wretch": {
-      "ability": "roar"
-    },
-    "skarrier_mobs:eater": {
-      "ability": "bite_hold",
-      "passives": [
-        "rooted"
-      ]
-    },
-    "skarrier_mobs:gorger": {
-      "ability": "acid_spit",
-      "passives": [
-        "rooted"
-      ]
-    },
-    "skarrier_mobs:carniflore": {
-      "ability": "bite_hold",
-      "passives": [
-        "rooted"
-      ]
-    },
-    "skarrier_mobs:snap": {
-      "ability": "bite_hold",
-      "passives": [
-        "rooted"
-      ]
-    },
     "irons_spellbooks:ice_spider": {
+      "tier": 2,
+      "role": "control",
+      "health": 30,
+      "damage": 5,
+      "speed": 1.3,
       "ability": "web",
       "passives": [
         "climb",
         "snow_walk"
       ]
     },
-    "traveloptics:snow_fox": {
-      "ability": "leap",
-      "passives": [
-        "snow_walk",
-        "night_vision"
-      ]
+    "iceandfire:hippogryph": {
+      "tier": 3,
+      "role": "flying",
+      "health": 40,
+      "damage": 5,
+      "speed": 1.3,
+      "ability": "dive",
+      "flying": true
     }
   },
   "abilities": {
@@ -1466,6 +1428,22 @@
       "width": 1.2,
       "damage": 8,
       "stun_seconds": 1.5
+    },
+    "guardian_beam": {
+      "type": "sonic",
+      "cooldown_seconds": 12,
+      "range": 15,
+      "width": 0.8,
+      "damage": 7,
+      "stun_seconds": 0,
+      "particle": "bubble",
+      "sound": "minecraft:entity.guardian.attack"
+    },
+    "sniff": {
+      "type": "echolocation",
+      "cooldown_seconds": 20,
+      "radius": 24,
+      "duration_seconds": 8
     },
     "jelly_shock": {
       "type": "sonic",

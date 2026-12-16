@@ -1,0 +1,31 @@
+0 Raio do Guardião
+1 Um raio em linha reta que causa dano a tudo que atravessa.
+2 Faro
+3 Você fareja as criaturas ao redor: elas brilham por alguns segundos (só para você).
+4 Pastar: na grama você se cura aos poucos
+5 Sobe blocos sem pular
+6 Nada ainda mais rápido
+7 Tanque
+8 Dano
+9 Mobilidade
+10 Exploração
+11 Controle
+12 Suporte
+13 Água
+14 Voo
+15 Formas de nível %s exigem nível %s.
+16 Nível %s · %s
+17 Forma a partir do nível %s
+18 ???
+19 Espécie não descoberta: estude-a ou faça o Ritual do Druida em seus restos.
+20 Nível das formas de nível II
+21 Nível das formas de nível III
+22 Nível das formas de nível IV
+23 Mana das formas de nível I
+24 Mana das formas de nível II
+25 Mana das formas de nível III
+26 Mana das formas de nível IV
+27 Pastar: vida curada
+28 Pastar: a cada
+29 Altura extra de passo (blocos)
+30 Nado extra dos peixes

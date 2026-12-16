@@ -28,32 +28,32 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Qué mobs son "animales y bestias" para el Druida y los números de cada forma. Lo que no está en la tabla del
- * datapack ({@code abilities/druid_beasts.json}) sale de los atributos del mob.
+ * Qué mobs son formas del Druida y los números de cada forma.
  * <ul>
- *   <li>Valen solos los de categoría de animal (CREATURE, AMBIENT, WATER_*, AXOLOTLS), más los del tag
- *       {@code druid/allowed}; nunca los del tag {@code druid/forbidden}, los jugadores ni los que tienen más vida que
- *       {@code max_health} de beast_lore (salvo los permitidos a mano).</li>
- *   <li>Poder = vida + {@code damage_weight} × daño. Puntos de conocimiento = 1 + poder / {@code power_per_point} (de 1
- *       a {@code max_points}). Maná = {@code mana_base} + {@code mana_per_power} × poder, más caro si vuela o es acuática.</li>
+ *   <li><b>Lista cerrada:</b> solo vale una especie con fila en la tabla del datapack
+ *       ({@code abilities/druid_beasts.json}), que exista en el pack y que no esté en el tag {@code druid/forbidden}.
+ *       Un datapack puede añadir o quitar filas.</li>
+ *   <li><b>Rango</b> ({@code tier}, 1-4): pide nivel ({@code tierN_level} de Forma Salvaje; el I, ninguno), da los
+ *       puntos de conocimiento (tantos como el rango) y el maná ({@code tierN_mana}, más caro si vuela o es acuática).
+ *       La fila puede fijar {@code points} y {@code mana}.</li>
+ *   <li>Lo que falte en la fila sale de los atributos del mob (solo como respaldo para filas de datapacks).</li>
  * </ul>
  * Funciona en los dos lados (el cliente lo usa para la pantalla del bestiario).
  */
 public final class Beasts {
-    public static final TagKey<EntityType<?>> ALLOWED = TagKey.create(Registries.ENTITY_TYPE, RpgClasses.id("druid/allowed"));
     public static final TagKey<EntityType<?>> FORBIDDEN = TagKey.create(Registries.ENTITY_TYPE, RpgClasses.id("druid/forbidden"));
-    private static final Set<MobCategory> ANIMALS = Set.of(MobCategory.CREATURE, MobCategory.AMBIENT, MobCategory.WATER_CREATURE,
-            MobCategory.WATER_AMBIENT, MobCategory.UNDERGROUND_WATER_CREATURE, MobCategory.AXOLOTLS);
     private static final Set<MobCategory> WATER = Set.of(MobCategory.WATER_CREATURE, MobCategory.WATER_AMBIENT,
             MobCategory.UNDERGROUND_WATER_CREATURE);
 
     /**
      * Números de una forma (sin las mejoras del jugador). {@code power}: lo fuerte que es (decide puntos y maná).
-     * {@code points}: conocimiento que pide. {@code mana}: maná base antes de ramas y perks.
+     * {@code points}: conocimiento que pide. {@code mana}: maná base antes de ramas y perks. {@code tier}: rango (1-4).
+     * {@code role}: papel de la forma (tank, damage, mobility, scout, control, support, aquatic, flying).
      */
     public record Info(String id, EntityType<?> type, double health, double damage, double armor, double speed,
                        double attackSpeed, double jump, double knockbackResistance, boolean flying, boolean aquatic,
-                       boolean amphibious, String ability, List<String> passives, double power, int points, double mana) {
+                       boolean amphibious, String ability, List<String> passives, double power, int points, double mana,
+                       int tier, String role) {
         public boolean breathesWater() {
             return aquatic || amphibious;
         }
@@ -88,15 +88,23 @@ public final class Beasts {
 
     // ------------------------------------------------------------------ ¿vale?
 
-    /** ¿Es un animal o una bestia en la que el Druida puede aprender a transformarse? */
+    /** ¿Es una de las formas de la lista cerrada (fila en la tabla, existe en el pack y no está vetada)? */
     public static boolean eligible(EntityType<?> type, boolean client) {
         if (type == null || type == EntityType.PLAYER || !DefaultAttributes.hasSupplier(type)) return false;
         if (type.is(FORBIDDEN)) return false;
-        boolean allowed = type.is(ALLOWED);
-        if (!allowed && !ANIMALS.contains(type.getCategory())) return false;
-        if (allowed) return true;
-        Info info = info(type, client);
-        return info != null && info.health() <= Druid.number(Druid.BEAST_LORE, "max_health", 100, client);
+        JsonObject table = table(client);
+        return table.has("beasts") && table.get("beasts").isJsonObject() && table.getAsJsonObject("beasts").has(id(type));
+    }
+
+    /** Todas las formas de la lista cerrada que existen en este pack, en el orden de la tabla. */
+    public static List<String> all(boolean client) {
+        JsonObject table = table(client);
+        List<String> out = new ArrayList<>();
+        if (!table.has("beasts") || !table.get("beasts").isJsonObject()) return out;
+        for (String id : table.getAsJsonObject("beasts").keySet()) {
+            if (eligible(type(id), client)) out.add(id);
+        }
+        return out;
     }
 
     public static boolean eligible(Entity e) {
@@ -143,34 +151,64 @@ public final class Beasts {
         AttributeSupplier attrs = DefaultAttributes.getSupplier((EntityType<? extends LivingEntity>) type);
         MobCategory cat = type.getCategory();
 
+        // Fila de la lista cerrada (con rango): todo a mano; lo que no ponga vale 0, no, o x1. Solo las filas antiguas de
+        // datapacks (sin rango) completan lo que falta con los atributos del mob.
+        boolean manual = row.has("tier");
         double health = num(row, "health", base(attrs, Attributes.MAX_HEALTH, 10));
         double damage = num(row, "damage", base(attrs, Attributes.ATTACK_DAMAGE, 1));
-        double armor = num(row, "armor", base(attrs, Attributes.ARMOR, 0));
-        boolean flying = bool(row, "flying", cat == MobCategory.AMBIENT || attrs.hasAttribute(Attributes.FLYING_SPEED));
-        boolean aquatic = bool(row, "aquatic", WATER.contains(cat));
-        boolean amphibious = bool(row, "amphibious", cat == MobCategory.AXOLOTLS);
+        double armor = num(row, "armor", manual ? 0 : base(attrs, Attributes.ARMOR, 0));
+        boolean flying = bool(row, "flying", !manual && (cat == MobCategory.AMBIENT || attrs.hasAttribute(Attributes.FLYING_SPEED)));
+        boolean aquatic = bool(row, "aquatic", !manual && WATER.contains(cat));
+        boolean amphibious = bool(row, "amphibious", !manual && cat == MobCategory.AXOLOTLS);
         double minSpeed = Druid.number(Druid.WILD_SHAPE, "form_min_speed", .5, client);
         double maxSpeed = Druid.number(Druid.WILD_SHAPE, "form_max_speed", 1.6, client);
         double walk = base(attrs, Attributes.MOVEMENT_SPEED, .25);
         // Los mobs se mueven con la velocidad al cuadrado (entrada × velocidad); el jugador, con la velocidad tal cual.
-        double speed = num(row, "speed", flying || aquatic ? 1.0 : Math.max(minSpeed, Math.min(maxSpeed, walk * walk * 16)));
+        double speed = num(row, "speed", manual || flying || aquatic ? 1.0 : Math.max(minSpeed, Math.min(maxSpeed, walk * walk * 16)));
         double attackSpeed = num(row, "attack_speed", Druid.number(Druid.WILD_SHAPE, "form_attack_speed", 1.6, client));
         double jump = num(row, "jump", 0);
-        double kb = num(row, "knockback_resistance", base(attrs, Attributes.KNOCKBACK_RESISTANCE, 0));
+        double kb = num(row, "knockback_resistance", manual ? 0 : base(attrs, Attributes.KNOCKBACK_RESISTANCE, 0));
         String ability = row.has("ability") ? row.get("ability").getAsString() : null;
         List<String> passives = new ArrayList<>();
         if (row.has("passives") && row.get("passives").isJsonArray()) {
             for (JsonElement e : row.getAsJsonArray("passives")) passives.add(e.getAsString());
         }
         double power = health + Druid.number(Druid.WILD_SHAPE, "damage_weight", 3, client) * damage;
-        int maxPoints = (int) Druid.number(Druid.BEAST_LORE, "max_points", 6, client);
-        int points = (int) num(row, "points", Math.max(1, Math.min(maxPoints,
-                1 + Math.floor(power / Math.max(1, Druid.number(Druid.BEAST_LORE, "power_per_point", 20, client))))));
-        double mana = row.has("mana") ? row.get("mana").getAsDouble() : manaFor(power, flying, aquatic && !amphibious, client);
+        int tier = Math.max(1, Math.min(4, (int) num(row, "tier", 1)));
+        String role = row.has("role") && row.get("role").isJsonPrimitive() ? row.get("role").getAsString() : "";
+        int points = (int) Math.max(1, num(row, "points", tier));
+        double mana = row.has("mana") ? row.get("mana").getAsDouble() : tierMana(tier, flying, aquatic && !amphibious, client);
         Info info = new Info(id, type, Math.max(1, health), Math.max(0, damage), Math.max(0, armor), speed, Math.max(.2, attackSpeed),
-                jump, Math.max(0, Math.min(1, kb)), flying, aquatic, amphibious, ability, List.copyOf(passives), power, points, mana);
+                jump, Math.max(0, Math.min(1, kb)), flying, aquatic, amphibious, ability, List.copyOf(passives), power, points, mana,
+                tier, role);
         cache.put(id, info);
         return info;
+    }
+
+    /** Maná de una forma de ese rango ({@code tierN_mana}), más caro si vuela o es acuática. */
+    private static double tierMana(int tier, boolean flying, boolean aquatic, boolean client) {
+        double[] fallback = {20, 35, 55, 80};
+        double mana = Druid.number(Druid.WILD_SHAPE, "tier" + tier + "_mana", fallback[tier - 1], client);
+        if (flying) mana *= 1 + Druid.number(Druid.WILD_SHAPE, "flying_cost", .25, client);
+        if (aquatic) mana *= 1 + Druid.number(Druid.WILD_SHAPE, "aquatic_cost", .25, client);
+        return mana;
+    }
+
+    /** Nivel Total que pide una forma de ese rango (el rango I, ninguno). */
+    public static int tierLevel(int tier, boolean client) {
+        if (tier <= 1) return 0;
+        double[] fallback = {0, 10, 20, 30};
+        return (int) Druid.number(Druid.WILD_SHAPE, "tier" + tier + "_level", fallback[Math.min(4, tier) - 1], client);
+    }
+
+    /** Rango en números romanos (I-IV). */
+    public static String roman(int tier) {
+        return switch (tier) {
+            case 2 -> "II";
+            case 3 -> "III";
+            case 4 -> "IV";
+            default -> "I";
+        };
     }
 
     private static double manaFor(double power, boolean flying, boolean aquatic, boolean client) {
@@ -183,7 +221,7 @@ public final class Beasts {
     /**
      * Quimera (adenda, 6.3): vida, armadura y tamaño del torso; daño de la cabeza; movimiento (velocidad, salto, vuelo,
      * agua) de las patas; habilidad especial del instinto. Rasgos: los de las patas y los del instinto. Su poder es la
-     * suma del de las cuatro partes (propuesta, [MEDIR]).
+     * suma del de las cuatro partes (propuesta, [MEDIR]); su rango, el más alto de las cuatro.
      */
     public static Info chimera(FormSpec.Chimera c, boolean client) {
         Info head = info(c.head(), client), torso = info(c.torso(), client), legs = info(c.legs(), client), inst = info(c.instinct(), client);
@@ -192,9 +230,10 @@ public final class Beasts {
         passives.addAll(inst.passives());
         double power = head.power() + torso.power() + legs.power() + inst.power();
         double mana = manaFor(power, legs.flying(), legs.aquatic() && !legs.amphibious(), client);
+        int tier = Math.max(Math.max(head.tier(), torso.tier()), Math.max(legs.tier(), inst.tier()));
         return new Info(torso.id(), torso.type(), torso.health(), head.damage(), torso.armor(), legs.speed(), legs.attackSpeed(),
                 legs.jump(), torso.knockbackResistance(), legs.flying(), legs.aquatic(), legs.amphibious(), inst.ability(),
-                List.copyOf(passives), power, 0, mana);
+                List.copyOf(passives), power, 0, mana, tier, torso.role());
     }
 
     public static Info info(FormSpec spec, boolean client) {
@@ -221,16 +260,19 @@ public final class Beasts {
         return out;
     }
 
-    /**
-     * Minijefe bestia: más vida que el tope de las bestias normales ({@code max_health} del Saber de bestias, 100). Solo
-     * puede serlo una criatura de la lista permitida, y su forma pide nivel {@link #minibossLevel}.
-     */
-    public static boolean miniboss(Info info, boolean client) {
-        return info != null && info.health() > Druid.number(Druid.BEAST_LORE, "max_health", 100, client);
+    /** ¿Tiene el nivel que pide el rango de la forma? */
+    public static boolean tierUnlocked(Player p, Info info) {
+        return info != null && Druid.totalLevel(p) >= tierLevel(info.tier(), p.level().isClientSide);
     }
 
-    public static int minibossLevel(boolean client) {
-        return (int) Druid.number(Druid.WILD_SHAPE, "miniboss_level", 30, client);
+    /**
+     * ¿Se anima el cuerpo de la forma con su propio tic? Por defecto solo los mobs de otros mods (sus modelos se animan
+     * desde el tic del mob); la fila puede fijarlo con {@code "tick_body"}.
+     */
+    public static boolean tickBody(String id, boolean client) {
+        JsonObject r = row(id, client);
+        if (r.has("tick_body") && r.get("tick_body").isJsonPrimitive()) return r.get("tick_body").getAsBoolean();
+        return !id.startsWith("minecraft:");
     }
 
     /** Fila de la especie en la tabla de bestias (vacía si no tiene). */

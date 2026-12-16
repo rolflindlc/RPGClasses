@@ -262,8 +262,39 @@ public final class DruidClient {
         return null;
     }
 
+    /** Especies cuyo tic de animación falló: se animan solo con el movimiento del jugador. */
+    private static final java.util.Set<String> NO_TICK = new java.util.HashSet<>();
+
+    /**
+     * Tic propio del cuerpo (mobs de otros mods: Citadel, GeckoLib y similares animan desde el tic del mob). Sin
+     * física ni movimiento: se vuelve a poner en el jugador y quieto. Si falla una vez, la especie deja de hacerlo.
+     */
+    private static boolean tickBody(LivingEntity d, Player p) {
+        String id = Beasts.id(d.getType());
+        if (NO_TICK.contains(id) || !Beasts.tickBody(id, true)) return false;
+        try {
+            d.setSilent(true);
+            d.noPhysics = true;
+            d.setDeltaMovement(Vec3.ZERO);
+            d.tick();
+        } catch (RuntimeException | LinkageError ex) {
+            NO_TICK.add(id);
+            io.github.rpgclasses.RpgClasses.LOGGER.warn("[rites_and_paths] La forma {} no admite su propio tic; se anima sin él ({})", id, ex.toString());
+            return false;
+        } finally {
+            d.setDeltaMovement(Vec3.ZERO);
+            d.setPos(p.getX(), p.getY(), p.getZ());
+        }
+        if (d.isRemoved()) {
+            // Algunos mobs se quitan solos fuera del mundo: se rehace el cuerpo sin tic.
+            NO_TICK.add(id);
+            DUMMIES.remove(p.getUUID());
+        }
+        return true;
+    }
+
     private static void animate(LivingEntity d, Player p) {
-        d.tickCount++;
+        if (!tickBody(d, p)) d.tickCount++;
         d.xo = p.xo;
         d.yo = p.yo;
         d.zo = p.zo;

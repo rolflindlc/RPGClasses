@@ -38,6 +38,8 @@ public final class RaceLooks {
                 .encoder(Sync::encode).decoder(Sync::decode).consumerMainThread(Sync::handle).add();
         channel.messageBuilder(Update.class, id++, NetworkDirection.PLAY_TO_SERVER)
                 .encoder(Update::encode).decoder(Update::decode).consumerMainThread(Update::handle).add();
+        channel.messageBuilder(Form.class, id++, NetworkDirection.PLAY_TO_CLIENT)
+                .encoder(Form::encode).decoder(Form::decode).consumerMainThread(Form::handle).add();
         return id;
     }
 
@@ -83,6 +85,11 @@ public final class RaceLooks {
         io.github.rpgclasses.network.Net.CHANNEL.send(PacketDistributor.TRACKING_ENTITY_AND_SELF.with(() -> p), packet(p));
     }
 
+    /** Transformación Celestial del Aasimar: empieza o termina (sus alas son una ranura que solo se ve mientras dura). */
+    public static void setForm(ServerPlayer p, boolean active) {
+        io.github.rpgclasses.network.Net.CHANNEL.send(PacketDistributor.TRACKING_ENTITY_AND_SELF.with(() -> p), new Form(p.getUUID(), active));
+    }
+
     // ------------------------------------------------------------------ eventos
 
     @SubscribeEvent
@@ -105,6 +112,9 @@ public final class RaceLooks {
         if (event.getTarget() instanceof ServerPlayer owner && !(owner instanceof FakePlayer)
                 && event.getEntity() instanceof ServerPlayer viewer) {
             io.github.rpgclasses.network.Net.toPlayer(viewer, packet(owner));
+            if (io.github.rpgclasses.content.race.AasimarForms.isActive(owner)) {
+                io.github.rpgclasses.network.Net.toPlayer(viewer, new Form(owner.getUUID(), true));
+            }
         }
     }
 
@@ -165,6 +175,23 @@ public final class RaceLooks {
             if (r[0].isEmpty()) return;
             put(sender, r[0], RaceLook.load(look));
             broadcast(sender);
+        }
+    }
+
+    /** Servidor → cliente: un jugador empieza o termina la Transformación Celestial. */
+    public record Form(UUID player, boolean active) {
+        public void encode(FriendlyByteBuf buf) {
+            buf.writeUUID(player);
+            buf.writeBoolean(active);
+        }
+
+        public static Form decode(FriendlyByteBuf buf) {
+            return new Form(buf.readUUID(), buf.readBoolean());
+        }
+
+        public void handle(Supplier<NetworkEvent.Context> ctx) {
+            DistExecutor.unsafeRunWhenOn(Dist.CLIENT, () -> () ->
+                    io.github.rpgclasses.client.racelook.RaceLookClient.setTransformed(player, active));
         }
     }
 }

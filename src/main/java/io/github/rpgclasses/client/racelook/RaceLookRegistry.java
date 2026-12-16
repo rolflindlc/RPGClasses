@@ -102,7 +102,11 @@ public final class RaceLookRegistry {
     }
 
     private static SlotDef slot(String id, ColorSource src, Variant... variants) {
-        return new SlotDef(id, src, List.of(variants));
+        return new SlotDef(id, src, List.of(variants), false);
+    }
+
+    private static SlotDef transformSlot(String id, ColorSource src, Variant... variants) {
+        return new SlotDef(id, src, List.of(variants), true);
     }
 
     private static Map<String, RaceEntry> build() {
@@ -276,16 +280,31 @@ public final class RaceLookRegistry {
         });
         Piece armFin = piece(Bone.R_FOREARM, Side.PAIR, -3f, 6f, 0f, r ->
                 add(r, -3f, 5f, 0f, 0, 0, 15, -2.5f, 0f, -0.25f, 2.5f, 5f, 0.5f));
+        Piece longFin = piece(Bone.R_FOREARM, Side.PAIR, -3f, 6f, 0f, r -> {
+            var f = add(r, -3f, 4f, 0.5f, 25, 0, 20, -3.5f, 0f, -0.25f, 3.5f, 7f, 0.5f);
+            add(f, 0, 7f, 0, 0, 0, 0, -2f, 0f, -0.25f, 2f, 2f, 0.5f);
+        });
+        Piece frills = piece(Bone.R_FOREARM, Side.PAIR, -3f, 6f, 0f, r -> {
+            for (int i = 0; i < 3; i++) add(r, -3f, 4.5f + i * 1.8f, 0f, 0, 0, 25, -2f, 0f, -0.25f, 2f, 1.4f, 0.5f);
+        });
         Piece spotsHead = glow(Bone.HEAD, Side.PAIR, -4f, -3f, -2f, r ->
                 add(r, -4.05f, -3f, -2f, 0, 0, 0, -0.2f, 0f, 0f, 0.4f, 0.5f, 0.5f, -0.2f, 1f, 1f, 0.4f, 0.5f, 0.5f,
                         -0.2f, -0.6f, 1.6f, 0.4f, 0.5f, 0.5f));
         Piece spotsArm = glow(Bone.R_FOREARM, Side.PAIR, -3f, 6f, 0f, r ->
                 add(r, -3.05f, 6f, 0f, 0, 0, 0, -0.2f, 0f, -1f, 0.4f, 0.5f, 0.5f, -0.2f, 1.5f, 0.5f, 0.4f, 0.5f, 0.5f,
                         -0.2f, 3f, -0.5f, 0.4f, 0.5f, 0.5f));
+        Piece stripes = glow(Bone.HEAD, Side.PAIR, -4f, -3f, -1f, r ->
+                add(r, -4.05f, -3.5f, -2.5f, 0, 0, 0, -0.2f, 0f, 0f, 0.4f, 0.4f, 4f, -0.2f, 1.2f, 0.5f, 0.4f, 0.4f, 3f));
+        Piece stripesArm = glow(Bone.R_FOREARM, Side.PAIR, -3f, 6f, 0f, r ->
+                add(r, -3.05f, 5f, -0.2f, 0, 0, 0, -0.2f, 0f, 0f, 0.4f, 5f, 0.4f));
+        Piece freckles = glow(Bone.HEAD, Side.PAIR, -2f, -3f, -4f, r ->
+                add(r, 0, 0, 0, 0, 0, 0, -3.2f, -3.3f, -4.1f, 0.35f, 0.35f, 0.3f, -2.4f, -2.8f, -4.1f, 0.35f, 0.35f, 0.3f,
+                        -3f, -2.4f, -4.1f, 0.35f, 0.35f, 0.3f, -1.8f, -3.5f, -4.1f, 0.35f, 0.35f, 0.3f));
         return new RaceEntry("triton")
                 .slot(slot("head_fins", ColorSource.FIXED, v("fan", fan), v("spiky", spiky), v("crest", crest), none()))
-                .slot(slot("arm_fins", ColorSource.FIXED, v("fins", armFin), none()))
-                .slot(slot("spots", ColorSource.FIXED, none(), v("spots", spotsHead, spotsArm)))
+                .slot(slot("arm_fins", ColorSource.FIXED, v("fins", armFin), v("long", longFin), v("frills", frills), none()))
+                .slot(slot("spots", ColorSource.FIXED, none(), v("spots", spotsHead, spotsArm), v("stripes", stripes, stripesArm),
+                        v("freckles", freckles)))
                 .base("head_fins", "fan", 0x3A7BD5).base("arm_fins", "fins", 0x3A7BD5).base("spots", NONE, 0x6FF7FF)
                 .sub("shaper", "head_fins", "spiky", 0x2EC4B6).sub("shaper", "arm_fins", "fins", 0x2EC4B6)
                 .sub("abyssal", "head_fins", "fan", 0x4B2A7A).sub("abyssal", "arm_fins", "fins", 0x4B2A7A)
@@ -309,12 +328,24 @@ public final class RaceLookRegistry {
             var end = chain(add(r, 0f, 11f, 2f, -35, 0, 0, -0.5f, -0.5f, 0f, 1f, 1f, 1f), 5, 2.2f, 1f, 0.8f, false, 14, 0, 0);
             add(end, 0, 0, 2.2f, 0, 0, 0, -1.5f, -0.4f, 0f, 3f, 0.8f, 1.2f, -1f, -0.4f, 1.2f, 2f, 0.8f, 0.8f, -0.5f, -0.4f, 2f, 1f, 0.8f, 0.6f);
         }), LookParts.Anim.TAIL_SWAY);
+        Piece whip = anim(piece(Bone.BODY_LOWER, Side.CENTER, 0f, 11f, 2f, r ->
+                chain(add(r, 0f, 11f, 2f, -50, 0, 0, -0.4f, -0.4f, 0f, 0.8f, 0.8f, 1f), 8, 2f, 0.8f, 0.5f, false, 11, 0, 0)),
+                LookParts.Anim.TAIL_SWAY);
+        Piece forkedTail = anim(piece(Bone.BODY_LOWER, Side.CENTER, 0f, 11f, 2f, r -> {
+            var end = chain(add(r, 0f, 11f, 2f, -35, 0, 0, -0.5f, -0.5f, 0f, 1f, 1f, 1f), 5, 2.2f, 1f, 0.8f, false, 14, 0, 0);
+            add(end, 0, 0, 2.2f, 0, -30, 0, -0.3f, -0.3f, 0f, 0.6f, 0.6f, 2f);
+            add(end, 0, 0, 2.2f, 0, 30, 0, -0.3f, -0.3f, 0f, 0.6f, 0.6f, 2f);
+        }), LookParts.Anim.TAIL_SWAY);
+        Piece curledTail = anim(piece(Bone.BODY_LOWER, Side.CENTER, 0f, 11f, 2f, r -> {
+            var end = chain(add(r, 0f, 11f, 2f, -20, 0, 0, -0.5f, -0.5f, 0f, 1f, 1f, 1f), 7, 1.8f, 1f, 0.7f, false, 32, 0, 0);
+            add(end, 0, 0, 1.8f, 0, 0, 0, -0.8f, -0.4f, 0f, 1.6f, 0.8f, 1.2f);
+        }), LookParts.Anim.TAIL_SWAY);
         Piece embers = glow(Bone.HEAD, Side.PAIR, -2.5f, -8f, -1f, r ->
                 add(r, -2.5f, -8f, -1f, 0, 0, 0, -1.2f, -0.4f, -1.2f, 0.5f, 0.5f, 0.5f, 0.7f, -0.6f, -0.2f, 0.5f, 0.5f, 0.5f,
                         -0.3f, -0.4f, 0.8f, 0.5f, 0.5f, 0.5f));
         return new RaceEntry("infernal")
                 .slot(slot("horns", ColorSource.FIXED, v("ram", ram), v("straight", straight), v("swept", swept), v("small", small), none()))
-                .slot(slot("tail", ColorSource.FIXED, v("spade", spade), none()))
+                .slot(slot("tail", ColorSource.FIXED, v("spade", spade), v("whip", whip), v("forked", forkedTail), v("curled", curledTail), none()))
                 .slot(slot("infernal_fx", ColorSource.FIXED, none(), v("embers", embers), fx("flame", Fx.FLAME_TAIL)))
                 .base("horns", "ram", 0x2E2424).base("tail", "spade", 0x7A1E1E).base("infernal_fx", NONE, 0xFF7A1A)
                 .sub("smelter", "horns", "swept", 0x2E2424).sub("smelter", "infernal_fx", "embers", 0xFF7A1A)
@@ -346,7 +377,7 @@ public final class RaceLookRegistry {
         return new RaceEntry("undead")
                 .slot(slot("fangs", ColorSource.FIXED, none(), v("fangs", fangs), v("long", longFangs)))
                 .slot(slot("bones", ColorSource.FIXED, none(), v("ribs", ribs), v("spine", spine), v("shoulders", shoulderBones)))
-                .slot(slot("aura", ColorSource.FIXED, none(), fx("mist", Fx.MIST)))
+                .slot(slot("aura", ColorSource.FIXED, none(), fx("mist", Fx.MIST), fx("wisps", Fx.WISPS)))
                 .base("fangs", NONE, 0xF2F0E6).base("bones", NONE, 0xE6E1CF).base("aura", NONE, 0xB0B8C0)
                 .sub("vampire", "fangs", "fangs", 0xF2F0E6)
                 .sub("skeleton", "bones", "ribs", 0xE6E1CF)
@@ -390,6 +421,10 @@ public final class RaceLookRegistry {
         });
         Piece slab = piece(Bone.R_ARM, Side.PAIR, -1f, -2f, 0f, r ->
                 add(r, -1f, -3f, 0f, 0, 0, -10, -3.5f, -1f, -3f, 6f, 1.5f, 6f));
+        Piece boulder = piece(Bone.R_ARM, Side.PAIR, -1f, -2f, 0f, r -> {
+            add(r, 0, 0, 0, 0, 0, 0, -4.5f, -4f, -3f, 6f, 3f, 6f, -4f, -5f, -2f, 4.5f, 1f, 4f);
+            add(r, 0, 0, 0, 0, 0, 0, -5f, -2f, -2.5f, 1.5f, 3f, 5f);
+        });
         Piece moss = piece(Bone.R_ARM, Side.PAIR, -1f, -3f, 0f, r ->
                 add(r, 0, 0, 0, 0, 0, 0, -3.8f, -3.8f, -2.3f, 4.5f, 0.5f, 4.5f, -4.3f, -2.5f, -1.8f, 0.5f, 1.5f, 3f));
         Piece roots = piece(Bone.R_ARM, Side.PAIR, -3.8f, -1f, 0f, r ->
@@ -401,7 +436,7 @@ public final class RaceLookRegistry {
             add(r, -1f, -3.8f, -1.8f, -20, 45, 0, -0.4f, -1.2f, -0.4f, 0.8f, 1.2f, 0.8f);
         });
         return new RaceEntry("colossus")
-                .slot(slot("shoulders", ColorSource.FIXED, v("rock", rock), v("slab", slab), none()))
+                .slot(slot("shoulders", ColorSource.FIXED, v("rock", rock), v("slab", slab), v("boulder", boulder), none()))
                 .slot(slot("growth", ColorSource.FIXED, none(), v("moss", moss), v("roots", roots), v("crystals", crystals)))
                 .base("shoulders", "rock", 0x7F7F7A).base("growth", NONE, 0x4F7A2C)
                 .sub("porter", "growth", "moss", 0x4F7A2C)
@@ -425,6 +460,17 @@ public final class RaceLookRegistry {
         Piece tail = anim(piece(Bone.BODY_LOWER, Side.CENTER, 0f, 10f, 2f, r ->
                 chain(add(r, 0f, 10f, 2f, -40, 0, 0, -1.5f, -1.5f, 0f, 3f, 3f, 1f), 5, 2.6f, 2.8f, 0.8f, false, 12, 0, 0)),
                 LookParts.Anim.TAIL_SWAY);
+        Piece spiked = anim(piece(Bone.BODY_LOWER, Side.CENTER, 0f, 10f, 2f, r -> {
+            var seg = add(r, 0f, 10f, 2f, -40, 0, 0, -1.5f, -1.5f, 0f, 3f, 3f, 1f);
+            for (int i = 0; i < 5; i++) {
+                float t = 2.8f - i * 0.45f;
+                seg = add(seg, 0, 0, i == 0 ? 0 : 2.6f, i == 0 ? 0 : 12, 0, 0, -t / 2, -t / 2, 0f, t, t, 2.6f);
+                add(seg, 0, -t / 2, 1f, -30, 0, 0, -0.4f, -1.4f, -0.4f, 0.8f, 1.4f, 0.8f);
+            }
+        }), LookParts.Anim.TAIL_SWAY);
+        Piece shortTail = anim(piece(Bone.BODY_LOWER, Side.CENTER, 0f, 10f, 2f, r ->
+                chain(add(r, 0f, 10f, 2f, -45, 0, 0, -1.5f, -1.5f, 0f, 3f, 3f, 1f), 3, 2.2f, 2.6f, 1f, false, 15, 0, 0)),
+                LookParts.Anim.TAIL_SWAY);
         Piece cheeks = piece(Bone.HEAD, Side.PAIR, -4f, -2.5f, -1f, r ->
                 add(r, -4.05f, -2.5f, -1f, 0, 0, 0, -0.3f, -1f, -1.5f, 0.5f, 1f, 1f, -0.3f, 0f, -0.5f, 0.5f, 1f, 1f,
                         -0.3f, -1f, 0.5f, 0.5f, 1f, 1f));
@@ -433,7 +479,7 @@ public final class RaceLookRegistry {
                         -0.4f, 2.6f, 0.3f, 0.6f, 1.2f, 1.2f, -0.4f, 0.6f, 0.6f, 0.6f, 1.2f, 1.2f));
         RaceEntry e = new RaceEntry("draconid")
                 .slot(slot("dragon_horns", ColorSource.FIXED, v("swept", swept), v("twin", twin), v("crown", crown), none()))
-                .slot(slot("dragon_tail", ColorSource.FIXED, v("thick", tail), none()))
+                .slot(slot("dragon_tail", ColorSource.FIXED, v("thick", tail), v("spiked", spiked), v("short", shortTail), none()))
                 .slot(slot("scales", ColorSource.FIXED, v("cheeks_arms", cheeks, forearm), v("arms", forearm), v("cheeks", cheeks), none()));
         e.base("dragon_horns", "swept", 0xC0392B).base("dragon_tail", "thick", 0xC0392B).base("scales", "cheeks_arms", 0xC0392B);
         int[] colors = {0xC0392B, 0x9AD0EC, 0xF1C40F, 0x4CAF50, 0xB2D235, 0x1F4E8C};
@@ -453,6 +499,22 @@ public final class RaceLookRegistry {
             var w = add(r, -5f, -8f, -13f, 0, 0, -20, -0.6f, -0.5f, 0f, 1.2f, 4.5f, 13f);
             add(w, 0, 0, 0, 0, 0, 0, -0.5f, 3.5f, 2f, 1f, 3f, 11f, -0.4f, 6f, 5f, 0.8f, 2f, 7f);
         });
+        Piece halfOpen = piece(Bone.HORSE, Side.PAIR, -5f, -8f, -8f, r -> {
+            var w = add(r, -5f, -8f, -13f, 0, 0, 55, -0.6f, -0.5f, 0f, 1.2f, 5f, 13f);
+            add(w, 0, 0, 0, 0, 0, 0, -0.5f, 4.5f, 2f, 1f, 3f, 11f, -0.4f, 7f, 5f, 0.8f, 3f, 7f);
+        });
+        Piece smallWings = piece(Bone.HORSE, Side.PAIR, -5f, -8f, -8f, r ->
+                add(add(r, -5f, -8f, -11f, 0, 0, -15, -0.5f, -0.5f, 0f, 1f, 3f, 8f), 0, 0, 0, 0, 0, 0, -0.4f, 2.5f, 1.5f, 0.8f, 2f, 6f));
+        Piece shortHorn = piece(Bone.HEAD, Side.CENTER, 0f, -7f, -4f, r ->
+                chain(add(r, 0f, -7f, -3.5f, 40, 0, 0, -0.9f, -1f, -0.9f, 1.8f, 1f, 1.8f), 2, 1.5f, 1.4f, 0.6f, true, 0, 0, 0));
+        Piece curvedHorn = piece(Bone.HEAD, Side.CENTER, 0f, -7f, -4f, r ->
+                chain(add(r, 0f, -7f, -3.5f, 20, 0, 0, -1f, -1f, -1f, 2f, 1f, 2f), 4, 1.7f, 1.6f, 0.5f, true, -14, 0, 0));
+        Piece ponytail = anim(piece(Bone.HEAD, Side.CENTER, 0f, -6f, 4f, r -> {
+            var b = add(r, 0f, -6.5f, 4.2f, 40, 0, 0, -1.5f, 0f, -1f, 3f, 3f, 2f);
+            add(add(b, 0f, 3f, 0f, -30, 0, 0, -1.2f, 0f, -0.8f, 2.4f, 4f, 1.6f), 0f, 4f, 0f, -10, 0, 0, -0.8f, 0f, -0.6f, 1.6f, 3f, 1.2f);
+        }), LookParts.Anim.TAIL_SWAY);
+        Piece longMane = piece(Bone.HEAD, Side.CENTER, 0f, -4f, 4f, r ->
+                add(r, 0, 0, 0, 0, 0, 0, -4.2f, -8.2f, 3.8f, 8.4f, 11f, 0.8f, -3.5f, 2.8f, 3.8f, 7f, 2f, 0.8f));
         Piece horn = piece(Bone.HEAD, Side.CENTER, 0f, -7f, -4f, r ->
                 chain(add(r, 0f, -7f, -3.5f, 35, 0, 0, -1f, -1f, -1f, 2f, 1f, 2f), 4, 1.6f, 1.6f, 0.5f, true, 4, 0, 0));
         Piece braid = piece(Bone.HEAD, Side.CENTER, 0f, -6f, 4f, r -> {
@@ -462,9 +524,9 @@ public final class RaceLookRegistry {
             add(d, 0f, 2.5f, 0f, 0, 0, 0, -0.6f, 0f, -0.5f, 1.2f, 2f, 1f);
         });
         return new RaceEntry("centaur")
-                .slot(slot("wings", ColorSource.FIXED, none(), v("folded", wings)))
-                .slot(slot("horn", ColorSource.FIXED, none(), v("spiral", horn)))
-                .slot(slot("mane", ColorSource.HAIR, none(), v("braid", braid)))
+                .slot(slot("wings", ColorSource.FIXED, none(), v("folded", wings), v("half_open", halfOpen), v("small", smallWings)))
+                .slot(slot("horn", ColorSource.FIXED, none(), v("spiral", horn), v("short", shortHorn), v("curved", curvedHorn)))
+                .slot(slot("mane", ColorSource.HAIR, none(), v("braid", braid), v("ponytail", ponytail), v("long", longMane)))
                 .base("wings", NONE, 0xF2F2F2).base("horn", NONE, 0xF4E9D8).base("mane", NONE, 0x5A3A22)
                 .sub("pegasus", "wings", "folded", 0xF2F2F2)
                 .sub("unicorn", "horn", "spiral", 0xF4E9D8)
@@ -472,6 +534,21 @@ public final class RaceLookRegistry {
     }
 
     // ------------------------------------------------------------------ Aasimar
+
+    /**
+     * Ala abierta desde los omóplatos (espalda: z 2): un brazo que sube hacia fuera y plumas colgando de él, con las
+     * primarias largas en la punta. {@code glow}: de luz (brillan en la oscuridad).
+     */
+    private static Piece wing(float size, boolean glow) {
+        java.util.function.Consumer<net.minecraft.client.model.geom.builders.PartDefinition> build = r -> {
+            var arm = add(r, -1.5f, 3f, 2.5f, 0, 25, 25, -10f * size, -1f, -0.5f, 10f * size, 1.5f, 1f);
+            add(arm, 0, 0, 0, 0, 0, 0, -10f * size, 0.5f, -0.25f, 10f * size, 4f * size, 0.5f,
+                    -8f * size, 0.5f + 4f * size, -0.25f, 7f * size, 3f * size, 0.5f);
+            add(arm, 0, 0, 0, 0, 0, 0, -13f * size, -1.5f, -0.25f, 3.5f * size, 9f * size, 0.5f);
+        };
+        Piece p = glow ? glow(Bone.BODY_UPPER, Side.PAIR, -1.5f, 3f, 2.5f, build) : piece(Bone.BODY_UPPER, Side.PAIR, -1.5f, 3f, 2.5f, build);
+        return anim(p, LookParts.Anim.FLAP);
+    }
 
     private static RaceEntry aasimar() {
         // Halo flotando sobre la cabeza (y −10,5), con un leve vaivén. Las alas son de la Transformación (otro sistema).
@@ -489,8 +566,23 @@ public final class RaceLookRegistry {
             add(r, 0, 0, 0, 0, 0, 0, -0.25f, y - 1.5f, -3.5f, 0.5f, 1.5f, 0.5f, -2.75f, y - 1f, -3.5f, 0.5f, 1f, 0.5f,
                     2.25f, y - 1f, -3.5f, 0.5f, 1f, 0.5f);
         }), LookParts.Anim.BOB);
+        Piece feathered = wing(1f, false);
+        Piece lightWings = wing(1f, true);
+        Piece smallWings = wing(0.6f, false);
+        Piece tattered = anim(piece(Bone.BODY_UPPER, Side.PAIR, -1.5f, 3f, 2.5f, r -> {
+            var arm = add(r, -1.5f, 3f, 2.5f, 0, 25, 25, -10f, -1f, -0.5f, 10f, 1.5f, 1f);
+            add(arm, 0, 0, 0, 0, 0, 0, -10f, 0.5f, -0.25f, 2.5f, 6f, 0.5f, -7f, 0.5f, -0.25f, 2f, 4f, 0.5f,
+                    -4.5f, 0.5f, -0.25f, 2f, 5f, 0.5f, -2f, 0.5f, -0.25f, 1.5f, 3f, 0.5f);
+            add(arm, 0, 0, 0, 0, 0, 0, -13f, -1.5f, -0.25f, 3f, 8f, 0.5f);
+        }), LookParts.Anim.FLAP);
         return new RaceEntry("aasimar")
                 .slot(slot("halo", ColorSource.FIXED, v("ring", ring), v("broken", broken), v("rays", rays), none()))
+                .slot(transformSlot("celestial_wings", ColorSource.FIXED, v("feathered", feathered), v("light", lightWings),
+                        v("small", smallWings), v("tattered", tattered), none()))
+                .base("celestial_wings", "light", 0xFFF2C8)
+                .sub("fallen", "celestial_wings", "feathered", 0x1E1A22)
+                .sub("scourge", "celestial_wings", "light", 0xFF8A3A)
+                .sub("judge", "celestial_wings", "light", 0xFFE9A8)
                 .base("halo", "ring", 0xFFE7A0)
                 .sub("fallen", "halo", "broken", 0x6B5B95)
                 .sub("scourge", "halo", "ring", 0xFF6A2A)

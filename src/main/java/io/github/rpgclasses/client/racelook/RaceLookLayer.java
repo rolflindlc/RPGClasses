@@ -122,6 +122,7 @@ public class RaceLookLayer extends RenderLayer<AbstractClientPlayer, PlayerModel
         switch (pc.anim()) {
             case TAIL_SWAY -> ps.mulPose(Axis.YP.rotation(RaceLookClient.sway(p, pt)));
             case BOB -> ps.translate(0f, Mth.sin((p.tickCount + pt) * 0.08f) * 0.03f, 0f);
+            case FLAP -> ps.mulPose(Axis.YP.rotation(Mth.sin((p.tickCount + pt) * 0.25f) * 0.3f));
             default -> {}
         }
         ps.translate(-ax, -ay, -az);

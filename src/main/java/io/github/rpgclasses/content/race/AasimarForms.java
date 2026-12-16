@@ -88,6 +88,7 @@ public final class AasimarForms {
         Form f = new Form();
         f.end = now + Math.round(m.number("duration_seconds", 10) * 20);
         FORMS.put(p.getUUID(), f);
+        io.github.rpgclasses.content.race.look.RaceLooks.setForm(p, true); // alas con modelo (rasgos visuales)
 
         ActiveMechanic wings = Races.find(p, "race_fallen_wings");
         if (wings != null) {
@@ -107,6 +108,7 @@ public final class AasimarForms {
 
     private static void finish(ServerPlayer p, Form f) {
         FORMS.remove(p.getUUID());
+        io.github.rpgclasses.content.race.look.RaceLooks.setForm(p, false);
         removeSpeed(p);
         ActiveMechanic wings = Races.find(p, "race_fallen_wings");
         if (wings != null) {
@@ -127,6 +129,7 @@ public final class AasimarForms {
     /** Sin efectos finales (muerte, desconexión). */
     private static void abort(ServerPlayer p) {
         if (FORMS.remove(p.getUUID()) == null) return;
+        io.github.rpgclasses.content.race.look.RaceLooks.setForm(p, false);
         removeSpeed(p);
         MARKS.values().removeIf(mark -> mark.owner().equals(p.getUUID()));
     }

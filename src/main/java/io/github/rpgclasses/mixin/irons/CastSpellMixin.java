@@ -7,7 +7,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 /**
- * Clérigo: marca el final de {@code AbstractSpell.castSpell} de Iron's (servidor). Dentro de ese método Iron's avisa
+ * Clérigo y Cruzado: marca el final de {@code AbstractSpell.castSpell} de Iron's (servidor). Dentro de ese método Iron's avisa
  * con {@code SpellOnCastEvent} y ejecuta el conjuro ({@code onCast}); al terminar:
  * <ul>
  *   <li>los efectos que se apliquen ya no son de ese conjuro (Bendición, {@code ClericBuffs});</li>
@@ -22,6 +22,7 @@ public abstract class CastSpellMixin {
             at = @At("RETURN"), remap = false, require = 0)
     private void rites_and_paths$castEnd(CallbackInfo ci) {
         io.github.rpgclasses.cleric.ClericBuffs.castEnd();
+        io.github.rpgclasses.content.paladin.Crusader.castEnd();
         io.github.rpgclasses.compat.irons.SpellExemptions.end();
     }
 }

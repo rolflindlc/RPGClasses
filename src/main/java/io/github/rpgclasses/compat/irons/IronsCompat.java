@@ -293,6 +293,11 @@ public final class IronsCompat {
         if (cast != null && !"irons_spellbooks:none".equals(cast.getSpellId())) {
             io.github.rpgclasses.content.BattleMage.onSpellCast(player, cast.getSchoolType().getId().toString());
         }
+        // Cruzado: Comunión (ventana del conjuro sagrado) y Baluarte Radiante (sagrados sin maná).
+        String school = cast == null ? "" : cast.getSchoolType().getId().toString();
+        io.github.rpgclasses.content.paladin.Crusader.castStart(player, school);
+        double radiant = io.github.rpgclasses.content.paladin.Crusader.holyManaFactor(player, school);
+        if (radiant != 1 && event.getCastSource().consumesMana()) event.setManaCost((int) Math.round(event.getManaCost() * radiant));
         double echo = io.github.rpgclasses.content.BattleMage.manaFactor(player);
         if (echo != 1 && event.getCastSource().consumesMana()) event.setManaCost((int) Math.round(event.getManaCost() * echo));
 

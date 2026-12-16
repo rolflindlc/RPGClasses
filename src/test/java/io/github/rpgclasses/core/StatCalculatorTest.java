@@ -233,16 +233,16 @@ public class StatCalculatorTest {
         s.branchPoints.put("will", 10);
         s.branchPoints.put("push", 5);
         java.util.Set<String> unlocked = io.github.rpgclasses.core.ability.UnlockResolver.unlocked(s, paladin, STORE.subclassDef(s.subclassId));
-        assertEquals(java.util.List.of("rites_and_paths:divine_smite", "rites_and_paths:taunt", "rites_and_paths:steady_guard", "rites_and_paths:bulwark", "rites_and_paths:dome_bulwark"),
+        assertEquals(java.util.List.of("rites_and_paths:divine_smite", "rites_and_paths:taunt", "rites_and_paths:steady_guard", "rites_and_paths:bulwark", "rites_and_paths:ward", "rites_and_paths:shared_bulwark"),
                 java.util.List.copyOf(unlocked));
-        assertEquals(java.util.List.of("rites_and_paths:taunt", "rites_and_paths:bulwark"),
+        assertEquals(java.util.List.of("rites_and_paths:taunt", "rites_and_paths:bulwark", "rites_and_paths:ward"),
                 io.github.rpgclasses.core.ability.UnlockResolver.actives(unlocked, STORE::abilityDef));
 
         // Con Nivel Total 29 aún no hay Baluarte: la mejora de subclase queda latente aunque su nivel se cumpla.
         s.branchPoints.put("push", 4);
         unlocked = io.github.rpgclasses.core.ability.UnlockResolver.unlocked(s, paladin, STORE.subclassDef(s.subclassId));
         assertFalse(unlocked.contains("rites_and_paths:bulwark"));
-        assertFalse(unlocked.contains("rites_and_paths:dome_bulwark"));
+        assertFalse(unlocked.contains("rites_and_paths:shared_bulwark"));
     }
 
     @Test

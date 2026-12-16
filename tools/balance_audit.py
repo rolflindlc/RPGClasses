@@ -134,19 +134,19 @@ SUBCLASSES = [
     ("Mago", row("Cronomante", 3.5, 30.3 * geared_ratio(wall=.25), 2.10, 7.5)),
     ("Mago", row("Elementalista", 3, 28.2 * geared_ratio(wall=.25), 2.30, 7.5, "sin naturaleza ni sagrada (−0,1 de DPS)")),
     ("Mago", row("Mago de Batalla", 3, 44.0 * geared_ratio(wall=.25), 2.00, 6.5, "sin naturaleza en Filo Imbuido")),
-    # Subclases rehechas el 29-11-2026 (adenda de subclases tras la prueba de juego); estimaciones sin medir.
-    # Égida Proyectada: muro frontal de armadura × 3 de vida (~60 con diamante) que para proyectiles y mobs, también para
-    # los aliados de detrás; cúpula 5 s con el Baluarte; 5 cargas = aturdir. Con el muro vas al 30 % y no atacas.
-    ("Paladín", row("Égida Proyectada", 2.5, 122.5 * 1.22 * geared_ratio(1.45, 1.6), 1.12, 9.5,
-                    "muro de luz frontal; protege al grupo; no ataca con él puesto")),
-    # Tierra Consagrada: quieto, aliados −20 % de daño y 0,5 de vida/s, enemigos −30 % de velocidad, sin empuje; muralla
-    # de luz 5 s con el Baluarte. −15 % de velocidad y nada fuera del círculo (~75 % del combate dentro).
-    ("Paladín", row("Tierra Consagrada", 2.0, 122.5 * (1 + .75 * .32) * geared_ratio(1.45, 1.6), 1.15, 9,
-                    "zona de grupo; sin Tenacidad")),
-    # Juggernaut: +60 % de vida; Impulso (hasta +40 % al siguiente golpe, ~+6 % de DPS) y estampar 10 % de la vida máxima
-    # con aturdimiento de 1,5 s; −20 % de salto y nada peor (−0,5 de movilidad).
-    ("Paladín", row("Juggernaut de Carga", 4.0, 183.8 * geared_ratio(1.45, 1.6), 1.20 * 1.06, 6.5,
-                    "Impulso y estampar contra paredes")),
+    # Rework del Paladín del 16-12-2026 (adenda_rework_paladin.md); estimaciones sin medir.
+    # Protector: Égida Sagrada (10-25 % de la vida en absorción que se rellena; ~×1,15 de vida efectiva), Custodia
+    # (recibe el 30-50 % del daño de un aliado con su armadura: utilidad de grupo) y −15 % de daño infligido.
+    ("Paladín", row("Protector", 2.5, 122.5 * 1.15 * geared_ratio(1.45, 1.6), 1.15 * 0.85, 9.5,
+                    "Égida Sagrada; Custodia de aliados; −15 % de daño")),
+    # Cruzado: aura de 0,5-1,5 de daño sagrado/s (~+17 % de DPS con Fe Armada) y −15 % cuerpo a cuerpo; Comunión
+    # comparte sus conjuros sagrados de mejora con el grupo.
+    ("Paladín", row("Cruzado", 2.5, 122.5 * geared_ratio(1.45, 1.6), 1.15 * 0.85 * 1.17, 9,
+                    "aura sagrada móvil; Comunión; −15 % cuerpo a cuerpo")),
+    # Juggernaut: +60 % de vida; Impulso en cualquier dirección (hasta +40 % al siguiente golpe, ~+8 % de DPS) y una
+    # carga corta al activar el Baluarte que estampa 10 % de la vida máxima; −20 % de salto y nada peor.
+    ("Paladín", row("Juggernaut de Carga", 4.0, 183.8 * geared_ratio(1.45, 1.6), 1.20 * 1.08, 6.5,
+                    "Impulso y carga que estampa")),
     ("Bárbaro", row("Indestructible", 5, 110.1 * armor_ratio(17, 6, EPF), 1.75, 6)),
     ("Bárbaro", row("Berserker Suicida", 6, 67.7 * armor_ratio(17, 6, EPF), 2.16, 5)),
     # Huésped de la Plaga: saciado, +2 de alcance y 10 % de robo de vida; hambriento, −0,5/s y +15 %; el parásito

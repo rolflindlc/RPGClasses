@@ -335,6 +335,13 @@ public final class DamagePipeline {
         // Juramento (antes Condena): el golpe solo marca; ya no da daño (ver PaladinPerks.onOathHurt).
         PaladinPerks.condemnMark(attacker, target);
         boolean melee = direct == attacker;
+        // Contrapartidas del Paladín (rework 16-12-2026): Protector −daño infligido; Cruzado −daño cuerpo a cuerpo.
+        double vow = io.github.rpgclasses.content.paladin.Protector.damageDealtFactor(attacker)
+                * (melee ? io.github.rpgclasses.content.paladin.Crusader.meleeFactor(attacker) : 1);
+        if (vow != 1) {
+            damage *= vow;
+            log.add(" | subclase de Paladín x%.2f", vow);
+        }
 
         // Castigo Divino: el único contador de golpes del Paladín. Juicio y Onda de Choque salen con él (07-12-2026).
         double divineSmite = melee ? CombatAbilities.divineSmiteBonus(attacker, target) : 0;

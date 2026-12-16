@@ -1,0 +1,31 @@
+0 Rayon du gardien
+1 Un rayon en ligne droite qui blesse tout ce qu'il traverse.
+2 Flair
+3 Vous flairez les créatures alentour : elles brillent quelques secondes (pour vous seul).
+4 Brouter : sur l'herbe, vous vous soignez peu à peu
+5 Monte les blocs sans sauter
+6 Nage encore plus vite
+7 Tank
+8 Dégâts
+9 Mobilité
+10 Exploration
+11 Contrôle
+12 Soutien
+13 Eau
+14 Vol
+15 Les formes de rang %s demandent le niveau %s.
+16 Rang %s · %s
+17 Forme dès le niveau %s
+18 ???
+19 Espèce non découverte : étudiez-la ou faites le Rituel du druide sur ses restes.
+20 Niveau des formes de rang II
+21 Niveau des formes de rang III
+22 Niveau des formes de rang IV
+23 Mana des formes de rang I
+24 Mana des formes de rang II
+25 Mana des formes de rang III
+26 Mana des formes de rang IV
+27 Brouter : vie soignée
+28 Brouter : toutes les
+29 Hauteur de pas en plus (blocs)
+30 Nage en plus des poissons

@@ -1,0 +1,31 @@
+0 Wächterstrahl
+1 Ein gerader Strahl, der allem Schaden zufügt, was er durchquert.
+2 Witterung
+3 Du witterst die Kreaturen um dich herum: Sie leuchten einige Sekunden lang (nur für dich).
+4 Grasen: Auf Gras heilst du dich langsam
+5 Steigt Blöcke ohne Springen hinauf
+6 Schwimmt noch schneller
+7 Tank
+8 Schaden
+9 Mobilität
+10 Erkundung
+11 Kontrolle
+12 Unterstützung
+13 Wasser
+14 Flug
+15 Formen der Stufe %s erfordern Level %s.
+16 Stufe %s · %s
+17 Form ab Level %s
+18 ???
+19 Unentdeckte Art: Studiere sie oder führe das Druidenritual an ihren Überresten durch.
+20 Level für Formen der Stufe II
+21 Level für Formen der Stufe III
+22 Level für Formen der Stufe IV
+23 Mana der Formen der Stufe I
+24 Mana der Formen der Stufe II
+25 Mana der Formen der Stufe III
+26 Mana der Formen der Stufe IV
+27 Grasen: geheilte Lebenspunkte
+28 Grasen: alle
+29 Zusätzliche Stufenhöhe (Blöcke)
+30 Zusätzliche Schwimmgeschwindigkeit der Fische

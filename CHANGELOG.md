@@ -48,6 +48,22 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Druid rework, closed list of forms:** only the species in `druid_beasts.json` can be learned and used (77 forms:
+  44 vanilla, 17 from Alex's Mobs, 6 from Alex's Caves, 3 from Mowzie's Mobs, 4 from L_Ender's Cataclysm, the ice
+  spider, the snow fox and the Ice and Fire hippogryph; no bosses or minibosses). The automatic "any animal" rule, the
+  `druid/allowed` tag and the miniboss rule are gone; datapacks can still add or remove rows (`druid/forbidden` still
+  vetoes). Every form has hand-tuned health, damage, armor, speed and movement instead of values read from the mob.
+  New vanilla forms: guardian (beam), phantom (dive), silverfish (burrow), endermite (blink) and zoglin.
+- **Druid form tiers:** each form has a tier (I-IV) that sets the level it needs (0/10/20/30), its knowledge points
+  (1-4) and its mana (20/35/55/80, +25% flying or aquatic). The bestiary lists the whole closed list sorted by tier,
+  with tier and role (tank, damage, mobility, scouting, control, support, water, flight) and "???" for undiscovered
+  species. Learned species that left the list are kept but hidden.
+- **Wild Shape cast time 6 s → 3 s** (Circle of the Moon keeps 1 s).
+- **Forms without an ability get a trait:** fish swim even faster, cows, sheep, mooshrooms and pigs heal on grass
+  (graze), horses, donkeys, mules and camels step up blocks, parrots and crows dodge projectiles; the panda rolls and
+  the sniffer sniffs out nearby creatures.
+- **Bodies of modded forms** now run their own animation tick (no AI, no physics) so Citadel/GeckoLib models walk and
+  attack; a species that fails falls back to the old animation (`"tick_body"` per row overrides it).
 - **Paladin subclass rework (16-12-2026).** The old subclasses only worked standing still, with the shield raised or
   walking in a straight line, mostly helped allies and only stopped projectiles. Saved subclass levels are kept.
   - **Protector** (replaces Projected Aegis, same id): *Holy Aegis* absorption (10→25% of max health) that refills

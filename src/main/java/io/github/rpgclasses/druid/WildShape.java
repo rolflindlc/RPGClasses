@@ -246,9 +246,10 @@ public final class WildShape {
             p.displayClientMessage(Component.translatable("message.rites_and_paths.druid.form_unknown"), true);
             return;
         }
-        // Minijefes bestia (más vida que el tope normal): la forma pide nivel 30.
-        if (Beasts.miniboss(info, false) && Druid.totalLevel(p) < Beasts.minibossLevel(false)) {
-            p.displayClientMessage(Component.translatable("message.rites_and_paths.druid.miniboss_level", Beasts.minibossLevel(false)), true);
+        // Rango de la forma: los altos piden nivel (II 10, III 20, IV 30).
+        if (!Beasts.tierUnlocked(p, info)) {
+            p.displayClientMessage(Component.translatable("message.rites_and_paths.druid.tier_level", Beasts.roman(info.tier()),
+                    Beasts.tierLevel(info.tier(), false)), true);
             return;
         }
         Form current = FORMS.get(p.getUUID());
@@ -286,7 +287,9 @@ public final class WildShape {
         PlayerClassData data = Druid.data(p);
         if (data == null) return false;
         if (spec.isChimera()) {
-            return Druid.hasMech(p, Druid.SCULPTOR) && Bestiary.chimeras(data).contains(spec.chimera) && spec.chimera.valid();
+            return Druid.hasMech(p, Druid.SCULPTOR) && Bestiary.chimeras(data).contains(spec.chimera) && spec.chimera.valid()
+                    && Beasts.eligible(Beasts.type(spec.chimera.head()), false) && Beasts.eligible(Beasts.type(spec.chimera.torso()), false)
+                    && Beasts.eligible(Beasts.type(spec.chimera.legs()), false) && Beasts.eligible(Beasts.type(spec.chimera.instinct()), false);
         }
         return Beasts.eligible(spec.entityType(), false) && Beasts.known(p, spec.type);
     }
@@ -445,7 +448,14 @@ public final class WildShape {
         set(p, Attributes.MOVEMENT_SPEED, "speed", AttributeModifier.Operation.MULTIPLY_TOTAL, speed - 1);
         set(p, ModAttributes.JUMP_BONUS.get(), "jump", AttributeModifier.Operation.ADDITION, info.jump());
         if (info.breathesWater()) {
-            set(p, ForgeMod.SWIM_SPEED.get(), "swim", AttributeModifier.Operation.ADDITION, Druid.number(Druid.WILD_SHAPE, "form_swim_bonus", 1.5));
+            double swim = Druid.number(Druid.WILD_SHAPE, "form_swim_bonus", 1.5);
+            // Peces: nadan aún más rápido.
+            if (info.hasPassive("fast_swim")) swim += Druid.number(Druid.WILD_SHAPE, "fast_swim", .75);
+            set(p, ForgeMod.SWIM_SPEED.get(), "swim", AttributeModifier.Operation.ADDITION, swim);
+        }
+        // Caballos y camellos: suben un bloque sin saltar.
+        if (info.hasPassive("step_up")) {
+            set(p, ForgeMod.STEP_HEIGHT_ADDITION.get(), "step", AttributeModifier.Operation.ADDITION, Druid.number(Druid.WILD_SHAPE, "step_up", .5));
         }
         Attribute maxMana = ForgeRegistries.ATTRIBUTES.getValue(MAX_MANA);
         if (maxMana != null && f.reserved > 0) set(p, maxMana, "mana_reserve", AttributeModifier.Operation.ADDITION, -f.reserved);

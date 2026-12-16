@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "cast_seconds": 6,
+  "cast_seconds": 3,
   "exit_cooldown_seconds": 30,
   "level_scaling": 0.02,
   "mana_base": 15,
@@ -18,5 +18,16 @@
   "flight_speed": 0.03,
   "form_min_speed": 0.5,
   "form_max_speed": 1.6,
-  "health_level_scaling": 0.01
+  "health_level_scaling": 0.01,
+  "tier2_level": 10,
+  "tier3_level": 20,
+  "tier4_level": 30,
+  "tier1_mana": 20,
+  "tier2_mana": 35,
+  "tier3_mana": 55,
+  "tier4_mana": 80,
+  "graze_heal": 1,
+  "graze_seconds": 2,
+  "step_up": 0.5,
+  "fast_swim": 0.75
 }

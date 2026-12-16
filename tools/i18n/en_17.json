@@ -183,8 +183,6 @@
   "druid.rites_and_paths.passive.thorns": "Thorns",
   "druid.rites_and_paths.passive.snow_walk": "Walks on powder snow, never freezes",
   "druid.rites_and_paths.passive.rooted": "Rooted: cannot move",
-  "message.rites_and_paths.druid.miniboss_level": "A mini-boss form requires level %s.",
-  "ui.rites_and_paths.bestiary.miniboss": "Mini-boss: form from level %s",
   "msg.rites_and_paths.result.no_points": "You have no class points. Buy them with XP below the tree, or get them from knowledge books or by defeating bosses.",
   "msg.rites_and_paths.result.points_maxed": "You already have all 40 class points.",
   "msg.rites_and_paths.result.xp_purchase_disabled": "On this server class points can't be bought with XP.",

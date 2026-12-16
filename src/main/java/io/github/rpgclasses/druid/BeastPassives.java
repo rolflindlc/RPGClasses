@@ -25,6 +25,9 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
  *   <li><b>thorns</b> (púas): quien te golpea cuerpo a cuerpo recibe daño ({@code thorns_damage}, 2).</li>
  *   <li><b>snow_walk</b> (pies de nieve): andas sobre la nieve en polvo (mixin) y no te congelas.</li>
  *   <li><b>rooted</b> (arraigado): la forma no se mueve ni salta (plantas y bestias de emboscada).</li>
+ *   <li><b>graze</b> (pastar): sobre un bloque de hierba, sin recibir daño en los últimos 5 s, curas
+ *       {@code graze_heal} cada {@code graze_seconds}.</li>
+ *   <li><b>step_up</b> y <b>fast_swim</b> son atributos de la forma (WildShape.applyStats).</li>
  * </ul>
  */
 public final class BeastPassives {
@@ -39,6 +42,14 @@ public final class BeastPassives {
             p.addEffect(new MobEffectInstance(MobEffects.SLOW_FALLING, 10, 0, true, false));
         }
         if (info.hasPassive("snow_walk") && p.getTicksFrozen() > 0) p.setTicksFrozen(0);
+        if (info.hasPassive("graze")) {
+            int every = Math.max(1, (int) Math.round(Druid.number(Druid.WILD_SHAPE, "graze_seconds", 2) * 20));
+            if (p.tickCount % every == 0 && p.onGround() && p.getHealth() < p.getMaxHealth()
+                    && p.tickCount - p.getLastHurtByMobTimestamp() > 100 && p.hurtTime == 0
+                    && p.level().getBlockState(p.getOnPos()).is(net.minecraft.world.level.block.Blocks.GRASS_BLOCK)) {
+                p.heal((float) Druid.number(Druid.WILD_SHAPE, "graze_heal", 1));
+            }
+        }
     }
 
     /** Arraigado: sin salto (el salto lo calcula el cliente, así que se corta en los dos lados). */

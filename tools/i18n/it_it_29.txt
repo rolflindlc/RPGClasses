@@ -1,0 +1,31 @@
+0 Raggio del guardiano
+1 Un raggio in linea retta che danneggia tutto ciò che attraversa.
+2 Fiuto
+3 Fiuti le creature intorno a te: brillano per qualche secondo (solo per te).
+4 Pascolare: sull'erba ti curi a poco a poco
+5 Sale sui blocchi senza saltare
+6 Nuota ancora più veloce
+7 Tank
+8 Danno
+9 Mobilità
+10 Esplorazione
+11 Controllo
+12 Supporto
+13 Acqua
+14 Volo
+15 Le forme di rango %s richiedono il livello %s.
+16 Rango %s · %s
+17 Forma dal livello %s
+18 ???
+19 Specie non scoperta: studiala o compi il Rituale del druido sui suoi resti.
+20 Livello delle forme di rango II
+21 Livello delle forme di rango III
+22 Livello delle forme di rango IV
+23 Mana delle forme di rango I
+24 Mana delle forme di rango II
+25 Mana delle forme di rango III
+26 Mana delle forme di rango IV
+27 Pascolare: vita curata
+28 Pascolare: ogni
+29 Altezza di passo extra (blocchi)
+30 Nuoto extra dei pesci

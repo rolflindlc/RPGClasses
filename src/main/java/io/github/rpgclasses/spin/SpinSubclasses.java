@@ -203,8 +203,9 @@ public final class SpinSubclasses {
 
     private static void scanTick(ServerPlayer p, ActiveMechanic m, long now) {
         SpinState.State st = SpinState.of(p);
-        if (st.chargeStart < 0 || st.spin <= 0) return;
-        SpinState.add(p, st, -m.number("spin_cost_per_second", 0.05) / 20);
+        if (st.chargeStart < 0) return;
+        // La visión no depende de tener Giro (antes, con la barra a 0 no se veía nada): el coste solo se cobra si hay.
+        if (st.spin > 0) SpinState.add(p, st, -m.number("spin_cost_per_second", 0.05) / 20);
         if (now % 4 != 0) return;
         double range = m.number("scan_range", 24);
         List<Integer> ids = new ArrayList<>();

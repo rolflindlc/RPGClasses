@@ -95,6 +95,15 @@ public final class ClientSetup {
         modBus.addListener((EntityRenderersEvent.AddLayers event) -> {
             CentaurRender.reset();
         });
+        // Rasgos visuales de raza (orejas, cuernos, colas...): capa en los dos modelos de jugador, partículas y reinicio.
+        modBus.addListener((EntityRenderersEvent.AddLayers event) -> {
+            for (String skin : event.getSkins()) {
+                if (event.getSkin(skin) instanceof net.minecraft.client.renderer.entity.player.PlayerRenderer pr) {
+                    pr.addLayer(new io.github.rpgclasses.client.racelook.RaceLookLayer(pr));
+                }
+            }
+        });
+        MinecraftForge.EVENT_BUS.addListener(io.github.rpgclasses.client.racelook.RaceLookClient::onClientTick);
         // Porteador: los bloques del cinturón en la cintura (al pintar al jugador: también con Epic Fight) y guardar con Ctrl+Mayús+clic.
         MinecraftForge.EVENT_BUS.addListener(BeltLayer::onRenderPre);
         MinecraftForge.EVENT_BUS.addListener(net.minecraftforge.eventbus.api.EventPriority.HIGHEST, BeltLayer::onUseBlock);
@@ -152,6 +161,7 @@ public final class ClientSetup {
         MinecraftForge.EVENT_BUS.addListener((ClientPlayerNetworkEvent.LoggingOut event) -> {
             ClientHandlers.reset();
             BeltLayer.reset();
+            io.github.rpgclasses.client.racelook.RaceLookClient.reset();
             io.github.rpgclasses.client.bard.RhythmGame.reset();
             io.github.rpgclasses.client.bard.DanceFx.reset();
         });
@@ -443,6 +453,12 @@ public final class ClientSetup {
     public static void initEpicFight() {
         io.github.rpgclasses.compat.epicfight.EpicFightCompat.clientMechanic = (player, id) ->
                 player == Minecraft.getInstance().player ? localMechanic(id) : null;
+        try {
+            io.github.rpgclasses.client.racelook.RaceLookEpicFight.init(
+                    net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext.get().getModEventBus());
+        } catch (LinkageError e) {
+            io.github.rpgclasses.RpgClasses.LOGGER.warn("[rites_and_paths] Epic Fight: rasgos de raza sin animar en esta versión ({})", e.toString());
+        }
         try {
             CentaurEpicFight.init();
         } catch (LinkageError e) {

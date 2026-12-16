@@ -3,6 +3,12 @@
 ## Unreleased
 
 ### Added
+- **Visual race traits** on the player model for every race except Human: elf ears, orc tusks, dwarf beard, goblin
+  ears and nose, triton fins, infernal horns and tail, undead fangs/bones/mist, slime jelly, colossus pauldrons,
+  draconid horns, tail and scales in their element colour, centaur wings/horn/braid and the Aasimar halo. Each subrace
+  has its own default shape and colour. New **Appearance** screen (button in the Race tab): any shape of your race,
+  colour (subrace, skin tone, hair or free), ±2 px, ±15° and 80–120% size. Owners can hide their traits for everyone;
+  `raceTraitsOthers` in the client config hides other players' traits. Works with Epic Fight animations.
 - **New race: Aasimar** (design in `adenda_aasimar.md`). Own light with a detection cost (mobs notice you from 50% farther)
   and a **Celestial Transformation** (racial key 1, 10-16 s, wings as particles for now). Subraces: **Fallen** (nearby
   non-boss mobs flee and you run faster, your light goes out; at Rank 3 you end invisible and fast), **Scourge**

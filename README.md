@@ -14,8 +14,8 @@ Everything below is in the code and compiles with its tests, but **it has not be
 - **Class gear (rev. 2.20):** Barbarian and Monk armor of every tier (up to Ice and Fire's dragonsteel),
   Monk martial weapons, set effects and knuckles in the Curios hands slot (optional); the 32 curios are **disabled** in the release build (`Curio.ENABLED` and `CURIOS_ENABLED` in `tools/gear.py`). Placeholder textures
   (`python3 -I tools/art/make_gear.py src/main/resources`). Details in `documento_equipo_de_clase.md`.
-- **Races:** 12 races, **39 subraces** and 117 rites, with a Race Altar and rite bosses; includes the 4 races of
-  addendum 0.7 (Slime, Colossus, Dragonborn and Centaur). Status and tests in `documento_de_razas_implementacion.md`.
+- **Races:** 13 races, **42 subraces** and 126 rites, with a Race Altar and rite bosses; includes the 4 races of
+  addendum 0.7 (Slime, Colossus, Dragonborn and Centaur) and the Aasimar (addendum 0.8). Status and tests in `documento_de_razas_implementacion.md`.
 - **Allies** (J key), the Beastmaster's **Book of Bonds**, portraits and a custom interface
   (`python3 -I tools/art/make_ui.py src/main/resources`).
 - **HUD:** class and racial abilities with their key and cooldown (bottom right), the Mage's free spells,

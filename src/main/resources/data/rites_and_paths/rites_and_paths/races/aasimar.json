@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "display": {
+    "icon": "minecraft:amethyst_shard"
+  },
+  "effects": [
+    {
+      "type": "rites_and_paths:attribute",
+      "modifiers": [
+        {
+          "attribute": "rites_and_paths:mob_detection",
+          "operation": "add",
+          "values": [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:race_radiance"
+    },
+    {
+      "type": "rites_and_paths:mechanic",
+      "id": "rites_and_paths:race_celestial_form",
+      "duration_seconds": {
+        "values": [
+          10,
+          12,
+          14,
+          16
+        ]
+      },
+      "cooldown_seconds": {
+        "values": [
+          90,
+          90,
+          75,
+          60
+        ]
+      }
+    }
+  ],
+  "subraces": [
+    {
+      "id": "fallen",
+      "display": {
+        "icon": "minecraft:feather"
+      },
+      "available": true,
+      "effects": [
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:race_fallen_wings",
+          "aas_terror_seconds": {
+            "values": [
+              3,
+              4,
+              4,
+              4
+            ]
+          },
+          "aas_terror_radius": {
+            "values": [
+              8,
+              8,
+              10,
+              10
+            ]
+          },
+          "aas_wing_speed": {
+            "values": [
+              0.2,
+              0.2,
+              0.3,
+              0.3
+            ]
+          },
+          "aas_after_invis_seconds": {
+            "values": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "aas_after_speed_seconds": {
+            "values": [
+              0,
+              0,
+              0,
+              3
+            ]
+          }
+        }
+      ],
+      "rites": [
+        {
+          "id": "aasimar.fallen.1",
+          "kind": "feat",
+          "objectives": [
+            {
+              "type": "kill",
+              "count": 30,
+              "filter": {
+                "target": "enemy",
+                "open_day": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "aasimar.fallen.2",
+          "kind": "craft",
+          "objectives": [
+            {
+              "type": "offer",
+              "items": [
+                {
+                  "item": "minecraft:feather",
+                  "count": 16
+                },
+                {
+                  "item": "minecraft:crying_obsidian",
+                  "count": 8
+                },
+                {
+                  "item": "minecraft:ender_pearl",
+                  "count": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aasimar.fallen.3",
+          "kind": "ritual",
+          "objectives": [
+            {
+              "type": "boss",
+              "ability": "race_celestial_form",
+              "uses": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scourge",
+      "display": {
+        "icon": "minecraft:blaze_powder"
+      },
+      "available": true,
+      "effects": [
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:race_scourge_aura",
+          "aas_aura_damage": {
+            "values": [
+              3,
+              4,
+              5,
+              5
+            ]
+          },
+          "aas_aura_radius": {
+            "values": [
+              3,
+              4,
+              4,
+              4
+            ]
+          },
+          "aas_self_cost": {
+            "values": [
+              1,
+              1,
+              0.75,
+              0.75
+            ]
+          },
+          "aas_burst_factor": {
+            "values": [
+              0,
+              0,
+              0,
+              1.5
+            ]
+          }
+        }
+      ],
+      "rites": [
+        {
+          "id": "aasimar.scourge.1",
+          "kind": "feat",
+          "objectives": [
+            {
+              "type": "kill",
+              "count": 30,
+              "filter": {
+                "target": "any",
+                "entity_tag": "rites_and_paths:rite/purge_targets"
+              }
+            }
+          ]
+        },
+        {
+          "id": "aasimar.scourge.2",
+          "kind": "craft",
+          "objectives": [
+            {
+              "type": "offer",
+              "items": [
+                {
+                  "item": "minecraft:charcoal",
+                  "count": 16
+                },
+                {
+                  "item": "minecraft:blaze_rod",
+                  "count": 8
+                },
+                {
+                  "item": "minecraft:gold_block",
+                  "count": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aasimar.scourge.3",
+          "kind": "ritual",
+          "objectives": [
+            {
+              "type": "boss",
+              "ability": "race_celestial_form",
+              "uses": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judge",
+      "display": {
+        "icon": "minecraft:golden_sword"
+      },
+      "available": true,
+      "effects": [
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:race_revealing_light",
+          "aas_reveal_radius": 8
+        },
+        {
+          "type": "rites_and_paths:mechanic",
+          "id": "rites_and_paths:race_judge_sentence",
+          "aas_marks": {
+            "values": [
+              1,
+              1,
+              2,
+              2
+            ]
+          },
+          "aas_sentence_bonus": {
+            "values": [
+              0.2,
+              0.25,
+              0.25,
+              0.25
+            ]
+          },
+          "aas_tether": 16,
+          "aas_reward_seconds": {
+            "values": [
+              5,
+              8,
+              8,
+              8
+            ]
+          },
+          "aas_chain": {
+            "values": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        }
+      ],
+      "rites": [
+        {
+          "id": "aasimar.judge.1",
+          "kind": "feat",
+          "objectives": [
+            {
+              "type": "counter",
+              "key": "sentence_kill",
+              "count": 20
+            }
+          ]
+        },
+        {
+          "id": "aasimar.judge.2",
+          "kind": "craft",
+          "objectives": [
+            {
+              "type": "offer",
+              "items": [
+                {
+                  "item": "minecraft:iron_ingot",
+                  "count": 16
+                },
+                {
+                  "item": "minecraft:gold_ingot",
+                  "count": 8
+                },
+                {
+                  "item": "minecraft:diamond",
+                  "count": 4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aasimar.judge.3",
+          "kind": "ritual",
+          "objectives": [
+            {
+              "type": "boss",
+              "ability": "race_celestial_form",
+              "uses": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

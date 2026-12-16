@@ -3,6 +3,13 @@
 ## Unreleased
 
 ### Added
+- **New race: Aasimar** (design in `adenda_aasimar.md`). Own light with a detection cost (mobs notice you from 50% farther)
+  and a **Celestial Transformation** (racial key 1, 10-16 s, wings as particles for now). Subraces: **Fallen** (nearby
+  non-boss mobs flee and you run faster, your light goes out; at Rank 3 you end invisible and fast), **Scourge**
+  (burning aura paid with your own health, a scorched trail on the ground that fades after 30 s, a final burst at
+  Rank 3) and **Judge** (your light reveals invisible creatures, you included; Sentence marks enemies that take more
+  damage and cannot get away). 9 new rites, a new `open_day` kill filter and the `rite/purge_targets` entity tag.
+  Pending: rite dilemmas at the Race Altar, the sacred-power bonus for Paladin/Cleric Aasimar, and real wing models.
 - **Firearms (Create: Gunsmithing / NTGL):** new **Gunpowder** discipline. Gun hits, their explosions and their flames
   now go through the class damage pipeline (walls and crits); until now firearms ignored the mod entirely. Walls: Ranger
   −40%, Rogue −50%, Barbarian/Paladin/Monk/Bard/Spin Master −60%, Mage/Cleric/Druid −75%. Rangers take no Gunpowder wall

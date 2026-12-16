@@ -81,9 +81,9 @@ public class RaceTest {
     }
 
     @Test
-    public void twelveRacesWithTwoToSixSubraces() {
+    public void thirteenRacesWithTwoToSixSubraces() {
         assertTrue("Errores: " + RACES.errors(), RACES.errors().isEmpty());
-        assertEquals(12, RACES.ids().size());
+        assertEquals(13, RACES.ids().size());
         for (String id : RACES.ids()) {
             int n = RACES.race(id).subraces().size();
             assertTrue(id + ": " + n, n >= 2 && n <= 6);
@@ -92,7 +92,8 @@ public class RaceTest {
         assertEquals(2, RACES.race("rites_and_paths:colossus").subraces().size());
         assertEquals(6, RACES.race("rites_and_paths:draconid").subraces().size());
         assertEquals(3, RACES.race("rites_and_paths:centaur").subraces().size());
-        // Fase R3c: las 39 subrazas están programadas y se pueden elegir.
+        assertEquals(3, RACES.race("rites_and_paths:aasimar").subraces().size());
+        // Fase R3c y adenda 0.8 (Aasimar): las 42 subrazas están programadas y se pueden elegir.
         int subraces = 0;
         for (String id : RACES.ids()) {
             for (var sub : RACES.race(id).subraces()) {
@@ -100,7 +101,7 @@ public class RaceTest {
                 subraces++;
             }
         }
-        assertEquals(39, subraces);
+        assertEquals(42, subraces);
     }
 
     @Test
@@ -213,10 +214,29 @@ public class RaceTest {
     }
 
     @Test
+    public void aasimarFormScalesWithRankAndEachSubraceHasItsOwnTrait() {
+        ProgressState fallen = player("aasimar", "fallen", 0, null, 0);
+        var aasimar = RACES.race("rites_and_paths:aasimar");
+        assertEquals(10, StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_celestial_form").number("duration_seconds", 0), 1e-9);
+        assertNotNull(StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_radiance"));
+        assertNotNull(StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_fallen_wings"));
+        assertNull(StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_scourge_aura"));
+        fallen.raceRank = 3;
+        assertEquals(16, StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_celestial_form").number("duration_seconds", 0), 1e-9);
+        assertEquals(60, StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_celestial_form").number("cooldown_seconds", 0), 1e-9);
+        assertEquals(3, StatCalculator.raceMechanic(fallen, aasimar, "rites_and_paths:race_fallen_wings").number("aas_after_speed_seconds", 0), 1e-9);
+        ProgressState scourge = player("aasimar", "scourge", 2, null, 0);
+        assertEquals(5, StatCalculator.raceMechanic(scourge, aasimar, "rites_and_paths:race_scourge_aura").number("aas_aura_damage", 0), 1e-9);
+        ProgressState judge = player("aasimar", "judge", 2, null, 0);
+        assertEquals(2, StatCalculator.raceMechanic(judge, aasimar, "rites_and_paths:race_judge_sentence").number("aas_marks", 0), 1e-9);
+        assertNotNull(StatCalculator.raceMechanic(judge, aasimar, "rites_and_paths:race_revealing_light"));
+    }
+
+    @Test
     public void everySubraceHasThreeRites() {
         int total = 0;
         for (String race : new String[]{"human", "orc", "dwarf", "elf", "goblin", "triton", "infernal", "undead",
-                "slime", "colossus", "draconid", "centaur"}) {
+                "slime", "colossus", "draconid", "centaur", "aasimar"}) {
             for (var sub : RACES.race("rites_and_paths:" + race).subraces()) {
                 assertEquals(race + "/" + sub.id(), 3, sub.rites().size());
                 assertNotNull(sub.riteFor(0));
@@ -224,7 +244,7 @@ public class RaceTest {
                 total += sub.rites().size();
             }
         }
-        assertEquals(117, total);
+        assertEquals(126, total);
     }
 
     @Test

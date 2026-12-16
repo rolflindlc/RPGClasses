@@ -89,10 +89,11 @@ public final class RaceAbilities {
             new Entry("race_breath", 0, DraconicBreath::start),
             new Entry("race_grow", 0, ColossusForms::grow),
             new Entry("race_belt", 0, PorterBelt::openOwn),
-            new Entry("race_swarm", 0, SlimeForms::split));
+            new Entry("race_swarm", 0, SlimeForms::split),
+            new Entry("race_celestial_form", 0, AasimarForms::start));
 
     /** Formas con duración (Titán, Enjambre): su enfriamiento empieza al terminar la forma. */
-    private static final Set<String> FORMS = Set.of("race_grow", "race_swarm");
+    private static final Set<String> FORMS = Set.of("race_grow", "race_swarm", "race_celestial_form");
 
     private static final TagKey<Structure> COMPASS_TARGETS = TagKey.create(Registries.STRUCTURE, RpgClasses.id("nether_compass"));
     private static final String TEMP_TAG = "rites_and_paths.temp";

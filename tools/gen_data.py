@@ -580,6 +580,11 @@ for mid, name in texts.MECHANIC_NAMES.items(): lang[f"mechanic.{NS}.{mid}.name"]
 for did, name in texts.DISCIPLINE_NAMES.items(): lang[f"discipline.{NS}.{did}.name"] = name
 for key, label in texts.PARAMS.items(): lang[f"param.{NS}.{key}"] = label.split("|")[0]
 lang.update(texts.UI)
+# Rasgos visuales de raza: pantalla de aspecto, ranuras y formas.
+import race_look
+_rl = race_look.lang()
+for key in _rl: assert key not in lang, key
+lang.update(_rl)
 # Razas (anexo de razas): races/*.json y sus textos.
 races.EXISTING_PARAMS = set(texts.PARAMS)
 for key, label in races.RACE_PARAMS.items():

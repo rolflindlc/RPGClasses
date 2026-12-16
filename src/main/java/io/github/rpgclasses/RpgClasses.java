@@ -167,6 +167,7 @@ public class RpgClasses {
         // Razas (anexo de razas): rasgos, subrazas, habilidades raciales y botín.
         io.github.rpgclasses.content.race.RaceLootModifier.SERIALIZERS.register(modBus);
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.race.RaceTraits());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.race.look.RaceLooks());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.race.SubraceTraits());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.race.RaceAbilities());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.race.AasimarForms());

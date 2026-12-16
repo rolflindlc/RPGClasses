@@ -5,6 +5,7 @@ import io.github.rpgclasses.core.definition.Definitions.ClassDef;
 import io.github.rpgclasses.core.definition.Definitions.MilestoneDef;
 import io.github.rpgclasses.core.definition.Definitions.SubclassDef;
 import io.github.rpgclasses.core.progression.ProgressState;
+import io.github.rpgclasses.core.progression.ProgressionRules;
 
 import java.util.ArrayList;
 import java.util.LinkedHashSet;
@@ -31,6 +32,30 @@ public final class UnlockResolver {
                 // Una mejora queda latente hasta tener la habilidad base que modifica.
                 if (reached && (m.upgrades() == null || out.contains(m.upgrades()))) out.add(m.grants());
             }
+        }
+        return out;
+    }
+
+    /**
+     * Como {@link #unlocked(ProgressState, ClassDef, SubclassDef)}, añadiendo al final las activas de la segunda clase: sus
+     * dos primeras habilidades de tecla (en el orden de sus hitos, sin las mejoras de subclase), la 1.ª con 5 puntos de
+     * segunda clase y la 2.ª con 10. Primero van las de la principal, así que ocupan las primeras ranuras.
+     *
+     * @param secondary definición de la segunda clase (null si no tiene o ya no existe)
+     * @param lookup    busca una habilidad por id para saber si es pasiva
+     */
+    public static Set<String> unlocked(ProgressState s, ClassDef c, SubclassDef sub, ClassDef secondary, Function<String, AbilityDef> lookup) {
+        Set<String> out = unlocked(s, c, sub);
+        if (c == null || !c.id().equals(s.classId) || secondary == null || !secondary.id().equals(s.secondaryClassId)) return out;
+        int[] thresholds = {ProgressionRules.SECONDARY_ACTIVE_1, ProgressionRules.SECONDARY_ACTIVE_2};
+        int found = 0;
+        for (MilestoneDef m : secondary.milestones()) {
+            if (found >= thresholds.length) break;
+            if (m.subclassLevel() || m.upgrades() != null) continue;
+            AbilityDef def = lookup.apply(m.grants());
+            if (def == null || isPassive(def)) continue;
+            if (s.secondaryLevel >= thresholds[found]) out.add(m.grants());
+            found++;
         }
         return out;
     }

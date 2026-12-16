@@ -6,6 +6,11 @@
 - **Class walls apply in full from the starting level** (all disciplines, including the multiplicative Magic wall): they no longer grow with base class points. Mitigation passives still reduce them. Design doc rev. 2.8.
 
 ### Added
+- **Second class, stats and walls (pure logic, not wired into the game yet)**: attribute totals, mechanics, unlocked actives
+  and wall formula for the second class. It adds only its chosen branch (+ perk), no base traits; the primary wall drops up to
+  50 % in disciplines the second class is proficient in (scaling with its points) and the second class' own wall counts at
+  points/30; fixed walls (Spheres, schools) stay with the primary class. First two key abilities of the second class unlock at
+  5 and 10 points.
 - **Second class, data and rules only (no UI or gameplay effect yet)**: the progress state, save format (v5), saved builds and
   progression rules for a second class that takes the subclass slot (one branch of another class, same unlock and level cap
   as the subclass), plus an optional `allowed_as_secondary` flag on branches. Nothing grants or uses it in game yet.

@@ -67,8 +67,19 @@ public final class StatCalculator {
 
     /** Igual, sumando los rasgos de raza y subraza (que cuentan para los topes y tienen suelos). */
     public static Map<Key, Double> attributeTotals(ProgressState s, ClassDef c, SubclassDef sub, RaceDef race, Context ctx) {
+        return attributeTotals(s, c, sub, null, race, ctx);
+    }
+
+    /**
+     * Igual, sumando la segunda clase ({@code secondary}, null si no tiene): solo su rama elegida y su perk, sin rasgos base
+     * ni subclase. Cuenta para los mismos topes globales.
+     */
+    public static Map<Key, Double> attributeTotals(ProgressState s, ClassDef c, SubclassDef sub, ClassDef secondary, RaceDef race, Context ctx) {
         Map<Key, Double> totals = new LinkedHashMap<>();
-        if (c != null && c.id().equals(s.classId)) addClassTotals(totals, s, c, sub, adaptable(s, race), ctx);
+        if (c != null && c.id().equals(s.classId)) {
+            addClassTotals(totals, s, c, sub, adaptable(s, race), ctx);
+            addSecondaryTotals(totals, s, secondary, ctx);
+        }
         for (EffectDef e : raceEffects(s, race)) addAttributeEffect(totals, e, s.raceRank + 1, RACE_RANKS, ctx);
         ctx.extra().forEach((k, v) -> totals.merge(k, v, Double::sum));
         // Topes globales (regla 7): solo cuentan los bonus del mod.
@@ -111,6 +122,33 @@ public final class StatCalculator {
         for (PerkDef p : chosenPerks(s, c)) {
             for (EffectDef e : p.effects()) addAttributeEffect(totals, e, 1, 1, ctx);
         }
+    }
+
+    /** Rama elegida de la segunda clase (con los factores de postura de las ramas) y su perk. */
+    private static void addSecondaryTotals(Map<Key, Double> totals, ProgressState s, ClassDef secondary, Context ctx) {
+        BranchDef b = secondaryBranch(s, secondary);
+        if (b == null) return;
+        if (s.secondaryLevel > 0) {
+            Map<Key, Double> own = new LinkedHashMap<>();
+            for (EffectDef e : b.effects()) addAttributeEffect(own, e, s.secondaryLevel, b.maxPoints(), ctx);
+            if (!ctx.factors().isEmpty()) own.replaceAll((key, value) -> value * ctx.factors().getOrDefault(key.attribute(), 1.0));
+            own.forEach((k, v) -> totals.merge(k, v, Double::sum));
+        }
+        PerkDef perk = chosenSecondaryPerk(s, secondary);
+        if (perk != null) for (EffectDef e : perk.effects()) addAttributeEffect(totals, e, 1, 1, ctx);
+    }
+
+    /** Rama de la segunda clase que usa el jugador; null si no tiene segunda clase o ya no existe. */
+    public static BranchDef secondaryBranch(ProgressState s, ClassDef secondary) {
+        if (secondary == null || s.secondaryClassId == null || !secondary.id().equals(s.secondaryClassId)) return null;
+        return secondary.branch(s.secondaryBranch);
+    }
+
+    /** Perk elegido de la segunda clase, si su rama está llena y el perk sigue existiendo. */
+    public static PerkDef chosenSecondaryPerk(ProgressState s, ClassDef secondary) {
+        BranchDef b = secondaryBranch(s, secondary);
+        if (b == null || s.secondaryPerk == null || s.secondaryLevel < b.maxPoints()) return null;
+        return b.perk(s.secondaryPerk);
     }
 
     // --- Razas ---
@@ -210,6 +248,11 @@ public final class StatCalculator {
 
     /** Todas las mecánicas activas (tipo {@code rites_and_paths:mechanic}), para que el código de content/ las lea. */
     public static List<ActiveMechanic> mechanics(ProgressState s, ClassDef c, SubclassDef sub) {
+        return mechanics(s, c, sub, null);
+    }
+
+    /** Igual, sumando las mecánicas de la rama y el perk de la segunda clase ({@code secondary}, null si no tiene). */
+    public static List<ActiveMechanic> mechanics(ProgressState s, ClassDef c, SubclassDef sub, ClassDef secondary) {
         List<ActiveMechanic> out = new ArrayList<>();
         if (c == null || !c.id().equals(s.classId)) return out;
         for (BranchDef b : c.branches()) {
@@ -218,6 +261,12 @@ public final class StatCalculator {
         }
         for (PerkDef p : chosenPerks(s, c)) collectMechanics(out, p.effects(), 1, 1);
         if (activeSubclass(s, sub) && s.subclassLevel > 0) collectMechanics(out, sub.effects(), s.subclassLevel, ProgressionRules.SUBCLASS_MAX);
+        BranchDef sb = secondaryBranch(s, secondary);
+        if (sb != null) {
+            if (s.secondaryLevel > 0) collectMechanics(out, sb.effects(), s.secondaryLevel, sb.maxPoints());
+            PerkDef sp = chosenSecondaryPerk(s, secondary);
+            if (sp != null) collectMechanics(out, sp.effects(), 1, 1);
+        }
         return out;
     }
 
@@ -262,6 +311,21 @@ public final class StatCalculator {
             }
         }
         return StatMath.mitigatedWall(penalty, mitigation);
+    }
+
+    /**
+     * Muro con segunda clase: ver {@link StatMath#secondaryAdjustedWall}. Los muros fijos (Esferas, escuelas) son de la
+     * clase principal y no cambian. Sin segunda clase da lo mismo que {@link #wall(ProgressState, ClassDef, SubclassDef, RaceDef, String)}.
+     */
+    public static double wall(ProgressState s, ClassDef c, SubclassDef sub, ClassDef secondary, RaceDef race, String discipline) {
+        double primary = wall(s, c, sub, race, discipline);
+        if (c == null || !c.id().equals(s.classId)) return primary;
+        if (secondary == null || s.secondaryClassId == null || !secondary.id().equals(s.secondaryClassId) || s.secondaryLevel <= 0) return primary;
+        Double fixed = c.fixedWalls().get(discipline);
+        if (fixed != null && fixed > 0) return primary;
+        Double secFixed = secondary.fixedWalls().get(discipline);
+        if (secFixed != null && secFixed > 0) return primary; // los muros fijos de la secundaria no pasan a la principal
+        return StatMath.secondaryAdjustedWall(primary, secondary.walls().getOrDefault(discipline, 0.0), s.secondaryLevel);
     }
 
     /** Furia de Heridas: bonus de daño según la vida perdida. @param healthFraction vida actual / vida máxima. */

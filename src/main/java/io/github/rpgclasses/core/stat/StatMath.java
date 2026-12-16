@@ -21,6 +21,31 @@ public final class StatMath {
         return clamp01(penalty) * (1 - clamp01(mitigation));
     }
 
+    /** Máxima rebaja del muro de la clase principal que da una segunda clase afín a esa disciplina (con 10 puntos). */
+    public static final double SECONDARY_MAX_MITIGATION = 0.5;
+    /** Puntos de segunda clase con los que su rebaja es la máxima. */
+    public static final int SECONDARY_FULL_POINTS = 10;
+    /** El muro propio de la segunda clase escala con sus puntos hasta un tercio (puntos / 30). */
+    public static final int SECONDARY_OWN_WALL_POINTS = 30;
+
+    /**
+     * Muro con segunda clase (propuesta_multiclase.md, sec. 7): el de la principal, rebajado hasta un 50 % si la segunda
+     * clase es afín a la disciplina ({@code 1 - 0,5 x puntos/10}), y el muro propio de la segunda clase a escala
+     * {@code puntos/30}; vale el mayor de los dos.
+     *
+     * @param primaryWall    muro ya calculado de la clase principal (0..1)
+     * @param secondaryWall  muro de la segunda clase en esa disciplina (0 = afín)
+     * @param secondaryPoints puntos de segunda clase
+     */
+    public static double secondaryAdjustedWall(double primaryWall, double secondaryWall, int secondaryPoints) {
+        int p = Math.max(0, secondaryPoints);
+        double own = clamp01(secondaryWall);
+        double mitigated = clamp01(primaryWall);
+        if (own <= 0) mitigated *= 1 - SECONDARY_MAX_MITIGATION * Math.min(1.0, p / (double) SECONDARY_FULL_POINTS);
+        double ownScaled = own * Math.min(1.0, p / (double) SECONDARY_OWN_WALL_POINTS);
+        return Math.max(mitigated, ownScaled);
+    }
+
     /** Multiplicador de daño (o de poder de hechizo) que deja un muro. */
     public static double wallDamageFactor(double penalty) {
         return 1 - clamp01(penalty);

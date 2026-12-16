@@ -55,7 +55,7 @@
         {
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:race_fallen_wings",
-          "aas_terror_seconds": {
+          "deva_terror_seconds": {
             "values": [
               3,
               4,
@@ -63,7 +63,7 @@
               4
             ]
           },
-          "aas_terror_radius": {
+          "deva_terror_radius": {
             "values": [
               8,
               8,
@@ -71,7 +71,7 @@
               10
             ]
           },
-          "aas_wing_speed": {
+          "deva_wing_speed": {
             "values": [
               0.2,
               0.2,
@@ -79,7 +79,7 @@
               0.3
             ]
           },
-          "aas_after_invis_seconds": {
+          "deva_after_invis_seconds": {
             "values": [
               0,
               0,
@@ -87,7 +87,7 @@
               1
             ]
           },
-          "aas_after_speed_seconds": {
+          "deva_after_speed_seconds": {
             "values": [
               0,
               0,
@@ -99,7 +99,7 @@
       ],
       "rites": [
         {
-          "id": "aasimar.fallen.1",
+          "id": "deva.fallen.1",
           "kind": "feat",
           "objectives": [
             {
@@ -113,7 +113,7 @@
           ]
         },
         {
-          "id": "aasimar.fallen.2",
+          "id": "deva.fallen.2",
           "kind": "craft",
           "objectives": [
             {
@@ -136,7 +136,7 @@
           ]
         },
         {
-          "id": "aasimar.fallen.3",
+          "id": "deva.fallen.3",
           "kind": "ritual",
           "objectives": [
             {
@@ -158,7 +158,7 @@
         {
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:race_scourge_aura",
-          "aas_aura_damage": {
+          "deva_aura_damage": {
             "values": [
               3,
               4,
@@ -166,7 +166,7 @@
               5
             ]
           },
-          "aas_aura_radius": {
+          "deva_aura_radius": {
             "values": [
               3,
               4,
@@ -174,7 +174,7 @@
               4
             ]
           },
-          "aas_self_cost": {
+          "deva_self_cost": {
             "values": [
               1,
               1,
@@ -182,7 +182,7 @@
               0.75
             ]
           },
-          "aas_burst_factor": {
+          "deva_burst_factor": {
             "values": [
               0,
               0,
@@ -194,7 +194,7 @@
       ],
       "rites": [
         {
-          "id": "aasimar.scourge.1",
+          "id": "deva.scourge.1",
           "kind": "feat",
           "objectives": [
             {
@@ -208,7 +208,7 @@
           ]
         },
         {
-          "id": "aasimar.scourge.2",
+          "id": "deva.scourge.2",
           "kind": "craft",
           "objectives": [
             {
@@ -231,7 +231,7 @@
           ]
         },
         {
-          "id": "aasimar.scourge.3",
+          "id": "deva.scourge.3",
           "kind": "ritual",
           "objectives": [
             {
@@ -253,12 +253,12 @@
         {
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:race_revealing_light",
-          "aas_reveal_radius": 8
+          "deva_reveal_radius": 8
         },
         {
           "type": "rites_and_paths:mechanic",
           "id": "rites_and_paths:race_judge_sentence",
-          "aas_marks": {
+          "deva_marks": {
             "values": [
               1,
               1,
@@ -266,7 +266,7 @@
               2
             ]
           },
-          "aas_sentence_bonus": {
+          "deva_sentence_bonus": {
             "values": [
               0.2,
               0.25,
@@ -274,8 +274,8 @@
               0.25
             ]
           },
-          "aas_tether": 16,
-          "aas_reward_seconds": {
+          "deva_tether": 16,
+          "deva_reward_seconds": {
             "values": [
               5,
               8,
@@ -283,7 +283,7 @@
               8
             ]
           },
-          "aas_chain": {
+          "deva_chain": {
             "values": [
               0,
               0,
@@ -295,7 +295,7 @@
       ],
       "rites": [
         {
-          "id": "aasimar.judge.1",
+          "id": "deva.judge.1",
           "kind": "feat",
           "objectives": [
             {
@@ -306,7 +306,7 @@
           ]
         },
         {
-          "id": "aasimar.judge.2",
+          "id": "deva.judge.2",
           "kind": "craft",
           "objectives": [
             {
@@ -329,7 +329,7 @@
           ]
         },
         {
-          "id": "aasimar.judge.3",
+          "id": "deva.judge.3",
           "kind": "ritual",
           "objectives": [
             {

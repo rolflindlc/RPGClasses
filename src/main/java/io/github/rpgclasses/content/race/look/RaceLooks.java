@@ -85,7 +85,7 @@ public final class RaceLooks {
         io.github.rpgclasses.network.Net.CHANNEL.send(PacketDistributor.TRACKING_ENTITY_AND_SELF.with(() -> p), packet(p));
     }
 
-    /** Transformación Celestial del Aasimar: empieza o termina (sus alas son una ranura que solo se ve mientras dura). */
+    /** Transformación Celestial del Deva: empieza o termina (sus alas son una ranura que solo se ve mientras dura). */
     public static void setForm(ServerPlayer p, boolean active) {
         io.github.rpgclasses.network.Net.CHANNEL.send(PacketDistributor.TRACKING_ENTITY_AND_SELF.with(() -> p), new Form(p.getUUID(), active));
     }
@@ -112,7 +112,7 @@ public final class RaceLooks {
         if (event.getTarget() instanceof ServerPlayer owner && !(owner instanceof FakePlayer)
                 && event.getEntity() instanceof ServerPlayer viewer) {
             io.github.rpgclasses.network.Net.toPlayer(viewer, packet(owner));
-            if (io.github.rpgclasses.content.race.AasimarForms.isActive(owner)) {
+            if (io.github.rpgclasses.content.race.DevaForms.isActive(owner)) {
                 io.github.rpgclasses.network.Net.toPlayer(viewer, new Form(owner.getUUID(), true));
             }
         }

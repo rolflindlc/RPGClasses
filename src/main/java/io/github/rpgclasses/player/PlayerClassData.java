@@ -161,7 +161,7 @@ public final class PlayerClassData {
                     renamedSubclass(bt.contains("subclass", Tag.TAG_STRING) ? bt.getString("subclass") : null), bt.getInt("subLevel"));
         }
         // v2 -> v3: razas (ausente = sin raza; se pedirá elegirla al entrar).
-        state.raceId = tag.contains("race", Tag.TAG_STRING) ? tag.getString("race") : null;
+        state.raceId = tag.contains("race", Tag.TAG_STRING) ? renamedRace(tag.getString("race")) : null;
         state.subraceId = tag.contains("subrace", Tag.TAG_STRING) ? tag.getString("subrace") : null;
         state.raceRank = Math.max(0, Math.min(3, tag.getInt("raceRank")));
         state.riteProgress.clear();
@@ -189,6 +189,11 @@ public final class PlayerClassData {
         net.minecraft.nbt.ListTag minibosses = tag.getList("minibosses", Tag.TAG_STRING);
         for (int i = 0; i < minibosses.size(); i++) minibossesKilled.add(minibosses.getString(i));
         catchUpDiscount = tag.contains("catchUp") ? tag.getDouble("catchUp") : 0;
+    }
+
+    /** Razas renombradas: el Aasimar pasó a llamarse Deva (16-12-2026); quien lo eligió conserva la raza. */
+    private static String renamedRace(String id) {
+        return "rites_and_paths:aasimar".equals(id) ? "rites_and_paths:deva" : id;
     }
 
     /** Subclases sustituidas por otras: quien tenía la antigua pasa a la nueva con el mismo nivel. */

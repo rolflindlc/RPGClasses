@@ -112,7 +112,7 @@ public final class RaceLookRegistry {
     private static Map<String, RaceEntry> build() {
         Map<String, RaceEntry> m = new LinkedHashMap<>();
         for (RaceEntry e : List.of(orc(), dwarf(), elf(), goblin(), triton(), infernal(), undead(), slime(), colossus(),
-                draconid(), centaur(), aasimar())) {
+                draconid(), centaur(), deva())) {
             m.put(e.race, e);
         }
         return m;
@@ -553,7 +553,7 @@ public final class RaceLookRegistry {
                 .sub("warrior", "mane", "braid", 0x5A3A22);
     }
 
-    // ------------------------------------------------------------------ Aasimar
+    // ------------------------------------------------------------------ Deva
 
     /**
      * Ala abierta desde los omóplatos (espalda: z 2): un brazo que sube hacia fuera y plumas colgando de él, con las
@@ -570,7 +570,7 @@ public final class RaceLookRegistry {
         return anim(p, LookParts.Anim.FLAP);
     }
 
-    private static RaceEntry aasimar() {
+    private static RaceEntry deva() {
         // Halo flotando sobre la cabeza (y −10,5), con un leve vaivén. Las alas son de la Transformación (otro sistema).
         float y = -10.5f;
         Piece ring = anim(glow(Bone.HEAD, Side.CENTER, 0f, y, 0f, r ->
@@ -595,7 +595,7 @@ public final class RaceLookRegistry {
                     -4.5f, 0.5f, -0.25f, 2f, 5f, 0.5f, -2f, 0.5f, -0.25f, 1.5f, 3f, 0.5f);
             add(arm, 0, 0, 0, 0, 0, 0, -13f, -1.5f, -0.25f, 3f, 8f, 0.5f);
         }), LookParts.Anim.FLAP);
-        return new RaceEntry("aasimar")
+        return new RaceEntry("deva")
                 .slot(slot("halo", ColorSource.FIXED, v("ring", ring), v("broken", broken), v("rays", rays), none()))
                 .slot(transformSlot("celestial_wings", ColorSource.FIXED, v("feathered", feathered), v("light", lightWings),
                         v("small", smallWings), v("tattered", tattered), none()))

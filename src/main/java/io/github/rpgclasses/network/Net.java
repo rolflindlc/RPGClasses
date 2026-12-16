@@ -150,7 +150,7 @@ public final class Net {
         CHANNEL.messageBuilder(Packets.HiddenName.class, id++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(Packets.HiddenName::encode).decoder(Packets.HiddenName::decode)
                 .consumerMainThread(Packets.HiddenName::handle).add();
-        // Rasgos visuales de raza (protocolo 30; alas del Aasimar, 31).
+        // Rasgos visuales de raza (protocolo 30; alas del Deva, 31).
         id = io.github.rpgclasses.content.race.look.RaceLooks.register(CHANNEL, id);
     }
 

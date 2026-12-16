@@ -20,6 +20,12 @@ public final class ProgressionRules {
     public static final int PERKS_PER_BRANCH = 2;
     public static final int SUBCLASS_MAX = 10;
     public static final int SUBCLASS_UNLOCK = 15;
+    /** La segunda clase usa el mismo hueco, el mismo desbloqueo y el mismo tope que la subclase. */
+    public static final int SECONDARY_MAX = SUBCLASS_MAX;
+    public static final int SECONDARY_UNLOCK = SUBCLASS_UNLOCK;
+    /** Puntos de segunda clase con los que llega su primera y su segunda activa. */
+    public static final int SECONDARY_ACTIVE_1 = 5;
+    public static final int SECONDARY_ACTIVE_2 = 10;
     /** Puntos de clase que se pueden tener como máximo (gastados + saldo): 30 de base y 10 de subclase. */
     public static final int MAX_POINTS = BASE_MAX + SUBCLASS_MAX;
 
@@ -29,7 +35,11 @@ public final class ProgressionRules {
         NOT_ENOUGH_XP, NO_POINTS, POINTS_MAXED, XP_PURCHASE_DISABLED, UNKNOWN_BUILD, NO_OBLIVION_BOOK, IN_COMBAT, CLASS_DISABLED, BRANCH_LOCKED, UNKNOWN_PERK, PERK_UNAVAILABLE, PERK_ALREADY_CHOSEN,
         NO_RACE, ALREADY_HAS_RACE, UNKNOWN_RACE, UNKNOWN_SUBRACE, SUBRACE_UNAVAILABLE, NOT_HUMAN, WALL_INVALID, WALL_SLOTS_FULL,
         /** Tope de nivel de la etapa actual del modpack (adenda_etapas_progresion.md): hay que matar a su jefe y sus minijefes para seguir subiendo. */
-        STAGE_LOCKED;
+        STAGE_LOCKED,
+        /** Segunda clase (propuesta_multiclase.md). */
+        SECONDARY_LOCKED, ALREADY_HAS_SECONDARY, NO_SECONDARY, SECONDARY_CAP, SECONDARY_SAME_CLASS, SECONDARY_BRANCH_NOT_ALLOWED,
+        /** Ya hay subclase (o segunda clase): ocupan el mismo hueco. */
+        SECONDARY_BLOCKED_BY_SUBCLASS, SUBCLASS_BLOCKED_BY_SECONDARY;
 
         public boolean ok() {
             return this == OK;
@@ -40,6 +50,11 @@ public final class ProgressionRules {
     public static int subclassCap(int basePoints) {
         if (basePoints < SUBCLASS_UNLOCK) return 0;
         return Math.min(SUBCLASS_MAX, (Math.min(basePoints, BASE_MAX) - 10) / 2);
+    }
+
+    /** Niveles de segunda clase permitidos: la misma fórmula que la subclase. */
+    public static int secondaryCap(int basePoints) {
+        return subclassCap(basePoints);
     }
 
     /**
@@ -133,6 +148,7 @@ public final class ProgressionRules {
         s.subclassLevel = 0;
         s.xpPaidBase = 0;
         s.xpPaidSubclass = 0;
+        clearSecondary(s);
         s.kitGranted = false;
     }
 
@@ -191,6 +207,7 @@ public final class ProgressionRules {
         if (s.classId == null) return Result.NO_CLASS;
         if (classDef == null || !classDef.id().equals(s.classId)) return Result.UNKNOWN_CLASS;
         if (s.subclassId != null) return Result.ALREADY_HAS_SUBCLASS;
+        if (s.secondaryClassId != null) return Result.SUBCLASS_BLOCKED_BY_SECONDARY;
         if (subDef == null || !classDef.subclasses().contains(subDef.id())) return Result.UNKNOWN_SUBCLASS;
         if (s.basePoints() < SUBCLASS_UNLOCK) return Result.SUBCLASS_LOCKED;
         return Result.OK;
@@ -215,6 +232,101 @@ public final class ProgressionRules {
         s.subclassLevel++;
         s.pointBalance--;
         return 1;
+    }
+
+    // --- Segunda clase (multiclase): ocupa el hueco de la subclase ---
+
+    /**
+     * @param primary    definición de la clase principal del jugador
+     * @param secondary  clase que se quiere como segunda
+     * @param branchId   única rama de esa clase que se usará
+     */
+    public static Result checkChooseSecondary(ProgressState s, ClassDef primary, ClassDef secondary, String branchId) {
+        if (s.classId == null) return Result.NO_CLASS;
+        if (primary == null || !primary.id().equals(s.classId)) return Result.UNKNOWN_CLASS;
+        if (s.secondaryClassId != null) return Result.ALREADY_HAS_SECONDARY;
+        if (s.subclassId != null) return Result.SECONDARY_BLOCKED_BY_SUBCLASS;
+        if (secondary == null) return Result.UNKNOWN_CLASS;
+        if (secondary.id().equals(s.classId)) return Result.SECONDARY_SAME_CLASS;
+        BranchDef branch = secondary.branch(branchId);
+        if (branch == null) return Result.UNKNOWN_BRANCH;
+        if (!branch.allowedAsSecondary()) return Result.SECONDARY_BRANCH_NOT_ALLOWED;
+        if (s.basePoints() < SECONDARY_UNLOCK) return Result.SECONDARY_LOCKED;
+        return Result.OK;
+    }
+
+    public static void chooseSecondary(ProgressState s, ClassDef secondary, String branchId) {
+        s.secondaryClassId = secondary.id();
+        s.secondaryBranch = branchId;
+        s.secondaryPerk = null;
+        s.secondaryLevel = 0;
+        s.xpPaidSecondary = 0;
+    }
+
+    /** @param secondary definición de la segunda clase del jugador; null si ya no existe */
+    public static Result checkSpendSecondary(ProgressState s, ClassDef secondary) {
+        if (s.classId == null) return Result.NO_CLASS;
+        if (s.secondaryClassId == null) return Result.NO_SECONDARY;
+        if (secondary == null || !secondary.id().equals(s.secondaryClassId)) return Result.UNKNOWN_CLASS;
+        BranchDef branch = secondary.branch(s.secondaryBranch);
+        if (branch == null) return Result.UNKNOWN_BRANCH;
+        if (s.secondaryLevel >= Math.min(branch.maxPoints(), SECONDARY_MAX)) return Result.BRANCH_FULL;
+        if (s.secondaryLevel >= secondaryCap(s.basePoints())) return Result.SECONDARY_CAP;
+        if (s.pointBalance < 1) return Result.NO_POINTS;
+        return Result.OK;
+    }
+
+    /** Gasta un punto del saldo en la segunda clase. @return puntos gastados (1). */
+    public static int spendSecondary(ProgressState s) {
+        s.secondaryLevel++;
+        s.pointBalance--;
+        return 1;
+    }
+
+    /** true si la rama de la segunda clase está llena y aún no se ha elegido su perk. */
+    public static boolean secondaryPerkPending(ProgressState s, ClassDef secondary) {
+        if (s.secondaryClassId == null || secondary == null || s.secondaryPerk != null) return false;
+        BranchDef b = secondary.branch(s.secondaryBranch);
+        return b != null && !b.perks().isEmpty() && s.secondaryLevel >= b.maxPoints();
+    }
+
+    public static Result checkChooseSecondaryPerk(ProgressState s, ClassDef secondary, String perkId) {
+        if (s.classId == null) return Result.NO_CLASS;
+        if (s.secondaryClassId == null) return Result.NO_SECONDARY;
+        if (secondary == null || !secondary.id().equals(s.secondaryClassId)) return Result.UNKNOWN_CLASS;
+        BranchDef branch = secondary.branch(s.secondaryBranch);
+        if (branch == null) return Result.UNKNOWN_BRANCH;
+        if (branch.perk(perkId) == null) return Result.UNKNOWN_PERK;
+        if (s.secondaryLevel < branch.maxPoints()) return Result.PERK_UNAVAILABLE;
+        if (s.secondaryPerk != null) return Result.PERK_ALREADY_CHOSEN;
+        return Result.OK;
+    }
+
+    public static void chooseSecondaryPerk(ProgressState s, String perkId) {
+        s.secondaryPerk = perkId;
+    }
+
+    public static Result checkRespecSecondary(ProgressState s, boolean inCombat) {
+        if (s.classId == null) return Result.NO_CLASS;
+        if (s.secondaryClassId == null) return Result.NO_SECONDARY;
+        if (inCombat) return Result.IN_COMBAT;
+        return Result.OK;
+    }
+
+    /** Quita la segunda clase, como el reinicio de subclase (devuelve sus puntos menos la pérdida). @return puntos devueltos. */
+    public static int respecSecondary(ProgressState s, double lossFraction) {
+        int back = refundPoints(s.secondaryLevel, lossFraction);
+        clearSecondary(s);
+        s.pointBalance += back;
+        return back;
+    }
+
+    private static void clearSecondary(ProgressState s) {
+        s.secondaryClassId = null;
+        s.secondaryBranch = null;
+        s.secondaryPerk = null;
+        s.secondaryLevel = 0;
+        s.xpPaidSecondary = 0;
     }
 
     // --- Respec ---
@@ -246,7 +358,7 @@ public final class ProgressionRules {
         return Result.OK;
     }
 
-    /** Quita clase y subclase (se podrá elegir otra clase). Sin límite de usos. @return puntos devueltos al saldo. */
+    /** Quita clase, subclase y segunda clase (se podrá elegir otra clase). Sin límite de usos. @return puntos devueltos al saldo. */
     public static int respecClass(ProgressState s, double lossFraction) {
         int back = refundPoints(s.totalLevel(), lossFraction);
         s.classId = null;
@@ -256,6 +368,7 @@ public final class ProgressionRules {
         s.subclassLevel = 0;
         s.xpPaidBase = 0;
         s.xpPaidSubclass = 0;
+        clearSecondary(s);
         s.kitGranted = false;
         s.humanWalls.clear();
         s.pointBalance += back;
@@ -264,7 +377,7 @@ public final class ProgressionRules {
 
     /** true si ya no queda ningún punto por comprar (30 de base y 10 de subclase). */
     public static boolean isMaxed(ProgressState s) {
-        return s.basePoints() >= BASE_MAX && s.subclassLevel >= SUBCLASS_MAX;
+        return s.basePoints() >= BASE_MAX && s.subclassLevel + s.secondaryLevel >= SUBCLASS_MAX;
     }
 
     private ProgressionRules() {}

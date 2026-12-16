@@ -17,6 +17,16 @@ public final class ProgressState {
     /** null = sin subclase elegida. */
     public String subclassId;
     public int subclassLevel;
+    /**
+     * Segunda clase (multiclase, propuesta_multiclase.md): ocupa el hueco de la subclase, así que no puede haber las dos.
+     * Solo cuenta una rama de la otra clase; sus niveles salen del mismo tope que los de la subclase. null = sin segunda clase.
+     */
+    public String secondaryClassId;
+    public String secondaryBranch;
+    /** Perk de la rama de la segunda clase (se elige al llegar a 10 puntos). null = sin elegir. */
+    public String secondaryPerk;
+    public int secondaryLevel;
+    public long xpPaidSecondary;
     /** XP realmente pagada; base de lo que devuelve un reinicio de clase. */
     public long xpPaidBase;
     public long xpPaidSubclass;
@@ -45,9 +55,9 @@ public final class ProgressState {
         return sum;
     }
 
-    /** Nivel Total de Clase: puntos de base + niveles de subclase. */
+    /** Nivel Total de Clase: puntos de base + niveles de subclase o de segunda clase (excluyentes). */
     public int totalLevel() {
-        return basePoints() + subclassLevel;
+        return basePoints() + subclassLevel + secondaryLevel;
     }
 
     /** Puntos que tiene en total: gastados en el árbol más el saldo. */
@@ -78,6 +88,11 @@ public final class ProgressState {
         perks.putAll(o.perks);
         subclassId = o.subclassId;
         subclassLevel = o.subclassLevel;
+        secondaryClassId = o.secondaryClassId;
+        secondaryBranch = o.secondaryBranch;
+        secondaryPerk = o.secondaryPerk;
+        secondaryLevel = o.secondaryLevel;
+        xpPaidSecondary = o.xpPaidSecondary;
         xpPaidBase = o.xpPaidBase;
         xpPaidSubclass = o.xpPaidSubclass;
         firstRespecUsed = o.firstRespecUsed;

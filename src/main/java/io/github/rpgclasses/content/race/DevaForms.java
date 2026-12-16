@@ -49,11 +49,11 @@ import java.util.Map;
 import java.util.UUID;
 
 /**
- * Aasimar (adenda rev. 0.8): Luz Propia, Transformación Celestial y los efectos de las subrazas Caído (miedo y
+ * Deva (adenda rev. 0.8): Luz Propia, Transformación Celestial y los efectos de las subrazas Caído (miedo y
  * velocidad), Azote (aura abrasadora con rastro quemado) y Juez (Sentencia y luz que revela a los invisibles).
  * Las alas son solo partículas por ahora; el modelo lo pone el sistema de rasgos visuales de raza.
  */
-public final class AasimarForms {
+public final class DevaForms {
     private static final UUID SPEED_ID = UUID.fromString("0b7c6e0e-8b1d-4b8e-9f3c-2d6f1a5c7e41");
     private static final String TEMP_TAG = "rites_and_paths.temp"; // lo limpia RaceAbilities al cargar de disco
     private static final long SCORCH_TICKS = 30 * 20L;
@@ -95,8 +95,8 @@ public final class AasimarForms {
             AttributeInstance speed = p.getAttribute(Attributes.MOVEMENT_SPEED);
             if (speed != null) {
                 speed.removeModifier(SPEED_ID);
-                speed.addTransientModifier(new AttributeModifier(SPEED_ID, "aasimar_wings",
-                        wings.number("aas_wing_speed", 0.2), AttributeModifier.Operation.MULTIPLY_BASE));
+                speed.addTransientModifier(new AttributeModifier(SPEED_ID, "deva_wings",
+                        wings.number("deva_wing_speed", 0.2), AttributeModifier.Operation.MULTIPLY_BASE));
             }
             p.removeEffect(MobEffects.NIGHT_VISION); // el Caído apaga su luz mientras dura
         }
@@ -112,15 +112,15 @@ public final class AasimarForms {
         removeSpeed(p);
         ActiveMechanic wings = Races.find(p, "race_fallen_wings");
         if (wings != null) {
-            int invis = (int) Math.round(wings.number("aas_after_invis_seconds", 0) * 20);
-            int speed = (int) Math.round(wings.number("aas_after_speed_seconds", 0) * 20);
+            int invis = (int) Math.round(wings.number("deva_after_invis_seconds", 0) * 20);
+            int speed = (int) Math.round(wings.number("deva_after_speed_seconds", 0) * 20);
             if (invis > 0) p.addEffect(Races.hidden(MobEffects.INVISIBILITY, invis, 0));
             if (speed > 0) p.addEffect(Races.hidden(MobEffects.MOVEMENT_SPEED, speed, 1));
         }
         ActiveMechanic aura = Races.find(p, "race_scourge_aura");
         if (aura != null) {
-            double burst = aura.number("aas_burst_factor", 0);
-            if (burst > 0) burst(p, aura.number("aas_aura_damage", 3) * burst, 4);
+            double burst = aura.number("deva_burst_factor", 0);
+            if (burst > 0) burst(p, aura.number("deva_aura_damage", 3) * burst, 4);
         }
         MARKS.values().removeIf(mark -> mark.owner().equals(p.getUUID()));
         p.level().playSound(null, p.blockPosition(), SoundEvents.BEACON_DEACTIVATE, SoundSource.PLAYERS, 1f, 1.4f);
@@ -158,7 +158,7 @@ public final class AasimarForms {
         // Luz Reveladora (Juez): nadie con invisibilidad dentro de su luz, él incluido.
         if (t % 2 == 0) {
             ActiveMechanic light = Races.find(p, "race_revealing_light");
-            if (light != null) reveal(p, light.number("aas_reveal_radius", 8));
+            if (light != null) reveal(p, light.number("deva_reveal_radius", 8));
         }
     }
 
@@ -202,8 +202,8 @@ public final class AasimarForms {
     // ------------------------------------------------------------------ Caído: miedo
 
     private static void scare(ServerPlayer p, ActiveMechanic wings, long t) {
-        double radius = wings.number("aas_terror_radius", 8);
-        long ticks = Math.round(wings.number("aas_terror_seconds", 3) * 20);
+        double radius = wings.number("deva_terror_radius", 8);
+        long ticks = Math.round(wings.number("deva_terror_seconds", 3) * 20);
         List<LivingEntity> near = p.level().getEntitiesOfClass(LivingEntity.class, p.getBoundingBox().inflate(radius),
                 e -> e != p && e.isAlive() && e.distanceToSqr(p) <= radius * radius);
         for (LivingEntity e : near) {
@@ -239,11 +239,11 @@ public final class AasimarForms {
 
     private static void burn(ServerPlayer p, ActiveMechanic aura) {
         if (p.getHealth() <= 2.0f) return; // no se mata a sí mismo: la aura se apaga
-        double radius = aura.number("aas_aura_radius", 3);
-        double damage = aura.number("aas_aura_damage", 3);
+        double radius = aura.number("deva_aura_radius", 3);
+        double damage = aura.number("deva_aura_damage", 3);
         List<LivingEntity> hit = p.level().getEntitiesOfClass(LivingEntity.class, p.getBoundingBox().inflate(radius),
                 e -> e.distanceToSqr(p) <= radius * radius && hostileTo(p, e));
-        p.setHealth(Math.max(2.0f, p.getHealth() - (float) aura.number("aas_self_cost", 1)));
+        p.setHealth(Math.max(2.0f, p.getHealth() - (float) aura.number("deva_self_cost", 1)));
         for (LivingEntity e : hit) {
             boolean undead = e.getMobType() == MobType.UNDEAD;
             e.hurt(lightDamage(p), (float) (undead ? damage * 1.5 : damage));
@@ -298,9 +298,9 @@ public final class AasimarForms {
     // ------------------------------------------------------------------ Juez: sentencia y luz
 
     private static void markTargets(ServerPlayer p, ActiveMechanic sentence, long end) {
-        int marks = Math.max(1, (int) sentence.number("aas_marks", 1));
-        double bonus = sentence.number("aas_sentence_bonus", 0.2);
-        boolean chain = sentence.number("aas_chain", 0) > 0;
+        int marks = Math.max(1, (int) sentence.number("deva_marks", 1));
+        double bonus = sentence.number("deva_sentence_bonus", 0.2);
+        boolean chain = sentence.number("deva_chain", 0) > 0;
         Vec3 look = p.getLookAngle();
         List<LivingEntity> candidates = new ArrayList<>(p.level().getEntitiesOfClass(LivingEntity.class, p.getBoundingBox().inflate(16),
                 e -> e.distanceToSqr(p) <= 256 && hostileTo(p, e) && p.hasLineOfSight(e)
@@ -317,7 +317,7 @@ public final class AasimarForms {
     private static void tether(ServerPlayer p) {
         ActiveMechanic sentence = Races.find(p, "race_judge_sentence");
         if (sentence == null) return;
-        double max = sentence.number("aas_tether", 16);
+        double max = sentence.number("deva_tether", 16);
         for (Map.Entry<UUID, Mark> entry : MARKS.entrySet()) {
             if (!entry.getValue().owner().equals(p.getUUID())) continue;
             Entity e = p.serverLevel().getEntity(entry.getKey());
@@ -362,7 +362,7 @@ public final class AasimarForms {
         if (form == null) return;
         ActiveMechanic sentence = Races.find(owner, "race_judge_sentence");
         if (sentence == null) return;
-        int reward = (int) Math.round(sentence.number("aas_reward_seconds", 5) * 20);
+        int reward = (int) Math.round(sentence.number("deva_reward_seconds", 5) * 20);
         owner.addEffect(new MobEffectInstance(MobEffects.DAMAGE_BOOST, reward, 0));
         owner.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, reward, 0));
         Rites.count(owner, "sentence_kill", 1);

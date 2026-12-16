@@ -222,22 +222,22 @@ RITES = {
        offer("Membranas, plumas y perlas", it("minecraft:phantom_membrane", 16), it("minecraft:feather", 16), it("minecraft:ender_pearl", 4))),
   rite("ethereal_dance", "ritual", "Danza Etérea", "Derrota a un jefe de rito usando Forma Etérea al menos 3 veces en el combate.",
        boss("Jefe derrotado con 3 Formas Etéreas", ability="race_ethereal", uses=3))],
- # ------------------------------------------------------------------ Aasimar (adenda 0.8)
- ("aasimar", "fallen"): [
+ # ------------------------------------------------------------------ Deva (adenda 0.8)
+ ("deva", "fallen"): [
   rite("cast_out", "feat", "Expulsado del Cielo", "Derrota 30 mobs hostiles de día a cielo abierto.",
        kill(30, "Enemigos derrotados de día a cielo abierto", target="enemy", open_day=True)),
   rite("feather_offering", "craft", "Ofrenda de Plumas", "Ofrece 16 plumas, 8 obsidianas llorosas y 4 perlas de ender.",
        offer("Plumas, obsidiana llorosa y perlas", it("minecraft:feather", 16), it("minecraft:crying_obsidian", 8), it("minecraft:ender_pearl", 4))),
   rite("twilight_pact", "ritual", "Pacto del Ocaso", "Derrota a un jefe de rito usando la Transformación Celestial al menos 2 veces en el combate.",
        boss("Jefe derrotado con 2 Transformaciones", ability="race_celestial_form", uses=2))],
- ("aasimar", "scourge"): [
+ ("deva", "scourge"): [
   rite("shadow_purge", "feat", "Purga de Sombras", "Derrota 30 no-muertos o mobs del Nether.",
        kill(30, "No-muertos y mobs del Nether derrotados", target="any", entity_tag=NS + ":rite/purge_targets")),
   rite("sacred_fuel", "craft", "Combustible Sagrado", "Ofrece 16 carbones vegetales, 8 varas de blaze y 4 bloques de oro.",
        offer("Carbón, blaze y oro", it("minecraft:charcoal", 16), it("minecraft:blaze_rod", 8), it("minecraft:gold_block", 4))),
   rite("holocaust", "ritual", "Holocausto", "Derrota a un jefe de rito usando la Transformación Celestial al menos 2 veces en el combate.",
        boss("Jefe derrotado con 2 Transformaciones", ability="race_celestial_form", uses=2))],
- ("aasimar", "judge"): [
+ ("deva", "judge"): [
   rite("field_judgement", "feat", "Juicio de Campo", "Derrota 20 enemigos marcados por tu Sentencia.",
        counter("sentence_kill", 20, "Enemigos marcados derrotados")),
   rite("scales", "craft", "Balanza", "Ofrece 16 lingotes de hierro, 8 de oro y 4 diamantes.",

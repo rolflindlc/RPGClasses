@@ -59,7 +59,7 @@ public final class LookParts {
 
     /**
      * Ranura de una raza (orejas, cuernos...): sus formas y la fuente de color por defecto. {@code transformOnly}: solo
-     * se ve durante la Transformación Celestial del Aasimar (sus alas).
+     * se ve durante la Transformación Celestial del Deva (sus alas).
      */
     public record SlotDef(String id, ColorSource source, List<Variant> variants, boolean transformOnly) {
         public Variant variant(String vid) {

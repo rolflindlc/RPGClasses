@@ -484,33 +484,33 @@ RACE_PARAMS.update({
 })
 
 # ======================================================================================================
-# Adenda Aasimar (rev. 0.8, 16-12-2026): Caído, Azote y Juez. Luz Propia + Transformación Celestial; coste de Brillo.
+# Adenda Deva (rev. 0.8, 16-12-2026): Caído, Azote y Juez. Luz Propia + Transformación Celestial; coste de Brillo.
 # ======================================================================================================
 RACES.update({
- "aasimar": ("minecraft:amethyst_shard", [
+ "deva": ("minecraft:amethyst_shard", [
     attr((R("mob_detection"), .50, "add")),
     mech("radiance"),
     mech("celestial_form", duration_seconds=V(10, 12, 14, 16), cooldown_seconds=V(90, 90, 75, 60))], [
     ("fallen", "minecraft:feather", True, [
-        mech("fallen_wings", aas_terror_seconds=V(3, 4, 4, 4), aas_terror_radius=V(8, 8, 10, 10), aas_wing_speed=V(.20, .20, .30, .30),
-             aas_after_invis_seconds=V(0, 0, 0, 1), aas_after_speed_seconds=V(0, 0, 0, 3))]),
+        mech("fallen_wings", deva_terror_seconds=V(3, 4, 4, 4), deva_terror_radius=V(8, 8, 10, 10), deva_wing_speed=V(.20, .20, .30, .30),
+             deva_after_invis_seconds=V(0, 0, 0, 1), deva_after_speed_seconds=V(0, 0, 0, 3))]),
     ("scourge", "minecraft:blaze_powder", True, [
-        mech("scourge_aura", aas_aura_damage=V(3, 4, 5, 5), aas_aura_radius=V(3, 4, 4, 4), aas_self_cost=V(1, 1, .75, .75),
-             aas_burst_factor=V(0, 0, 0, 1.5))]),
+        mech("scourge_aura", deva_aura_damage=V(3, 4, 5, 5), deva_aura_radius=V(3, 4, 4, 4), deva_self_cost=V(1, 1, .75, .75),
+             deva_burst_factor=V(0, 0, 0, 1.5))]),
     ("judge", "minecraft:golden_sword", True, [
-        mech("revealing_light", aas_reveal_radius=8),
-        mech("judge_sentence", aas_marks=V(1, 1, 2, 2), aas_sentence_bonus=V(.20, .25, .25, .25), aas_tether=16,
-             aas_reward_seconds=V(5, 8, 8, 8), aas_chain=V(0, 0, 0, 1))])]),
+        mech("revealing_light", deva_reveal_radius=8),
+        mech("judge_sentence", deva_marks=V(1, 1, 2, 2), deva_sentence_bonus=V(.20, .25, .25, .25), deva_tether=16,
+             deva_reward_seconds=V(5, 8, 8, 8), deva_chain=V(0, 0, 0, 1))])]),
 })
 
 RACE_TEXT.update({
- "aasimar": ("Aasimar", "Semiángel de luz propia: su luz le delata (los mobs lo detectan desde un 50 % más lejos) y puede mostrar unas alas durante unos segundos con la Transformación Celestial (tecla racial 1). Cada subraza cambia la transformación: ninguna es del todo luz ni del todo sombra."),
+ "deva": ("Deva", "Semiángel de luz propia: su luz le delata (los mobs lo detectan desde un 50 % más lejos) y puede mostrar unas alas durante unos segundos con la Transformación Celestial (tecla racial 1). Cada subraza cambia la transformación: ninguna es del todo luz ni del todo sombra."),
 })
 
 SUBRACE_TEXT.update({
- ("aasimar", "fallen"): ("Caído", "Plumas y miedo: durante la Transformación, los mobs cercanos (menos los jefes) huyen de ti y andas más rápido, pero tu luz se apaga. Con los rangos, el miedo dura más y llega más lejos; en Rango 3 sales invisible y rápido al terminar."),
- ("aasimar", "scourge"): ("Azote", "Aura abrasadora: durante la Transformación quemas a los enemigos que tengas cerca (más a los no-muertos) a cambio de tu propia vida, y dejas un rastro quemado en el suelo que se borra a los 30 s. En Rango 3, un estallido final."),
- ("aasimar", "judge"): ("Juez", "Tu luz revela a las criaturas invisibles que ilumina, incluido tú. Sentencia: durante la Transformación marcas a un enemigo; recibe más daño y no puede alejarse de ti, y si lo derrotas ganas Fuerza y Velocidad. En Rango 3 la marca salta al enemigo más cercano."),
+ ("deva", "fallen"): ("Caído", "Plumas y miedo: durante la Transformación, los mobs cercanos (menos los jefes) huyen de ti y andas más rápido, pero tu luz se apaga. Con los rangos, el miedo dura más y llega más lejos; en Rango 3 sales invisible y rápido al terminar."),
+ ("deva", "scourge"): ("Azote", "Aura abrasadora: durante la Transformación quemas a los enemigos que tengas cerca (más a los no-muertos) a cambio de tu propia vida, y dejas un rastro quemado en el suelo que se borra a los 30 s. En Rango 3, un estallido final."),
+ ("deva", "judge"): ("Juez", "Tu luz revela a las criaturas invisibles que ilumina, incluido tú. Sentencia: durante la Transformación marcas a un enemigo; recibe más daño y no puede alejarse de ti, y si lo derrotas ganas Fuerza y Velocidad. En Rango 3 la marca salta al enemigo más cercano."),
 })
 
 MECHANIC_TEXT.update({
@@ -523,10 +523,10 @@ MECHANIC_TEXT.update({
 })
 
 RACE_PARAMS.update({
- "aas_terror_seconds": "Miedo|s", "aas_terror_radius": "Radio del miedo (bloques)", "aas_wing_speed": "Velocidad en forma|+%",
- "aas_after_invis_seconds": "Invisibilidad al terminar|s", "aas_after_speed_seconds": "Velocidad al terminar|s",
- "aas_aura_damage": "Daño del aura por segundo|HP", "aas_aura_radius": "Radio del aura (bloques)", "aas_self_cost": "Vida propia por segundo|HP",
- "aas_burst_factor": "Estallido final x", "aas_marks": "Enemigos marcados", "aas_sentence_bonus": "Daño extra al marcado|+%",
- "aas_tether": "Distancia máxima del marcado (bloques)", "aas_reward_seconds": "Fuerza y Velocidad al derrotarlo|s",
- "aas_chain": "La marca salta al derrotarlo", "aas_reveal_radius": "Radio de la luz (bloques)",
+ "deva_terror_seconds": "Miedo|s", "deva_terror_radius": "Radio del miedo (bloques)", "deva_wing_speed": "Velocidad en forma|+%",
+ "deva_after_invis_seconds": "Invisibilidad al terminar|s", "deva_after_speed_seconds": "Velocidad al terminar|s",
+ "deva_aura_damage": "Daño del aura por segundo|HP", "deva_aura_radius": "Radio del aura (bloques)", "deva_self_cost": "Vida propia por segundo|HP",
+ "deva_burst_factor": "Estallido final x", "deva_marks": "Enemigos marcados", "deva_sentence_bonus": "Daño extra al marcado|+%",
+ "deva_tether": "Distancia máxima del marcado (bloques)", "deva_reward_seconds": "Fuerza y Velocidad al derrotarlo|s",
+ "deva_chain": "La marca salta al derrotarlo", "deva_reveal_radius": "Radio de la luz (bloques)",
 })

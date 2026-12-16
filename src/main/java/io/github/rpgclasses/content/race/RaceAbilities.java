@@ -90,7 +90,7 @@ public final class RaceAbilities {
             new Entry("race_grow", 0, ColossusForms::grow),
             new Entry("race_belt", 0, PorterBelt::openOwn),
             new Entry("race_swarm", 0, SlimeForms::split),
-            new Entry("race_celestial_form", 0, AasimarForms::start));
+            new Entry("race_celestial_form", 0, DevaForms::start));
 
     /** Formas con duración (Titán, Enjambre): su enfriamiento empieza al terminar la forma. */
     private static final Set<String> FORMS = Set.of("race_grow", "race_swarm", "race_celestial_form");

@@ -10,30 +10,30 @@
   slimes, tinted if you changed the colour) and drip while moving, tritons drip water for a few seconds after leaving
   water and blow bubbles while swimming, infernals steam in rain, undead shed flecks of ash, arcane elves draw
   enchanting runes and sylvan elves leave sprouts as they walk, colossi kick up dust from the block on each stride,
-  draconids puff their element from the nose, unicorn horns and Aasimar halos glint, pegasi leave little clouds while
-  gliding, Aasimar wings shed feathers of their colour, and the dwarf soot beard smokes now and then. They follow the
+  draconids puff their element from the nose, unicorn horns and Deva halos glint, pegasi leave little clouds while
+  gliding, Deva wings shed feathers of their colour, and the dwarf soot beard smokes now and then. They follow the
   same hiding rules as the traits, and nothing appears in front of your own face in first person.
 - **Light animations for race traits:** tails sway side to side and up and down (livelier while walking), elf and
   goblin ears twitch every few seconds, triton fins ripple, centaur manes and ponytails swing when walking and slime
   jelly wobbles. Each player has their own phase so two players of the same race do not move in sync.
-- **Aasimar wings with a model** during the Celestial Transformation (feathered, of light, small or tattered; colour
-  and position customizable on the Appearance screen), synced to everyone who sees the Aasimar. More shapes for the
+- **Deva wings with a model** during the Celestial Transformation (feathered, of light, small or tattered; colour
+  and position customizable on the Appearance screen), synced to everyone who sees the Deva. More shapes for the
   thinner trait slots: infernal tails (whip, forked, curled), draconid tails (spiked, short), triton arm fins (long,
   frills) and glow marks (stripes, freckles), undead wisps, colossus boulder pauldrons, centaur wings (half open,
   small), horns (short, curved) and manes (ponytail, long).
 - **Visual race traits** on the player model for every race except Human: elf ears, orc tusks, dwarf beard, goblin
   ears and nose, triton fins, infernal horns and tail, undead fangs/bones/mist, slime jelly, colossus pauldrons,
-  draconid horns, tail and scales in their element colour, centaur wings/horn/braid and the Aasimar halo. Each subrace
+  draconid horns, tail and scales in their element colour, centaur wings/horn/braid and the Deva halo. Each subrace
   has its own default shape and colour. New **Appearance** screen (button in the Race tab): any shape of your race,
   colour (subrace, skin tone, hair or free), ±2 px, ±15° and 80–120% size. Owners can hide their traits for everyone;
   `raceTraitsOthers` in the client config hides other players' traits. Works with Epic Fight animations.
-- **New race: Aasimar** (design in `adenda_aasimar.md`). Own light with a detection cost (mobs notice you from 50% farther)
+- **New race: Deva** (design in `adenda_deva.md`). Own light with a detection cost (mobs notice you from 50% farther)
   and a **Celestial Transformation** (racial key 1, 10-16 s, wings as particles for now). Subraces: **Fallen** (nearby
   non-boss mobs flee and you run faster, your light goes out; at Rank 3 you end invisible and fast), **Scourge**
   (burning aura paid with your own health, a scorched trail on the ground that fades after 30 s, a final burst at
   Rank 3) and **Judge** (your light reveals invisible creatures, you included; Sentence marks enemies that take more
   damage and cannot get away). 9 new rites, a new `open_day` kill filter and the `rite/purge_targets` entity tag.
-  Pending: rite dilemmas at the Race Altar, the sacred-power bonus for Paladin/Cleric Aasimar, and real wing models.
+  Pending: rite dilemmas at the Race Altar, the sacred-power bonus for Paladin/Cleric Deva, and real wing models.
 - **Firearms (Create: Gunsmithing / NTGL):** new **Gunpowder** discipline. Gun hits, their explosions and their flames
   now go through the class damage pipeline (walls and crits); until now firearms ignored the mod entirely. Walls: Ranger
   −40%, Rogue −50%, Barbarian/Paladin/Monk/Bard/Spin Master −60%, Mage/Cleric/Druid −75%. Rangers take no Gunpowder wall

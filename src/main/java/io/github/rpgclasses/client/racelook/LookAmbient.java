@@ -29,7 +29,7 @@ import java.util.UUID;
  * rato al salir y suelta burbujas nadando; Infernal humea bajo la lluvia o mojado; No-muerto suelta alguna mota de
  * ceniza; Elfo Arcano atrae runas de encantamiento y Elfo Silvano deja algún brote al andar; Coloso levanta polvo del
  * bloque al pisar; Dracónido echa por la nariz una bocanada de su elemento; Centauro Unicornio destella en el cuerno y
- * Pegaso deja nubecillas al planear; Aasimar destella en el halo y suelta plumas con las alas desplegadas.</p>
+ * Pegaso deja nubecillas al planear; Deva destella en el halo y suelta plumas con las alas desplegadas.</p>
  */
 public final class LookAmbient {
     private LookAmbient() {}
@@ -67,7 +67,7 @@ public final class LookAmbient {
             case "colossus" -> colossus(p, st, landed);
             case "draconid" -> draconid(p, subrace);
             case "centaur" -> centaur(p, subrace);
-            case "aasimar" -> aasimar(p);
+            case "deva" -> deva(p);
             default -> { }
         }
     }
@@ -219,7 +219,7 @@ public final class LookAmbient {
         }
     }
 
-    private static void aasimar(AbstractClientPlayer p) {
+    private static void deva(AbstractClientPlayer p) {
         RandomSource rnd = p.getRandom();
         float s = RaceTraits.scale(p);
         if (RaceLookClient.slotColor(p, "halo") >= 0 && rnd.nextInt(60) == 0 && !firstPerson(p)) {

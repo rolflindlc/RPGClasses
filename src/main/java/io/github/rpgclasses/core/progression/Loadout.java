@@ -9,6 +9,7 @@ import io.github.rpgclasses.core.stat.StatCalculator;
 import io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic;
 import io.github.rpgclasses.core.stat.StatCalculator.Context;
 import io.github.rpgclasses.core.stat.StatCalculator.Key;
+import io.github.rpgclasses.core.stat.StatMath;
 
 import java.util.List;
 import java.util.Map;
@@ -23,7 +24,11 @@ import java.util.function.Function;
  * <p>Cada campo es null si el jugador no lo tiene o la definición ya no existe ("en suspenso"). La segunda clase solo
  * cuenta si hay clase principal.
  */
-public record Loadout(ProgressState state, ClassDef primary, SubclassDef sub, ClassDef secondary) {
+public record Loadout(ProgressState state, ClassDef primary, SubclassDef sub, ClassDef secondary, boolean primarySuspended) {
+
+    public Loadout(ProgressState state, ClassDef primary, SubclassDef sub, ClassDef secondary) {
+        this(state, primary, sub, secondary, false);
+    }
 
     /** Sin clase: nada aporta. */
     public static Loadout none(ProgressState s) {
@@ -40,11 +45,27 @@ public record Loadout(ProgressState state, ClassDef primary, SubclassDef sub, Cl
 
     /** Lo mismo sin la segunda clase (p. ej. mientras otra mecánica la suspende). */
     public Loadout withoutSecondary() {
-        return new Loadout(state, primary, sub, null);
+        return new Loadout(state, primary, sub, null, primarySuspended);
     }
 
+    /**
+     * Mientras el jugador está transformado en bestia (Druida), solo cuenta la clase de la transformación y la otra queda
+     * suspendida: sus pasivas, perks y activas no funcionan. Si la clase del Druida es la principal, se suspende la
+     * segunda; si es la segunda, se suspende la principal (con su subclase). Si el Druida no aporta, no cambia nada.
+     *
+     * @param formClassId id de la clase que da la transformación
+     */
+    public Loadout whileTransformed(String formClassId) {
+        if (primary != null && primary.id().equals(formClassId)) return withoutSecondary();
+        if (hasSecondary() && state.secondaryLevel > 0 && secondary.id().equals(formClassId)) {
+            return new Loadout(state, primary, sub, secondary, true);
+        }
+        return this;
+    }
+
+    /** ¿Aporta la clase principal? (no si no tiene o si está suspendida). */
     public boolean hasPrimary() {
-        return primary != null;
+        return primary != null && !primarySuspended;
     }
 
     public boolean hasSecondary() {
@@ -57,23 +78,42 @@ public record Loadout(ProgressState state, ClassDef primary, SubclassDef sub, Cl
      */
     public boolean hasClass(String classId) {
         if (classId == null) return false;
-        if (primary != null && classId.equals(primary.id())) return true;
+        if (!primarySuspended && primary != null && classId.equals(primary.id())) return true;
         return hasSecondary() && state.secondaryLevel > 0 && classId.equals(secondary.id());
     }
 
     public Map<Key, Double> attributeTotals(RaceDef race, Context ctx) {
+        if (primarySuspended) return StatCalculator.secondaryAttributeTotals(state, secondary, race, ctx);
         return StatCalculator.attributeTotals(state, primary, sub, secondary, race, ctx);
     }
 
     public List<ActiveMechanic> mechanics() {
+        if (primarySuspended) return StatCalculator.secondaryMechanics(state, secondary);
         return StatCalculator.mechanics(state, primary, sub, secondary);
     }
 
     public double wall(RaceDef race, String discipline) {
+        // Principal suspendida: solo cuenta el muro propio de la segunda clase (sin los muros fijos de la principal).
+        if (primarySuspended) {
+            return secondary == null ? 0 : StatMath.secondaryAdjustedWall(0, secondary.walls().getOrDefault(discipline, 0.0), state.secondaryLevel);
+        }
         return StatCalculator.wall(state, primary, sub, secondary, race, discipline);
     }
 
+    /** Furia de Heridas (daño según la vida perdida). */
+    public double woundFuryBonus(double healthFraction) {
+        if (primarySuspended) return StatCalculator.secondaryWoundFury(state, secondary, healthFraction);
+        return StatCalculator.woundFuryBonus(state, primary, secondary, healthFraction);
+    }
+
+    /** Coraza: fracción extra de armadura [0] y dureza [1] de las piezas equipadas. */
+    public double[] equippedArmorBonus() {
+        if (primarySuspended) return StatCalculator.secondaryEquippedArmor(state, secondary);
+        return StatCalculator.equippedArmorBonus(state, primary, secondary);
+    }
+
     public Set<String> unlocked(Function<String, AbilityDef> abilities) {
+        if (primarySuspended) return UnlockResolver.unlockedSecondaryOnly(state, secondary, abilities);
         return UnlockResolver.unlocked(state, primary, sub, secondary, abilities);
     }
 }

@@ -248,4 +248,75 @@ public class SecondaryStatsTest {
         assertEquals(0.75, plain.wall(null, "rites_and_paths:magic"), EPS);
         assertEquals(StatCalculator.mechanics(s, pal, null), plain.mechanics());
     }
+
+    // --- Efectos de armadura equipada y furia de heridas ---
+
+    @Test
+    public void secondaryBranchGivesCuirassAndWoundFury() {
+        ClassDef bar = cls("barbarian"), pal = cls("paladin");
+        // Bárbaro con Coraza del Paladín (rama cuirass, 10 puntos): armadura +25 %, dureza +40 %.
+        ProgressState s = player("barbarian", "paladin", "cuirass", 10);
+        double[] cuirass = io.github.rpgclasses.core.progression.Loadout.of(s, STORE::classDef, STORE::subclassDef).equippedArmorBonus();
+        assertEquals(0.25, cuirass[0], EPS);
+        assertEquals(0.4, cuirass[1], EPS);
+        assertEquals(0.0, StatCalculator.equippedArmorBonus(s, bar)[0], EPS); // sin la secundaria no hay
+        // Paladín con la Furia del Bárbaro (rama fury): el daño sube con la vida perdida.
+        ProgressState f = player("paladin", "barbarian", "fury", 10);
+        var l = io.github.rpgclasses.core.progression.Loadout.of(f, STORE::classDef, STORE::subclassDef);
+        assertTrue(l.woundFuryBonus(0.5) > 0);
+        assertEquals(0.0, StatCalculator.woundFuryBonus(f, pal, 0.5), EPS);
+        assertEquals(0.0, l.woundFuryBonus(1.0), EPS);
+    }
+
+    // --- Transformación de Druida: la otra clase se suspende ---
+
+    private static final String DRUID = "rites_and_paths:druid";
+
+    @Test
+    public void druidPrimaryTransformedSuspendsTheSecondary() {
+        ProgressState s = player("druid", "paladin", "cuirass", 10);
+        var l = loadout(s);
+        assertTrue(l.hasClass("rites_and_paths:paladin"));
+        var t = l.whileTransformed(DRUID);
+        assertTrue(t.hasPrimary());
+        assertTrue(t.hasClass(DRUID));
+        assertFalse(t.hasClass("rites_and_paths:paladin"));
+        assertFalse(t.hasSecondary());
+        assertEquals(0.0, t.equippedArmorBonus()[0], EPS);
+        assertEquals(StatCalculator.wall(s, cls("druid"), null, null, null, "rites_and_paths:magic"), t.wall(null, "rites_and_paths:magic"), EPS);
+    }
+
+    @Test
+    public void druidSecondaryTransformedSuspendsThePrimary() {
+        ProgressState s = player("paladin", "druid", "sap", 10);
+        var l = loadout(s);
+        assertTrue(l.hasClass("rites_and_paths:paladin"));
+        assertTrue(l.hasClass(DRUID));
+        var t = l.whileTransformed(DRUID);
+        assertFalse(t.hasPrimary());
+        assertFalse(t.hasClass("rites_and_paths:paladin"));
+        assertTrue(t.hasClass(DRUID));
+        // Solo lo de la rama del Druida: nada de la principal ni de sus rasgos base.
+        assertEquals(StatCalculator.secondaryMechanics(s, cls("druid")), t.mechanics());
+        assertEquals(StatCalculator.secondaryAttributeTotals(s, cls("druid"), null, NO_ARMOR), t.attributeTotals(null, NO_ARMOR));
+        assertEquals(0.0, t.equippedArmorBonus()[0], EPS);
+        // Muro: solo el propio del Druida a puntos/30 (Magia 35 % x 10/30), sin los muros fijos ni los del Paladín.
+        assertEquals(0.35 * 10 / 30.0, t.wall(null, "rites_and_paths:magic"), EPS);
+        assertEquals(0.0, t.wall(null, "rites_and_paths:spheres"), EPS);
+        // Activas: solo las de la segunda clase.
+        Set<String> u = t.unlocked(STORE::abilityDef);
+        assertFalse(u.contains("rites_and_paths:taunt"));
+        assertTrue(u.stream().noneMatch(id -> cls("paladin").milestones().stream().anyMatch(m -> m.grants().equals(id))));
+    }
+
+    @Test
+    public void transformationOfAnotherClassChangesNothing() {
+        ProgressState s = player("paladin", "mage", "power", 10);
+        var l = loadout(s);
+        assertEquals(l, l.whileTransformed(DRUID));
+        // Con la segunda clase elegida pero sin puntos, la transformación del Druida tampoco cambia nada.
+        ProgressState z = player("paladin", "druid", "sap", 0);
+        var lz = loadout(z);
+        assertEquals(lz, lz.whileTransformed(DRUID));
+    }
 }

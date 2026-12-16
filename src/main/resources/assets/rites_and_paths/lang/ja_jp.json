@@ -1372,6 +1372,7 @@
   "message.rites_and_paths.titan_no_room": "成長する余地がない:自分の大きさの2倍の空きスペースが必要",
   "msg.rites_and_paths.ability_cooldown": "%s:%s秒",
   "msg.rites_and_paths.ability_not_ready": "%sは、このバージョンのMODではまだ利用できません。",
+  "msg.rites_and_paths.ability_suspended": "%s doesn't work while you are transformed: only the transformation's class counts.",
   "msg.rites_and_paths.ability_used": "%s",
   "msg.rites_and_paths.ally.added": "%sがあなたの味方になりました。",
   "msg.rites_and_paths.ally.already": "%sはすでにあなたの味方です。",

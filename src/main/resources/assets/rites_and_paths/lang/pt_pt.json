@@ -1372,6 +1372,7 @@
   "message.rites_and_paths.titan_no_room": "Sem espaço para crescer: precisa de espaço livre do dobro do seu tamanho",
   "msg.rites_and_paths.ability_cooldown": "%s: %s s",
   "msg.rites_and_paths.ability_not_ready": "%s ainda não está disponível nesta versão do mod.",
+  "msg.rites_and_paths.ability_suspended": "%s doesn't work while you are transformed: only the transformation's class counts.",
   "msg.rites_and_paths.ability_used": "%s",
   "msg.rites_and_paths.ally.added": "%s agora é seu aliado.",
   "msg.rites_and_paths.ally.already": "%s já é seu aliado.",

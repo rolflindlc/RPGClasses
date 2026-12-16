@@ -6,5 +6,6 @@
   "msg.rites_and_paths.result.secondary_same_class": "The second class has to be different from your class.",
   "msg.rites_and_paths.result.secondary_branch_not_allowed": "That branch can't be chosen as a second class.",
   "msg.rites_and_paths.result.secondary_blocked_by_subclass": "You already have a subclass: it takes the same slot as the second class. Reset the subclass to pick a second class.",
-  "msg.rites_and_paths.result.subclass_blocked_by_secondary": "You already have a second class: it takes the same slot as the subclass. Reset the second class to pick a subclass."
+  "msg.rites_and_paths.result.subclass_blocked_by_secondary": "You already have a second class: it takes the same slot as the subclass. Reset the second class to pick a subclass.",
+  "msg.rites_and_paths.ability_suspended": "%s doesn't work while you are transformed: only the transformation's class counts."
 }

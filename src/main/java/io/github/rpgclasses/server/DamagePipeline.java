@@ -170,7 +170,7 @@ public final class DamagePipeline {
         // Disparo Pesado/Letal suma de forma aditiva con el bonus de arco de la clase.
         double[] shot = projectile instanceof AbstractArrow ? RangerAbilities.takeShot(shooter) : new double[] {0, 0};
         double factor = StatMath.additiveFactor(ModAttributes.value(shooter, ModAttributes.BOW_DAMAGE), shot[0])
-                * StatMath.wallDamageFactor(ClassAccess.loadout(data.state).wall(StatEngine.race(data.state), Ids.BOW));
+                * StatMath.wallDamageFactor(ClassAccess.loadout(shooter).wall(StatEngine.race(data.state), Ids.BOW));
         if (projectile instanceof AbstractArrow arrow) factor *= RangerPerks.spawnFactor(shooter, arrow);
         tag.putDouble(TAG_FACTOR, factor);
         if (projectile instanceof AbstractArrow arrow) {
@@ -221,7 +221,7 @@ public final class DamagePipeline {
             double factor = exemptAmmo != null && FIREARM_WALL_EXEMPT_AMMO.contains(exemptAmmo)
                     && FIREARM_WALL_EXEMPT_CLASSES.contains(s.classId)
                     ? 1.0
-                    : StatMath.wallDamageFactor(ClassAccess.loadout(s).wall(StatEngine.race(s), Ids.FIREARM));
+                    : StatMath.wallDamageFactor(ClassAccess.loadout(attacker).wall(StatEngine.race(s), Ids.FIREARM));
             damage *= factor;
             log.add(" | arma de fuego (muro de Pólvora%s) x%.2f", exemptAmmo == null ? "" : ", " + exemptAmmo, factor);
             // Ingeniero: recarga perfecta, racha, puntería, cazacabezas, duelista, asedio... y efectos al impactar.
@@ -279,7 +279,7 @@ public final class DamagePipeline {
                     log.add(" | cargas/impulso x%.2f", monk);
                 }
             } else if (weapon.discipline() != null) {
-                double wall = ClassAccess.loadout(s).wall(StatEngine.race(s), weapon.discipline());
+                double wall = ClassAccess.loadout(attacker).wall(StatEngine.race(s), weapon.discipline());
                 // Bardo: la guitarra-hacha no tiene muro y el Combo Marcial (Cantor de Guerra) se suma al muro.
                 double wallFactor = io.github.rpgclasses.bard.BardCombat.wallFactor(attacker, attacker.getMainHandItem(),
                         weapon.discipline(), StatMath.wallDamageFactor(wall));
@@ -306,7 +306,7 @@ public final class DamagePipeline {
         }
 
         // Furia de Heridas + perk de Furia (Desatada suma, Templada resta).
-        double fury = StatCalculator.woundFuryBonus(s, classDef, attacker.getHealth() / attacker.getMaxHealth())
+        double fury = ClassAccess.loadout(attacker).woundFuryBonus(attacker.getHealth() / attacker.getMaxHealth())
                 + BarbarianPerks.furyPerkBonus(attacker);
         if (fury != 0) {
             damage *= Math.max(0.1, 1 + fury);

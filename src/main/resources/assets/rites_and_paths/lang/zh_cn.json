@@ -1372,6 +1372,7 @@
   "message.rites_and_paths.titan_no_room": "没有成长的空间:你需要两倍于你体型的空闲空间",
   "msg.rites_and_paths.ability_cooldown": "%s:%s 秒",
   "msg.rites_and_paths.ability_not_ready": "%s 在此版本的模组中尚不可用。",
+  "msg.rites_and_paths.ability_suspended": "%s doesn't work while you are transformed: only the transformation's class counts.",
   "msg.rites_and_paths.ability_used": "%s",
   "msg.rites_and_paths.ally.added": "%s 现在是你的盟友。",
   "msg.rites_and_paths.ally.already": "%s 已经是你的盟友。",

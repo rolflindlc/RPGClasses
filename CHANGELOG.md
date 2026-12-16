@@ -6,6 +6,10 @@
 - **Class walls apply in full from the starting level** (all disciplines, including the multiplicative Magic wall): they no longer grow with base class points. Mitigation passives still reduce them. Design doc rev. 2.8.
 
 ### Added
+- **Second class and the Druid transformation**: while transformed into a beast, only the Druid's class counts and the other
+  class is suspended (passives, perks, mechanics, walls and key abilities), whether the Druid is the primary or the second
+  class. Ability slots keep their order while transformed; a suspended one just shows a message. Also: the second class'
+  Coraza (equipped armor) and Wound Fury branch effects now work.
 - **Second class, server wiring (no screen yet)**: new `Loadout`/`ClassAccess` single access point for "what do the player's
   classes give", used now by stat recompute, damage walls, mechanics, unlocked abilities and `/clase info`. New actions and
   commands to try it: `/clase segunda <clase> <rama>`, `/clase segundapunto`, `/clase segundaperk <perk>` and

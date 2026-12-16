@@ -12,8 +12,18 @@ import net.minecraft.server.level.ServerPlayer;
  * nuevo debe usar esto y no leer {@code data.state.classId} directamente. Ver {@link Loadout}.
  */
 public final class ClassAccess {
-    /** Lo que aporta el jugador; {@link Loadout#none} si no tiene datos o clase. */
+    /**
+     * Lo que aporta el jugador ahora mismo; null si no tiene datos. Transformado en bestia (Druida), solo cuenta la clase del
+     * Druida y la otra queda suspendida ({@link Loadout#whileTransformed}).
+     */
     public static Loadout loadout(ServerPlayer player) {
+        Loadout full = fullLoadout(player);
+        if (full == null) return null;
+        return io.github.rpgclasses.druid.WildShape.inForm(player) ? full.whileTransformed(io.github.rpgclasses.druid.Druid.CLASS) : full;
+    }
+
+    /** Lo que tendría el jugador sin ninguna suspensión (para el orden fijo de las ranuras de habilidad). */
+    public static Loadout fullLoadout(ServerPlayer player) {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         return data == null ? null : loadout(data.state);
     }

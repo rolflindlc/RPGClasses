@@ -15,7 +15,7 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
  * {@code ItemEntity} merging treats an empty NBT tag ({@code {}}) like "no tag" (it uses {@code hasTag()}), but
  * {@code ItemStack.isSameItemSameTags} compares {@code null} against {@code {}} as different. Some mod calls
  * {@code getOrCreateTag()} on stacks without writing anything, which leaves an empty tag behind. This turns every
- * empty tag back into {@code null} when an item is picked up and periodically in the player's inventory.
+ * empty tag back into {@code null} when an item is picked up and periodically in the player's inventory (except the held stacks).
  */
 public final class ItemTagNormalizer {
     private static final int INTERVAL_TICKS = 20;
@@ -37,8 +37,13 @@ public final class ItemTagNormalizer {
         if (event.phase != TickEvent.Phase.END || !(event.player instanceof ServerPlayer p) || p instanceof FakePlayer) return;
         if (p.tickCount % INTERVAL_TICKS != 0) return;
         Inventory inv = p.getInventory();
-        boolean changed = false;
-        for (int i = 0; i < inv.getContainerSize(); i++) changed |= normalize(inv.getItem(i));
-        if (changed) p.inventoryMenu.broadcastChanges();
+        // The selected slot and the off hand are skipped: rewriting a held stack makes the client replay the
+        // "item picked up" re-equip animation, and whatever mod adds the empty tag to held items would re-add it
+        // every tick (visible as the held item shaking once per second). Those stacks are cleaned when they are
+        // no longer held. Armor and curios are not touched either.
+        for (int i = 0; i < inv.items.size(); i++) {
+            if (i == inv.selected) continue;
+            normalize(inv.items.get(i));
+        }
     }
 }

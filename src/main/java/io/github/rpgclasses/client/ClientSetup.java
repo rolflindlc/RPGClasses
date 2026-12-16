@@ -56,6 +56,7 @@ public final class ClientSetup {
     };
 
     public static void init(IEventBus modBus) {
+        io.github.rpgclasses.server.ClassAccess.clientHas = (p, id) -> p == Minecraft.getInstance().player && ClientClassAccess.loadout().hasClass(id);
         modBus.addListener((RegisterKeyMappingsEvent event) -> {
             event.register(OPEN_BOOK);
             event.register(OPEN_ALLIES);
@@ -171,7 +172,7 @@ public final class ClientSetup {
     private static void registerBard(IEventBus modBus) {
         io.github.rpgclasses.bard.Bard.clientIsBard = player -> {
             if (player != Minecraft.getInstance().player) return false;
-            return io.github.rpgclasses.bard.Bard.CLASS.equals(ClientHandlers.LOCAL_DATA.state.classId);
+            return ClientClassAccess.loadout().hasClass(io.github.rpgclasses.bard.Bard.CLASS);
         };
         io.github.rpgclasses.bard.Bard.clientExtraSlots = player -> {
             var m = player == Minecraft.getInstance().player ? localMechanic("rites_and_paths:" + io.github.rpgclasses.bard.Bard.EXTENDED_REPERTOIRE) : null;

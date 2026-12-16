@@ -6,6 +6,7 @@
 - **Class walls apply in full from the starting level** (all disciplines, including the multiplicative Magic wall): they no longer grow with base class points. Mitigation passives still reduce them. Design doc rev. 2.8.
 
 ### Added
+- **Second class: class identity and keys**: Bard, Cleric, Druid, Engineer and Spin Master checks now accept the second class, and class scaling (Monk, Spin Master, Bard, Druid beast tier) uses that class' own level. The primary class' milestones no longer count second-class points. When both classes have a class-specific key (G), the primary's works alone and the second class' needs Shift. Class gear stays primary-only.
 - **Second class screen**: a "Second class" button on the class screen (below Allies) opens a screen to pick another class and
   one of its branches (from 15 base points, instead of a subclass), spend points, choose the branch perk and reset it. Classes
   marked experimental are not listed.

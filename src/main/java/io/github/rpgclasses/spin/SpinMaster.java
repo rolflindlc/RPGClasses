@@ -90,8 +90,7 @@ public final class SpinMaster {
 
     /** ¿Es Maestro del Giro? (servidor y cliente; en el cliente solo el jugador local tiene datos). */
     public static boolean isSpinMaster(Player player) {
-        PlayerClassData data = player == null ? null : PlayerClassDataProvider.get(player);
-        return data != null && CLASS.equals(data.state.classId);
+        return io.github.rpgclasses.server.ClassAccess.has(player, CLASS);
     }
 
     /** Puede lanzar bolas: el Maestro del Giro (su muro de Esferas no llega al 100 %). */
@@ -100,8 +99,7 @@ public final class SpinMaster {
     }
 
     public static int totalLevel(ServerPlayer player) {
-        PlayerClassData data = PlayerClassDataProvider.get(player);
-        return data == null ? 0 : data.state.totalLevel();
+        return io.github.rpgclasses.server.ClassAccess.classLevel(player, CLASS);
     }
 
     public static int subclassLevel(ServerPlayer player) {

@@ -64,7 +64,7 @@ public final class TreeStatus {
                     case KEYSTONE -> keystone(def.branches().get(n.index), real, s, c);
                     case POINT -> point(def.branches().get(n.index), n.level, real, s, c);
                     case PERK -> perk(def.branches().get(n.index), n.level, real, s);
-                    case GEM -> real.totalLevel() >= n.level ? Status.OWNED : s.totalLevel() >= n.level ? Status.PLANNED : Status.FUTURE;
+                    case GEM -> real.primaryLevel() >= n.level ? Status.OWNED : s.primaryLevel() >= n.level ? Status.PLANNED : Status.FUTURE;
                     case SUB_HUB -> real.basePoints() >= ProgressionRules.SUBCLASS_UNLOCK ? Status.OWNED
                             : s.basePoints() >= ProgressionRules.SUBCLASS_UNLOCK ? Status.PLANNED : Status.LOCKED;
                     case SUB_KEY -> subKey(def.subclasses().get(n.index), real, s, c);

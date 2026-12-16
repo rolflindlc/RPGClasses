@@ -311,8 +311,7 @@ public final class BardState {
 
     /** Poder musical por acierto según el Nivel Total (1 %, 2 % desde el 15, 3 % desde el 30). */
     public static double powerPerHit(ServerPlayer p) {
-        PlayerClassData data = PlayerClassDataProvider.get(p);
-        int level = data == null ? 0 : data.state.totalLevel();
+        int level = io.github.rpgclasses.server.ClassAccess.classLevel(p, Bard.CLASS);
         if (level >= 30) return Bard.number(Bard.RHYTHM, "power_per_hit_30", 0.03);
         if (level >= 15) return Bard.number(Bard.RHYTHM, "power_per_hit_15", 0.02);
         return Bard.number(Bard.RHYTHM, "power_per_hit", 0.01);

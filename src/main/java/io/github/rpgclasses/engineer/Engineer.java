@@ -125,8 +125,7 @@ public final class Engineer {
 
     public static boolean is(ServerPlayer p) {
         if (p == null || p instanceof FakePlayer) return false;
-        PlayerClassData data = PlayerClassDataProvider.get(p);
-        return data != null && CLASS_ID.equals(data.state.classId);
+        return io.github.rpgclasses.server.ClassAccess.hasClass(p, CLASS_ID);
     }
 
     static boolean sub(ServerPlayer p, String subclass) {

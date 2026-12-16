@@ -185,7 +185,7 @@ public final class DruidClient {
         LocalPlayer me = mc.player;
         if (!mc.options.keyUse.isDown()) useHeld = false;
         while (BEAST_ABILITY.consumeClick()) {
-            if (mc.screen == null && WildShape.inForm(me)) send(DruidPackets.Action.BEAST_ABILITY, new CompoundTag(), 0);
+            if (mc.screen == null && WildShape.inForm(me) && io.github.rpgclasses.client.ClassKeys.accepts(Druid.CLASS)) send(DruidPackets.Action.BEAST_ABILITY, new CompoundTag(), 0);
         }
         Beasts.Info info = WildShape.inForm(me) ? WildShape.info(me) : null;
         if (info != null) {

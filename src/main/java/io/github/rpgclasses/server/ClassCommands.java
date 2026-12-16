@@ -66,11 +66,20 @@ public final class ClassCommands {
                 .then(Commands.literal("subclase").then(Commands.argument("id", ResourceLocationArgument.id()).suggests(SUBCLASS_IDS)
                         .executes(c -> act(c, Action.CHOOSE_SUBCLASS, ResourceLocationArgument.getId(c, "id").toString()))))
                 .then(Commands.literal("subpunto").executes(c -> act(c, Action.SPEND_SUBCLASS, "")))
+                // Segunda clase (multiclase): ocupa el hueco de la subclase. Hasta que haya pantalla, se maneja por comandos.
+                .then(Commands.literal("segunda").then(Commands.argument("id", ResourceLocationArgument.id()).suggests(CLASS_IDS)
+                        .then(Commands.argument("rama", StringArgumentType.word())
+                                .executes(c -> act(c, Action.CHOOSE_SECONDARY, ResourceLocationArgument.getId(c, "id") + "/"
+                                        + StringArgumentType.getString(c, "rama"))))))
+                .then(Commands.literal("segundapunto").executes(c -> act(c, Action.SPEND_SECONDARY, "")))
+                .then(Commands.literal("segundaperk").then(Commands.argument("perk", StringArgumentType.word())
+                        .executes(c -> act(c, Action.CHOOSE_SECONDARY_PERK, StringArgumentType.getString(c, "perk")))))
                 .then(Commands.literal("comprar").executes(c -> act(c, Action.BUY_POINTS, "1"))
                         .then(Commands.literal("todos").executes(c -> act(c, Action.BUY_POINTS, "max"))))
                 .then(Commands.literal("reiniciar")
                         .then(Commands.literal("clase").executes(c -> act(c, Action.RESPEC_CLASS, "")))
-                        .then(Commands.literal("subclase").executes(c -> act(c, Action.RESPEC_SUBCLASS, ""))))
+                        .then(Commands.literal("subclase").executes(c -> act(c, Action.RESPEC_SUBCLASS, "")))
+                        .then(Commands.literal("segunda").executes(c -> act(c, Action.RESPEC_SECONDARY, ""))))
                 .then(Commands.literal("info").executes(c -> info(c.getSource(), c.getSource().getPlayerOrException())))
                 .then(Commands.literal("etapa").executes(c -> stageInfo(c.getSource(), c.getSource().getPlayerOrException()))));
 
@@ -287,7 +296,7 @@ public final class ClassCommands {
         StatEngine.recompute(player);
         List<String> lines = new ArrayList<>(StatEngine.describe(player));
         for (String discipline : new java.util.TreeSet<>(Ids.DISCIPLINES)) {
-            double wall = StatCalculator.wall(data.state, def, DefinitionStore.SERVER.subclassDef(data.state.subclassId), StatEngine.race(data.state), discipline);
+            double wall = ClassAccess.loadout(data.state).wall(StatEngine.race(data.state), discipline);
             if (wall > 0) lines.add(String.format(java.util.Locale.ROOT, "muro %s: -%.1f%%", discipline, wall * 100));
         }
         lines.add(String.format(java.util.Locale.ROOT, "crítico: %.0f%% x%.2f | sin armadura: %s",

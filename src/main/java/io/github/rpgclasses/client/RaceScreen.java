@@ -156,8 +156,14 @@ public final class RaceScreen extends Screen {
             choose.active = sub.available();
             addRenderableWidget(choose);
         } else if (mode == Mode.VIEW) {
+            boolean look = io.github.rpgclasses.client.racelook.RaceLookScreen.available();
             addRenderableWidget(Button.builder(Component.translatable("ui.rites_and_paths.close"), btn -> onClose())
-                    .bounds(center - 50, footerY, 100, 20).build());
+                    .bounds(look ? center - 104 : center - 50, footerY, 100, 20).build());
+            // Rasgos visuales: forma, color y posición de las orejas, cuernos, cola... de tu raza.
+            if (look) {
+                addRenderableWidget(Button.builder(Component.translatable("ui.rites_and_paths.look.button"),
+                        btn -> minecraft.setScreen(new io.github.rpgclasses.client.racelook.RaceLookScreen(this))).bounds(center + 4, footerY, 100, 20).build());
+            }
         }
         rebuildLines(race, sub);
     }

@@ -9,6 +9,7 @@ public final class ClientConfig {
     public static final ForgeConfigSpec.DoubleValue TITAN_SHAKE;
     public static final ForgeConfigSpec.DoubleValue SPIN_SHAKE;
     public static final ForgeConfigSpec.BooleanValue SPIN_CINEMATIC;
+    public static final ForgeConfigSpec.BooleanValue RACE_TRAITS_OTHERS;
 
     /** Elementos del HUD que se pueden mover u ocultar (editor en el juego o a mano en la sección [hud]). */
     public static final String[] HUD_IDS = {
@@ -30,6 +31,10 @@ public final class ClientConfig {
         SPIN_CINEMATIC = b
                 .comment("Cámara de cine del Rectángulo Dorado (planos, bandas, rectángulo áureo y destellos). Con false la secuencia sigue igual, pero con la cámara normal.")
                 .define("spinCinematic", true);
+        RACE_TRAITS_OTHERS = b
+                .comment("Ver los rasgos visuales de raza (orejas, cuernos, colas...) de los demás jugadores. Los tuyos se ocultan",
+                        "para todos desde la pantalla de aspecto (botón Aspecto en la pestaña Raza).")
+                .define("raceTraitsOthers", true);
         b.pop();
         b.comment("Posición de cada elemento del HUD: desplazamiento en píxeles de la GUI desde su sitio normal (x a la derecha,",
                 "y hacia abajo) y si se oculta. Se cambia más cómodo con el editor del HUD (tecla en Controles > Rites & Paths).",
@@ -68,6 +73,23 @@ public final class ClientConfig {
             return SPIN_CINEMATIC.get();
         } catch (IllegalStateException e) {
             return true;
+        }
+    }
+
+    public static boolean raceTraitsOthers() {
+        try {
+            return RACE_TRAITS_OTHERS.get();
+        } catch (IllegalStateException e) {
+            return true;
+        }
+    }
+
+    public static void setRaceTraitsOthers(boolean value) {
+        try {
+            RACE_TRAITS_OTHERS.set(value);
+            SPEC.save();
+        } catch (IllegalStateException ignored) {
+            // configuración aún no cargada
         }
     }
 

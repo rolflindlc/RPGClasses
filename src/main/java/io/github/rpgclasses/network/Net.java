@@ -17,7 +17,7 @@ import net.minecraftforge.network.simple.SimpleChannel;
 
 public final class Net {
     /** Cliente y servidor con versiones de protocolo distintas no se conectan. Subir al cambiar cualquier paquete. */
-    private static final String PROTOCOL = "29";
+    private static final String PROTOCOL = "30";
 
     public static final SimpleChannel CHANNEL = NetworkRegistry.newSimpleChannel(
             RpgClasses.id("main"), () -> PROTOCOL, PROTOCOL::equals, PROTOCOL::equals);
@@ -150,6 +150,8 @@ public final class Net {
         CHANNEL.messageBuilder(Packets.HiddenName.class, id++, NetworkDirection.PLAY_TO_CLIENT)
                 .encoder(Packets.HiddenName::encode).decoder(Packets.HiddenName::decode)
                 .consumerMainThread(Packets.HiddenName::handle).add();
+        // Rasgos visuales de raza (protocolo 30).
+        id = io.github.rpgclasses.content.race.look.RaceLooks.register(CHANNEL, id);
     }
 
     public static void toPlayer(ServerPlayer player, Object message) {

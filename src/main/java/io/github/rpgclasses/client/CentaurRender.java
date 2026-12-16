@@ -170,6 +170,7 @@ public final class CentaurRender {
             rightHind.render(ps, vc, light, overlay);
             leftFront.render(ps, vc, light, overlay);
             rightFront.render(ps, vc, light, overlay);
+            io.github.rpgclasses.client.racelook.RaceLookLayer.drawHorse(p, ps, event.getMultiBufferSource(), light, pt, body);
             drawLegArmor(p, ps, event, light, overlay);
             ps.popPose();
         }

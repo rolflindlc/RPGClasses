@@ -17,7 +17,7 @@ Los valores marcados con **[MEDIR]** son objetivos de diseño que deben calibrar
 * **Libro de Vínculos (2.11):** objeto del Maestro de Bestias (sección 7).
 * **Interfaz del Monje (2.11):** cargas como símbolos encima de la barra de vida y efecto del elemento en los puños.
 
-**Historial resumido (revisiones 2.2 a 2.6):** 2.2–2.3: Mago reducido, Juggernaut a +60% de vida, nueva disciplina Escudos (afín del Paladín y del Bárbaro), presupuesto de muro variable, Ranger afín a Armadura. 2.4: nerfs al Monje (Piel 16/6, Viento +40%) y al Explorador Ágil. 2.5: subclase desde 15 puntos de base (tope ⌊(base−10)/2⌋), muros solo con puntos de base, hitos de subclase latentes. 2.6: pasivas dobles al máximo con 10 puntos, críticos propios (regla 9), armas sin clasificar = ligeras, supervivencia antes del Tótem (regla 10), Nivel Total incluye subclase, reinicios ilimitados con −33% de XP (regla 6).
+**Historial resumido (revisiones 2.2 a 2.6):** 2.2–2.3: Mago reducido, Juggernaut a +60% de vida, nueva disciplina Escudos (afín del Paladín y del Bárbaro), presupuesto de muro variable, Ranger afín a Armadura. 2.4: nerfs al Monje (Piel 16/6, Viento +40%) y al Explorador Ágil. 2.5: subclase desde 15 puntos de base (tope ⌊(base−10)/2⌋), muros solo con puntos de base (superado en 2.8), hitos de subclase latentes. 2.6: pasivas dobles al máximo con 10 puntos, críticos propios (regla 9), armas sin clasificar = ligeras, supervivencia antes del Tótem (regla 10), Nivel Total incluye subclase, reinicios ilimitados con −33% de XP (regla 6).
 
 **Cambios de la revisión 2.7:**
 * **Perks de rama (regla 11):** al llenar una rama (10 puntos) se elige 1 de 2 perks. Eran 36 perks (18 ramas × 2); con la regla 13 pasan a ser **60** (30 ramas × 2). Son laterales: cada uno cambia la forma de jugar con una ventaja y un coste, y no pretende subir el poder.
@@ -46,7 +46,7 @@ Los valores marcados con **[MEDIR]** son objetivos de diseño que deben calibrar
    * **Subclase:** se elige 1 de 3 subclases exclusivas, con 10 niveles propios. **Se desbloquea al tener 15 puntos en la clase base.**
      * **Tope ligado a la base:** los niveles de subclase no pueden superar ⌊(puntos de clase base − 10) / 2⌋. Con 15 puntos base se permiten 2, con 20 se permiten 5, con 25 se permiten 7 y con 30 se permiten 10.
      * El jugador reparte libremente sus puntos entre base y subclase dentro de ese tope. El estado final sigue siendo 30 base + 10 subclase = 40.
-     * **Muros:** escalan **solo con los puntos de la clase base** (tope en 30); los puntos de subclase nunca los aumentan.
+     * **Muros:** se aplican **completos desde el nivel inicial de la clase** (rev. 2.8); no crecen con los puntos de base ni de subclase.
      * El respec de subclase es independiente (devuelve el 67% de la XP, según la regla 6).
 
 3. **Habilidades activas.** No pertenecen a una rama. Se desbloquean por hitos del **Nivel Total de Clase** (suma de puntos gastados). Los hitos marcados "de subclase" dependen del nivel de subclase. **Si un hito de subclase modifica una activa de la clase base que el jugador aún no tiene, queda latente hasta desbloquearla.** Afecta a Baluarte Sanador, Baluarte Incorruptible y Baluarte de Embestida (requieren *Baluarte*), a Disparo Letal de Francotirador (*Disparo Pesado*) y al Triple Salto del Explorador (*Doble Salto*).
@@ -92,7 +92,7 @@ Los valores marcados con **[MEDIR]** son objetivos de diseño que deben calibrar
 
 12. **Rasgos base de clase.**
     * Algunas clases tienen un modificador de atributos fijo, ligado a su identidad: **Mago −20% de vida máxima** (16 HP); **Paladín +20% de vida máxima** (24 HP) **y −10% de velocidad de movimiento**; **Pícaro −15% de vida máxima** (17 HP). El **Monje** tiene el rasgo *Cuerpo Marcial* (sección 8), que a diferencia de los demás **escala con los puntos de clase base**.
-    * Se aplican **completos desde que se elige la clase** (a diferencia de los muros, que escalan con los puntos). Propuesta; ver pendientes.
+    * Se aplican **completos desde que se elige la clase** (igual que los muros desde la rev. 2.8). Propuesta; ver pendientes.
     * Son aditivos con los demás bonos de vida de la clase, la subclase y los perks, y cuentan para el tope global de la regla 7.
 
 13. **Ramas extra: 5 ramas por clase, máximo 3 usables.**
@@ -118,7 +118,7 @@ Los valores marcados con **[MEDIR]** son objetivos de diseño que deben calibrar
 **Cómo funciona:**
 * Existen 6 **disciplinas**: **Magia** (poder de hechizo, todas las escuelas), **Arco**, **Armas pesadas**, **Armas ligeras**, **Armadura** (armadura y dureza de las piezas equipadas) y **Escudos**.
 * Cada clase es **afín** a algunas disciplinas (sin penalización) y recibe un **muro** en las demás.
-* El muro crece linealmente con los **puntos de la clase base**: **penalización = máximo × (puntos base / 30)**, con tope en 30. Los puntos de subclase no la aumentan. Ningún muro supera el 100%.
+* **Rev. 2.8:** el muro se aplica **completo desde el nivel inicial** de la clase: **penalización = máximo**, sin escalar con los puntos (antes: máximo × puntos base / 30). Vale para todas las disciplinas, incluido el muro multiplicativo de Magia. Las pasivas de mitigación siguen reduciéndolo. Ningún muro supera el 100%.
 * **Presupuesto variable:** ya no todas las clases suman lo mismo. Para equilibrar, a las clases fuertes se les sube el porcentaje de muro y a las débiles se les añaden afinidades.
 * Mitigar o anular un muro **no es una regla general**: es una pasiva específica de ciertas subclases (Mago de Batalla, Hoja Arcana).
 * Los muros también se aplican en PvP.
@@ -555,7 +555,7 @@ Notas de los perks:
 * Escudos: definir con Epic Fight qué cuenta como "cooldown de recuperación" del escudo (desactivación por hacha, rotura de guardia) y medir su valor base.
 * Subclase temprana (rev. 2.5): medir el poder a mitad de camino (base 15–25 con subclase parcial); la sección 10 solo cubre el estado final. Decidido: el Nivel Total (hitos de activas) incluye los puntos de subclase.
 * Críticos (rev. 2.6): medir la probabilidad base del 30% y los ajustes de Bárbaro (35%) y Pícaro (25% con crítico seguro desde invisibilidad). Los perks de Brutalidad se han calculado con esos valores y con el multiplicador ×1,5: revisarlos si cambian.
-* **Rasgos base de clase (2.7):** confirmar que se aplican completos desde la elección de clase (propuesta) o si deben escalar con los puntos como los muros.
+* **Rasgos base de clase (2.7):** confirmar que se aplican completos desde la elección de clase (propuesta) o si deben escalar con los puntos (los muros ya no escalan desde la rev. 2.8).
 * **Perks de rama (2.7):**
   * Confirmar que el perk solo cambia al reiniciar la clase (propuesta) o si se permite cambiarlo libremente.
   * Poder del Mago: medir la distancia de impacto con proyectiles, rayos y conjuros de área. Reserva: medir la regeneración base de Iron's para igualar A y B en 45–60 s de combate.

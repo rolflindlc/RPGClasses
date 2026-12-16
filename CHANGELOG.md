@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- **Class walls apply in full from the starting level** (all disciplines, including the multiplicative Magic wall): they no longer grow with base class points. Mitigation passives still reduce them. Design doc rev. 2.8.
+
 ### Added
 - **Ambient race particles**, subtle and off on "Minimal" particles: slimes splash jelly when they land (like vanilla
   slimes, tinted if you changed the colour) and drip while moving, tritons drip water for a few seconds after leaving

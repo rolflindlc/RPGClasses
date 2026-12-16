@@ -83,7 +83,7 @@ public class DefinitionFilesTest {
             for (Map.Entry<String, Double> w : c.walls().entrySet()) {
                 // La Pólvora (adenda del Ingeniero) llegó después de la tabla de diseño: no cuenta en su total.
                 if (w.getKey().equals(io.github.rpgclasses.core.Ids.FIREARM)) continue;
-                total += StatMath.wallPenalty(w.getValue(), 30) * 100;
+                total += StatMath.wallPenalty(w.getValue()) * 100;
             }
             assertEquals(e.getKey(), e.getValue(), Math.round(total), 0.0);
         }

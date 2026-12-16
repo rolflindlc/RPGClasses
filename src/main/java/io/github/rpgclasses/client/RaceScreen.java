@@ -174,7 +174,7 @@ public final class RaceScreen extends Screen {
         RaceDef race = RaceStore.CLIENT.race(s.raceId);
         int y = 70;
         for (String d : eligibleWalls()) {
-            double wall = classDef == null ? 0 : StatMath.wallPenalty(classDef.walls().getOrDefault(d, 0.0), 30);
+            double wall = classDef == null ? 0 : StatMath.wallPenalty(classDef.walls().getOrDefault(d, 0.0));
             // Reducción que tendría este muro si se elige ahora (como principal o como segundo).
             ProgressState preview = new ProgressState();
             preview.copyFrom(s);

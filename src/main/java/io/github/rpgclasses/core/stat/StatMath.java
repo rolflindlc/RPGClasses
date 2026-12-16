@@ -10,13 +10,10 @@ public final class StatMath {
     public static final double MAX_HEALTH_PCT_FLOOR = -0.5;
     public static final double SPEED_PENALTY_FLOOR = -0.25;
     public static final double BASE_CRIT_MULTIPLIER = 1.5;
-    private static final int WALL_FULL_AT = 30;
 
-    /** Penalización de muro = máximo x min(puntos base, 30) / 30. */
-    public static double wallPenalty(double wallMax, int basePoints) {
-        double max = clamp01(wallMax);
-        int pts = Math.max(0, Math.min(basePoints, WALL_FULL_AT));
-        return max * pts / WALL_FULL_AT;
+    /** Penalización de muro: el máximo completo desde que se elige la clase (no escala con los puntos). */
+    public static double wallPenalty(double wallMax) {
+        return clamp01(wallMax);
     }
 
     /** Muro tras una pasiva de mitigación (Armonía Marcial / Arcana): mitigation 1.0 lo anula. */

@@ -153,10 +153,7 @@ public final class ClassPages {
                     .withStyle(ChatFormatting.DARK_RED));
         }
         if (c.walls().isEmpty()) return;
-        String example = new TreeSet<>(c.walls().keySet()).first();
-        out.add(Component.translatable("ui.rites_and_paths.walls_note", 15,
-                "-" + percent(StatMath.wallPenalty(c.walls().get(example), 15)) + " (" + discipline(example).getString() + ")")
-                .withStyle(ChatFormatting.GRAY));
+        out.add(Component.translatable("ui.rites_and_paths.walls_note").withStyle(ChatFormatting.GRAY));
     }
 
     private static void abilityData(MilestoneDef m, List<Component> out) {

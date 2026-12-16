@@ -45,8 +45,7 @@ public final class AbilityService {
     public static Set<String> unlocked(ServerPlayer player) {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null) return Set.of();
-        ClassDef classDef = DefinitionStore.SERVER.classDef(data.state.classId);
-        return UnlockResolver.unlocked(data.state, classDef, DefinitionStore.SERVER.subclassDef(data.state.subclassId));
+        return ClassAccess.loadout(data.state).unlocked(DefinitionStore.SERVER::abilityDef);
     }
 
     public static boolean has(ServerPlayer player, String abilityId) {

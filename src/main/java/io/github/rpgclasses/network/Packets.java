@@ -83,7 +83,9 @@ public final class Packets {
             /** Builds: arg = hueco (0..2). */
             SAVE_BUILD, LOAD_BUILD,
             /** Libro de Olvido en la mano: reinicio completo sin pérdida (tras confirmar). */
-            USE_OBLIVION
+            USE_OBLIVION,
+            /** Segunda clase (multiclase): arg "clase/rama"; gastar un punto; perk (arg = id del perk); reiniciarla. */
+            CHOOSE_SECONDARY, SPEND_SECONDARY, CHOOSE_SECONDARY_PERK, RESPEC_SECONDARY
         }
 
         /** Argumento de CHOOSE_PERK: "rama/perk". */

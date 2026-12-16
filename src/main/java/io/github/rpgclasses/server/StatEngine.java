@@ -6,6 +6,7 @@ import io.github.rpgclasses.core.Ids;
 import io.github.rpgclasses.core.definition.DefinitionStore;
 import io.github.rpgclasses.core.definition.Definitions.ClassDef;
 import io.github.rpgclasses.core.definition.Definitions.SubclassDef;
+import io.github.rpgclasses.core.progression.Loadout;
 import io.github.rpgclasses.core.progression.ProgressState;
 import io.github.rpgclasses.core.stat.StatCalculator;
 import io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic;
@@ -54,8 +55,9 @@ public final class StatEngine {
         MechanicService.invalidate(player);
         if (data == null) return;
         ProgressState s = data.state;
-        ClassDef classDef = DefinitionStore.SERVER.classDef(s.classId);
-        SubclassDef subDef = classDef == null ? null : DefinitionStore.SERVER.subclassDef(s.subclassId);
+        Loadout loadout = ClassAccess.loadout(s);
+        ClassDef classDef = loadout.primary();
+        SubclassDef subDef = loadout.sub();
 
         removeAll(player);
         // Druida: transformado, los rasgos de raza se suspenden (la bestia manda: tamaño, cuerpo y estadísticas).
@@ -67,7 +69,7 @@ public final class StatEngine {
         io.github.rpgclasses.bard.BardState.extra(player).forEach((k, v) -> extra.merge(k, v, Double::sum));
         StatCalculator.Context ctx = new StatCalculator.Context(isWearingArmor(player), Map.of(),
                 io.github.rpgclasses.content.MonkCharges.traitFactors(player), extra);
-        for (Map.Entry<StatCalculator.Key, Double> e : StatCalculator.attributeTotals(s, classDef, subDef, race, ctx).entrySet()) {
+        for (Map.Entry<StatCalculator.Key, Double> e : loadout.attributeTotals(race, ctx).entrySet()) {
             apply(player, new ResourceLocation(e.getKey().attribute()), "stat", operation(e.getKey().operation()), e.getValue());
         }
         if (classDef == null) {
@@ -79,7 +81,7 @@ public final class StatEngine {
         // 2. Armadura de las piezas equipadas: Coraza la aumenta y el muro de Armadura la reduce.
         //    Es aditivo sobre lo que aportan las piezas, así que no toca la defensa desarmada ni las pociones.
         double[] cuirass = StatCalculator.equippedArmorBonus(s, classDef);
-        double armorWall = StatCalculator.wall(s, classDef, subDef, race, Ids.ARMOR);
+        double armorWall = loadout.wall(race, Ids.ARMOR);
         double pieceArmor = equippedTotal(player, Attributes.ARMOR, false);
         double pieceToughness = equippedTotal(player, Attributes.ARMOR_TOUGHNESS, false);
         // Adenda del Clérigo, 11.1: las piezas del equipo de la propia clase (tag class_armor/<clase>) no sufren el muro
@@ -92,7 +94,7 @@ public final class StatEngine {
         // 3. Muro de Magia: multiplicador total sobre el poder de hechizo de Iron's (si está instalado).
         //    Adenda del Clérigo, 2.2: es multiplicativo para todas las clases (MULTIPLY_TOTAL se aplica después de
         //    todos los bonus): poder final = poder con equipo, ramas y libros × (1 − muro).
-        double magicWall = StatCalculator.wall(s, classDef, subDef, race, Ids.MAGIC);
+        double magicWall = loadout.wall(race, Ids.MAGIC);
         Attribute spellPower = ForgeRegistries.ATTRIBUTES.getValue(IRONS_SPELL_POWER);
         if (spellPower != null) {
             applyTo(player, spellPower, "wall", AttributeModifier.Operation.MULTIPLY_TOTAL, -magicWall);
@@ -154,9 +156,9 @@ public final class StatEngine {
     public static double wall(ServerPlayer player, String discipline) {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null) return 0;
-        ClassDef classDef = DefinitionStore.SERVER.classDef(data.state.classId);
-        if (classDef == null) return 0;
-        return StatCalculator.wall(data.state, classDef, DefinitionStore.SERVER.subclassDef(data.state.subclassId), race(data.state), discipline);
+        Loadout loadout = ClassAccess.loadout(data.state);
+        if (!loadout.hasPrimary()) return 0;
+        return loadout.wall(race(data.state), discipline);
     }
 
     /** Muro fijo (0..1) del jugador en una escuela de Iron's ("irons_spellbooks:holy"); 0 si no tiene clase. */

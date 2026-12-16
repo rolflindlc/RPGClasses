@@ -195,4 +195,57 @@ public class SecondaryStatsTest {
         // Sin segunda clase, igual que antes.
         assertEquals(UnlockResolver.unlocked(s, bar, null), UnlockResolver.unlocked(s, bar, null, null, id -> STORE.abilityDef(id)));
     }
+
+    // --- Loadout (punto único de acceso) ---
+
+    private static io.github.rpgclasses.core.progression.Loadout loadout(ProgressState s) {
+        return io.github.rpgclasses.core.progression.Loadout.of(s, STORE::classDef, STORE::subclassDef);
+    }
+
+    @Test
+    public void loadoutResolvesPrimaryAndSecondary() {
+        ProgressState s = player("paladin", "mage", "power", 3);
+        var l = loadout(s);
+        assertTrue(l.hasPrimary());
+        assertTrue(l.hasSecondary());
+        assertTrue(l.hasClass("rites_and_paths:paladin"));
+        assertTrue(l.hasClass("rites_and_paths:mage"));
+        assertFalse(l.hasClass("rites_and_paths:rogue"));
+        assertFalse(l.hasClass(null));
+        // Elegida pero sin puntos: todavía no da nada.
+        assertFalse(loadout(player("paladin", "mage", "power", 0)).hasClass("rites_and_paths:mage"));
+        // Sin segunda clase.
+        assertFalse(loadout(player("paladin", null, null, 0)).hasSecondary());
+    }
+
+    @Test
+    public void loadoutWithoutPrimaryOrWithMissingDefinitionsGivesNothing() {
+        ProgressState none = new ProgressState();
+        var l = loadout(none);
+        assertFalse(l.hasPrimary());
+        assertEquals(0.0, l.wall(null, "rites_and_paths:magic"), EPS);
+        assertTrue(l.mechanics().isEmpty());
+        assertTrue(l.attributeTotals(null, NO_ARMOR).isEmpty());
+        assertTrue(l.unlocked(STORE::abilityDef).isEmpty());
+        // La clase principal ya no existe ("en suspenso"): la segunda tampoco aporta.
+        ProgressState ghost = player("paladin", "mage", "power", 5);
+        ghost.classId = "rites_and_paths:ghost";
+        var g = loadout(ghost);
+        assertFalse(g.hasPrimary());
+        assertFalse(g.hasSecondary());
+        assertTrue(g.mechanics().isEmpty());
+    }
+
+    @Test
+    public void loadoutMatchesTheDirectCalculationsAndCanDropTheSecondary() {
+        ProgressState s = player("paladin", "mage", "power", 10);
+        var l = loadout(s);
+        ClassDef pal = cls("paladin"), mage = cls("mage");
+        assertEquals(StatCalculator.attributeTotals(s, pal, null, mage, null, NO_ARMOR), l.attributeTotals(null, NO_ARMOR));
+        assertEquals(StatCalculator.wall(s, pal, null, mage, null, "rites_and_paths:magic"), l.wall(null, "rites_and_paths:magic"), EPS);
+        var plain = l.withoutSecondary();
+        assertFalse(plain.hasSecondary());
+        assertEquals(0.75, plain.wall(null, "rites_and_paths:magic"), EPS);
+        assertEquals(StatCalculator.mechanics(s, pal, null), plain.mechanics());
+    }
 }

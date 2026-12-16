@@ -536,7 +536,16 @@ results = {"ok":"Hecho.","no_class":"Aún no has elegido clase.","already_has_cl
  "unknown_build":"Ese hueco de build está vacío.",
  "no_oblivion_book":"Necesitas un Libro de Olvido en la mano.",
  # Etapas del modpack (adenda_etapas_progresion.md).
- "stage_locked":"Ya llegaste al tope de nivel de tu etapa actual del modpack. Derrota a su jefe y a suficientes minijefes para avanzar."}
+ "stage_locked":"Ya llegaste al tope de nivel de tu etapa actual del modpack. Derrota a su jefe y a suficientes minijefes para avanzar.",
+ # Segunda clase (propuesta_multiclase.md).
+ "secondary_locked":"La segunda clase se desbloquea con 15 puntos de clase base.",
+ "already_has_secondary":"Ya tienes una segunda clase. Reiníciala para elegir otra.",
+ "no_secondary":"Aún no has elegido segunda clase.",
+ "secondary_cap":"Necesitas más puntos de clase base para subir la segunda clase.",
+ "secondary_same_class":"La segunda clase tiene que ser distinta de tu clase.",
+ "secondary_branch_not_allowed":"Esa rama no se puede elegir como segunda clase.",
+ "secondary_blocked_by_subclass":"Ya tienes subclase: ocupa el mismo hueco que la segunda clase. Reinicia la subclase para elegir una segunda clase.",
+ "subclass_blocked_by_secondary":"Ya tienes segunda clase: ocupa el mismo hueco que la subclase. Reinicia la segunda clase para elegir una subclase."}
 for k, v in results.items(): lang[f"msg.{NS}.result.{k}"] = v
 lang.update({
  # Etapas del modpack: aviso al avanzar y diagnóstico de /clase etapa.

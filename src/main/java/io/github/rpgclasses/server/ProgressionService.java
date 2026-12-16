@@ -47,7 +47,7 @@ public final class ProgressionService {
                     : Component.translatable("msg.rites_and_paths.points_bought", gained, xpSpent, s.pointBalance,
                             ProgressionRules.nextCost(s, ServerConfig.XP_COST_MULTIPLIER.get(), ClassPoints.discount(player))))
                     .withStyle(ChatFormatting.GREEN));
-            case RESPEC_CLASS, RESPEC_SUBCLASS -> player.sendSystemMessage(
+            case RESPEC_CLASS, RESPEC_SUBCLASS, RESPEC_SECONDARY -> player.sendSystemMessage(
                     Component.translatable("msg.rites_and_paths.points_refunded", gained, s.pointBalance).withStyle(ChatFormatting.GREEN));
             case USE_OBLIVION -> player.sendSystemMessage(
                     Component.translatable("msg.rites_and_paths.oblivion_used", gained, s.pointBalance).withStyle(ChatFormatting.LIGHT_PURPLE));
@@ -64,7 +64,8 @@ public final class ProgressionService {
 
     /** Acciones que puede llevar un plan del árbol de habilidades (nada de reinicios ni de elegir clase o raza). */
     private static final java.util.Set<Action> PLAN_ACTIONS =
-            java.util.EnumSet.of(Action.SPEND_BRANCH, Action.CHOOSE_PERK, Action.CHOOSE_SUBCLASS, Action.SPEND_SUBCLASS);
+            java.util.EnumSet.of(Action.SPEND_BRANCH, Action.CHOOSE_PERK, Action.CHOOSE_SUBCLASS, Action.SPEND_SUBCLASS,
+                    Action.CHOOSE_SECONDARY, Action.SPEND_SECONDARY, Action.CHOOSE_SECONDARY_PERK);
     public static final int MAX_PLAN = 64;
 
     /**
@@ -157,6 +158,38 @@ public final class ProgressionService {
                     ProgressionRules.spendSubclass(s);
                     io.github.rpgclasses.stage.StageService.tryAdvance(player);
                 }
+                return r;
+            }
+            case CHOOSE_SECONDARY -> {
+                int slash = arg.indexOf('/');
+                if (slash <= 0) return Result.UNKNOWN_BRANCH;
+                String secondaryId = arg.substring(0, slash);
+                ClassDef secondary = defs.classDef(secondaryId);
+                if (secondary != null && ServerConfig.DISABLED_CLASSES.get().contains(secondaryId)) return Result.CLASS_DISABLED;
+                Result r = ProgressionRules.checkChooseSecondary(s, classDef, secondary, arg.substring(slash + 1));
+                if (r.ok()) ProgressionRules.chooseSecondary(s, secondary, arg.substring(slash + 1));
+                return r;
+            }
+            case SPEND_SECONDARY -> {
+                ClassDef secondary = s.secondaryClassId == null ? null : defs.classDef(s.secondaryClassId);
+                if (s.secondaryClassId != null && secondary == null) return Result.UNKNOWN_CLASS;
+                if (s.totalLevel() >= io.github.rpgclasses.stage.StageService.maxAllowedLevel(player)) return Result.STAGE_LOCKED;
+                Result r = ProgressionRules.checkSpendSecondary(s, secondary);
+                if (r.ok()) {
+                    ProgressionRules.spendSecondary(s);
+                    io.github.rpgclasses.stage.StageService.tryAdvance(player);
+                }
+                return r;
+            }
+            case CHOOSE_SECONDARY_PERK -> {
+                ClassDef secondary = s.secondaryClassId == null ? null : defs.classDef(s.secondaryClassId);
+                Result r = ProgressionRules.checkChooseSecondaryPerk(s, secondary, arg);
+                if (r.ok()) ProgressionRules.chooseSecondaryPerk(s, arg);
+                return r;
+            }
+            case RESPEC_SECONDARY -> {
+                Result r = ProgressionRules.checkRespecSecondary(s, CombatTracker.inCombat(player));
+                if (r.ok()) ProgressionRules.respecSecondary(s, respecLoss(s));
                 return r;
             }
             case CHOOSE_PERK -> {

@@ -42,6 +42,37 @@ Everything below is in the code and compiles with its tests, but **it has not be
 Texts and JSON are generated with `python3 tools/gen_data.py src/main/resources`
 (ability numbers and texts live in `tools/texts.py`).
 
+## Public API: class levels (KubeJS)
+
+Server-side and client-side read-only API, `io.github.rpgclasses.api.ClassLevels` (static methods, simple types, no
+state, safe with a null player). Class ids work with or without the namespace (`mage` = `rites_and_paths:mage`).
+
+| Method | Returns |
+|---|---|
+| `getLevel(player, classId)` | level in that class: total level (0-40) if primary, 0-10 if secondary, the higher if both; 0 if none |
+| `meets(player, classId, level)` | `getLevel >= level` |
+| `getPrimaryLevel(player)` / `getPrimaryClass(player)` | total level / id (null if none) |
+| `getSecondaryLevel(player)` / `getSecondaryClass(player)` | 0-10 / id (null if none) |
+
+On the client it reads the data the server already syncs, so it works in tooltips for the local player.
+The Forge event `io.github.rpgclasses.api.ClassLevelChangedEvent` (a `PlayerEvent`, server side) is posted when a
+player's result changes (point spent, class/subclass chosen or reset, build loaded, secondary class changed) and once
+after joining; use it to re-check requirements instead of polling.
+
+```js
+// KubeJS 6 (server script)
+const CL = Java.loadClass('io.github.rpgclasses.api.ClassLevels');
+ItemEvents.rightClicked('minecraft:diamond_sword', event => {
+  if (!CL.meets(event.player, 'barbarian', 20)) event.cancel();
+});
+// Return what no longer meets the requirements
+ForgeEvents.onEvent('io.github.rpgclasses.api.ClassLevelChangedEvent', event => {
+  const player = event.getEntity();
+  if (CL.getLevel(player, 'barbarian') < 20) { /* move the item back to the inventory */ }
+});
+// Client script (tooltips): CL.getLevel(Client.player, 'mage')
+```
+
 ## Build and test
 
 Requires JDK 17 and an internet connection the first time.

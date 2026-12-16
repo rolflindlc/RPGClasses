@@ -27,7 +27,12 @@ public final class AttributeHandlers {
         double bonus = ModAttributes.value(player, ModAttributes.JUMP_BONUS);
         if (bonus == 0) return;
         Vec3 v = player.getDeltaMovement();
-        player.setDeltaMovement(v.x, v.y * Math.sqrt(Math.max(0.1, 1 + bonus)), v.z);
+        double factor = Math.sqrt(Math.max(0.1, 1 + bonus));
+        // Other mods (e.g. Epic Fight's double jump) can fire LivingJumpEvent again while the player is already
+        // moving up, which used to multiply the speed again each time. A boosted jump never exceeds
+        // (vanilla jump + Jump Boost) * factor, so repeated events cannot stack.
+        double cap = (0.42 + player.getJumpBoostPower()) * factor;
+        player.setDeltaMovement(v.x, Math.min(v.y * factor, cap), v.z);
     }
 
     @SubscribeEvent

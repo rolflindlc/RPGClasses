@@ -199,9 +199,7 @@ public final class ClericClient {
     }
 
     private static boolean localHas(String ability) {
-        var s = ClientHandlers.LOCAL_DATA.state;
-        var c = DefinitionStore.CLIENT.classDef(s.classId);
-        return c != null && UnlockResolver.unlocked(s, c, DefinitionStore.CLIENT.subclassDef(s.subclassId)).contains(ability);
+        return io.github.rpgclasses.client.ClientClassAccess.unlocked().contains(ability);
     }
 
     // ------------------------------------------------------------------ tick y entrada

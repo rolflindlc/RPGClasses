@@ -22,11 +22,7 @@ public final class AbilityHud {
 
     /** Habilidades activas del jugador local, en orden de ranura. La misma regla que usa el servidor. */
     public static List<String> localActives() {
-        ProgressState s = ClientHandlers.LOCAL_DATA.state;
-        ClassDef classDef = DefinitionStore.CLIENT.classDef(s.classId);
-        return UnlockResolver.actives(
-                UnlockResolver.unlocked(s, classDef, DefinitionStore.CLIENT.subclassDef(s.subclassId)),
-                DefinitionStore.CLIENT::abilityDef);
+        return ClientClassAccess.slots();
     }
 
     /** Caja de las filas dibujadas en este fotograma (para el editor del HUD). */
@@ -64,8 +60,17 @@ public final class AbilityHud {
         long now = mc.level.getGameTime();
         int count = Math.min(actives.size(), ClientSetup.ABILITY_KEYS.length);
         int y = screenHeight - 4 - count * ROW_HEIGHT;
+        // Segunda clase: sus activas llevan el nombre de su clase al lado. Las de la clase suspendida (forma de Druida) no se dibujan.
+        ProgressState state = ClientHandlers.LOCAL_DATA.state;
+        java.util.Set<String> ownedByPrimary = state.secondaryClassId == null ? java.util.Set.of() : UnlockResolver.unlocked(state,
+                DefinitionStore.CLIENT.classDef(state.classId), DefinitionStore.CLIENT.subclassDef(state.subclassId));
+        java.util.Set<String> working = ClientClassAccess.unlocked();
         for (int i = 0; i < count; i++) {
             String id = actives.get(i);
+            if (!working.contains(id)) {
+                y += ROW_HEIGHT; // suspendida: el hueco se queda, para que las demás no cambien de tecla
+                continue;
+            }
             KeyMapping key = ClientSetup.ABILITY_KEYS[i];
             long remaining = ClientHandlers.LOCAL_DATA.cooldowns.getOrDefault(id, 0L) - now;
             Component name = Component.translatable(Ids.langKey("ability", id, "name"));
@@ -80,6 +85,9 @@ public final class AbilityHud {
             boolean martyrdom = id.equals(io.github.rpgclasses.cleric.Cleric.SACRIFICE)
                     && io.github.rpgclasses.client.cleric.ClericClient.sacrificeFinal();
             if (martyrdom) name = Component.translatable("hud.rites_and_paths.sacrifice_final");
+            if (state.secondaryClassId != null && !ownedByPrimary.contains(id)) {
+                extra += " (" + Component.translatable(Ids.langKey("class", state.secondaryClassId, "name")).getString() + ")";
+            }
             String text = "[" + key.getTranslatedKeyMessage().getString() + "] " + name.getString() + extra
                     + (remaining > 0 ? String.format(Locale.ROOT, "  %.0f s", Math.ceil(remaining / 20.0)) : "");
             int width = mc.font.width(text);
@@ -106,7 +114,7 @@ public final class AbilityHud {
         ProgressState s = ClientHandlers.LOCAL_DATA.state;
         ClassDef classDef = DefinitionStore.CLIENT.classDef(s.classId);
         if (classDef == null) return 0;
-        java.util.Set<String> unlocked = UnlockResolver.unlocked(s, classDef, DefinitionStore.CLIENT.subclassDef(s.subclassId));
+        java.util.Set<String> unlocked = ClientClassAccess.unlocked();
         int rows = 0;
         int y = bottom - ROW_HEIGHT;
         for (int slot = 3; slot >= 1; slot--) {
@@ -172,8 +180,7 @@ public final class AbilityHud {
         if (mc.player == null || mc.options.hideGui || mc.level == null) return;
         ProgressState s = ClientHandlers.LOCAL_DATA.state;
         ClassDef classDef = DefinitionStore.CLIENT.classDef(s.classId);
-        if (classDef == null || !UnlockResolver.unlocked(s, classDef, DefinitionStore.CLIENT.subclassDef(s.subclassId))
-                .contains(RogueAbilities.STEALTH)) return;
+        if (classDef == null || !ClientClassAccess.unlocked().contains(RogueAbilities.STEALTH)) return;
         int bar = ClientHandlers.LOCAL_DATA.counters.getOrDefault(RogueAbilities.BAR_COUNTER, 1000);
         int state = ClientHandlers.LOCAL_DATA.counters.getOrDefault(RogueAbilities.STATE_COUNTER, 0);
         int w = 80, h = 5;

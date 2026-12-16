@@ -6,6 +6,9 @@
 - **Class walls apply in full from the starting level** (all disciplines, including the multiplicative Magic wall): they no longer grow with base class points. Mitigation passives still reduce them. Design doc rev. 2.8.
 
 ### Added
+- **Second class, data and rules only (no UI or gameplay effect yet)**: the progress state, save format (v5), saved builds and
+  progression rules for a second class that takes the subclass slot (one branch of another class, same unlock and level cap
+  as the subclass), plus an optional `allowed_as_secondary` flag on branches. Nothing grants or uses it in game yet.
 - **Ambient race particles**, subtle and off on "Minimal" particles: slimes splash jelly when they land (like vanilla
   slimes, tinted if you changed the colour) and drip while moving, tritons drip water for a few seconds after leaving
   water and blow bubbles while swimming, infernals steam in rain, undead shed flecks of ash, arcane elves draw

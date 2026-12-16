@@ -44,7 +44,8 @@ public final class DefinitionParser {
                     b.has("max_points") ? b.get("max_points").getAsInt() : 10,
                     effects(b),
                     List.copyOf(perks),
-                    optString(branchDisplay, "icon", null)));
+                    optString(branchDisplay, "icon", null),
+                    !b.has("allowed_as_secondary") || b.get("allowed_as_secondary").getAsBoolean()));
         }
         List<String> subclasses = new ArrayList<>();
         for (JsonElement se : array(o, "subclasses")) subclasses.add(se.getAsString());

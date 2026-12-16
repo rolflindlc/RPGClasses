@@ -9,7 +9,7 @@ import java.util.Map;
 /** Progreso de clase de un jugador y su serialización NBT. */
 public final class PlayerClassData {
     /** Subir al cambiar el formato guardado, y añadir la migración en {@link #load}. */
-    public static final int DATA_VERSION = 4;
+    public static final int DATA_VERSION = 5;
 
     public final ProgressState state = new ProgressState();
     /** Vida con la que se guardó el jugador; -1 si no se conoce. Solo se usa al iniciar sesión. */
@@ -53,6 +53,13 @@ public final class PlayerClassData {
         tag.put("perks", perks);
         if (state.subclassId != null) tag.putString("subclass", state.subclassId);
         tag.putInt("subLevel", state.subclassLevel);
+        if (state.secondaryClassId != null) {
+            tag.putString("secClass", state.secondaryClassId);
+            if (state.secondaryBranch != null) tag.putString("secBranch", state.secondaryBranch);
+            if (state.secondaryPerk != null) tag.putString("secPerk", state.secondaryPerk);
+            tag.putInt("secLevel", state.secondaryLevel);
+            tag.putLong("xpSec", state.xpPaidSecondary);
+        }
         tag.putLong("xpBase", state.xpPaidBase);
         tag.putLong("xpSub", state.xpPaidSubclass);
         tag.putBoolean("firstRespec", state.firstRespecUsed);
@@ -70,6 +77,12 @@ public final class PlayerClassData {
             bt.putString("class", b.classId());
             if (b.subclassId() != null) bt.putString("subclass", b.subclassId());
             bt.putInt("subLevel", b.subclassLevel());
+            if (b.secondaryClassId() != null && b.secondaryBranch() != null) {
+                bt.putString("secClass", b.secondaryClassId());
+                bt.putString("secBranch", b.secondaryBranch());
+                if (b.secondaryPerk() != null) bt.putString("secPerk", b.secondaryPerk());
+                bt.putInt("secLevel", b.secondaryLevel());
+            }
             CompoundTag bb = new CompoundTag();
             b.branchPoints().forEach(bb::putInt);
             bt.put("branches", bb);
@@ -135,6 +148,13 @@ public final class PlayerClassData {
         for (String key : perks.getAllKeys()) state.perks.put(key, perks.getString(key));
         state.subclassId = renamedSubclass(tag.contains("subclass", Tag.TAG_STRING) ? tag.getString("subclass") : null);
         state.subclassLevel = Math.max(0, tag.getInt("subLevel"));
+        // v4 -> v5: segunda clase (ausente = sin ella). Excluyente con la subclase: si el guardado trae las dos, manda la subclase.
+        boolean hasSecondary = state.subclassId == null && tag.contains("secClass", Tag.TAG_STRING) && tag.contains("secBranch", Tag.TAG_STRING);
+        state.secondaryClassId = hasSecondary ? tag.getString("secClass") : null;
+        state.secondaryBranch = hasSecondary ? tag.getString("secBranch") : null;
+        state.secondaryPerk = hasSecondary && tag.contains("secPerk", Tag.TAG_STRING) ? tag.getString("secPerk") : null;
+        state.secondaryLevel = hasSecondary ? Math.max(0, tag.getInt("secLevel")) : 0;
+        state.xpPaidSecondary = hasSecondary ? Math.max(0, tag.getLong("xpSec")) : 0;
         state.xpPaidBase = Math.max(0, tag.getLong("xpBase"));
         state.xpPaidSubclass = Math.max(0, tag.getLong("xpSub"));
         state.firstRespecUsed = tag.getBoolean("firstRespec");
@@ -158,7 +178,10 @@ public final class PlayerClassData {
             CompoundTag bp = bt.getCompound("perks");
             for (String k : bp.getAllKeys()) pk.put(k, bp.getString(k));
             state.builds[slot] = new io.github.rpgclasses.core.progression.SavedBuild(bt.getString("class"), pts, pk,
-                    renamedSubclass(bt.contains("subclass", Tag.TAG_STRING) ? bt.getString("subclass") : null), bt.getInt("subLevel"));
+                    renamedSubclass(bt.contains("subclass", Tag.TAG_STRING) ? bt.getString("subclass") : null), bt.getInt("subLevel"),
+                    bt.contains("secClass", Tag.TAG_STRING) ? bt.getString("secClass") : null,
+                    bt.contains("secBranch", Tag.TAG_STRING) ? bt.getString("secBranch") : null,
+                    bt.contains("secPerk", Tag.TAG_STRING) ? bt.getString("secPerk") : null, bt.getInt("secLevel"));
         }
         // v2 -> v3: razas (ausente = sin raza; se pedirá elegirla al entrar).
         state.raceId = tag.contains("race", Tag.TAG_STRING) ? renamedRace(tag.getString("race")) : null;

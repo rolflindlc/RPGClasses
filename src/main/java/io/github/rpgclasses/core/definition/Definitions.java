@@ -22,7 +22,13 @@ public final class Definitions {
      * {@code perks}: las opciones que se eligen al llenarla (2 en el diseño).
      * {@code icon}: objeto que la representa en el árbol de habilidades (null = el de la clase).
      */
-    public record BranchDef(String id, int maxPoints, List<EffectDef> effects, List<PerkDef> perks, String icon) {
+    public record BranchDef(String id, int maxPoints, List<EffectDef> effects, List<PerkDef> perks, String icon,
+                            /** false = la rama no se puede elegir como segunda clase (etiqueta de datos {@code allowed_as_secondary}). */
+                            boolean allowedAsSecondary) {
+        public BranchDef(String id, int maxPoints, List<EffectDef> effects, List<PerkDef> perks, String icon) {
+            this(id, maxPoints, effects, perks, icon, true);
+        }
+
         public PerkDef perk(String perkId) {
             for (PerkDef p : perks) if (p.id().equals(perkId)) return p;
             return null;

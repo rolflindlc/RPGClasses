@@ -544,6 +544,7 @@ UI = {
     "key.categories.rites_and_paths": "Rolflin's Rites & Paths",
     "msg.rites_and_paths.shield_disabled": "Escudo desactivado %s s",
     "msg.rites_and_paths.ability_not_ready": "%s todavía no está disponible en esta versión del mod.",
+    "msg.rites_and_paths.ability_suspended": "%s no funciona mientras estás transformado: solo cuenta la clase de la transformación.",
     "msg.rites_and_paths.ability_cooldown": "%s: %s s",
     "msg.rites_and_paths.ability_used": "%s",
     "key.rites_and_paths.ability_1": "Habilidad 1",

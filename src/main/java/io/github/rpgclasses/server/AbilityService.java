@@ -45,7 +45,7 @@ public final class AbilityService {
     public static Set<String> unlocked(ServerPlayer player) {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null) return Set.of();
-        return ClassAccess.loadout(data.state).unlocked(DefinitionStore.SERVER::abilityDef);
+        return ClassAccess.loadout(player).unlocked(DefinitionStore.SERVER::abilityDef);
     }
 
     public static boolean has(ServerPlayer player, String abilityId) {
@@ -119,10 +119,18 @@ public final class AbilityService {
     /** El jugador pulsa la tecla de la ranura {@code slot} (0, 1, 2). Todo se valida aquí. */
     public static void use(ServerPlayer player, int slot) {
         if (slot < 0 || !player.isAlive() || player.isSpectator()) return;
-        List<String> actives = UnlockResolver.actives(unlocked(player), DefinitionStore.SERVER::abilityDef);
+        // Las ranuras siguen el orden sin suspensiones (no se mueven al transformarse); una activa suspendida no se usa.
+        var full = ClassAccess.fullLoadout(player);
+        if (full == null) return;
+        List<String> actives = UnlockResolver.actives(full.unlocked(DefinitionStore.SERVER::abilityDef), DefinitionStore.SERVER::abilityDef);
         if (slot >= actives.size()) return;
         String id = actives.get(slot);
         Component name = Component.translatable(Ids.langKey("ability", id, "name"));
+        if (!unlocked(player).contains(id)) {
+            DebugLog.event(player, "habilidad", "{} (ranura {}) suspendida: la otra clase no funciona mientras dura la transformación", id, slot);
+            player.displayClientMessage(Component.translatable("msg.rites_and_paths.ability_suspended", name), true);
+            return;
+        }
 
         Active active = ACTIVES.get(id);
         if (active == null) {

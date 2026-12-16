@@ -46,7 +46,20 @@ public final class UnlockResolver {
      */
     public static Set<String> unlocked(ProgressState s, ClassDef c, SubclassDef sub, ClassDef secondary, Function<String, AbilityDef> lookup) {
         Set<String> out = unlocked(s, c, sub);
-        if (c == null || !c.id().equals(s.classId) || secondary == null || !secondary.id().equals(s.secondaryClassId)) return out;
+        if (c == null || !c.id().equals(s.classId)) return out;
+        addSecondaryActives(out, s, secondary, lookup);
+        return out;
+    }
+
+    /** Solo las activas de la segunda clase (la principal está suspendida, p. ej. con la forma de Druida). */
+    public static Set<String> unlockedSecondaryOnly(ProgressState s, ClassDef secondary, Function<String, AbilityDef> lookup) {
+        Set<String> out = new LinkedHashSet<>();
+        if (s.classId != null) addSecondaryActives(out, s, secondary, lookup);
+        return out;
+    }
+
+    private static void addSecondaryActives(Set<String> out, ProgressState s, ClassDef secondary, Function<String, AbilityDef> lookup) {
+        if (secondary == null || !secondary.id().equals(s.secondaryClassId)) return;
         int[] thresholds = {ProgressionRules.SECONDARY_ACTIVE_1, ProgressionRules.SECONDARY_ACTIVE_2};
         int found = 0;
         for (MilestoneDef m : secondary.milestones()) {
@@ -57,7 +70,6 @@ public final class UnlockResolver {
             if (s.secondaryLevel >= thresholds[found]) out.add(m.grants());
             found++;
         }
-        return out;
     }
 
     /** De las desbloqueadas, las que se activan con tecla (las no pasivas), en orden: ranura 0, 1, 2... */

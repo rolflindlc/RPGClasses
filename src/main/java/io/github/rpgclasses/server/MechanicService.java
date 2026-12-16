@@ -75,7 +75,7 @@ public final class MechanicService {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null) return List.of();
         List<ActiveMechanic> both = new java.util.ArrayList<>();
-        both.addAll(ClassAccess.loadout(data.state).mechanics());
+        both.addAll(ClassAccess.loadout(player).mechanics());
         // Rasgos de raza y subraza: van con el jugador aunque no tenga clase. Transformado en bestia (Druida), se suspenden.
         if (!io.github.rpgclasses.druid.WildShape.inForm(player)) {
             both.addAll(StatCalculator.raceMechanics(data.state, io.github.rpgclasses.core.definition.RaceStore.SERVER.race(data.state.raceId)));

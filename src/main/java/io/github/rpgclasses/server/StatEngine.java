@@ -55,8 +55,8 @@ public final class StatEngine {
         MechanicService.invalidate(player);
         if (data == null) return;
         ProgressState s = data.state;
-        Loadout loadout = ClassAccess.loadout(s);
-        ClassDef classDef = loadout.primary();
+        Loadout loadout = ClassAccess.loadout(player);
+        ClassDef classDef = loadout.hasPrimary() ? loadout.primary() : null; // suspendida (forma de bestia): no aporta
         SubclassDef subDef = loadout.sub();
 
         removeAll(player);
@@ -80,7 +80,7 @@ public final class StatEngine {
 
         // 2. Armadura de las piezas equipadas: Coraza la aumenta y el muro de Armadura la reduce.
         //    Es aditivo sobre lo que aportan las piezas, así que no toca la defensa desarmada ni las pociones.
-        double[] cuirass = StatCalculator.equippedArmorBonus(s, classDef);
+        double[] cuirass = loadout.equippedArmorBonus();
         double armorWall = loadout.wall(race, Ids.ARMOR);
         double pieceArmor = equippedTotal(player, Attributes.ARMOR, false);
         double pieceToughness = equippedTotal(player, Attributes.ARMOR_TOUGHNESS, false);
@@ -156,7 +156,7 @@ public final class StatEngine {
     public static double wall(ServerPlayer player, String discipline) {
         PlayerClassData data = PlayerClassDataProvider.get(player);
         if (data == null) return 0;
-        Loadout loadout = ClassAccess.loadout(data.state);
+        Loadout loadout = ClassAccess.loadout(player);
         if (!loadout.hasPrimary()) return 0;
         return loadout.wall(race(data.state), discipline);
     }

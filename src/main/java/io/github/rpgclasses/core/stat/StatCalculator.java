@@ -82,7 +82,23 @@ public final class StatCalculator {
         }
         for (EffectDef e : raceEffects(s, race)) addAttributeEffect(totals, e, s.raceRank + 1, RACE_RANKS, ctx);
         ctx.extra().forEach((k, v) -> totals.merge(k, v, Double::sum));
-        // Topes globales (regla 7): solo cuentan los bonus del mod.
+        return capped(totals);
+    }
+
+    /**
+     * Solo la segunda clase (la principal está suspendida, p. ej. con la forma de Druida): su rama y su perk, más la raza y
+     * los extras del contexto, con los mismos topes.
+     */
+    public static Map<Key, Double> secondaryAttributeTotals(ProgressState s, ClassDef secondary, RaceDef race, Context ctx) {
+        Map<Key, Double> totals = new LinkedHashMap<>();
+        if (s.classId != null) addSecondaryTotals(totals, s, secondary, ctx);
+        for (EffectDef e : raceEffects(s, race)) addAttributeEffect(totals, e, s.raceRank + 1, RACE_RANKS, ctx);
+        ctx.extra().forEach((k, v) -> totals.merge(k, v, Double::sum));
+        return capped(totals);
+    }
+
+    /** Topes globales (regla 7): solo cuentan los bonus del mod. */
+    private static Map<Key, Double> capped(Map<Key, Double> totals) {
         totals.computeIfPresent(new Key(MOVEMENT_SPEED, "multiply_base"), (k, v) -> StatMath.capSpeedBonus(v));
         totals.computeIfPresent(new Key(JUMP_BONUS, "add"), (k, v) -> StatMath.capJumpBonus(v));
         totals.computeIfPresent(new Key(MAX_HEALTH, "multiply_base"), (k, v) -> StatMath.capHealthPctBonus(v));
@@ -261,13 +277,23 @@ public final class StatCalculator {
         }
         for (PerkDef p : chosenPerks(s, c)) collectMechanics(out, p.effects(), 1, 1);
         if (activeSubclass(s, sub) && s.subclassLevel > 0) collectMechanics(out, sub.effects(), s.subclassLevel, ProgressionRules.SUBCLASS_MAX);
-        BranchDef sb = secondaryBranch(s, secondary);
-        if (sb != null) {
-            if (s.secondaryLevel > 0) collectMechanics(out, sb.effects(), s.secondaryLevel, sb.maxPoints());
-            PerkDef sp = chosenSecondaryPerk(s, secondary);
-            if (sp != null) collectMechanics(out, sp.effects(), 1, 1);
-        }
+        collectSecondaryMechanics(out, s, secondary);
         return out;
+    }
+
+    /** Solo las mecánicas de la segunda clase (la principal está suspendida). */
+    public static List<ActiveMechanic> secondaryMechanics(ProgressState s, ClassDef secondary) {
+        List<ActiveMechanic> out = new ArrayList<>();
+        if (s.classId != null) collectSecondaryMechanics(out, s, secondary);
+        return out;
+    }
+
+    private static void collectSecondaryMechanics(List<ActiveMechanic> out, ProgressState s, ClassDef secondary) {
+        BranchDef sb = secondaryBranch(s, secondary);
+        if (sb == null) return;
+        if (s.secondaryLevel > 0) collectMechanics(out, sb.effects(), s.secondaryLevel, sb.maxPoints());
+        PerkDef sp = chosenSecondaryPerk(s, secondary);
+        if (sp != null) collectMechanics(out, sp.effects(), 1, 1);
     }
 
     private static void collectMechanics(List<ActiveMechanic> out, List<EffectDef> effects, int level, int maxLevel) {
@@ -330,46 +356,76 @@ public final class StatCalculator {
 
     /** Furia de Heridas: bonus de daño según la vida perdida. @param healthFraction vida actual / vida máxima. */
     public static double woundFuryBonus(ProgressState s, ClassDef c, double healthFraction) {
+        return woundFuryBonus(s, c, null, healthFraction);
+    }
+
+    /** Igual, sumando la rama de la segunda clase ({@code secondary}, null si no tiene). */
+    public static double woundFuryBonus(ProgressState s, ClassDef c, ClassDef secondary, double healthFraction) {
         if (c == null || !c.id().equals(s.classId)) return 0;
         double missingPct = Math.max(0, Math.min(1, 1 - healthFraction)) * 100;
         double bonus = 0;
-        for (BranchDef b : c.branches()) {
-            int points = s.pointsIn(b.id());
-            if (points <= 0) continue;
-            for (EffectDef e : b.effects()) {
-                if (!Ids.EFFECT_WOUND_FURY.equals(e.type())) continue;
-                JsonObject p = e.params();
-                double perPct = LevelValue.fromJson(p.getAsJsonObject("per_missing_health_pct"), b.maxPoints()).at(points);
-                double cap = p.has("cap") ? p.get("cap").getAsDouble() : Double.MAX_VALUE;
-                bonus += Math.min(cap, perPct * missingPct);
-            }
+        for (BranchDef b : c.branches()) bonus += woundFury(b.effects(), s.pointsIn(b.id()), b.maxPoints(), missingPct);
+        bonus += secondaryWoundFury(s, secondary, healthFraction);
+        return bonus;
+    }
+
+    /** Solo la rama de la segunda clase (la principal está suspendida). */
+    public static double secondaryWoundFury(ProgressState s, ClassDef secondary, double healthFraction) {
+        BranchDef sb = secondaryBranch(s, secondary);
+        if (sb == null || s.classId == null) return 0;
+        double missingPct = Math.max(0, Math.min(1, 1 - healthFraction)) * 100;
+        return woundFury(sb.effects(), s.secondaryLevel, sb.maxPoints(), missingPct);
+    }
+
+    private static double woundFury(List<EffectDef> effects, int points, int maxPoints, double missingPct) {
+        if (points <= 0) return 0;
+        double bonus = 0;
+        for (EffectDef e : effects) {
+            if (!Ids.EFFECT_WOUND_FURY.equals(e.type())) continue;
+            JsonObject p = e.params();
+            double perPct = LevelValue.fromJson(p.getAsJsonObject("per_missing_health_pct"), maxPoints).at(points);
+            double cap = p.has("cap") ? p.get("cap").getAsDouble() : Double.MAX_VALUE;
+            bonus += Math.min(cap, perPct * missingPct);
         }
         return bonus;
     }
 
     /** Coraza: fracción extra de la armadura [0] y la dureza [1] que aportan las piezas equipadas. */
     public static double[] equippedArmorBonus(ProgressState s, ClassDef c) {
+        return equippedArmorBonus(s, c, null);
+    }
+
+    /** Igual, sumando la rama y el perk de la segunda clase ({@code secondary}, null si no tiene). */
+    public static double[] equippedArmorBonus(ProgressState s, ClassDef c, ClassDef secondary) {
         double[] out = new double[2];
         if (c == null || !c.id().equals(s.classId)) return out;
-        for (BranchDef b : c.branches()) {
-            int points = s.pointsIn(b.id());
-            if (points <= 0) continue;
-            for (EffectDef e : b.effects()) {
-                if (!Ids.EFFECT_EQUIPPED_ARMOR.equals(e.type())) continue;
-                JsonObject p = e.params();
-                if (p.has("armor")) out[0] += LevelValue.fromJson(p.getAsJsonObject("armor"), b.maxPoints()).at(points);
-                if (p.has("toughness")) out[1] += LevelValue.fromJson(p.getAsJsonObject("toughness"), b.maxPoints()).at(points);
-            }
-        }
-        for (PerkDef perk : chosenPerks(s, c)) {
-            for (EffectDef e : perk.effects()) {
-                if (!Ids.EFFECT_EQUIPPED_ARMOR.equals(e.type())) continue;
-                JsonObject p = e.params();
-                if (p.has("armor")) out[0] += LevelValue.fromJson(p.getAsJsonObject("armor"), 1).at(1);
-                if (p.has("toughness")) out[1] += LevelValue.fromJson(p.getAsJsonObject("toughness"), 1).at(1);
-            }
-        }
+        for (BranchDef b : c.branches()) addEquippedArmor(out, b.effects(), s.pointsIn(b.id()), b.maxPoints());
+        for (PerkDef perk : chosenPerks(s, c)) addEquippedArmor(out, perk.effects(), 1, 1);
+        double[] sec = secondaryEquippedArmor(s, secondary);
+        out[0] += sec[0];
+        out[1] += sec[1];
         return out;
+    }
+
+    /** Solo la segunda clase (la principal está suspendida). */
+    public static double[] secondaryEquippedArmor(ProgressState s, ClassDef secondary) {
+        double[] out = new double[2];
+        BranchDef sb = secondaryBranch(s, secondary);
+        if (sb == null || s.classId == null) return out;
+        addEquippedArmor(out, sb.effects(), s.secondaryLevel, sb.maxPoints());
+        PerkDef sp = chosenSecondaryPerk(s, secondary);
+        if (sp != null) addEquippedArmor(out, sp.effects(), 1, 1);
+        return out;
+    }
+
+    private static void addEquippedArmor(double[] out, List<EffectDef> effects, int level, int maxLevel) {
+        if (level <= 0) return;
+        for (EffectDef e : effects) {
+            if (!Ids.EFFECT_EQUIPPED_ARMOR.equals(e.type())) continue;
+            JsonObject p = e.params();
+            if (p.has("armor")) out[0] += LevelValue.fromJson(p.getAsJsonObject("armor"), maxLevel).at(level);
+            if (p.has("toughness")) out[1] += LevelValue.fromJson(p.getAsJsonObject("toughness"), maxLevel).at(level);
+        }
     }
 
     private static boolean activeSubclass(ProgressState s, SubclassDef sub) {

@@ -360,11 +360,10 @@ public class CoreLogicTest {
     // --- Estadísticas ---
 
     @Test
-    public void wallsScaleWithBasePointsOnly() {
-        assertEquals(0.0, StatMath.wallPenalty(0.75, 0), EPS);
-        assertEquals(0.375, StatMath.wallPenalty(0.75, 15), EPS);
-        assertEquals(0.75, StatMath.wallPenalty(0.75, 30), EPS);
-        assertEquals(0.75, StatMath.wallPenalty(0.75, 40), EPS);
+    public void wallsApplyInFullFromTheStart() {
+        assertEquals(0.0, StatMath.wallPenalty(0.0), EPS);
+        assertEquals(0.75, StatMath.wallPenalty(0.75), EPS);
+        assertEquals(1.0, StatMath.wallPenalty(1.5), EPS);
         assertEquals(0.0, StatMath.mitigatedWall(0.5, 1.0), EPS);
         assertEquals(0.25, StatMath.mitigatedWall(0.5, 0.5), EPS);
         // Escudos: -30% -> +60% de cooldown y +30% de desgaste; -100% -> +200% y +100%.

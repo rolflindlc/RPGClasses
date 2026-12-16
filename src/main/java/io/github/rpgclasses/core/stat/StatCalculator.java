@@ -236,7 +236,7 @@ public final class StatCalculator {
         }
     }
 
-    /** Muro efectivo (0..1) en una disciplina: escala con los puntos de base y lo reducen las pasivas de mitigación. */
+    /** Muro efectivo (0..1) en una disciplina: completo desde el nivel inicial de la clase; lo reducen las pasivas de mitigación. */
     public static double wall(ProgressState s, ClassDef c, SubclassDef sub, String discipline) {
         return wall(s, c, sub, null, discipline);
     }
@@ -247,7 +247,7 @@ public final class StatCalculator {
         // Muro fijo (Esferas para todos salvo el Maestro del Giro): completo desde el principio y sin mitigación.
         Double fixed = c.fixedWalls().get(discipline);
         if (fixed != null && fixed > 0) return StatMath.mitigatedWall(fixed, 0);
-        double penalty = StatMath.wallPenalty(c.walls().getOrDefault(discipline, 0.0), s.basePoints());
+        double penalty = StatMath.wallPenalty(c.walls().getOrDefault(discipline, 0.0));
         if (penalty <= 0) return 0;
         double mitigation = humanWallReduction(s, race, discipline);
         if (activeSubclass(s, sub) && s.subclassLevel > 0) {

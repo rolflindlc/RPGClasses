@@ -49,7 +49,7 @@ public final class LookParts {
     }
 
     /** Efecto de partículas de una forma (cola en llamas, neblina). */
-    public enum Fx { NONE, FLAME_TAIL, MIST, WISPS }
+    public enum Fx { NONE, FLAME_TAIL, MIST, WISPS, SOOT }
 
     /** Una forma elegible de una ranura. */
     public record Variant(String id, List<Piece> pieces, Fx fx) {}

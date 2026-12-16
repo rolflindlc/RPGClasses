@@ -64,6 +64,7 @@ public final class ClientHandlers {
             if (mc.screen instanceof ClassScreen screen && screen.isSelecting()) mc.setScreen(null);
         }
         if (Minecraft.getInstance().screen instanceof ClassScreen screen) screen.onDataChanged();
+        if (Minecraft.getInstance().screen instanceof SecondaryClassScreen screen) screen.onDataChanged();
     }
 
     /** Conjuros raciales del Infernal: Iron's solo reconstruye la rueda al cambiar el equipo, así que se le pide aquí. */

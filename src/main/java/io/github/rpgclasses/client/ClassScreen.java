@@ -142,13 +142,18 @@ public final class ClassScreen extends Screen {
         panelBottom = height - (pointsRow ? 58 : 36);
 
         // Rejilla de clases: tarjetas con retrato.
-        int gridBottom = selecting ? height - 8 : height - 56;
+        int gridBottom = selecting ? height - 8 : height - 78;
         addPortraitGrid(classIds, normalCount, gridBottom);
 
         // Raza propia (permanente): se consulta en su pantalla.
         if (!selecting && !io.github.rpgclasses.core.definition.RaceStore.CLIENT.ids().isEmpty()) {
             addRenderableWidget(Button.builder(Component.translatable("ui.rites_and_paths.race.button"),
                     btn -> minecraft.setScreen(new RaceScreen(RaceScreen.Mode.VIEW))).bounds(8, height - 28, LEFT_WIDTH - 4, 20).build());
+        }
+        // Segunda clase: ocupa el hueco de la subclase (se elige a partir de 15 puntos de clase base).
+        if (!selecting && state().classId != null) {
+            addRenderableWidget(Button.builder(Component.translatable("ui.rites_and_paths.secondary.button"),
+                    btn -> minecraft.setScreen(new SecondaryClassScreen(this))).bounds(8, height - 72, LEFT_WIDTH - 4, 20).build());
         }
         // Aliados (tecla J): quién cuenta como aliado; el resto son enemigos.
         if (!selecting) {

@@ -58,17 +58,30 @@ public final class UnlockResolver {
         return out;
     }
 
-    private static void addSecondaryActives(Set<String> out, ProgressState s, ClassDef secondary, Function<String, AbilityDef> lookup) {
-        if (secondary == null || !secondary.id().equals(s.secondaryClassId)) return;
-        int[] thresholds = {ProgressionRules.SECONDARY_ACTIVE_1, ProgressionRules.SECONDARY_ACTIVE_2};
-        int found = 0;
+    /**
+     * Las activas que da una clase como segunda clase: sus dos primeras habilidades de tecla en el orden de sus hitos (sin
+     * las mejoras de subclase ni las pasivas). La 1.ª llega con {@link ProgressionRules#SECONDARY_ACTIVE_1} puntos y la 2.ª con
+     * {@link ProgressionRules#SECONDARY_ACTIVE_2}.
+     */
+    public static List<String> secondaryActives(ClassDef secondary, Function<String, AbilityDef> lookup) {
+        List<String> out = new ArrayList<>();
+        if (secondary == null) return out;
         for (MilestoneDef m : secondary.milestones()) {
-            if (found >= thresholds.length) break;
+            if (out.size() >= 2) break;
             if (m.subclassLevel() || m.upgrades() != null) continue;
             AbilityDef def = lookup.apply(m.grants());
             if (def == null || isPassive(def)) continue;
-            if (s.secondaryLevel >= thresholds[found]) out.add(m.grants());
-            found++;
+            if (!out.contains(m.grants())) out.add(m.grants());
+        }
+        return out;
+    }
+
+    private static void addSecondaryActives(Set<String> out, ProgressState s, ClassDef secondary, Function<String, AbilityDef> lookup) {
+        if (secondary == null || !secondary.id().equals(s.secondaryClassId)) return;
+        int[] thresholds = {ProgressionRules.SECONDARY_ACTIVE_1, ProgressionRules.SECONDARY_ACTIVE_2};
+        List<String> actives = secondaryActives(secondary, lookup);
+        for (int i = 0; i < actives.size(); i++) {
+            if (s.secondaryLevel >= thresholds[i]) out.add(actives.get(i));
         }
     }
 

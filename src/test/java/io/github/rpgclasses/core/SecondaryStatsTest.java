@@ -319,4 +319,13 @@ public class SecondaryStatsTest {
         var lz = loadout(z);
         assertEquals(lz, lz.whileTransformed(DRUID));
     }
+
+    @Test
+    public void secondaryActivesListSkipsPassivesAndStopsAtTwo() {
+        assertEquals(java.util.List.of("rites_and_paths:taunt", "rites_and_paths:bulwark"),
+                UnlockResolver.secondaryActives(cls("paladin"), STORE::abilityDef));
+        assertEquals(java.util.List.of("rites_and_paths:charge", "rites_and_paths:berserker_rage"),
+                UnlockResolver.secondaryActives(cls("barbarian"), STORE::abilityDef));
+        assertTrue(UnlockResolver.secondaryActives(null, STORE::abilityDef).isEmpty());
+    }
 }

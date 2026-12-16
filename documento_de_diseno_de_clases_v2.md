@@ -249,22 +249,28 @@ Notas de los perks:
 * **Baluarte (Nivel Total 30):** 40–50% de reducción de todo el daño recibido durante 6–8 s. Cooldown 60 s.
 
 ### Subclases
+*Rework del 16-12-2026 (adenda `adenda_rework_paladin.md` del proyecto). Antes: Guardián Bendito / Égida Proyectada, Bastión Inflexible / Tierra Consagrada. Se conservan los ids `blessed_guardian` y `unyielding_bastion`.*
 
-**1. Guardián Bendito**
-* **Bendición de Vida:** +5% de curación recibida por nivel de subclase (+50%).
-* **Baluarte Sanador (hito de subclase 5):** mientras *Baluarte* está activo, **cuando el Paladín recibe daño**, un 30–50% del daño mitigado **cura a los aliados en 12 bloques y también al propio Paladín**. **No devuelve daño.**
-* Cada aliado recibe la cantidad entera (no se reparte), con un máximo de 6 aliados curados (los más cercanos que no estén a vida completa).
+**1. Protector** (id `blessed_guardian`)
+* **Égida Sagrada:** absorción del **10 % → 25 %** de la vida máxima (según nivel de subclase). Se rellena entera tras **5 s** sin recibir daño. Solo sube la absorción hasta ese tope; no quita la de otras fuentes.
+* **Custodia (activa, subclase 1):** mirando a un aliado a ≤16 bloques lo custodias (**1**; **2** en el nivel 10; al pasar del máximo se suelta el más antiguo). Mientras esté a ≤12 bloques, el **30 % → 50 %** del daño que recibe te llega a ti como daño normal: lo reducen tu armadura y tus defensas, y la Égida lo absorbe primero. Mirando a un custodiado lo sueltas; mirando a nada, a todos. Cada aliado tiene un solo Protector (el último). Cooldown 1 s.
+* **Baluarte Compartido (hito de subclase 5):** el Baluarte se aplica también a los custodiados a ≤12 bloques (las mascotas reciben Resistencia II) y saltas junto al más lejano.
+* **Contra:** −15 % de daño infligido.
 
-**2. Bastión Inflexible**
-* **Firmeza Inquebrantable:** resistencia al empuje al **100%** (inmunidad).
-* **Tenacidad:** tras recibir un golpe, los golpes recibidos en el siguiente segundo hacen **−50% de daño** (en lugar de modificar los ticks de invulnerabilidad). Los golpes reducidos no alargan la ventana (rev. 2.7e), para que un daño continuo no quede reducido siempre.
-* **Baluarte Incorruptible (hito de subclase 5):** *Baluarte* purga todos los debuffs e inmuniza contra nuevos efectos nocivos mientras dura.
+**2. Cruzado** (id `unyielding_bastion`)
+* **Fe Armada:** +0,5 % → 1,5 % de poder de la escuela sagrada por punto de armadura.
+* **Aura de Cruzada:** aura de **3 → 5 bloques** que te sigue. Los enemigos hostiles dentro reciben **0,5 → 1,5** de daño sagrado por segundo × poder sagrado (×2 a no-muertos y mobs del Nether). No gasta la invulnerabilidad del objetivo.
+* **Comunión:** mientras lanzas un conjuro sagrado, los efectos beneficiosos que te aplicas y lo que te curas llegan también al **50 %** a los aliados dentro del aura.
+* **Baluarte Radiante (hito de subclase 5):** mientras dura el Baluarte, el aura dobla radio y daño, y los conjuros sagrados no cuestan maná.
+* **Contra:** −15 % de daño cuerpo a cuerpo con armas.
 
 **3. Juggernaut de Carga**
-* **Vigor Colosal:** +6% de vida máxima por nivel de subclase (**+60% al nivel 10**). Sumado al +20% de vida de la clase, el total es **+80% (36 HP)**. Con el perk *Cuerpo Colosal* llegaría a +100% (40 HP), que es el tope global.
-* **Baluarte de Embestida (hito de subclase 5):** *Velocidad III*, sprint forzado y daño de contacto con knockback de área.
-  * Rev. 2.7e: el Paladín corre hacia delante sin parar (gira con la cámara). Al tocar a un enemigo, **3 de daño** y empuje a todos los enemigos en **2,5 bloques**; cada enemigo, como mucho una vez cada 0,5 s. **[MEDIR]**
-  * Rev. 2.14: deja una **estela de viento** detrás mientras dura. Al chocar contra **bloques débiles** (tag `rites_and_paths:charge_breakable`: hojas, cristal y paneles, puertas, vallas, puertas de valla y trampillas de madera, macetas, telarañas, heno, andamios, escaleras de mano, bambú, caña) los **rompe** (sueltan su objeto) con el sonido propio de cada bloque, hasta 6 por tic. Cada bloque le hace **0,5 + 0,5 × dureza** de daño (hojas ≈ 0,6; cristal ≈ 0,65; valla ≈ 1,5; puerta de madera ≈ 2). Respeta las protecciones de terreno y el modo aventura. **[MEDIR]**
+* **Vigor Colosal:** +6% de vida máxima por nivel de subclase (**+60% al nivel 10**). Sumado al +20% de vida de la clase, el total es **+80% (36 HP)**.
+* **Impulso (rework 16-12-2026):** moverte en cualquier dirección lo llena en 2 s; girar no lo rompe y parado lo guardas 1,5 s. Con ≥50 %, el siguiente golpe hace **+20 % → +40 %** según el impulso, y lo gasta. Ya no aparta a los mobs.
+* **Baluarte de Embestida (hito de subclase 5):** al activar el Baluarte, **una carga de 1 s** (*Velocidad III*, carrera forzada) hacia donde miras; después, Baluarte normal con control total.
+  * Al tocar a un enemigo, **3 de daño**; los enemigos se arrastran delante del escudo y, si chocan con una pared, se aturden 1,5 s y reciben el 10 % de tu vida máxima. Los jefes no se arrastran: reciben ese 10 % una vez por carga y salen empujados.
+  * Deja una **estela de viento** y rompe **bloques débiles** (tag `rites_and_paths:charge_breakable`), con daño al Paladín según su dureza (0,5 + 0,5 × dureza).
+* **Contra:** −20 % de altura de salto y −50 % de velocidad de nado.
 
 ## 🪓 5. Bárbaro
 

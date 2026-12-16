@@ -28,12 +28,13 @@ import java.util.Map;
 import java.util.UUID;
 
 /**
- * Subclases del Paladín (adenda de subclases del 29-11-2026):
+ * Subclases del Paladín (rework del 16-12-2026, adenda {@code adenda_rework_paladin.md}):
  * <ul>
- *   <li>Tierra Consagrada (id {@code unyielding_bastion}) — {@link io.github.rpgclasses.content.paladin.ConsecratedGround}.</li>
- *   <li>Égida Proyectada (id {@code blessed_guardian}) — {@link io.github.rpgclasses.content.paladin.ProjectedAegis}.</li>
- *   <li>Juggernaut de Carga — Impulso (mecánica {@code juggernaut_momentum}) y Baluarte de Embestida: Velocidad III,
- *       carrera forzada (cliente), arrastra a los enemigos delante del escudo y los estampa contra las paredes.</li>
+ *   <li>Cruzado (id {@code unyielding_bastion}) — {@link io.github.rpgclasses.content.paladin.Crusader}.</li>
+ *   <li>Protector (id {@code blessed_guardian}) — {@link io.github.rpgclasses.content.paladin.Protector}.</li>
+ *   <li>Juggernaut de Carga — Impulso (mecánica {@code juggernaut_momentum}: se gana moviéndose en cualquier
+ *       dirección) y Embestida: al activar Baluarte, una carga corta (Velocidad III y carrera forzada en el cliente)
+ *       que arrastra a los enemigos delante del escudo y los estampa contra las paredes; después, Baluarte normal.</li>
  * </ul>
  * Los ids de las dos primeras se conservan para no perder el nivel de subclase de quien ya la tenía.
  */
@@ -45,8 +46,7 @@ public final class PaladinSubclasses {
     /** Impulso del Juggernaut: valor 0..1 y dirección de la marcha. */
     private static final class Momentum {
         double value;
-        Vec3 dir;
-        final Map<Integer, Long> shoved = new HashMap<>();
+        long lastMove;
     }
 
     private static final Map<UUID, Momentum> MOMENTUM_STATE = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
@@ -54,67 +54,49 @@ public final class PaladinSubclasses {
     private static final Map<UUID, Map<Integer, Long>> CARRIED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
     /** Baluarte de Embestida: último tick en que cada entidad fue arrollada, por Paladín. */
     private static final Map<UUID, Map<Integer, Long>> TRAMPLED = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
+    /** Embestida: jefes que ya recibieron el golpe de estampar en esta carga, por Paladín. */
+    private static final Map<UUID, java.util.Set<Integer>> SLAMMED_BOSSES = io.github.rpgclasses.server.SessionState.track(new HashMap<>());
 
     /** Llamado al activar Baluarte (ya aplicado su efecto). */
     public static void onBulwark(ServerPlayer player, int ticks) {
-        io.github.rpgclasses.content.paladin.ConsecratedGround.onBulwark(player, ticks);
-        io.github.rpgclasses.content.paladin.ProjectedAegis.onBulwark(player, ticks);
+        io.github.rpgclasses.content.paladin.Protector.onBulwark(player, ticks);
         if (AbilityService.has(player, CHARGING_BULWARK)) {
-            int level = (int) AbilityService.number(AbilityService.params(CHARGING_BULWARK), "speed_level", 3);
-            player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, ticks, Math.max(0, level - 1)));
-            player.addEffect(new MobEffectInstance(ModEffects.CHARGING_BULWARK.get(), ticks, 0));
+            // Rework 16-12-2026: una sola carga corta (no todo el Baluarte); después el jugador recupera el control.
+            JsonObject p = AbilityService.params(CHARGING_BULWARK);
+            int level = (int) AbilityService.number(p, "speed_level", 3);
+            int dash = Math.min(ticks, AbilityService.ticks(p, "dash_seconds", 1));
+            player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, dash, Math.max(0, level - 1)));
+            player.addEffect(new MobEffectInstance(ModEffects.CHARGING_BULWARK.get(), dash, 0));
             TRAMPLED.remove(player.getUUID());
             CARRIED.remove(player.getUUID());
+            SLAMMED_BOSSES.remove(player.getUUID());
         }
     }
 
     // ------------------------------------------------------------------ Impulso (Juggernaut)
 
     /**
-     * Impulso: andar o correr en línea recta lo sube hasta 1 en {@code build_seconds}; girar más de {@code turn_degrees}
-     * de golpe o pararse lo pierde (las curvas suaves no, porque la dirección de referencia sigue a la marcha).
+     * Impulso (rework 16-12-2026): moverse en cualquier dirección lo sube hasta 1 en {@code build_seconds}; girar ya no
+     * lo rompe. Al pararse se conserva {@code grace_seconds} y después se pierde poco a poco. Ya no aparta a los mobs.
      */
     private static void momentumTick(ServerPlayer player, ActiveMechanic m) {
         Momentum mo = MOMENTUM_STATE.computeIfAbsent(player.getUUID(), k -> new Momentum());
-        Vec3 move = new Vec3(player.getX() - player.xo, 0, player.getZ() - player.zo);
-        double speed = move.length();
+        net.minecraft.server.level.ServerLevel level = player.serverLevel();
+        long now = level.getGameTime();
+        double speed = new Vec3(player.getX() - player.xo, 0, player.getZ() - player.zo).length();
         if (speed < 0.06 || player.isPassenger() || player.getAbilities().flying) {
-            mo.value = Math.max(0, mo.value - 0.1);
-            if (mo.value == 0) mo.dir = null;
+            if (now - mo.lastMove > m.number("grace_seconds", 1.5) * 20) mo.value = Math.max(0, mo.value - 0.1);
             return;
         }
-        Vec3 d = move.normalize();
-        if (mo.dir != null && Math.toDegrees(Math.acos(Math.max(-1, Math.min(1, d.dot(mo.dir))))) > m.number("turn_degrees", 45)) {
-            mo.value = 0;
-            mo.dir = d;
-        }
-        mo.dir = mo.dir == null ? d : mo.dir.scale(0.8).add(d.scale(0.2)).normalize();
+        mo.lastMove = now;
         double before = mo.value;
         mo.value = Math.min(1, mo.value + 1 / (m.number("build_seconds", 2) * 20));
-        net.minecraft.server.level.ServerLevel level = player.serverLevel();
         if (before < 1 && mo.value >= 1) {
             level.playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.RAVAGER_STEP, SoundSource.PLAYERS, 0.8f, 0.8f);
         }
-        if (mo.value < m.number("shove_threshold", 0.5)) return;
-        if (player.tickCount % 4 == 0) {
-            level.sendParticles(ParticleTypes.CLOUD, player.getX() - mo.dir.x * 0.6, player.getY() + 0.1, player.getZ() - mo.dir.z * 0.6,
-                    2, 0.2, 0.05, 0.2, 0.01);
+        if (mo.value >= m.number("momentum_threshold", 0.5) && player.tickCount % 4 == 0) {
+            level.sendParticles(ParticleTypes.CLOUD, player.getX(), player.getY() + 0.1, player.getZ(), 2, 0.2, 0.05, 0.2, 0.01);
         }
-        // Aparta a los mobs que se cruzan (empujón lateral, sin daño). Los jefes no.
-        long now = level.getGameTime();
-        Vec3 side = new Vec3(-mo.dir.z, 0, mo.dir.x);
-        double strength = m.number("shove_strength", 0.5);
-        net.minecraft.world.phys.AABB ahead = player.getBoundingBox().move(mo.dir.scale(0.8)).inflate(0.4, 0, 0.4);
-        for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, ahead, e -> CombatAbilities.canHit(player, e) && !io.github.rpgclasses.content.race.Races.isBoss(e))) {
-            Long last = mo.shoved.get(e.getId());
-            if (last != null && now - last < 10) continue;
-            mo.shoved.put(e.getId(), now);
-            double sign = e.position().subtract(player.position()).dot(side) >= 0 ? 1 : -1;
-            Vec3 v = side.scale(sign * strength).add(mo.dir.scale(0.15));
-            e.setDeltaMovement(v.x, Math.max(e.getDeltaMovement().y, 0.1), v.z);
-            e.hurtMarked = true;
-        }
-        mo.shoved.values().removeIf(t -> now - t > 40);
     }
 
     /** Impulso actual (0..1) del Juggernaut. */
@@ -129,7 +111,7 @@ public final class PaladinSubclasses {
         if (!(event.getSource().getEntity() instanceof ServerPlayer player) || event.getSource().getDirectEntity() != player) return;
         ActiveMechanic m = MechanicService.find(player, MOMENTUM);
         Momentum mo = MOMENTUM_STATE.get(player.getUUID());
-        if (m == null || mo == null || mo.value < m.number("shove_threshold", 0.5)) return;
+        if (m == null || mo == null || mo.value < m.number("momentum_threshold", 0.5)) return;
         event.setAmount((float) (event.getAmount() * (1 + m.number("hit_bonus", 0.4) * mo.value)));
         mo.value = 0;
         player.level().playSound(null, player.getX(), player.getY(), player.getZ(), SoundEvents.ANVIL_LAND, SoundSource.PLAYERS, 0.5f, 0.7f);
@@ -179,6 +161,12 @@ public final class PaladinSubclasses {
             if (damage > 0) target.hurt(CombatAbilities.chargeDamage(player), Math.min(damage, dealt));
             // Los jefes salen empujados; los demás se quedan delante del escudo (ver carry).
             if (io.github.rpgclasses.content.race.Races.isBoss(target)) {
+                // Rework 16-12-2026: los jefes no se arrastran, pero reciben el golpe de estampar (sin aturdir).
+                if (SLAMMED_BOSSES.computeIfAbsent(player.getUUID(), k -> new java.util.HashSet<>()).add(target.getId())) {
+                    float slam = (float) (player.getMaxHealth() * AbilityService.number(p, "slam_health_fraction", 0.10));
+                    target.invulnerableTime = 0;
+                    target.hurt(CombatAbilities.chargeDamage(player), slam);
+                }
                 Vec3 away = target.position().subtract(player.position());
                 if (strength > 0 && away.horizontalDistanceSqr() > 1.0E-4) target.knockback(strength, -away.x, -away.z);
             } else {
@@ -321,5 +309,6 @@ public final class PaladinSubclasses {
         TRAMPLED.remove(event.getEntity().getUUID());
         CARRIED.remove(event.getEntity().getUUID());
         MOMENTUM_STATE.remove(event.getEntity().getUUID());
+        SLAMMED_BOSSES.remove(event.getEntity().getUUID());
     }
 }

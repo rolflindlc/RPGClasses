@@ -58,6 +58,7 @@ public class RpgClasses {
         ModEffects.EFFECTS.register(modBus);
         io.github.rpgclasses.difficulty.ThreatPotions.POTIONS.register(modBus);
         CombatAbilities.register();
+        io.github.rpgclasses.content.paladin.Protector.register();
         MonkAbilities.register();
         MonkSubclasses.register();
         RogueAbilities.register();
@@ -137,8 +138,8 @@ public class RpgClasses {
         MinecraftForge.EVENT_BUS.register(new BarbarianSubclasses());
         MinecraftForge.EVENT_BUS.register(new PaladinPerks());
         MinecraftForge.EVENT_BUS.register(new PaladinSubclasses());
-        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ConsecratedGround());
-        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.ProjectedAegis());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.Crusader());
+        MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.paladin.Protector());
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.ranger.GrappleArrow());
         // Volea (Ranger, nivel 10; revisión de balance del 07-12-2026).
         MinecraftForge.EVENT_BUS.register(new io.github.rpgclasses.content.ranger.Volley());

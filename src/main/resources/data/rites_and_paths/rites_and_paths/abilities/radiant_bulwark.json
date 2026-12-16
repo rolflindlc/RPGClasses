@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "passive": true,
+  "aura_multiplier": 2,
+  "holy_mana_discount": 1
+}

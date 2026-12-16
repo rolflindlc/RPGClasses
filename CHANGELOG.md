@@ -40,6 +40,19 @@
 - Network protocol bumped to 25 (client and server must match).
 
 ### Changed
+- **Paladin subclass rework (16-12-2026).** The old subclasses only worked standing still, with the shield raised or
+  walking in a straight line, mostly helped allies and only stopped projectiles. Saved subclass levels are kept.
+  - **Protector** (replaces Projected Aegis, same id): *Holy Aegis* absorption (10→25% of max health) that refills
+    after 5 s without taking damage; *Ward* (new active): look at an ally to take 30→50% of the damage they receive,
+    reduced by your own armor (1 ally, 2 at level 10); level 5 *Shared Bulwark* gives your wards Bulwark and leaps you
+    to them. −15% damage dealt.
+  - **Crusader** (replaces Consecrated Ground, same id): *Armed Faith* (+0.5→1.5% holy spell power per armor point),
+    a *Crusade Aura* that follows you (3→5 blocks, 0.5→1.5 holy damage/s, ×2 vs undead and Nether mobs) and
+    *Communion* (holy self-buffs and self-heals also reach allies in the aura at 50%); level 5 *Radiant Bulwark*
+    doubles the aura and makes holy spells free during Bulwark. −15% melee weapon damage.
+  - **Charging Juggernaut:** Momentum builds moving in any direction, is kept 1.5 s after stopping and no longer
+    shoves mobs aside (+20→40% next hit). *Charging Bulwark* is now a single 1 s charge when Bulwark starts (you keep
+    control afterwards); bosses take the slam damage once per charge.
 - **Spin Master (experimental), full-branch traits (07-12-2026).** **Scan** full: critical hits with balls give double
   Spin (**Precise Spin**). **Curve** full: a curved ball that hits at least 25° away from where it was thrown (still in
   its curved flight, no bounce or redirect) can't be blocked with a shield and deals +15% (**Magnus Effect**). The

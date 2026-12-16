@@ -233,20 +233,20 @@ subs = {
      mech("imbued_blade", damage_fraction={"from":.15,"to":.35}, window_seconds=5, burn_seconds=3, slow_seconds=2, arc_range=4, arc_fraction=.5, blood_heal=.25,
           poison_seconds=3, fangs=3, sonic_length=6, sonic_fraction=1.0, push=.8),
      mech("martial_echo", hits=3, window_seconds=4, mana_discount=.3)], []),
- # Adenda de subclases del 29-11-2026: el id blessed_guardian es ahora la Égida Proyectada y unyielding_bastion la
- # Tierra Consagrada (se conservan los ids para no perder el nivel de subclase de quien ya las tenía).
+ # Rework del 16-12-2026 (adenda_rework_paladin.md): blessed_guardian es ahora el Protector y unyielding_bastion el
+ # Cruzado (se conservan los ids para no perder el nivel de subclase de quien ya las tenía).
  "blessed_guardian": ("paladin","minecraft:shield",[
-     mech("projected_aegis", distance=2, width=4, height=3, health_per_armor=3, min_health=10, refill_seconds=6,
-          charges_for_stun=5, stun_seconds=1)],
-     [ms(5,"dome_bulwark",True,"bulwark")]),
- # Revisión de balance del 29-11-2026 (−5 %): velocidad −15 → −10 % y 0,5 → 1 de vida por segundo.
- "unyielding_bastion": ("paladin","minecraft:beacon",[attr([(MC+"movement_speed", fixed(-.10,"multiply_base"))]),
-     mech("consecrated_ground", radius={"from":4,"to":6}, grow_seconds=6, move_tolerance=1, fade_seconds=2, ally_reduction=.20,
-          ally_heal_per_second=1.0, enemy_slow_level=1, undead_fire_seconds=3)], [ms(5,"light_wall_bulwark",True,"bulwark")]),
- # Juggernaut: +60 % de vida, Impulso (en línea recta) y la Embestida que arrastra y estampa; salta y nada peor.
+     mech("protector", aegis_fraction={"from":.10,"to":.25}, aegis_recharge_seconds=5, max_wards={"from":1,"to":2},
+          ward_range=12, redirect_fraction={"from":.30,"to":.50}, damage_penalty=.15)],
+     [ms(1,"ward",True), ms(5,"shared_bulwark",True,"bulwark")]),
+ "unyielding_bastion": ("paladin","minecraft:beacon",[
+     mech("crusader", holy_power_per_armor={"from":.005,"to":.015}, crusade_radius={"from":3,"to":5},
+          aura_damage_per_second={"from":.5,"to":1.5}, undead_nether_multiplier=2, communion_fraction=.5, melee_penalty=.15)],
+     [ms(5,"radiant_bulwark",True,"bulwark")]),
+ # Juggernaut: +60 % de vida, Impulso (en cualquier dirección) y la Embestida (una carga corta) que arrastra y estampa.
  "charging_juggernaut": ("paladin","minecraft:anvil",[attr([(MC+"max_health", to(.6,"multiply_base")),
           (R("jump_bonus"), fixed(-.20)), ("forge:swim_speed", fixed(-.50,"multiply_base"))]),
-     mech("juggernaut_momentum", build_seconds=2, turn_degrees=45, shove_threshold=.5, shove_strength=.5, hit_bonus=.40)],
+     mech("juggernaut_momentum", build_seconds=2, grace_seconds=1.5, momentum_threshold=.5, hit_bonus={"from":.20,"to":.40})],
      [ms(5,"charging_bulwark",True,"bulwark")]),
  # Ajuste numérico del 07-12-2026 (auditoría +6 %): +10 → +4 de vida y la primera moneda al 70 % (antes 75 %).
  "indestructible": ("barbarian","minecraft:totem_of_undying",[attr([(MC+"max_health", to(4))]),
@@ -417,7 +417,7 @@ names = {
  "class": {"mage":"Mago","paladin":"Paladín","barbarian":"Bárbaro","rogue":"Pícaro","ranger":"Ranger","monk":"Monje","bard":bard.CLASS_NAME,"cleric":cleric.CLASS_NAME,
            spin.CLASS_ID: spin.CLASS_NAME, druid.CLASS_ID: druid.CLASS_NAME, engineer.CLASS_ID: engineer.CLASS_NAME},
  "subclass": {"chronomancer":"Cronomante","elementalist":"Elementalista","battle_mage":"Mago de Batalla",
-   "blessed_guardian":"Égida Proyectada","unyielding_bastion":"Tierra Consagrada","charging_juggernaut":"Juggernaut de Carga",
+   "blessed_guardian":"Protector","unyielding_bastion":"Cruzado","charging_juggernaut":"Juggernaut de Carga",
    "indestructible":"Indestructible","suicidal_berserker":"Berserker Suicida","plague_corruptor":"Huésped de la Plaga",
    "face_changer":"Cambiarrostros","shadow_illusionist":"Ilusionista de Sombras","arcane_blade":"Hoja Arcana",
    "beast_master":"Maestro de Bestias","agile_scout":"Flecha Garfio","sniper":"Francotirador",

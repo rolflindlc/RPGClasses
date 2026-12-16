@@ -66,8 +66,7 @@ public final class Bard {
      */
     public static boolean isBard(Player player) {
         if (player instanceof ServerPlayer sp) {
-            PlayerClassData data = PlayerClassDataProvider.get(sp);
-            return data != null && CLASS.equals(data.state.classId);
+            return io.github.rpgclasses.server.ClassAccess.hasClass(sp, CLASS);
         }
         return player != null && player.level().isClientSide && clientIsBard.test(player);
     }

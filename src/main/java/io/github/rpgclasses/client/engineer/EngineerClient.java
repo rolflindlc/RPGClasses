@@ -156,9 +156,10 @@ public final class EngineerClient {
         }
         if (barTotal > 0 && clientTicks - barStart > barTotal + 10) barTotal = 0;
         if (!active() || mc.screen != null) return;
-        while (TURRET.consumeClick()) Net.CHANNEL.sendToServer(new EngineerPackets.Gadget(0));
-        while (MINE.consumeClick()) Net.CHANNEL.sendToServer(new EngineerPackets.Gadget(1));
-        while (TRENCH.consumeClick()) Net.CHANNEL.sendToServer(new EngineerPackets.Gadget(2));
+        boolean keys = io.github.rpgclasses.client.ClassKeys.accepts(io.github.rpgclasses.engineer.Engineer.CLASS_ID);
+        while (TURRET.consumeClick()) if (keys) Net.CHANNEL.sendToServer(new EngineerPackets.Gadget(0));
+        while (MINE.consumeClick()) if (keys) Net.CHANNEL.sendToServer(new EngineerPackets.Gadget(1));
+        while (TRENCH.consumeClick()) if (keys) Net.CHANNEL.sendToServer(new EngineerPackets.Gadget(2));
     }
 
     private static KeyMapping reloadKey;

@@ -314,7 +314,7 @@ public final class SpinClient {
         if (event.phase != TickEvent.Phase.END) return;
         Minecraft mc = Minecraft.getInstance();
         while (CYCLE.consumeClick()) {
-            if (mc.screen == null && mc.player != null && holding(mc.player)) Net.CHANNEL.sendToServer(new Packets.SphereCycle());
+            if (mc.screen == null && mc.player != null && holding(mc.player) && io.github.rpgclasses.client.ClassKeys.accepts(SpinMaster.CLASS)) Net.CHANNEL.sendToServer(new Packets.SphereCycle());
         }
         if (trauma > 0) trauma = Math.max(0f, trauma - 0.06f);
         if (hitFlashTicks > 0) hitFlashTicks--;

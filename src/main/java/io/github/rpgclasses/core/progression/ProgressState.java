@@ -60,6 +60,22 @@ public final class ProgressState {
         return basePoints() + subclassLevel + secondaryLevel;
     }
 
+    /**
+     * Nivel de la clase principal: puntos de base y de subclase, sin los de la segunda clase. Es el que mira lo propio de la
+     * principal (hitos, escalados), para que una segunda clase no adelante sus habilidades.
+     */
+    public int primaryLevel() {
+        return basePoints() + subclassLevel;
+    }
+
+    /** Nivel con el que cuenta {@code id} para el jugador: el de la principal, el de la segunda clase o 0. */
+    public int classLevel(String id) {
+        if (id == null) return 0;
+        if (id.equals(classId)) return primaryLevel();
+        if (id.equals(secondaryClassId)) return secondaryLevel;
+        return 0;
+    }
+
     /** Puntos que tiene en total: gastados en el árbol más el saldo. */
     public int ownedPoints() {
         return totalLevel() + pointBalance;

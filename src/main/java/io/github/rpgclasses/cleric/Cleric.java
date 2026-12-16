@@ -93,8 +93,7 @@ public final class Cleric {
     }
 
     public static boolean isCleric(Player player) {
-        PlayerClassData data = PlayerClassDataProvider.get(player);
-        return data != null && CLASS.equals(data.state.classId);
+        return io.github.rpgclasses.server.ClassAccess.has(player, CLASS);
     }
 
     public static ActiveMechanic mech(ServerPlayer player, String id) {

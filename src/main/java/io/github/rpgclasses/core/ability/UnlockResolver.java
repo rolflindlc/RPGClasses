@@ -24,11 +24,11 @@ public final class UnlockResolver {
         Set<String> out = new LinkedHashSet<>();
         if (c == null || !c.id().equals(s.classId)) return out;
         for (MilestoneDef m : c.milestones()) {
-            if (s.totalLevel() >= m.level()) out.add(m.grants());
+            if (s.primaryLevel() >= m.level()) out.add(m.grants());
         }
         if (sub != null && sub.id().equals(s.subclassId)) {
             for (MilestoneDef m : sub.milestones()) {
-                boolean reached = m.subclassLevel() ? s.subclassLevel >= m.level() : s.totalLevel() >= m.level();
+                boolean reached = m.subclassLevel() ? s.subclassLevel >= m.level() : s.primaryLevel() >= m.level();
                 // Una mejora queda latente hasta tener la habilidad base que modifica.
                 if (reached && (m.upgrades() == null || out.contains(m.upgrades()))) out.add(m.grants());
             }

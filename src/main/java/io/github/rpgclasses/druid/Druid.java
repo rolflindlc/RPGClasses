@@ -99,13 +99,13 @@ public final class Druid {
     }
 
     public static boolean isDruid(Player player) {
-        PlayerClassData data = data(player);
-        return data != null && CLASS.equals(data.state.classId);
+        if (player == null || player instanceof FakePlayer) return false;
+        return io.github.rpgclasses.server.ClassAccess.has(player, CLASS);
     }
 
     public static int totalLevel(Player player) {
         PlayerClassData data = data(player);
-        return data == null ? 0 : data.state.totalLevel();
+        return data == null ? 0 : data.state.classLevel(CLASS);
     }
 
     /** ¿Tiene ya esa habilidad (hito alcanzado)? */

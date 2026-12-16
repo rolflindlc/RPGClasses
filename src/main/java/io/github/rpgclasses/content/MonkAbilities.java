@@ -92,8 +92,7 @@ public final class MonkAbilities {
     }
 
     private static int totalLevel(ServerPlayer player) {
-        PlayerClassData data = PlayerClassDataProvider.get(player);
-        return data == null ? 0 : data.state.totalLevel();
+        return io.github.rpgclasses.server.ClassAccess.classLevel(player, "rites_and_paths:monk");
     }
 
     // --- Paso Ligero ---

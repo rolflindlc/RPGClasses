@@ -392,6 +392,7 @@ public final class Rites {
         if ("wall".equals(str(f, "style", null)) && !wallKill(p, s, mainWall(data))) return false;
         Level level = p.level();
         if (bool(f, "underground") && level.canSeeSky(p.blockPosition())) return false;
+        if (bool(f, "open_day") && !(level.isDay() && level.canSeeSky(p.blockPosition()))) return false;
         if (f.has("max_light") && level.getMaxLocalRawBrightness(victim.blockPosition()) > f.get("max_light").getAsInt()) return false;
         if (bool(f, "dark_or_night") && !level.isNight() && level.getMaxLocalRawBrightness(victim.blockPosition()) > 7) return false;
         if (f.has("biome") && !level.getBiome(p.blockPosition()).is(TagKey.create(Registries.BIOME, new ResourceLocation(str(f, "biome", ""))))) return false;

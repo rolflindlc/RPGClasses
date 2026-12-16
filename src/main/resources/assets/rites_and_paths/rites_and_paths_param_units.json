@@ -1,4 +1,12 @@
 {
+  "aas_after_invis_seconds": "s",
+  "aas_after_speed_seconds": "s",
+  "aas_aura_damage": "HP",
+  "aas_reward_seconds": "s",
+  "aas_self_cost": "HP",
+  "aas_sentence_bonus": "+%",
+  "aas_terror_seconds": "s",
+  "aas_wing_speed": "+%",
   "absorption": "%",
   "absorption_seconds": "s",
   "accel_seconds": "s",

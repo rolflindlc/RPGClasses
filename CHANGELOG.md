@@ -3,6 +3,11 @@
 ## Unreleased
 
 ### Added
+- **Aasimar wings with a model** during the Celestial Transformation (feathered, of light, small or tattered; colour
+  and position customizable on the Appearance screen), synced to everyone who sees the Aasimar. More shapes for the
+  thinner trait slots: infernal tails (whip, forked, curled), draconid tails (spiked, short), triton arm fins (long,
+  frills) and glow marks (stripes, freckles), undead wisps, colossus boulder pauldrons, centaur wings (half open,
+  small), horns (short, curved) and manes (ponytail, long).
 - **Visual race traits** on the player model for every race except Human: elf ears, orc tusks, dwarf beard, goblin
   ears and nose, triton fins, infernal horns and tail, undead fangs/bones/mist, slime jelly, colossus pauldrons,
   draconid horns, tail and scales in their element colour, centaur wings/horn/braid and the Aasimar halo. Each subrace

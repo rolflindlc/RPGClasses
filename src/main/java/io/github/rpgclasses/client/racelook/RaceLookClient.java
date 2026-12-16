@@ -37,6 +37,19 @@ public final class RaceLookClient {
     private static final Map<UUID, Entry> ENTRIES = new HashMap<>();
     /** Aspecto en edición del jugador local (pantalla de aspecto abierta), o null. */
     private static RaceLook preview;
+    /** Jugadores con la Transformación Celestial activa (se ven sus alas). */
+    private static final java.util.Set<UUID> TRANSFORMED = new java.util.HashSet<>();
+
+    public static void setTransformed(UUID player, boolean active) {
+        if (active) TRANSFORMED.add(player);
+        else TRANSFORMED.remove(player);
+    }
+
+    /** La ranura se ve ahora: las de la Transformación solo mientras dura (o mientras editas tu aspecto). */
+    private static boolean shown(AbstractClientPlayer p, SlotDef slot) {
+        if (!slot.transformOnly()) return true;
+        return TRANSFORMED.contains(p.getUUID()) || (preview != null && p == Minecraft.getInstance().player);
+    }
 
     public static void receive(UUID player, String race, String subrace, RaceLook look) {
         if (race.isEmpty()) ENTRIES.remove(player);
@@ -45,6 +58,7 @@ public final class RaceLookClient {
 
     public static void reset() {
         ENTRIES.clear();
+        TRANSFORMED.clear();
         preview = null;
         SkinTone.reset();
     }
@@ -91,6 +105,7 @@ public final class RaceLookClient {
         RaceLook look = lookOf(p, e);
         List<Active> out = new ArrayList<>();
         for (SlotDef slot : race.slots) {
+            if (!shown(p, slot)) continue;
             RaceLook.Slot adj = look.slot(slot.id());
             Variant v = variant(race, slot, e.subrace(), adj);
             if (v == null || v.pieces().isEmpty()) continue;
@@ -130,6 +145,7 @@ public final class RaceLookClient {
             RaceLookRegistry.RaceEntry race = RaceLookRegistry.race(e.race());
             RaceLook look = lookOf(p, e);
             for (SlotDef slot : race.slots) {
+                if (!shown(p, slot)) continue;
                 RaceLook.Slot adj = look.slot(slot.id());
                 Variant v = variant(race, slot, e.subrace(), adj);
                 if (v == null || v.fx() == Fx.NONE) continue;
@@ -151,6 +167,12 @@ public final class RaceLookClient {
             double z = p.getZ() - Math.cos(yaw) * back;
             double y = p.getY() + (p.isCrouching() ? 0.3 : 0.4) * s;
             level.addParticle(ParticleTypes.SMALL_FLAME, x, y, z, 0, 0.01, 0);
+        } else if (fx == Fx.WISPS) {
+            if (p.tickCount % 6 != 0) return;
+            double a = rnd.nextDouble() * Math.PI * 2;
+            double r = 0.5 * s;
+            level.addParticle(ParticleTypes.SOUL_FIRE_FLAME, p.getX() + Math.cos(a) * r, p.getY() + (0.6 + rnd.nextDouble() * 0.9) * s,
+                    p.getZ() + Math.sin(a) * r, 0, 0.015, 0);
         } else if (fx == Fx.MIST) {
             if (p.tickCount % 2 != 0) return;
             Vector3f c = new Vector3f((rgb >> 16 & 255) / 255f, (rgb >> 8 & 255) / 255f, (rgb & 255) / 255f);

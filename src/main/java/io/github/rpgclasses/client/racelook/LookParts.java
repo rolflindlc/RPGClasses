@@ -32,7 +32,7 @@ public final class LookParts {
     public enum Side { CENTER, PAIR, RIGHT_ONLY, LEFT_ONLY }
 
     /** Animación sencilla, calculada al dibujar. */
-    public enum Anim { NONE, TAIL_SWAY, BOB }
+    public enum Anim { NONE, TAIL_SWAY, BOB, FLAP }
 
     /**
      * Una pieza: geometría pegada a un hueso. {@code anchor} es el punto (en píxeles del hueso) alrededor del cual se
@@ -45,7 +45,7 @@ public final class LookParts {
     }
 
     /** Efecto de partículas de una forma (cola en llamas, neblina). */
-    public enum Fx { NONE, FLAME_TAIL, MIST }
+    public enum Fx { NONE, FLAME_TAIL, MIST, WISPS }
 
     /** Una forma elegible de una ranura. */
     public record Variant(String id, List<Piece> pieces, Fx fx) {}
@@ -53,8 +53,11 @@ public final class LookParts {
     /** De dónde sale el color por defecto de una ranura. */
     public enum ColorSource { SKIN, HAIR, FIXED }
 
-    /** Ranura de una raza (orejas, cuernos...): sus formas y la fuente de color por defecto. */
-    public record SlotDef(String id, ColorSource source, List<Variant> variants) {
+    /**
+     * Ranura de una raza (orejas, cuernos...): sus formas y la fuente de color por defecto. {@code transformOnly}: solo
+     * se ve durante la Transformación Celestial del Aasimar (sus alas).
+     */
+    public record SlotDef(String id, ColorSource source, List<Variant> variants, boolean transformOnly) {
         public Variant variant(String vid) {
             if (vid != null) for (Variant v : variants) if (v.id().equals(vid)) return v;
             return null;

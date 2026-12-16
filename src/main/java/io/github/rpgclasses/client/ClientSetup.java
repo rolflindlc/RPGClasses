@@ -321,9 +321,7 @@ public final class ClientSetup {
     private static void wallClimb(Minecraft mc) {
         LocalPlayer p = mc.player;
         if (!p.isShiftKeyDown() || p.onGround() && !mc.options.keyJump.isDown() && !mc.options.keyUp.isDown()) return;
-        java.util.Set<String> unlocked = UnlockResolver.unlocked(ClientHandlers.LOCAL_DATA.state,
-                DefinitionStore.CLIENT.classDef(ClientHandlers.LOCAL_DATA.state.classId),
-                DefinitionStore.CLIENT.subclassDef(ClientHandlers.LOCAL_DATA.state.subclassId));
+        java.util.Set<String> unlocked = ClientClassAccess.unlocked();
         if (!unlocked.contains(io.github.rpgclasses.content.RangerSubclasses.WALL_CLIMB)
                 || !io.github.rpgclasses.content.RangerSubclasses.canClimb(p)) return;
         boolean up = mc.screen == null && (mc.options.keyJump.isDown() || mc.options.keyUp.isDown());
@@ -335,8 +333,7 @@ public final class ClientSetup {
     /** Marcha Elemental (Paso Ligero): sobre el agua; sobre la lava solo en Postura de Fuego. */
     private static void elementalMarch(Minecraft mc) {
         var data = ClientHandlers.LOCAL_DATA;
-        java.util.Set<String> unlocked = UnlockResolver.unlocked(data.state, DefinitionStore.CLIENT.classDef(data.state.classId),
-                DefinitionStore.CLIENT.subclassDef(data.state.subclassId));
+        java.util.Set<String> unlocked = ClientClassAccess.unlocked();
         if (!unlocked.contains(io.github.rpgclasses.content.MonkAbilities.LIGHT_STEP)) return;
         int stance = data.counters.getOrDefault(io.github.rpgclasses.content.MonkAbilities.STANCE_COUNTER, 0);
         boolean fire = stance > 0 && stance < io.github.rpgclasses.content.MonkAbilities.STANCE_NAMES.length
@@ -360,9 +357,7 @@ public final class ClientSetup {
             airTicks = 0;
         } else {
             airTicks++;
-            java.util.Set<String> unlocked = UnlockResolver.unlocked(ClientHandlers.LOCAL_DATA.state,
-                    DefinitionStore.CLIENT.classDef(ClientHandlers.LOCAL_DATA.state.classId),
-                    DefinitionStore.CLIENT.subclassDef(ClientHandlers.LOCAL_DATA.state.subclassId));
+            java.util.Set<String> unlocked = ClientClassAccess.unlocked();
             int allowed = (unlocked.contains(RangerAbilities.DOUBLE_JUMP) ? 1 : 0) + (unlocked.contains(RangerAbilities.TRIPLE_JUMP) ? 1 : 0);
             boolean pressed = down && !jumpWasDown;
             if (pressed && airTicks > 2 && airJumpsUsed < allowed && mc.screen == null
@@ -469,12 +464,8 @@ public final class ClientSetup {
     /** La mecánica del jugador local con ese id completo, o null. */
     public static io.github.rpgclasses.core.stat.StatCalculator.ActiveMechanic localMechanic(String id) {
         var s = ClientHandlers.LOCAL_DATA.state;
-        var classDef = io.github.rpgclasses.core.definition.DefinitionStore.CLIENT.classDef(s.classId);
-        if (classDef != null) {
-            for (var m : io.github.rpgclasses.core.stat.StatCalculator.mechanics(s, classDef,
-                    io.github.rpgclasses.core.definition.DefinitionStore.CLIENT.subclassDef(s.subclassId))) {
-                if (m.id().equals(id)) return m;
-            }
+        for (var m : ClientClassAccess.loadout().mechanics()) {
+            if (m.id().equals(id)) return m;
         }
         // Druida: transformado, los rasgos de raza se suspenden.
         if (io.github.rpgclasses.druid.WildShape.inForm(Minecraft.getInstance().player)) return null;

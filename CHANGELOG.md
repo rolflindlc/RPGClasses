@@ -6,6 +6,10 @@
 - **Class walls apply in full from the starting level** (all disciplines, including the multiplicative Magic wall): they no longer grow with base class points. Mitigation passives still reduce them. Design doc rev. 2.8.
 
 ### Added
+- **Second class on the HUD**: the client now resolves the player's classes the same way as the server (`ClientClassAccess`).
+  The ability list shows the second class' key abilities after the primary ones, tagged with the class name, and
+  hides the ones the Druid transformation suspends (the slot keeps its place). Passive checks on the client (wall climb, double
+  jump, light step, Cleric) include the second class.
 - **Second class and the Druid transformation**: while transformed into a beast, only the Druid's class counts and the other
   class is suspended (passives, perks, mechanics, walls and key abilities), whether the Druid is the primary or the second
   class. Ability slots keep their order while transformed; a suspended one just shows a message. Also: the second class'
